@@ -1,0 +1,273 @@
+\section{Dual-side approximation and local mapping spaces}
+
+In this section we investigate the consequences of assuming that the dual space
+$V^*$ has the $p$-operator space approximation property. Rather than
+introducing additional terminology, we simply work directly with this dual
+approximation hypothesis and relate it to the mapping ideals
+$\mathcal N_p(\cdot,\cdot)$ and $\mathcal I_p(\cdot,\cdot)$ of Zhao and Dong.
+
+\begin{theorem}\label{thm:dual-oap-equivalent}
+Let $V$ be a $p$-operator space on an $L_p$ space. The following are
+equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item the dual space $V^*$ has the $p$-operator space approximation property;
+\item for every $p$-operator space $W$ on an $L_p$ space,
+\[
+V^{**}\otimes W
+\]
+is stable point-norm dense in $CB_p(V^*,W)$;
+\item for every $p$-operator space $W$ on an $L_p$ space, the canonical map
+\[
+\Phi_{V^*,W}:V^*\ha W \longrightarrow V^*\mnten W
+\]
+is injective.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Since $V^*$ is again a $p$-operator space on an $L_p$ space, the equivalence
+follows immediately from An--Lee--Ruan \cite[Lemma~3.11 and Theorem~3.12]{ALR}
+applied to the space $V^*$.
+\end{proof}
+
+\begin{theorem}\label{thm:dual-oap-density}
+Let $V$ be a $p$-operator space on an $L_p$ space. Assume that $V^*$ has the
+$p$-operator space approximation property. Then for every finite-dimensional
+$p$-operator space $L$,
+\[
+\mathcal N_p(V^*,L^*)
+\]
+is stable point-norm dense in
+\[
+\mathcal I_p(V^*,L^*).
+\]
+\end{theorem}
+
+\begin{proof}
+Fix a finite-dimensional $p$-operator space $L$. By
+Theorem~\ref{thm:dual-oap-equivalent}(ii), since $V^*$ has the $p$-OAP, the
+algebraic tensor product
+\[
+V^{**}\otimes L^*
+\]
+is stable point-norm dense in $CB_p(V^*,L^*)$.
+
+Every element of $V^{**}\otimes L^*$ determines a finite-rank map from $V^*$
+to $L^*$. Such maps are $p$-completely nuclear by the definition of
+$\mathcal N_p(V^*,L^*)$. Hence
+\[
+V^{**}\otimes L^* \subseteq \mathcal N_p(V^*,L^*) \subseteq
+\mathcal I_p(V^*,L^*) \subseteq CB_p(V^*,L^*).
+\]
+It follows that $\mathcal N_p(V^*,L^*)$ is stable point-norm dense in
+$\mathcal I_p(V^*,L^*)$.
+\end{proof}
+
+\begin{theorem}\label{thm:dual-oap-closure}
+Let $V$ be a $p$-operator space on an $L_p$ space. Assume that $V^*$ has the
+$p$-operator space approximation property. Then the following are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $V^*$ is $p$-locally reflexive;
+\item for every finite-dimensional $p$-operator space $L$,
+\[
+\mathcal N_p(V^*,L^*)
+\]
+is stable point-norm closed in
+\[
+\mathcal I_p(V^*,L^*);
+\]
+\item for every finite-dimensional $p$-operator space $L$,
+\[
+\mathcal N_p(V^*,L^*)=\mathcal I_p(V^*,L^*)
+\]
+isometrically.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:dual-oap-density}, the space
+$\mathcal N_p(V^*,L^*)$ is stable point-norm dense in
+$\mathcal I_p(V^*,L^*)$ for every finite-dimensional $L$. Hence (ii) is
+equivalent to the equality
+\[
+\mathcal N_p(V^*,L^*)=\mathcal I_p(V^*,L^*)
+\]
+for every finite-dimensional $L$, that is, (ii) and (iii) are equivalent.
+
+Now apply Zhao--Dong \cite[Theorem~6.2]{ZD} to the $p$-operator space $V^*$:
+$V^*$ is $p$-locally reflexive if and only if
+\[
+\mathcal I_p(V^*,L^*)=\mathcal N_p(V^*,L^*)
+\]
+isometrically for every finite-dimensional $p$-operator space $L$. Thus
+(i) and (iii) are equivalent.
+\end{proof}
+
+\begin{corollary}\label{cor:dual-oap-obstruction}
+Let $V$ be a $p$-operator space on an $L_p$ space and assume that $V^*$ has the
+$p$-operator space approximation property. If there exists a finite-dimensional
+$p$-operator space $L$ such that
+\[
+\mathcal N_p(V^*,L^*)
+\]
+is not stable point-norm closed in
+\[
+\mathcal I_p(V^*,L^*),
+\]
+then $V^*$ is not $p$-locally reflexive.
+\end{corollary}
+
+\begin{proof}
+This is the contrapositive of Theorem~\ref{thm:dual-oap-closure}.
+\end{proof}
+
+\begin{corollary}\label{cor:dual-oap-summing}
+Let $V$ be a $p$-operator space on an $L_p$ space. Assume that $V^*$ has the
+$p$-operator space approximation property and that the equivalent conditions of
+Theorem~\ref{thm:dual-oap-closure} hold. Then for every $p$-operator space $W$
+on an $L_p$ space and every linear map
+\[
+\psi:V^*\to W,
+\]
+one has
+\[
+\pi_1^p(\psi)=\pi_\infty^p(\psi^*).
+\]
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:dual-oap-closure}, the space $V^*$ is $p$-locally
+reflexive. Hence, by Zhao--Dong \cite[Theorem~6.2]{ZD},
+\[
+\mathcal I_p(V^*,M_n)=\mathcal N_p(V^*,M_n)
+\qquad (n\in \mathbb N).
+\]
+Applying Zhao--Dong \cite[Theorem~5.7]{ZD}, we obtain
+\[
+\pi_1^p(\psi)=\pi_\infty^p(\psi^*)
+\]
+for every linear map $\psi:V^*\to W$.
+\end{proof}
+
+\begin{remark}
+Theorem~\ref{thm:dual-oap-closure} identifies the precise gap between the
+approximation property of the dual space and local reflexivity of the dual
+space. Under the assumption that $V^*$ has the $p$-OAP, the only missing step
+from approximation to local reflexivity is the stable point-norm closedness of
+\[
+\mathcal N_p(V^*,L^*) \subseteq \mathcal I_p(V^*,L^*)
+\]
+for every finite-dimensional $p$-operator space $L$.
+\end{remark}
+
+\subsection*{A self-consistent formulation of $p$-local reflexivity}
+
+\begin{definition}\label{def:p-local-reflexive-clean}
+Let $W$ be a $p$-operator space on an $L_p$ space. We say that $W$ is
+\emph{$p$-locally reflexive} if for every finite-dimensional $p$-operator
+space $E$ on an $L_p$ space, every $p$-complete contraction
+\[
+\phi:E\to W^{**}
+\]
+is the point-weak* limit of a net of linear mappings
+\[
+\phi_\alpha:E\to W
+\]
+such that
+\[
+\|\phi_\alpha\|_{p\text{-}cb}\le 1
+\qquad (\forall \alpha).
+\]
+\end{definition}
+
+\begin{theorem}\label{thm:p-local-reflexive-clean}
+Let $W$ be a $p$-operator space on an $L_p$ space. Then the following are
+equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $W$ is $p$-locally reflexive in the sense of
+Definition~\ref{def:p-local-reflexive-clean}.
+\item For every finite-dimensional $p$-operator space $E$ on an $L_p$ space,
+the canonical map
+\[
+J_E:E\ha W^* \longrightarrow (E^*\mnten W)^*
+\]
+is an isometric isomorphism.
+\item For every finite-dimensional $p$-operator space $E$ on an $L_p$ space,
+the canonical map
+\[
+I_p(E,W^*) \longrightarrow (E^*\mnten W)^*
+\]
+is an isometric isomorphism.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}[Proof skeleton]
+The point of this formulation is that the same finite-dimensional testing space
+$E$ appears both in the definition and in the tensorial reformulation.
+
+\smallskip
+\noindent\emph{(i) $\Leftrightarrow$ (ii).}
+For finite-dimensional $E$, we have the natural isometric identifications
+\[
+(E\ha W^*)^*\cong CB_p(E,W^{**})
+\qquad\text{and}\qquad
+E^*\mnten W \cong CB_p(E,W),
+\]
+where the second follows from the finite-dimensional case of the injective
+tensor representation of $CB_p(E,W)$. Hence the map $J_E$ is isometric if and
+only if the canonical embedding
+\[
+CB_p(E,W^{**}) \longrightarrow CB_p(E,W)^{**}
+\]
+is isometric. By the bipolar theorem, this is equivalent to saying that every
+$p$-complete contraction $\phi:E\to W^{**}$ is a point-weak* limit of a net of
+maps $\phi_\alpha:E\to W$ with $\|\phi_\alpha\|_{p\text{-}cb}\le 1$, which is
+exactly Definition~\ref{def:p-local-reflexive-clean}.
+
+\smallskip
+\noindent\emph{(ii) $\Leftrightarrow$ (iii).}
+When $E$ is finite-dimensional, the domain definition of the completely
+integral norm gives the isometric identification
+\[
+I_p(E,W^*) = N_p(E,W^*).
+\]
+On the other hand, the nuclear ideal is precisely the image of the canonical
+map
+\[
+E\ha W^* \longrightarrow (E^*\mnten W)^*.
+\]
+Therefore the range of $J_E$ is exactly $I_p(E,W^*)$, and so $J_E$ is an
+isometric isomorphism if and only if
+\[
+I_p(E,W^*) \cong (E^*\mnten W)^*
+\]
+isometrically.
+\end{proof}
+
+\begin{remark}\label{rmk:no-E-star-confusion}
+In Definition~\ref{def:p-local-reflexive-clean}, the testing space is always
+the finite-dimensional $p$-operator space $E$, and the defining approximation
+is for maps $E\to W^{**}$. The dual space $E^*$ appears only in the tensorial
+reformulation in Theorem~\ref{thm:p-local-reflexive-clean}, through the
+standard identification
+\[
+E^*\mnten W \cong CB_p(E,W),
+\]
+and not as a second, independent testing object. This avoids the notational
+ambiguity that occurs when one writes the tensor characterization directly in
+terms of a symbol $L$ and then silently replaces the testing space by $L^*$ in
+the proof.
+\end{remark}
+
+\begin{question}
+Let $V$ be a $p$-operator space on an $L_p$ space. If $V^*$ has the
+$p$-operator space approximation property, must
+\[
+\mathcal N_p(V^*,L^*)
+\]
+be stable point-norm closed in
+\[
+\mathcal I_p(V^*,L^*)
+\]
+for every finite-dimensional $p$-operator space $L$?
+\end{question}

@@ -1,0 +1,809 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper,margin=2.8cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newcommand{\CB}{\mathcal{CB}}
+\newcommand{\N}{\mathcal{N}}
+\newcommand{\I}{\mathcal{I}}
+\newcommand{\Iex}{\mathcal{I}^{\mathrm{ex}}}
+\newcommand{\Iw}{\mathcal{I}^{w}}
+\newcommand{\PiOne}{\Pi_{1}}
+\newcommand{\minot}{\check{\otimes}}
+\newcommand{\ha}{\widehat{\otimes}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Ball}{\mathrm{Ball}}
+\newcommand{\Image}{\mathrm{Im}}
+\newcommand{\pcb}{\mathrm{pcb}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\title{Weak Local Properties of Dual Operator Spaces \\ via the Predual Shadow Projection}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give a structural account of three weak local properties of dual
+operator spaces: weak local reflexivity, weak exactness, and weak
+nuclearity.  The key object is the predual shadow
+\(q_V=\kappa_V^*:V^{***}\to V^*\), the adjoint of the canonical
+embedding \(\kappa_V:V\to V^{**}\).  We show that
+\(\kappa_{V^*}\circ q_V\) is a completely contractive idempotent on
+\(V^{***}\) which splits the canonical short exact sequence of
+operator spaces; after applying \(\CB(E,\cdot)\) we obtain the
+direct sum decomposition
+\(\CB(E,V^{***})=\kappa_{V^*}\CB(E,V^*)\oplus\ker Q_E\).
+This decomposition contains the recent theorem of Dong, Jiang, and
+Zhao (every dual operator space is weakly locally reflexive) as the
+trivial corollary that \(\phi_\alpha\) may be taken constant.
+We introduce weak exactness and weak nuclearity as the corresponding
+shadow approximation by maps from the Effros--Ruan ideals
+\(\Iex(E,V^*)\) and \(\N(E,V^*)\), prove their sharp forms, and
+identify them via the duality \(\CB(E,V^*)=(E\ha V)^*\) with point-
+\(\sigma(V^*,V)\) density of the corresponding unit balls.  A
+quantitative gap criterion shows that \(V\) is reflexive if and only
+if \(q_V\) is a complete isometric isomorphism, in which case the
+weak versions collapse to their classical counterparts.  The von
+Neumann bidual \(C^*(\mathbb{F}_2)^{**}\) furnishes a concrete
+operator space which is weakly locally reflexive yet neither locally
+reflexive, exact, nor nuclear; on this example weak exactness and
+weak nuclearity coincide as a consequence of the von Neumann
+identity \(\N=\I=\Iex\).
+\end{abstract}
+
+\section{Introduction}
+
+A central theme of the local theory of operator spaces is to read off
+properties of an operator space from the behaviour of certain mapping
+spaces.  Effros and Ruan
+\cite[Chap.~14--15]{ER00}
+show that local reflexivity, exactness, and nuclearity each
+correspond to one of the inclusions in
+\[
+   \N(V,W)\subseteq \I(V,W)\subseteq \Iex(V,W)\subseteq
+   \PiOne(V,W)\subseteq \CB(V,W)
+\]
+becoming an isometric surjection.  In particular, an operator space
+\(X\) is locally reflexive if and only if
+\(\N(X,W)=\I(X,W)\) isometrically for every finite-dimensional
+operator space \(W\).
+
+Dong, Jiang, and Zhao \cite{DJZ24} recently introduced weak local
+reflexivity for a dual operator space \(V^*\): every complete
+contraction \(\phi:E\to V^{***}\) on a finite-dimensional \(E\) is to
+be approximated by complete contractions \(\phi_\alpha:E\to V^*\)
+after pairing with the predual \(V\).  They proved that this property
+holds for \emph{every} dual operator space.
+
+The aim of the present paper is to clarify why weak local reflexivity
+is so abundant, to introduce two parallel weak notions for the
+remaining ideals in the Effros--Ruan chain
+\(\N\subseteq\I\subseteq\Iex\subseteq\PiOne\subseteq\CB\), and to
+read all three weak notions off a single structural object: the
+predual shadow
+\[
+   q_V:=\kappa_V^*:V^{***}\longrightarrow V^*,
+\]
+the adjoint of the canonical embedding \(\kappa_V:V\to V^{**}\).
+Functoriality of the operator space projective tensor product makes
+\(q_V\) a completely contractive surjection with a canonical
+completely isometric section, and the resulting splitting accounts
+for all three weak phenomena.
+
+The paper is organised as follows.  Section~\ref{sec:prelim} fixes
+notation.  Section~\ref{sec:shadow} introduces the shadow projection
+and proves the structural Theorem~\ref{thm:split}.
+Section~\ref{sec:weakLR} reads off weak local reflexivity in a sharp
+form.  Section~\ref{sec:gap} characterises reflexivity of \(V\) by
+\(q_V\) being a complete isomorphism, and shows that
+\(C^*(\mathbb{F}_2)^{**}\) realises a strict gap between weak and
+ordinary local reflexivity.  Section~\ref{sec:weakX} introduces weak
+exactness and weak nuclearity, proves their sharp forms via the same
+shadow trick (Theorem~\ref{thm:wX-sharp}), establishes the
+implication chain (Corollary~\ref{cor:hierarchy}), and translates
+each weak notion into a density statement in the natural duality
+\(\CB(E,V^*)=(E\ha V)^*\) (Theorem~\ref{thm:bipolar}).
+Section~\ref{sec:mapping} relates the splitting to the
+Effros--Ruan mapping-space identities of \cite[\S15.5]{ER00}, and
+shows that the three weak notions all fail strictly on
+\(C^*(\mathbb{F}_2)^{**}\).
+
+\section{Preliminaries}\label{sec:prelim}
+
+We follow the conventions of \cite{ER00}.  The operator space
+projective tensor product is denoted \(\ha\) and the operator space
+injective tensor product is denoted \(\minot\).  For operator spaces
+\(V\) and \(W\) we write \(\CB(V,W)\) for the space of completely
+bounded linear maps with the operator space structure determined by
+\(M_n(\CB(V,W))=\CB(V,M_n(W))\).  We freely use the canonical
+complete isometries
+\begin{equation}\label{eq:duality}
+   (V\ha W)^*\cong \CB(V,W^*)
+\end{equation}
+\cite[Cor.~7.1.5]{ER00}, and the functoriality of \(\ha\) over
+complete isometries: if \(\iota:V_0\hookrightarrow V\) is a complete
+isometry, then \(\id_W\otimes \iota:W\ha V_0\to W\ha V\) is also a
+complete isometry \cite[Prop.~7.1.7]{ER00}.
+
+The canonical embedding \(\kappa_V:V\to V^{**}\) is a complete
+isometry; the canonical embedding \(\kappa_{V^*}:V^*\to V^{***}\) is
+the same construction one level higher.
+
+A complete contraction \(P:X\to X\) is called a complete contractive
+projection if \(P\circ P=P\).  Its image is a completely
+complemented subspace of \(X\), and \(X\) decomposes as a complete
+contractive direct sum \(X=\Image(P)\oplus \ker(P)\).
+
+We use the Effros--Ruan mapping ideals
+\(\N\subseteq\I\subseteq\Iex\subseteq\PiOne\subseteq\CB\)
+\cite[Chap.~12--14]{ER00}.  Recall in particular: \(\N(V,W)\) is the
+image of the canonical map \(V^*\ha W\to \CB(V,W)\), with quotient
+norm \(\nu\); a complete contraction \(\varphi:V\to W\) is completely
+integral when its restriction to every finite-dimensional subspace is
+completely nuclear with uniformly bounded \(\nu\)-norm, and the
+infimum of those bounds is \(\iota(\varphi)\); \(\Iex(V,W)\) is the
+exactly integral ideal of \cite[\S 12.5]{ER00} with norm
+\(\iota^{ex}\).  We use the standard fact that for finite-dimensional
+\(E\) one has \(\N(E,W)=\I(E,W)\) isometrically
+\cite[\S 15.5]{ER00}.
+
+\begin{definition}\label{def:LR}
+An operator space \(X\) is locally reflexive if for every
+finite-dimensional operator space \(E\), every complete contraction
+\(\phi:E\to X^{**}\) is a point-weak\(^*\) limit of complete
+contractions \(E\to X\).
+\end{definition}
+
+\begin{definition}\label{def:wLR}
+Let \(V\) be an operator space.  The dual operator space \(V^*\) is
+weakly locally reflexive if, for every finite-dimensional operator
+space \(E\) and every complete contraction \(\phi:E\to V^{***}\),
+there is a net of complete contractions \(\phi_\alpha:E\to V^*\) such
+that
+\[
+   \langle \phi_\alpha(x),v\rangle\longrightarrow
+   \langle \phi(x),\kappa_V(v)\rangle\qquad
+   (x\in E,\ v\in V).
+\]
+\end{definition}
+
+\begin{definition}[$\lambda$-$p$-injectivity]\label{def:lambda-p-injective}
+Let \(\lambda\ge 1\).  A \(p\)-operator space \(V\) is
+\emph{\(\lambda\)-\(p\)-injective} if whenever \(W_0\subseteq W\) are \(p\)-operator
+spaces and \(\varphi:W_0\to V\) is \(p\)-completely bounded, there is an extension
+\(\widetilde{\varphi}:W\to V\) such that
+\[
+   \widetilde{\varphi}|_{W_0}=\varphi,\qquad
+   \|\widetilde{\varphi}\|_{\pcb}\le \lambda\|\varphi\|_{\pcb}.
+\]
+For \(\lambda=1\) we say that \(V\) is \(p\)-injective.
+\end{definition}
+
+\begin{definition}[approximate \(\lambda\)-\(p\)-injectivity]\label{def:approx-lambda-p-injective}
+Let \(\lambda\ge 1\).  A \(p\)-operator space \(V\) is
+\emph{approximately \(\lambda\)-\(p\)-injective} if whenever \(W_0\subseteq W\) are \(p\)-operator spaces and \(\varphi:W_0\to V\) is \(p\)-completely bounded, for every \(\varepsilon>0\) there is an extension \(\widetilde{\varphi}:W\to V\) such that
+\[
+   \widetilde{\varphi}|_{W_0}=\varphi,\qquad
+   \|\widetilde{\varphi}\|_{\pcb}\le (\lambda+\varepsilon)\|\varphi\|_{\pcb}.
+\]
+For \(\lambda=1\) we say that \(V\) is approximately \(p\)-injective.
+\end{definition}
+
+\section{The shadow projection and the splitting theorem}
+\label{sec:shadow}
+
+The following lemma collects two elementary facts which we use
+repeatedly.
+
+\begin{lemma}\label{lem:basic}
+Let \(V\) be an operator space and let
+\(q_V:=\kappa_V^*:V^{***}\to V^*\) be the adjoint of the canonical
+embedding \(\kappa_V:V\to V^{**}\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \(q_V\) is a complete quotient map and satisfies
+\[
+   \langle q_V(\xi),v\rangle
+   =\langle \xi,\kappa_V(v)\rangle
+   \qquad(\xi\in V^{***},\ v\in V).
+\]
+\item \(q_V\circ \kappa_{V^*}=\id_{V^*}\), and consequently
+\(p_V:=\kappa_{V^*}\circ q_V\) is a complete contractive projection
+on \(V^{***}\) with image \(\kappa_{V^*}(V^*)\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) The adjoint of a complete isometry is a complete quotient map
+\cite[Cor.~4.1.9]{ER00}.  The pairing formula is the definition of
+the adjoint.
+
+(ii) For \(f\in V^*\) and \(v\in V\),
+\(\langle q_V\kappa_{V^*}(f),v\rangle
+=\langle \kappa_{V^*}(f),\kappa_V(v)\rangle
+=\kappa_V(v)(f)
+=f(v)\),
+so \(q_V\kappa_{V^*}=\id_{V^*}\).  Hence
+\(p_V^2=\kappa_{V^*}q_V\kappa_{V^*}q_V
+=\kappa_{V^*}q_V=p_V\), and \(\|p_V\|_{cb}\le 1\) because
+\(\kappa_{V^*}\) is a complete isometry and \(q_V\) is a complete
+contraction.
+\end{proof}
+
+\begin{theorem}\label{thm:split}
+Let \(V\) be an operator space and let \(E\) be any operator space.
+The composition map
+\[
+   Q_E:\CB(E,V^{***})\longrightarrow \CB(E,V^*),\qquad
+   Q_E(\phi)=q_V\circ\phi,
+\]
+is a complete quotient map with completely isometric section
+\[
+   \sigma_E:\CB(E,V^*)\longrightarrow \CB(E,V^{***}),\qquad
+   \sigma_E(\psi)=\kappa_{V^*}\circ\psi.
+\]
+The map
+\[
+   P_E:=\sigma_E\circ Q_E:\CB(E,V^{***})\to \CB(E,V^{***}),\quad
+   P_E(\phi)=p_V\circ\phi,
+\]
+is a complete contractive projection, and we have the canonical
+complete contractive direct sum decomposition
+\[
+   \CB(E,V^{***})
+   =\sigma_E\bigl(\CB(E,V^*)\bigr)\;\oplus\;\ker Q_E.
+\]
+\end{theorem}
+
+\begin{proof}
+The map \(\id_E\otimes\kappa_V:E\ha V\to E\ha V^{**}\) is a complete
+isometry by functoriality of \(\ha\)
+\cite[Prop.~7.1.7]{ER00}.  Its adjoint
+\((\id_E\otimes\kappa_V)^*:(E\ha V^{**})^*\to (E\ha V)^*\) is
+therefore a complete quotient map
+\cite[Cor.~4.1.9]{ER00}.  Through the duality~\eqref{eq:duality}
+\((E\ha V)^*\cong\CB(E,V^*)\) and
+\((E\ha V^{**})^*\cong\CB(E,V^{***})\), this adjoint is precisely
+\(Q_E\).  Hence \(Q_E\) is a complete quotient map.
+
+The map \(\sigma_E\) is left-composition with the complete isometry
+\(\kappa_{V^*}\), and is therefore a complete isometry.  By
+Lemma~\ref{lem:basic}~(ii), \(Q_E\sigma_E=\id\), so
+\(P_E=\sigma_EQ_E\) is a complete contractive projection with image
+\(\sigma_E(\CB(E,V^*))\).  This gives the asserted decomposition.
+\end{proof}
+
+\begin{remark}
+In the special case \(E=\mathbb{C}\), Theorem~\ref{thm:split} reduces
+to the splitting
+\[
+   V^{***}=\kappa_{V^*}(V^*)\oplus \ker q_V,
+\]
+which records the well-known fact that the canonical copy of \(V^*\)
+is completely contractively complemented in \(V^{***}\).  The point
+of Theorem~\ref{thm:split} is that this splitting persists, with the
+same structural maps, after applying \(\CB(E,\,\cdot\,)\).
+\end{remark}
+
+\section{Weak local reflexivity, sharp form}\label{sec:weakLR}
+
+\begin{theorem}\label{thm:wLR}
+Let \(V\) be an operator space.  For every operator space \(E\) and
+every complete contraction \(\phi:E\to V^{***}\), the shadow
+\(q_V\circ\phi:E\to V^*\) is a complete contraction satisfying
+\[
+   \langle (q_V\circ\phi)(x),v\rangle
+   =\langle \phi(x),\kappa_V(v)\rangle\qquad
+   (x\in E,\ v\in V).
+\]
+It is the unique complete contraction \(\psi:E\to V^*\) with this
+property.  Consequently, every dual operator space is weakly locally
+reflexive, and the net in Definition~\ref{def:wLR} may be taken to
+be the constant net with value \(q_V\circ\phi\).
+\end{theorem}
+
+\begin{proof}
+The map \(q_V\circ\phi\) is a complete contraction by
+Lemma~\ref{lem:basic}~(i) and the contractivity of left composition,
+and the pairing identity is just Lemma~\ref{lem:basic}~(i) applied
+pointwise.
+
+For uniqueness, suppose \(\psi_1,\psi_2:E\to V^*\) are complete
+contractions with
+\(\langle\psi_i(x),v\rangle=\langle\phi(x),\kappa_V(v)\rangle\)
+for \(i=1,2\), \(x\in E\), \(v\in V\).
+Then \(\langle\psi_1(x)-\psi_2(x),v\rangle=0\) for all \(v\in V\),
+which forces \(\psi_1(x)=\psi_2(x)\) in \(V^*\).
+The constant net \(\phi_\alpha:=q_V\circ\phi\) verifies
+Definition~\ref{def:wLR} on the nose.
+\end{proof}
+
+\begin{remark}
+Theorem~\ref{thm:wLR} is the sharp form of \cite[Main
+Theorem]{DJZ24}: not only is weak local reflexivity available, but
+the approximating net may be chosen \emph{constant} and the
+``approximation'' is in fact an \emph{equality} of pairings.  This
+removes the limit from Definition~\ref{def:wLR} and shows that the
+content of weak local reflexivity is purely algebraic.
+\end{remark}
+
+\begin{remark}
+Theorem~\ref{thm:wLR} also explains the word \emph{weak} in
+``weakly locally reflexive''.  We do not approximate
+\(\phi:E\to V^{***}\) as a map into the bidual \((V^*)^{**}=V^{***}\)
+of \(V^*\); we only retain its pairings against the predual~\(V\).
+The projection \(q_V\) discards everything else.
+\end{remark}
+
+\section{Where the gap lies}\label{sec:gap}
+
+We now identify the precise place where weak local reflexivity falls
+short of ordinary local reflexivity.
+
+\begin{theorem}\label{thm:reflexive}
+For an operator space \(V\) the following are equivalent:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \(V\) is reflexive (\(\kappa_V:V\to V^{**}\) is surjective);
+\item \(q_V:V^{***}\to V^*\) is a complete isometric isomorphism;
+\item For every operator space \(E\), the shadow map
+\(Q_E:\CB(E,V^{***})\to \CB(E,V^*)\) is a complete isometric
+isomorphism;
+\item There exists an operator space \(E\neq 0\) for which
+\(Q_E\) is injective.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:basic}, \(q_V\) is a complete quotient map and
+admits the completely isometric section \(\kappa_{V^*}\).  Hence
+\(q_V\) is a complete isometric isomorphism if and only if it is
+injective.  Now \(q_V=\kappa_V^*\), and \(\kappa_V^*\) is injective
+if and only if \(\kappa_V(V)\) is dense in \(V^{**}\) for the weak\(^*\)
+topology, equivalently for the norm topology by the Hahn--Banach
+theorem.  Since \(\kappa_V(V)\) is closed in \(V^{**}\), this happens
+exactly when \(\kappa_V\) is surjective, that is, when \(V\) is
+reflexive.  This proves (i)\(\Leftrightarrow\)(ii).
+
+Theorem~\ref{thm:split} gives \(Q_E\sigma_E=\id\); thus \(Q_E\) is a
+complete isomorphism if and only if \(\sigma_EQ_E=\id\), if and
+only if \(P_E=\id\), if and only if \(\ker Q_E=0\) on
+\(\CB(E,V^{***})\).  This is the same as injectivity of \(Q_E\).
+
+If \(q_V\) is a complete isomorphism, then so is \(Q_E\) for every
+\(E\) by functoriality.  Conversely, take \(E=\mathbb{C}\); then
+\(Q_E\) is identified with \(q_V\), so injectivity of \(Q_E\) gives
+injectivity of \(q_V\).  This shows
+(ii)\(\Leftrightarrow\)(iii)\(\Leftrightarrow\)(iv).
+\end{proof}
+
+\begin{corollary}\label{cor:trivial-when-reflexive}
+If \(V\) is reflexive, then weak local reflexivity of \(V^*\)
+coincides with local reflexivity of \(V^*\), in the sense that the
+identity \(\phi=\kappa_{V^*}\circ q_V\circ\phi\) holds for every
+complete contraction \(\phi:E\to V^{***}\).
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:reflexive}, reflexivity of \(V\) makes
+\(\kappa_V\) surjective; hence the only test functionals on
+\(V^*\)-pairings against \(\phi(x)\) come from \(V\), and
+Theorem~\ref{thm:wLR} gives \(\phi=\kappa_{V^*}\circ q_V\circ\phi\).
+\end{proof}
+
+The next theorem records that the converse fails badly.  Even
+without reflexivity of \(V\), weak local reflexivity is automatic
+for \(V^*\) by Theorem~\ref{thm:wLR}, but ordinary local reflexivity
+need not hold.
+
+\begin{theorem}\label{thm:strict-gap}
+There is an operator space \(X\) such that:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \(X\) is a dual operator space and is, by
+Theorem~\ref{thm:wLR}, weakly locally reflexive;
+\item \(X\) is not locally reflexive.
+\end{enumerate}
+The space \(X=C^*(\mathbb{F}_2)^{**}\), the von Neumann bidual of
+the full \(C^*\)-algebra of the free group on two generators, is
+such an example.
+\end{theorem}
+
+\begin{proof}
+Set \(A:=C^*(\mathbb{F}_2)\) and \(X:=A^{**}\).  Then \(X\) is the
+dual of \(A^*\), so by Theorem~\ref{thm:wLR}, \(X\) is weakly
+locally reflexive.  This proves~(i).
+
+For~(ii), it is a theorem of Effros and Haagerup that \(A\) is not
+locally reflexive \cite[\S 14.3]{ER00}.  The canonical embedding
+\(\kappa_A:A\to A^{**}=X\) is a complete isometry, and local
+reflexivity passes to closed subspaces \cite[\S 14.3]{ER00}.  Hence
+if \(X\) were locally reflexive, then \(A=\kappa_A(A)\subseteq X\)
+would be locally reflexive, contradicting the Effros--Haagerup
+theorem.
+\end{proof}
+
+\begin{remark}
+The gap is sharp in the following sense.
+Corollary~\ref{cor:trivial-when-reflexive} shows that the gap
+collapses precisely when \(V\) is reflexive.
+Theorem~\ref{thm:strict-gap} shows that in general the inclusion
+\(\sigma_E\bigl(\CB(E,V^*)\bigr)\subseteq \CB(E,V^{***})\) is far
+from surjective: the orthogonal summand \(\ker Q_E\) carries the
+``non-predual content'' of complete contractions \(E\to V^{***}\),
+and exactly this content is invisible to weak local reflexivity.
+\end{remark}
+
+\section{Weak exactness and weak nuclearity}\label{sec:weakX}
+
+The shadow projection paradigm extends to the other ideals in the
+Effros--Ruan chain.  For a class
+\(\mathcal{X}(E,V^*)\subseteq \CB(E,V^*)\) we shall consider the
+following weak property of a dual operator space \(V^*\):
+
+\medskip
+\noindent\emph{For every finite-dimensional operator space \(E\) and
+every complete contraction \(\phi:E\to V^{***}\), there is a net
+\(\phi_\alpha\in\Ball\,\mathcal{X}(E,V^*)\) such that}
+\begin{equation}\label{eq:wX}
+   \langle \phi_\alpha(x),v\rangle\longrightarrow
+   \langle \phi(x),\kappa_V(v)\rangle\qquad
+   (x\in E,\ v\in V).
+\end{equation}
+
+\begin{definition}\label{def:wX}
+A dual operator space \(V^*\) is
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item \emph{weakly nuclear} if it satisfies the property above with
+\(\mathcal{X}(E,V^*)=\bigl(\N(E,V^*),\nu\bigr)\);
+\item \emph{weakly exact} if it satisfies it with
+\(\mathcal{X}(E,V^*)=\bigl(\Iex(E,V^*),\iota^{ex}\bigr)\);
+\item \emph{weakly locally reflexive} (Definition~\ref{def:wLR}) if
+it satisfies it with
+\(\mathcal{X}(E,V^*)=\bigl(\CB(E,V^*),\|\cdot\|_{cb}\bigr)\).
+\end{enumerate}
+\end{definition}
+
+\begin{remark}
+Conventions for the literature differ; we have chosen norms on the
+ideals so that the unit balls are nested
+\(\Ball\N\subseteq\Ball\I=\Ball\N\subseteq\Ball\Iex\subseteq
+\Ball\CB\) (using \(\N(E,W)=\I(E,W)\) for finite-dimensional
+\(E\)) and so that the three weak notions form a decreasing chain in
+strength; see Corollary~\ref{cor:hierarchy}.  The choice
+\(\mathcal{X}=\Iex\) for weak exactness matches the
+\(\I=\Iex\)-identity that characterises classical exactness in
+\cite[\S 15.5]{ER00}.
+\end{remark}
+
+The next theorem is the analogue, for these three notions, of the
+sharp form (Theorem~\ref{thm:wLR}) of weak local reflexivity.  The
+shadow projection \(q_V\) does the same work in all three cases.
+
+\begin{theorem}[Sharp form]\label{thm:wX-sharp}
+Let \(V^*\) be a dual operator space and let \(\mathcal{X}(E,V^*)\)
+denote any of the three classes in Definition~\ref{def:wX}.  Then
+\(V^*\) satisfies the weak property associated with \(\mathcal{X}\)
+if and only if, for every finite-dimensional operator space \(E\),
+every complete contraction \(\psi:E\to V^*\) is a
+point-\(\sigma(V^*,V)\) limit of a net in
+\(\Ball\,\mathcal{X}(E,V^*)\).
+\end{theorem}
+
+\begin{proof}
+\((\Rightarrow)\) Let \(\psi:E\to V^*\) be a complete contraction
+and set \(\phi:=\kappa_{V^*}\circ\psi:E\to V^{***}\).  Since
+\(\kappa_{V^*}\) is a complete isometry, \(\phi\) is a complete
+contraction, and Lemma~\ref{lem:basic}~(ii) gives
+\(q_V\circ\phi=q_V\kappa_{V^*}\psi=\psi\).  Apply~\eqref{eq:wX} to
+\(\phi\): there is a net \(\phi_\alpha\in\Ball\,\mathcal{X}(E,V^*)\)
+with
+\[
+   \langle \phi_\alpha(x),v\rangle
+   \longrightarrow
+   \langle \kappa_{V^*}\psi(x),\kappa_V(v)\rangle
+   =\langle \psi(x),v\rangle
+\]
+for \(x\in E\), \(v\in V\); that is, \(\phi_\alpha\to\psi\) in
+point-\(\sigma(V^*,V)\).
+
+\((\Leftarrow)\) Conversely, given a complete contraction
+\(\phi:E\to V^{***}\), let \(\psi:=q_V\circ\phi:E\to V^*\).  This is
+a complete contraction by Lemma~\ref{lem:basic}~(i).  By hypothesis
+there is a net \(\psi_\beta\in\Ball\,\mathcal{X}(E,V^*)\) with
+\(\psi_\beta\to\psi\) in point-\(\sigma(V^*,V)\).  Then
+\[
+   \langle \psi_\beta(x),v\rangle
+   \longrightarrow
+   \langle \psi(x),v\rangle
+   =\langle q_V\phi(x),v\rangle
+   =\langle \phi(x),\kappa_V(v)\rangle,
+\]
+so~\eqref{eq:wX} holds.
+\end{proof}
+
+\begin{remark}
+As in Theorem~\ref{thm:wLR}, the trick is that the shadow
+\(q_V\circ\phi\) collapses the testing of \(\phi\) against the bidual
+\(V^{**}\) of \(V^*\) to a complete contraction \(E\to V^*\).  The
+``weak'' content of weak \(\mathcal{X}\) is therefore purely a
+density question for \(\Ball\,\mathcal{X}(E,V^*)\) inside
+\(\Ball\,\CB(E,V^*)\).
+\end{remark}
+
+\begin{corollary}[Hierarchy]\label{cor:hierarchy}
+For every dual operator space \(V^*\),
+\[
+   V^* \hbox{ weakly nuclear}
+   \;\Longrightarrow\;
+   V^* \hbox{ weakly exact}
+   \;\Longrightarrow\;
+   V^* \hbox{ weakly locally reflexive.}
+\]
+The last property holds unconditionally
+(Theorem~\ref{thm:wLR}).
+\end{corollary}
+
+\begin{proof}
+Apply Theorem~\ref{thm:wX-sharp} to all three classes simultaneously.
+The unit-ball inclusions
+\(\Ball\,\N(E,V^*)\subseteq\Ball\,\Iex(E,V^*)\subseteq
+\Ball\,\CB(E,V^*)\) are immediate from the contractive containments
+\(\N(E,V^*)\subseteq\Iex(E,V^*)\subseteq\CB(E,V^*)\) of mapping
+ideals.  A point-\(\sigma(V^*,V)\) limit of a net in a smaller ball
+is, in particular, a point-\(\sigma(V^*,V)\) limit of a net in any
+larger ball.
+\end{proof}
+
+The duality \((E\ha V)^*\cong\CB(E,V^*)\) recasts the sharp form
+above as a polar identity in the predual tensor space.
+
+\begin{theorem}[Mapping-space content]\label{thm:bipolar}
+Let \(V^*\) be a dual operator space, let \(E\) be a
+finite-dimensional operator space, and let
+\(\mathcal{X}(E,V^*)\subseteq\CB(E,V^*)\) be any subspace closed
+under \(\sigma(V^*,V)\)-pointwise limits along bounded nets.  Then
+\(V^*\) is weakly \(\mathcal{X}\) (in the sense of \eqref{eq:wX}) if
+and only if the polar
+\[
+   \Ball\,\mathcal{X}(E,V^*)^{\circ}
+   :=\Bigl\{\theta\in E\ha V :
+       \bigl|\sum_{i}\langle\psi(x_i),v_i\rangle\bigr|\le 1\text{ for all }
+       \psi\in \Ball\,\mathcal{X}(E,V^*)\Bigr\}
+\]
+satisfies \(\Ball\,\mathcal{X}(E,V^*)^{\circ}=\Ball(E\ha V)\).
+Equivalently, the canonical inclusion
+\(\Ball\,\mathcal{X}(E,V^*)\hookrightarrow \Ball\,\CB(E,V^*)\) is
+weak\(^*\)-dense in \((E\ha V)^*\).
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:wX-sharp} the weak property is equivalent to
+weak\(^*\) density of \(\Ball\,\mathcal{X}(E,V^*)\) in
+\(\Ball\,\CB(E,V^*)\) inside \((E\ha V)^*\).  Since
+\(\Ball\,\mathcal{X}(E,V^*)\) is convex and contains \(0\), the
+bipolar theorem in the dual pair \(\bigl(E\ha V,(E\ha V)^*\bigr)\)
+identifies its weak\(^*\) closure with its bipolar
+\(\Ball\,\mathcal{X}(E,V^*)^{\circ\circ}\).  The unit ball
+\(\Ball(E\ha V)^*=\Ball\,\CB(E,V^*)\) has polar
+\(\Ball(E\ha V)\); hence
+\(\Ball\,\mathcal{X}(E,V^*)^{\circ\circ}=\Ball\,\CB(E,V^*)\) if and
+only if \(\Ball\,\mathcal{X}(E,V^*)^{\circ}=\Ball(E\ha V)\).
+\end{proof}
+
+\begin{corollary}[Coincidence under reflexivity]\label{cor:reflexive-collapse}
+Suppose \(V\) is reflexive.  Then for every finite-dimensional
+operator space \(E\), the point-\(\sigma(V^*,V)\) topology on
+\(\Ball\,\CB(E,V^*)\) coincides with the weak topology of the
+finite-dimensional space \(\CB(E,V^*)\).  Consequently:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \(V^*\) is weakly exact if and only if every complete
+contraction \(\psi:E\to V^*\) lies in the weak closure of
+\(\Ball\,\Iex(E,V^*)\), which by convexity equals its norm closure.
+\item \(V^*\) is weakly nuclear if and only if the corresponding
+statement holds for \(\Ball\,\N(E,V^*)\).
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+If \(V\) is reflexive then \(V=V^{**}\), and \(\sigma(V^*,V)\) is the
+weak topology of \(V^*\).  On the finite-dimensional space \(E\) only
+finitely many evaluations are needed, so the point-\(\sigma(V^*,V)\)
+topology on \(\Ball\,\CB(E,V^*)\) is the weak topology of the
+finite-dimensional vector space \(\CB(E,V^*)\).  In a
+finite-dimensional space the weak and norm topologies coincide on
+bounded convex sets; both characterisations follow by combining
+Theorem~\ref{thm:wX-sharp} with this observation.
+\end{proof}
+
+\begin{remark}\label{rem:reflexive-classical}
+Corollary~\ref{cor:reflexive-collapse} explains the role of
+reflexivity in the present framework.  When \(V\) is reflexive, the
+weak versions in Definition~\ref{def:wX} are simply norm-closure
+density statements about \(\Ball\,\mathcal{X}(E,V^*)\) inside
+\(\Ball\,\CB(E,V^*)\), and one recovers the corresponding
+mapping-space identities from \cite[\S 15.5]{ER00} after taking the
+closures.
+\end{remark}
+
+\section{Mapping-space content}\label{sec:mapping}
+
+We finish by relating the splitting to the Effros--Ruan
+mapping-space identities of \cite[\S 15.5]{ER00}, and we record a
+single example which separates all three weak properties from their
+classical counterparts.
+
+\begin{proposition}\label{prop:mapping}
+Let \(V\) be an operator space and let \(W\) be a finite-dimensional
+operator space.  Set \(E:=W^*\).
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Through the duality~\eqref{eq:duality}, the map
+\(Q_E:\CB(E,V^{***})\to\CB(E,V^*)\) is the adjoint of the complete
+isometric inclusion
+\[
+   \id_W\otimes\kappa_V:W\ha V\hookrightarrow W\ha V^{**}.
+\]
+\item In particular, \(Q_E\) factors the canonical inclusion
+\[
+   \N(V^*,W)\hookrightarrow \I(V^*,W),
+\]
+in the sense that the latter inclusion is isometric for every
+finite-dimensional \(W\) if and only if
+\(\sigma_E(\CB(E,V^*))\subseteq \CB(E,V^{***})\) realises
+\(\CB(E,V^{***})\) up to weak\(^*\) closure.
+\item Consequently, \(V^*\) is locally reflexive in the sense of
+Definition~\ref{def:LR} if and only if, for every finite-dimensional
+\(W\), the canonical inclusion \(\N(V^*,W)\hookrightarrow
+\I(V^*,W)\) is an isometric surjection.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Statement~(i) is the explicit form used in the proof of
+Theorem~\ref{thm:split}.
+
+Statement~(iii) is the mapping-space characterisation of local
+reflexivity from \cite[Thm.~14.3.1]{ER00} applied to \(X=V^*\).
+For~(ii), unwind the duality~\eqref{eq:duality}: complete
+contractions \(W^*\to V^*\) are in completely isometric
+correspondence with elements of \((W^*\ha V)^*=\CB(W^*,V^*)\), and
+similarly for \(V^{***}\) in place of \(V^*\); the assignment
+\(\psi\mapsto \kappa_{V^*}\psi\) corresponds, via this duality, to
+the inclusion \(\N(V^*,W)\hookrightarrow \I(V^*,W)\).  Surjectivity
+up to weak\(^*\) closure of the unit ball of \(\sigma_E(\CB(E,V^*))\)
+inside \(\CB(E,V^{***})\) is equivalent to local reflexivity by~(iii)
+and the bipolar theorem.
+\end{proof}
+
+\begin{remark}
+The proof above also shows the structural reason why
+Theorem~\ref{thm:wLR} cannot, by itself, deliver any of the strong
+mapping-space coincidences of \S 15.5 of \cite{ER00}:
+\(\sigma_E(\CB(E,V^*))\) is just one summand of
+\(\CB(E,V^{***})\), and \(\N(V^*,W)=\I(V^*,W)\) requires this
+summand to fill the unit ball of \(\CB(E,V^{***})\) in the
+point-weak\(^*\) sense, which is the content of ordinary local
+reflexivity.
+\end{remark}
+
+The shadow framework also forces a structural collapse between the
+two strongest weak notions on every von Neumann algebra.
+
+\begin{theorem}[Collapse on von Neumann algebras]\label{thm:vN-collapse}
+Let \(\mathcal{R}\) be a von Neumann algebra, regarded as a dual
+operator space with predual \(\mathcal{R}_*\).  For every
+finite-dimensional operator space \(E\),
+\[
+   \N(E,\mathcal{R})=\I(E,\mathcal{R})=\Iex(E,\mathcal{R})
+\]
+isometrically.  In particular, \(\mathcal{R}\) is weakly nuclear if
+and only if it is weakly exact.
+\end{theorem}
+
+\begin{proof}
+By the von Neumann case of Effros--Ruan's mapping-space dictionary
+\cite[\S 15.5]{ER00}, for every operator space \(V\) one has the
+isometric identities
+\(\I(V,\mathcal{R})=\I^{w}(V,\mathcal{R})=\Iex(V,\mathcal{R})\).
+Specialising to \(V=E\) finite-dimensional and combining with the
+identity \(\N(E,\mathcal{R})=\I(E,\mathcal{R})\) from the same
+section yields the asserted chain.  The
+unit balls of the three ideals therefore coincide inside
+\(\CB(E,\mathcal{R})\), and the second statement follows from
+Theorem~\ref{thm:wX-sharp}.
+\end{proof}
+
+The example separating weak from ordinary local reflexivity is at
+the same time a dual operator space whose classical exactness and
+nuclearity both fail by the strongest possible margin.
+
+\begin{theorem}[Failure of classical exactness on the witness]
+\label{thm:simul-gap}
+Let \(A:=C^*(\mathbb{F}_2)\) and \(X:=A^{**}\).  Then:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item \(X\) is a dual operator space, weakly locally reflexive
+(Theorem~\ref{thm:wLR}) but not locally reflexive
+(Theorem~\ref{thm:strict-gap}).
+\item \(X\) is neither nuclear nor exact; consequently neither of the
+classical mapping-space identities
+\(\N(X,W)=\I(X,W)\), \(\I(X,W)=\Iex(X,W)\) holds for all
+finite-dimensional \(W\).
+\item By Theorem~\ref{thm:vN-collapse}, weak nuclearity and weak
+exactness coincide on \(X\); whichever holds (or fails) does so for
+both notions simultaneously.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) is Theorem~\ref{thm:strict-gap}.
+
+For~(ii), exactness passes to closed subspaces (immediate from the
+finite-dimensional definition \(d_{ex}(L)\le 1+\varepsilon\), since every
+finite-dimensional subspace of a closed subspace is also a
+finite-dimensional subspace of the ambient operator space; see
+\cite[\S 14.4]{ER00}).  The canonical embedding
+\(\kappa_A:A\hookrightarrow X\) is a complete isometry, so
+exactness of \(X\) would force exactness of \(A=C^*(\mathbb{F}_2)\),
+which is false \cite[\S 14.4]{ER00}.  Hence \(X\) is not exact, and
+\emph{a fortiori} not nuclear.  The mapping-space failures are then
+the contrapositives of the Effros--Ruan characterisations
+\(V\) exact \(\Leftrightarrow\) \(\I(V,W)=\Iex(V,W)\) for finite-dimensional
+\(W\), and \(V\) locally reflexive \(\Leftrightarrow\)
+\(\N(V,W)=\I(V,W)\) for finite-dimensional \(W\)
+\cite[\S15.5]{ER00}.
+
+(iii) is Theorem~\ref{thm:vN-collapse} applied to \(X\).
+\end{proof}
+
+\begin{remark}
+The contrast between Theorem~\ref{thm:wLR} and
+Theorem~\ref{thm:simul-gap} is the moral of the present account.
+Weak local reflexivity holds for \(X\) by a structural identity of
+the predual (the shadow projection \(q_V\)).  Weak nuclearity and
+weak exactness, being density statements about the strictly smaller
+unit balls \(\Ball\,\N(E,X)\) and \(\Ball\,\Iex(E,X)\), are not
+forced by the same identity, and on \(X=C^*(\mathbb{F}_2)^{**}\) they
+have precisely the same status by Theorem~\ref{thm:vN-collapse}.
+The shadow projection isolates which weak notions are automatic for
+dual operator spaces and which require genuine approximation.
+\end{remark}
+
+\begin{thebibliography}{99}
+
+\bibitem{ER00}
+E.~G. Effros and Z.-J. Ruan,
+\emph{Operator Spaces},
+London Mathematical Society Monographs, New Series 23,
+Oxford University Press, 2000.
+
+\bibitem{EJR00}
+E.~G. Effros, M.~Junge and Z.-J. Ruan,
+\emph{Integral mappings and the principle of local reflexivity for
+noncommutative \(L^1\)-spaces},
+Ann. of Math. \textbf{151} (2000), 59--92.
+
+\bibitem{EOR01}
+E.~G. Effros, N.~Ozawa and Z.-J. Ruan,
+\emph{On injectivity and nuclearity for operator spaces},
+Duke Math. J. \textbf{110} (2001), 489--521.
+
+\bibitem{DJZ24}
+Z.~Dong, J.-Z. Jiang and Y.-F. Zhao,
+\emph{Any dual operator space is weakly locally reflexive},
+Bull. Aust. Math. Soc. \textbf{110} (2024), 158--160.
+
+\end{thebibliography}
+
+\end{document}

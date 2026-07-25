@@ -1,0 +1,997 @@
+
+\documentclass[12pt]{article}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+\textheight=21.4 cm \textwidth=15cm  \topmargin=-0.2 in
+\oddsidemargin 0cm \evensidemargin -0.2cm
+\parindent 24pt
+\baselineskip 4pt
+
+\def\h{\mathcal{H}}
+\def\r{\mathcal{R}}
+\def\k{\mathcal{K}}
+\def\a{\mathcal{A}}
+\def\b{\mathcal{B}}
+\def\i{\mathcal{I}}
+\def\n{\mathcal{N}}
+\def\t{\mathcal{T}}
+\def\u{\mathcal{U}}
+\def\j{\mathcal{J}}
+\def\bh{\mathcal{B(H)}}
+
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\ck{\check{\otimes}}
+\def\ha{\hat{\otimes}}
+\def\hha{\stackrel{h}{\otimes}}
+\def\bck{\stackrel{\lambda}{\otimes}}
+\def\bha{\stackrel{\gamma}{\otimes}}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{con}[thm]{Conjecture}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defi}[thm]{Definition}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{exam}[thm]{Example}
+\newtheorem{prop}[thm]{Proposition}
+
+
+
+
+
+\title{Nuclearity and Finite-Representability in the System of Completely Integral Mapping Spaces\footnote{Project partially supported by the National Natural Science Foundation of China (No.11871423) and Zhejiang Provincial Natural Science Foundation of China (No. LQ21A010015)}}
+\author{Zhe Dong, Jicheng Tao and Yafei Zhao}
+
+
+\date{}
+\begin{document}
+\maketitle
+%------------------------------------------
+\begin{center}
+\begin{minipage}{11.5cm}
+{\bf Abstract:} In this paper, we investigate local properties in the system of completely integral mapping spaces.
+ We introduce notions of injectivity, local reflexivity, exactness, nuclearity, finite-representability and WEP in the system of completely integral mapping spaces. First we obtain that any finite-dimensional operator space is injective in the system of completely integral mapping spaces. Furthermore we prove that $\mathbb{C}$ is the unique nuclear operator space and the unique exact operator space in this system. We also show that $\mathbb{C}$ is the unique operator space which is finitely representable in $\{T_{n}\}_{n\in\mathbb{N}}$ in this system. As corollaries, Kirchberg's conjecture and QWEP conjecture in the system of completely integral mapping spaces are false.  In the last section of this paper, we generalize some results to $\lambda$-nuclearity.
+\par
+
+{\bf Keywords:} completely integral mapping space, injectivity, exactness, nuclearity, finite-representability, WEP
+\par
+{\bf 2020 MR Subject Classification:} Primary46L07
+\end{minipage}
+\end{center}
+
+
+\section{Introduction}
+\hskip\parindent
+\par
+The theory of operator spaces is a natural non-commutative quantization of
+Banach space theory. Many problems in operator spaces are
+naturally motivated from both Banach space theory and operator
+algebra theory. Some properties such
+as local reflexivity, exactness, nuclearity and injectivity have
+been intensively studied in \cite{EJR,EOR,Pi92}. In particular, we have for
+any operator space $V$,
+$$V\;\mbox{is nuclear}\Rightarrow V\;\mbox{is exact}\Rightarrow V\;\mbox{is locally reflexive}.$$
+The first implication was proved in \cite{Pi92} and the second in \cite{EOR}. In
+\cite{EOR}, Effros, Ozawa and Ruan showed that an operator space $V$ is
+nuclear if and only if $V$ is locally reflexive and $V^{**}$ is
+injective. As pointed out in \cite{EOR}, local reflexivity is an
+essential condition in this result since Kirchberg \cite{Ki95} has
+constructed a separable non-nuclear operator space $V$ for which
+$V^{**}=\prod_{n=1}^{+\infty} M_{n}$. Turning to $C^{*}$-algebra
+theory, using Conne's deep work in \cite{Co}, Choi and Effros proved the
+following result in \cite{CE76,CE77a}:
+$$\mbox{A}\: C^{*} \mbox{-algerba}\: \mathcal{A}\: \mbox{is nuclear}\Leftrightarrow
+\mbox{its second dual}\: \mathcal{A}^{**}\: \mbox{is injective}.$$
+In \cite{DR}, Dong and Ruan showed that an operator space $V$ is exact if and only if $V$ is locally reflexive and $V^{**}$ is weak* exact.
+
+Mapping spaces naturally arise in both the theory and applications of functional analysis. Grothendieck \cite{Gr55} was the first to use mapping spaces to study Banach spaces, and this remains one of the most powerful techniques in that subject. With the results in \cite{ER94a,ER94b,ER97}, it is now evident that major components of Grothendieck's program make sense in the context of operator spaces. For given operator spaces $V$ and $W$, analogues of four most important Banach mapping spaces(the nuclear mapping spaces, the integral mapping spaces, the absolutely summing mapping spaces and bounded mapping spaces) are the completely nuclear mapping spaces ($\mathcal{N}(V, W), \nu$), the completely integral mapping spaces ($\mathcal{I}(V, W), \iota$), the completely 1-summing mapping spaces ($\Pi_{1}(V, W), \pi_{1}$) and the completely bounded mapping spaces ($CB(V, W), \pa\cdot\pa_{cb}$). We have the following contractive inclusions
+$$\mathcal{N}(V, W)\subseteq\mathcal{I}(V, W)\subseteq\Pi_{1}(V, W)\subseteq CB(V, W).$$
+
+
+
+
+
+Perhaps the deepest results in operator space theory are concerned with injectivity, local reflexivity, exactness, nuclearity and finite representability which are defined in the system of completely bounded mapping spaces. As we know that as in Banach space theory, mapping spaces provide a fundamental tool for studying operator spaces. It is natural to consider these notions in the system of other mapping spaces. In this paper, we investigate these properties in the system of completely integral mapping spaces (for simplicity, in the system $(\i(\cdot, \cdot), \iota(\cdot))$).
+
+In the second section, we introduce the notions of injectivity and local reflexivity in the system $(\i(\cdot, \cdot), \iota(\cdot))$. We prove that every von Neumann algebra is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ and every $C^{*}$-algebra is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$. To our surprise, $\mathcal{T}(\mathcal{H})$ and $\mathcal{B}(\mathcal{H})$ are both injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+In the third section, we investigate nuclearity in the system $(\i(\cdot, \cdot), \iota(\cdot))$. We obtain that an operator space $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $V$ is nuclear and $\iota(id_{V})\leq 1$. As a corollary, a $C^*$-algebra $\mathcal{A}$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $\mathcal{A}\check{\otimes}U=\a\ha U$ for every operator space $U$. This can be considered as an analogue of the well known characterization: a $C^*$-algebra $\mathcal{A}$ is nuclear if and only if $\mathcal{A}\stackrel{min}{\otimes}\mathcal{B}=\mathcal{A}\stackrel{max}{\otimes}\mathcal{B}$ for any $C^*$-algebra $\mathcal{B}$. Furthermore we prove that $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $V=\mathbb{C}$.
+
+
+In the fourth section, we show that the finite representability in $\{M_{n}\}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ is equivalent to exactness in the system $(\i(\cdot, \cdot), \iota(\cdot))$. As a corollary, $\mathbb{C}$ is the unique exact operator space in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+As we have seen, the local theory in the system of completely integral mapping spaces is quite different from the original local theory of completely bounded mapping spaces.
+
+
+
+About twenty years ago, Kirchberg conjectured that the exactness and local reflexivity for $C^*$-algebras are equivalent in the system $(CB(\cdot, \cdot), \pa\cdot\pa_{cb})$. This conjecture is still open until now. But in the system $(\i(\cdot, \cdot), \iota(\cdot))$, we can give counter examples to show that Kirchberg's conjecture about the equivalence of exactness and local reflexivity for $C^*$-algebras is false, that is: there exists a $C^{*}$-algebra $\mathcal{A}$ which is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$ but is not  exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+Kirchberg's QWEP conjecture asserts that every $C^{*}$-algebra is QWEP, i.e. a quotient of a $C^{*}$-algerba with the WEP. QWEP conjecture is equivalent to several seemingly unrelated open problems, including Conne's embedding problem. Consequently, the QWEP conjecture is one of the most important open problems in the theory of operator algebras. These canonical properties WEP and QWEP are defined in the system of completely bounded mapping spaces.
+By the characterization of nuclearity in the system $(\i(\cdot, \cdot), \iota(\cdot))$, we can show that $\mathbb{C}$ is the unique $C^{*}$-algebra with WEP in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Therefore the QWEP conjecture in the system of completely integral mapping spaces is also false.
+
+
+
+ In the last section of this paper, we generalize some results to $\lambda$-nuclearity.
+
+
+
+
+
+For the convenience of the readers, we recall some of basic
+notations and terminologies about local properties and mapping spaces in operator spaces. The details can be
+found in \cite{ER00,Pi03}.We use the notations $V\ck W$ and
+$V\ha W$ for the injective, projective operator space tensor
+products (see \cite{BP,Bl}).
+In the following, we give some definitions of local properties in the system $(CB(\cdot, \cdot), \pa\cdot\pa_{cb})$ for
+operator spaces. Let $V$ be an operator space: \\
+1) Local reflexivity (see \cite{ER00}). If for any
+finite dimensional operator space $L$, every complete contraction
+$\varphi: L\rightarrow V^{**}$ is the point-weak$^{*}$ limit of a
+net of complete contractions $\varphi_{\alpha}: L\rightarrow V$.
+\\
+It follows from Theorem 14.3.1 in \cite{ER00} that an operator space $V$ is locally reflexive if and only if $CB(L, V^{**})=CB(L, V)^{**}$ for any finite dimensional operator space $L$.
+\\
+2) Exactness (see \cite{ER00} or \cite{Pi03}). If for any finite dimensional
+subspace $L$ of $V$ and every $\epsilon>0$, there exist an integer
+$n$ and a subspace $S\sub M_{n}$ such that $d_{cb}(L,
+S)<1+\epsilon$.
+\\
+This is equivalent to the following definition: there exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&\bh\end{array}$$
+which approximately commute in the point-norm topology.
+\\
+3) Nuclearity (see\cite{ER00}). There exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\longrightarrow}&&V\end{array}$$
+which approximately commute in the point-norm topology.
+
+
+\par
+
+We
+define the completely nuclear mapping space $\n(V, W)$ to be the image
+of the canonical mapping $\Phi: V^{*}\ha W\ri V^{*}\ck W\sub CB(V,
+W)$ with the quotient operator space structure determined by the
+identification
+$$\n(V, W)\cong{{V^{*}\ha W}\over{\ker\Phi}}.$$
+We let $\nu$ be the corresponding norm on $\n(V, W)$.
+\par
+Given operator spaces $V$ and $W$, we define a mapping $\varphi:
+V\ri W$ to be completely integral if
+$$\iota(\varphi)=\sup\{\nu(\varphi|_{S}): \mbox{finite dimensional}\:S\sub V\}<\infty.$$
+We let $\i(V, W)$ denote the set of all completely integral
+mappings from $V$ into $W$.
+It is known from Lemma 12.3.1 in \cite{ER00} that the following assertions are equivalentùù
+\par (1) $\iota(\varphi)\leq 1;$
+\par (2) for all finite dimensional operator spaces $L$,
+$$\pa id_{L}\otimes\varphi: L\ck V\ri L\ha W\pa\leq 1;$$
+\par (3) for all operator spaces $U$,
+$$\pa id_{U}\otimes\varphi: U\ck V\ri U\ha W\pa\leq 1;$$
+
+
+If $\varphi: V\ri W$ is a linear mapping of operator spaces, then
+we define $\pi_{1}(\varphi)$ in $[0, \infty]$ by
+$$\begin{array}{rcl}
+\pi_{1}(\varphi)&=&\pa id_{T_{\infty}}\otimes\varphi:
+T_{\infty}\ck V\ri T_{\infty}\ha W\pa\\
+&=&\sup\{\pa id_{T_{r}}\otimes\varphi: T_{r}\ck V\ri T_{r}\ha
+W\pa: r\in\mathbf{N}\}.\end{array}$$ If $\pi_{1}(\varphi)<\infty$,
+we say that $\varphi$ is a completely 1-summing mapping from $V$
+into $W$ and let $\Pi_{1}(V, W)$ denote the space of all
+completely 1-summing mappings from $V$ into $W$.
+\par
+$\n(\cdot, \cdot)$, $\i(\cdot, \cdot)$ and $\Pi_{1}(\cdot, \cdot)$
+are all operator space mapping spaces. The details may be found in
+\cite{ER00}.
+
+
+
+\section{Injectivity and Local Reflexivity}
+\hskip\parindent
+\par
+
+Hahn-Banach theorem is the key initial ingredient of classical functional analysis. So we first investigate its analogue in the system of completely integral mapping spaces. It is essential to many proofs in Section 3.
+
+
+
+
+
+\begin{defi}
+We say an operator space $V$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if for any operator spaces $W_{0}\sub W$, every completely integral mapping $\varphi_{0}\in\i(W_{0}, V)$ has a linear extension $\varphi\in\i(W, V)$ satisfying $\iota(\varphi)=\iota(\varphi_{0})$.
+\label{defi-injective}\end{defi}
+
+
+
+
+
+
+\begin{lem}
+An operator space $V$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if for any inclusion of operator spaces $W_{0}\sub W$, the restriction mapping
+$$\rho: \i(W, V)\ri\i(W_{0}, V)$$
+is an exact completely quotient mapping.
+\label{lem-restriction}\end{lem}
+\begin{proof}
+By Definition~\ref{defi-injective} an operator space $V$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if for any inclusion of operator spaces $W_{0}\sub W$, the restriction mapping
+$\rho: \i(W, V)\ri\i(W_{0}, V)$
+is an exact quotient mapping. Thus it suffices to show that $\rho$ is an exact \emph{completely} quotient mapping. By definition, $\rho$ is an exact complete quotient mapping if and only if for each $n$ the amplification $\rho_n: M_n(\i(W,V))\to M_n(\i(W_0,V))$ is an \emph{exact} quotient mapping. Theorem 4.1.8 (iii) in \cite{ER00} gives only that $\rho_n$ is a quotient mapping if and only if $T_n(\rho)$ is a quotient mapping; it does \emph{not} assert that ``exact'' is preserved, so the ``exact'' part must be obtained separately. By Corollary 12.3.5 in \cite{ER00},
+$$T_{n}\ha\i(W, V)=\i(M_{n}(W), V)\q\mbox{and}\q T_{n}\ha\i(W_{0}, V)=\i(M_{n}(W_{0}), V)$$
+(isometrically), and $T_n(\rho)$ is the restriction $\i(M_n(W),V)\to\i(M_n(W_0),V)$. Apply the injectivity of $V$ to the inclusion $M_n(W_0)\sub M_n(W)$: every $\psi_0\in\i(M_n(W_0),V)$ has an extension $\psi\in\i(M_n(W),V)$ with $\iota(\psi)=\iota(\psi_0)$. So $T_n(\rho)$ is surjective and the quotient norm on $\i(M_n(W_0),V)$ equals $\iota(\cdot)$, i.e., $T_n(\rho)$ is an \emph{exact} quotient mapping. Under the identification in Corollary 12.3.5, the range of $T_n(\rho)$ is the $n$-th matrix level of $\i(W_0,V)$, so the quotient operator space structure on the range coincides with the given one. Thus $\rho$ is an exact complete quotient mapping.
+\end{proof}
+
+\begin{thm}
+If $V$ is a locally reflexive operator space, then $V^{*}$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{thm-local-injective}\end{thm}
+\begin{proof}
+Suppose that $W_{0}$ is a subspace of an operator space $W$. Since $V$ is locally reflexive, it follows from Theorem 14.3.1 in \cite{ER00} that we have the complete isometries
+$$\i(W_{0}, V^{*})=(W_{0}\ck V)^{*}\q\mbox{and}\q\i(W, V^{*})=(W\ck V)^{*}.$$
+Thus we have the following commutative diagram
+$$
+\begin{array}{ccc}
+(W\ck V)^{*}&\lri&(W_{0}\ck V)^{*}\\
+\parallel&&\parallel\\
+\i(W, V^{*})&\ri&\i(W_{0}, V^{*}),
+\end{array}
+$$
+where the top row is the adjoint of the inclusion mapping $W_{0}\ck V\hookrightarrow W\ck V$; the bottom row is the restriction mapping, and the columns are completely isometric identifications.
+
+Since the inclusion mapping is completely isometric, the top row, and the bottom row are exact completely quotient mappings. It follows from Lemma~\ref{lem-restriction} that $V^{*}$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{proof}
+
+
+\begin{cor}
+Any finite dimensional operator space $L$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-finite}\end{cor}
+
+\begin{cor}
+Both $M_{n}$ and $T_{n}$ are injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-Tn}\end{cor}
+
+To our surprise Corollary~\ref{cor-Tn} shows that $M_{n}, T_{n}$ are injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ at the same time. Therefore we can conjecture that $\bh$ and $\mathcal{T(H)}$ are injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ together. The following result is an analogue of the famous Arveson-Wittstock-Hahn-Banach Extension Theorem.
+
+\begin{cor}
+$\bh, \mathcal{T(H)}$ are injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-BH}\end{cor}
+\begin{proof}
+It follows from Theorem~\ref{thm-local-injective} and the local reflexivity of $\mathcal{T(H)}, \mathcal{K(H)}$.
+\end{proof}
+
+
+
+\begin{cor}
+For any $C^{*}$-algebra $\mathcal{A}$, its second dual $\mathcal{A}^{**}$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-Calgebra-injective}\end{cor}
+\begin{proof}
+One of the most surprising results in operator space theory says that for any $C^{*}$-algebra $\mathcal{A}$, $\mathcal{A}^{*}$ is locally reflexive (see Theorem 15.3.1 in \cite{ER00}). It follows from Theorem~\ref{thm-local-injective} that $\mathcal{A}^{**}$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{proof}
+
+\begin{cor}
+Any von Neumann algebra $\mathcal{R}$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-von-injective}\end{cor}
+\begin{proof}
+It follows from the local reflexivity of the predual $\mathcal{R}_{*}$ and Theorem~\ref{thm-local-injective}.
+\end{proof}
+
+\begin{prop}
+If an operator space $U$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ and $\Phi: U\ri U$ is a completely contractive projection, then $V=\Phi(U)$ is again injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{prop-projection}\end{prop}
+\begin{proof}
+Let $W_{0}\sub W$ and $\varphi_{0}\in\i(W_{0}, V)$ with $\iota(\varphi_{0})\leq 1$.
+$$\begin{array}{ccccc}
+&&W_{0}&\hookrightarrow&W\\
+&&\varphi_{0}\downarrow&&\downarrow\varphi\\
+U&\stackrel{J}{\hookleftarrow}&V&\stackrel{\Phi}{\leftarrow}&U,
+\end{array}$$
+where $J$ is the inclusion mapping.
+It follows from the completely integral injectivity of $U$ that there exists an extension $\varphi\in\i(W, U)$ with $\varphi|_{W_{0}}=J\circ\varphi_{0}$ and $$\iota(\varphi)=\iota(J\circ\varphi_{0})\leq\iota(\varphi_{0})\leq 1.$$
+Since for any $w_{0}\in W_{0}$, $\varphi_{0}(w_{0})\in V=\Phi(U)$. Thus we have
+$$\Phi\circ\varphi(w_{0})=\Phi\circ J\circ\varphi_{0}(w_{0})=\Phi\circ\varphi_{0}(w_{0})=\varphi_{0}(w_{0})$$
+and this implies that $\Phi\circ\varphi: W\ri V$ is an extension of $\varphi_{0}: W_{0}\ri V$ with
+$$\iota(\Phi\circ\varphi)\leq\pa\Phi\pa_{cb}\cdot\iota(\varphi)\leq\iota(\varphi)\leq 1.$$
+Therefore $V=\Phi(U)$ is again injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{proof}
+
+\begin{prop}
+If an operator space $V\sub\bh$ is a injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ with $\iota(id_{V})\leq 1$, then there exists a projection $P$ of $\bh$ onto $V$ with $\iota(P)\leq 1$.
+\label{prop-cprojection}\end{prop}
+
+\begin{proof}
+This assertion is immediate from the following diagram
+$$
+\begin{array}{ccc}
+V&&\\
+\pa&\stackrel{P}{\nwarrow}&\\
+V&\subseteq&\bh,
+\end{array}
+$$
+where $P$ is an extension of the identity mapping $id_{V}\in\i(V, V)$.
+
+\end{proof}
+
+
+
+
+\begin{prop}
+If an operator space $V\sub\bh$ is injective, then $V$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{prop-injective-cinjective}\end{prop}
+\begin{proof}
+It follows from Proposition 4.1.6 in \cite{ER00} that there exists a completely contractive projection $P:\bh\twoheadrightarrow V$. Since by Corollary~\ref{cor-BH} $\bh$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$, Proposition~\ref{prop-projection} shows that $V$ is also injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{proof}
+
+The converse of Proposition~\ref{prop-injective-cinjective} is not true in general, since any von Neumann algebra is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$ by Corollary~\ref{cor-von-injective}.
+
+
+
+In Banach space theory, the principle of local reflexivity says that every Banach space $X$ has the following property:
+$$B(E, X^{**})=B(E, X)^{**}$$
+for any finite dimensional Banach space $E$. Similarly, in operator space theory we can define that an operator space $V$ is locally reflexive (see Section 1) if and only if for any finite dimensional operator space $L$,
+$$CB(L, V^{**})=CB(L, V)^{**}.$$
+So it is natural to give the following definition.
+\begin{defi}
+We say an operator space $W$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if for any finite dimensional operator space $L$,
+$$\i(L, W^{**})=\i(L, W)^{**}.$$
+\label{defi-reflexive}\end{defi}
+
+The following result shows why we do not define the local reflexivity in the system $(\i(\cdot, \cdot), \iota(\cdot))$ as the another equivalent definition for local reflexivity (see Section 1).
+
+\begin{prop}
+If $W$ is an operator space, then for any finite dimensional operator space $L$ and any linear mapping $\varphi\in\i(L, W^{**})$ with $\iota(\varphi)\leq 1$ is the point-weak* limit of a net of linear mappings $\varphi_{\alpha}\in\i(L, W)$ with $\iota(\varphi_{\alpha})\leq 1$.
+\label{prop-other-definition}\end{prop}
+\begin{proof}
+Let $\Psi: L^{*}\ha W^{**}\ri (L\ck W^{*})^{*}$ be the canonical complete contraction. Since
+$$L\ck W^{*}=CB(L^{*}, W^{*})=(L^{*}\ha W)^{*}=\n(L, W)^{*}=\i(L, W)^{*},$$
+we have the following commutative diagram
+$$
+\begin{array}{ccc}
+L^{*}\ha W^{**}&\stackrel{\Psi}{\lri}&(L\ck W^{*})^{*}\\
+\pa&&\pa\\
+\i(L, W^{**})&\lri&\i(L, W)^{**}.
+\end{array}$$
+Choose Auerbach bases $e_{i}\in L$ and $f_{i}\in L^{*}$ $(i=1,\cdots, n)$. So for any $\varphi=\sum\limits_{i=1}^{n}f_{i}\otimes g_{i}\in L^{*}\ha W^{**}=\i(L, W^{**})$ with $g_{i}\in W^{**}$ and $\iota(\varphi)\leq 1$, we have $\Psi(\varphi)=\varphi$ and $\pa\Psi(\varphi)\pa\leq 1$. Thus there exists a net of linear mappings $\varphi_{\alpha}=\sum\limits_{i=1}^{n}f_{i}\otimes g_{i,\alpha}\in\i(L, W)$ with $g_{i,\alpha}\in W$, $\iota(\varphi_{\alpha})\leq 1$ and $\varphi_{\alpha}\ri\varphi$ in the weak*-topology of $\i(L, W)^{**}$. Therefore for any $e_{j}\otimes h\in L\ck W^{*}=\i(L, W)^{*}$ we have
+$$\langle\varphi_{\alpha}, e_{j}\otimes h\rangle=\langle g_{j,\alpha}, h\rangle\lri\langle\varphi, e_{j}\otimes h\rangle=\langle g_{j}, h\rangle.$$
+Thus it is routine to show that $\varphi_{\alpha}\ri\varphi$ in the point-weak* topology of $\i(L, W^{**})$.
+
+
+\end{proof}
+
+\begin{thm}
+Suppose that $W$ is an operator space. Then the following are equivalent:
+\par (1) $W$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$;
+\par (2) $W^{*}$ is locally reflexive.
+\label{thm-reflexive}
+\end{thm}
+\begin{proof}
+(1)$\Rightarrow$(2) Suppose that $W$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Since for any finite dimensional operator space $L$ we have
+$$L^{*}\ha W^{**}=\mathcal{N}(L, W^{**})=\i(L, W^{**})$$
+and
+$$(L\ck W^{*})^{*}=(CB(L^{*}, W^{*}))^{*}=(L^{*}\ha W)^{**}=\i(L, W)^{**},$$
+the local reflexivity of $W$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ implies that $L^{*}\ha W^{**}=(L\ck W^{*})^{*}$. Thus it follows from Theorem 14.3.1 in \cite{ER00} that $W^{*}$ is locally reflexive.
+
+(2)$\Rightarrow$(1) Suppose that $W^{*}$ is locally reflexive. Thus Theorem 14.3.1 in \cite{ER00} shows that for any finite dimensional operator space $L$
+$$L^{*}\ha W^{**}=(L\ck W^{*})^{*}.$$
+The same argument as above implies that $\i(L, W^{**})=\i(L, W)^{**}$ and so $W$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{proof}
+
+
+
+\begin{cor}
+Every $C^{*}$-algebra $\mathcal{A}$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-Creflexive}\end{cor}
+\begin{proof}
+By Theorem 15.3.1 in \cite{ER00}, $\mathcal{A}^{*}$ is locally reflexive. Theorem~\ref{thm-reflexive} implies that $\mathcal{A}$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{proof}
+
+\begin{cor}
+Every von Neumann algebra $\mathcal{R}$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-vreflexive}\end{cor}
+
+\begin{cor}
+For infinite dimensional Hilbert space $\mathcal{H}$, $\mathcal{T(H)}$ is not locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-TH-not-local}\end{cor}
+\begin{proof}
+Since $\bh$ is not locally reflexive, Theorem~\ref{thm-reflexive} implies that $\mathcal{T(H)}$ is not locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$. \end{proof}
+
+
+
+\begin{cor}
+If an operator space $V$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$, then $V^{**}$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{prop-ciref-ciinj}\end{cor}
+\begin{proof}
+Theorem~\ref{thm-reflexive} implies that $V^{*}$ is locally reflexive. Thus it follows from Theorem~\ref{thm-local-injective} that $V^{**}$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{proof}
+The results in this section lend credence to the notion that the local theory for $C^{*}$-algebras in the system $(\i(\cdot, \cdot), \iota(\cdot))$ might be much better behaved than the original case. However in the next sections this is not true for the properties of nuclearity and exactness in the system $(\i(\cdot, \cdot), \iota(\cdot))$. In fact, we will show in Section 3 and Section 4 that $\mathbb{C}$ is the unique nuclear operator space in the system $(\i(\cdot, \cdot), \iota(\cdot))$and the unique exact operator space in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+
+\section{Nuclearity}
+\hskip\parindent
+\par
+
+
+\begin{defi}
+An operator space $V\sub\bh$ is exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if there exists a diagram of linear mappings with $\iota(\varphi_{\alpha})\leq 1$, $\iota(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&\bh
+\end{array}$$
+which approximately commute in the point-norm topology.\label{defi-exact}\end{defi}
+
+
+
+
+
+
+\begin{defi}
+We define an operator space $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if there exists a diagram of linear mappings with $\iota(\varphi_{\alpha})\leq 1$, $\iota(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology.
+
+\label{defi-nuclear}\end{defi}
+
+From Definition~\ref{defi-exact} and Definition~\ref{defi-nuclear}, we know that exactness in the system $(\i(\cdot, \cdot), \iota(\cdot))$ implies exactness, nuclearity in the system $(\i(\cdot, \cdot), \iota(\cdot))$ implies nuclearity and  nuclearity in the system $(\i(\cdot, \cdot), \iota(\cdot))$ implies exactness in the system $(\i(\cdot, \cdot), \iota(\cdot))$ for operator spaces.
+
+
+\begin{rem}
+Suppose that $V$ is an operator space with $\iota(id_{V})\leq 1$. Form the definition of mapping spaces, we know that
+$$\i(V, U)=CB(V, U)\q\mbox{and}\q\i(U, V)=CB(U, V)\q\mbox{isometrically}$$
+for any operator space $U$. Lemma 12.3.1 in \cite{ER00} implies that
+$$\iota(id_{V})\leq 1\Leftrightarrow V\ck U=V\ha U, \q\forall \;\mbox{operator space}\; U$$
+isometrically. In fact, this is a complete isometry. We have the following diagram:
+$$M_{n}(V\ck U)=V\ck M_{n}(U)=V\ha M_{n}(U)\ri M_{n}(V\ha U)\ri M_{n}(V\ck U),$$
+where the second equality follows from the arbitrariness of $U$, the third mapping is contractive from Theorem 8.1.10 in \cite{ER00} and the fourth is the canonical contraction. Therefore $M_{n}(V\ck U)=M_{n}(V\ha U)$ isometrically.
+\label{rem-leq1}
+\end{rem}
+
+\begin{thm}
+An operator space $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $V$ is nuclear and $\iota(id_{V})\leq 1$.
+\label{thm-cnuclear-nuclear}\end{thm}
+\begin{proof}
+Suppose that $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$, it is clear that $V$ is nuclear. From Definition~\ref{defi-nuclear}, there exists a diagram of linear mappings with $\iota(\varphi_{\alpha})\leq 1$, $\iota(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Since $\n(M_{n(\alpha)}, V)=\i(M_{n(\alpha)}, V)$, $\nu(\psi_{\alpha})=\iota(\psi_{\alpha})\leq 1$. Thus $\psi_{\alpha}\circ\varphi_{\alpha}\in\n(V, V)$ and
+$$\nu(\psi_{\alpha}\circ\varphi_{\alpha})\leq\nu(\psi_{\alpha})\cdot\pa\varphi_{\alpha}\pa_{cb}\leq\nu(\psi_{\alpha})\cdot\iota(\varphi_{\alpha})\leq 1.$$
+It follows from Lemma 12.3.1 in \cite{ER00} that $\iota(id_{V})\leq 1$.
+
+
+Conversely, suppose that $V$ is nuclear and $\iota(id_{V})\leq 1$. By nuclearity of $V$, there exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Thus we have
+$$\iota(\varphi_{\alpha})=\iota(\varphi_{\alpha}\circ id_{V})\leq \pa\varphi_{\alpha}\pa_{cb}\cdot\iota(id_{V})\leq 1$$
+and
+$$\iota(\psi_{\alpha})=\iota(id_{V}\circ\psi_{\alpha})\leq\iota(id_{V})\cdot\pa\psi_{\alpha}\pa_{cb}\leq 1.$$
+Therefore $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+\end{proof}
+\begin{cor} For any $n, k$ with $n>1$ or $k>1$, $M_{n,k}$ is not nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-example}\end{cor}
+\begin{proof}
+We only prove the case $k>1$. It follows from Proposition 9.3.1, Proposition 9.3.2 and Proposition 9.3.4 in \cite{ER00} that for any $n, k$ we can check
+$$\begin{array}{rcl}
+M_{n,k}\ck M_{2,1}&=&M_{n,1}\ck  M_{k,1}^{*}\ck M_{2,1}\\
+&=&M_{n,1}\ck M_{2,k}
+\end{array}$$
+and
+$$
+\begin{array}{rcl}
+M_{n,k}\ha M_{2,1}&=&M_{n,k}\hha M_{2,1}\\
+&=&(M_{n,1}\ck M_{k,1}^{*})\hha M_{2,1}\\
+&=&M_{n,1}\hha M_{k,1}^{*}\hha M_{2,1}\\
+&=&M_{n,1}\hha (M_{k,1}^{*}\hha M_{2,1})\\
+&=&M_{n,1}\ck T_{2,k}.
+\end{array}
+$$
+Since $M_{2,k}\not=T_{2,k}$ for $k>1$, the above calculation implies that for $k>1$,
+
+$$M_{n,k}\ck M_{2,1}=M_{n,1}\ck M_{2,k}\not=M_{n,1}\ck T_{2,k}=M_{n,k}\ha M_{2,1}.$$
+Theorem~\ref{thm-cnuclear-nuclear} and Remark~\ref{rem-leq1} imply that $M_{n,k}$ is not nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ for $k>1$. Similarly we can prove the case $n>1$.
+\end{proof}
+
+
+\begin{cor}
+If an operator space $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$, then $V$ is finite dimensional and so is local reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-ci nuclear finite}\end{cor}
+\begin{proof}
+It follows from Corollary 13.4.2 in \cite{ER00} and Theorem~\ref{thm-cnuclear-nuclear} that
+$$\nu(id_{V})=\nu(id_{V}\circ id_{V})\leq\pi_{1}(id_{V})\cdot\pi_{1}(id_{V})\leq\iota(id_{V})\cdot\iota(id_{V})\leq 1.$$
+Thus $id_{V}$ is completely nuclear. Proposition 12.2.1 in \cite{ER00} implies that $id_{V}$ is compact in the usual Banach space sense, and from classical theory, $V$ must be finite dimensional. By Corollary~\ref{cor-finite}, $V$ is local reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+
+\end{proof}
+
+\begin{cor}
+For arbitrary $C^{*}$-algebra $\mathcal{A}\sub\bh$, the the following are equivalent:
+\par (1) $\mathcal{A}$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$;
+\par (2) $\iota(id_{\a})\leq 1$;
+\par (3) for any operator space $U$, $\a\ck U=\a\ha U$.
+\label{cor-nuclear-exact}\end{cor}
+\begin{proof}
+(1)$\Rightarrow$(2) It follows from Theorem~\ref{thm-cnuclear-nuclear} directly.
+\par (2)$\Leftrightarrow$(3) It follows from Remark~\ref{rem-leq1}.
+\par (3)$\Rightarrow$(1)Suppose that $\b$ is any $C^{*}$-algebra. Though $\pa\cdot\pa_{\wedge}$ is not a $C^{*}$-norm on $\a\otimes\b$, $\pa\cdot\pa_{\wedge}$ is the greatest cross norm. $\pa\cdot\pa_{max}$ is the maximal $C^{*}$-norm on $\a\otimes\b$. So in general,
+$$\pa\cdot\pa_{\vee}=\pa\cdot\pa_{min}\leq\pa\cdot\pa_{max}\leq\pa\cdot\pa_{\wedge}.$$
+It follows from $\a\ck \b=\a\ha \b$ that we have $\pa\cdot\pa_{min}=\pa\cdot\pa_{max}$ on $\a\otimes\b$ and so for any $C^{*}$-algebra $\b$,
+$$\a\stackrel{min}{\otimes}\b=\a\stackrel{max}{\otimes}\b.$$
+This implies that $\a$ is nuclear. Therefore Theorem~\ref{thm-cnuclear-nuclear} and the equivalence of (2),(3) implies that $\a$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{proof}
+
+
+
+
+
+\begin{lem}
+Given operator spaces $V_{i}, W_{i} (i=1, 2)$ and two linear mappings $\varphi_{i}: V_{i}\ri W_{i} (i=1, 2)$ with $\iota(\varphi_{i})\leq 1$, then $\varphi_{1}\otimes\varphi_{2}\in\i(V_{1}\ck V_{2}, W_{1}\ck W_{2})$ and $\iota(\varphi_{1}\otimes\varphi_{2})\leq 1.$
+\label{lem-otimes}\end{lem}
+\begin{proof}
+From Lemma 12.3.1 in \cite{ER00} $\iota(\varphi_{i})\leq 1$ is equivalent to
+$$\pa id_{U}\otimes\varphi_{i}: U\ck V_{i}\ri U\ha W_{i}\pa\leq 1$$
+for any operator space $U$ or any finite dimensional operator  space $U$.
+
+For any finite dimensional operator space $L$ we can factor the mapping
+$$id_{L}\otimes\varphi_{1}\otimes\varphi_{2}: L\ck(V_{1}\ck V_{2})\lri L\ha(W_{1}\ck W_{2})$$
+as follows
+$$
+\begin{array}{rcl}
+L\ck(V_{1}\ck V_{2})=(L\ck V_{1})\ck V_{2}&\stackrel{(id_{L}\otimes id_{V_{1}})\otimes\varphi_{2}}{\lri}&(L\ck V_{1})\ha W_{2}\\
+&\stackrel{(id_{L}\otimes\varphi_{1})\otimes id_{W_{2}}}{\lri}&(L\ha W_{1})\ha W_{2}=L\ha (W_{1}\ha W_{2})\\
+&\stackrel{id_{L}\otimes (id_{W_{1}}\otimes id_{W_{2}})}{\lri}&L\ha(W_{1}\ck W_{2}).
+\end{array}
+$$
+Thus
+$$\pa id_{L}\otimes\varphi_{1}\otimes\varphi_{2}: L\ck(V_{1}\ck V_{2})\lri L\ha(W_{1}\ck W_{2})\pa\leq 1.$$
+Lemma 12.3.1 in \cite{ER00} implies that $\iota(\varphi_{1}\otimes\varphi_{2})\leq 1$.
+
+\end{proof}
+Thus we can obtain the following result from the definitions and the above Lemma~\ref{lem-otimes}.
+\begin{prop}
+Let $V$ and $W$ be operator spaces. Then the following are equivalent:
+\par (1) both $V$ and $W$ are nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ ;
+\par (2) $V\ck W$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ .
+\label{prop-otimes}\end{prop}
+
+
+
+
+
+
+
+
+
+
+
+\begin{lem}
+An operator space $V$ with $V^{**}\sub\bh$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $V$ is exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$ and $V^{**}$ is injective.
+
+\label{lem-nuclear-exact}\end{lem}
+\begin{proof}
+Suppose that $V$ is exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$ and $V^{**}$ is injective. Thus $V$
+is exact and locally reflexive. So Theorem 14.6.7 in \cite{ER00} implies that $V$ is nuclear. By Theorem~\ref{thm-cnuclear-nuclear} it suffices to prove that $\iota(id_{V})\leq 1$. From Definition~\ref{defi-exact}, there exists a diagram of linear mappings with $\iota(\varphi_{\alpha})\leq 1$, $\iota(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&\bh
+\end{array}$$
+which approximately commute in the point-norm topology. Since $\n(M_{n(\alpha)}, \bh)=\i(M_{n(\alpha)}, \bh)$, $\nu(\psi_{\alpha})=\iota(\psi_{\alpha})\leq 1$. Thus $\psi_{\alpha}\circ\varphi_{\alpha}\in\n(V, \bh)$ and
+$$\nu(\psi_{\alpha}\circ\varphi_{\alpha})\leq\nu(\psi_{\alpha})\cdot\pa\varphi_{\alpha}\pa_{cb}\leq\nu(\psi_{\alpha})\cdot\iota(\varphi_{\alpha})\leq 1.$$
+It follows from Lemma 12.3.1 in \cite{ER00} that $\iota(J)\leq 1$. Since $V^{**}$ is injective, by Proposition 4.1.6 in \cite{ER00} there is a completely contractive projection $P: \bh\twoheadrightarrow V^{**}$. Lemma 12.3.2 in \cite{ER00} shows that the natural inclusion
+$$\i(V, V)\hookrightarrow\i(V, V^{**})$$
+is completely isometric. Thus we have
+$$\iota(id_{V})=\iota(P\circ J)\leq\pa P\pa_{cb}\cdot\iota(J)\leq\iota(J)\leq 1.$$
+Theorem~\ref{thm-cnuclear-nuclear} implies that $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+
+Conversely, suppose that $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Thus $V$ is exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$ and by Theorem 14.6.7 in \cite{ER00} the second dual $V^{**}$ is injective.
+ \end{proof}
+
+
+
+\begin{thm}
+An operator space $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $V=\mathbb{C}$.
+\label{thm-finite cinuclear}\end{thm}
+\begin{proof}
+Since there is essentially only one operator space of dimension one, Proposition 12.2.4 in \cite{ER00} implies that
+$$\iota(id_{\mathbb{C}})=\nu(id_{\mathbb{C}})=\pa id_{\mathbb{C}}\pa_{cb}=1.$$
+Thus Corollary~\ref{cor-nuclear-exact} shows that $\mathbb{C}$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+
+To prove the necessity, we suppose that $V$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+It follows from Corollary~\ref{cor-ci nuclear finite} that $V=V^{**}$.  Lemma~\ref{lem-nuclear-exact} shows that $V$ is injective. Thus by Corollary 6.1.8 in \cite{ER00} we have
+$$V=M_{n_{1},k_{1}}\oplus_{\infty}\cdots\oplus_{\infty} M_{n_{p},k_{p}}.$$
+The nuclearity of $V$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ implies that each $M_{n_{i},k_{i}}$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Thus Corollary~\ref{cor-example} implies that $n_{1}=\cdots=n_{p}=k_{1}=\cdots=k_{p}=1$ and $p=\dim V=n$, that is $V=\stackrel{n}{\overbrace{\mathbb{C}\oplus_{\infty}\cdots\oplus_{\infty}\mathbb{C}}}=\ell_{\infty}^{n}$.
+In the following, we want to prove that $n=1$. If $n\geq 2$, it implies that $\mathbb{C}\oplus_{\infty}\mathbb{C}=\ell_{\infty}^{2}$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$. It follows from Lemma12.3.1 in \cite{ER00} and Theorem~\ref{thm-cnuclear-nuclear} that
+$$L\ha\ell_{\infty}^{2}=L\ck\ell_{\infty}^{2}\q\mbox{for any operator spaces L.}$$
+We choose $L=\ell_{1}^{2}=\mathbb{C}\oplus_{1}\mathbb{C}$. From (2.6.2) in \cite{Pi03} we have
+$$\begin{array}{rcl}
+\ell_{1}^{2}\ck\ell_{\infty}^{2}&=&\ell_{1}^{2}\ck(\mathbb{C}\oplus_{\infty}\mathbb{C})\\
+&=&(\ell_{1}^{2}\ck\mathbb{C})\oplus_{\infty}(\ell_{1}^{2}\ck\mathbb{C})\\
+&=&\ell_{1}^{2}\oplus_{\infty}\ell_{1}^{2}.
+\end{array}$$
+On the other hand, it follows from the local reflexivity of $\ell_{\infty}^{2}$ and Theorem 14.3.1 in \cite{ER00} that
+$$\begin{array}{rcl}
+\ell_{1}^{2}\ha\ell_{\infty}^{2}&=&(\ell_{\infty}^{2}\ck\ell_{1}^{2})^{*}\\
+&=&(\ell_{1}^{2}\ck\ell_{\infty}^{2})^{*}\\
+&=&(\ell_{1}^{2}\oplus_{\infty}\ell_{1}^{2})^{*}\\
+&=&\ell_{\infty}^{2}\oplus_{1}\ell_{\infty}^{2}.
+
+\end{array}$$
+It is easy to show that the identity map between $\ell_{\infty}^{2}\oplus_{1}\ell_{\infty}^{2}$ and $\ell_{1}^{2}\oplus_{\infty}\ell_{1}^{2}$ is not isometric. Thus
+$$\ell_{1}^{2}\ha\ell_{\infty}^{2}\not=\ell_{1}^{2}\ck\ell_{\infty}^{2}.$$
+This contradiction implies that $\mathbb{C}\oplus_{\infty}\mathbb{C}=\ell_{\infty}^{2}$ is not nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Therefore $V=\mathbb{C}$.
+\end{proof}
+
+
+
+
+
+
+\section{Finite-Representability and Exactness}
+
+The Banach space notion of finite-representability was introduced by James in \cite{Ja72}. It has proved to be quite useful (for example, see \cite{He80}), and it has obvious analogue in operator space theory (\cite{EJR},\cite{Pi92}). Given operator spaces $E$ and $F$, we define the completely bounded Banach-Mazur distance introduced in \cite{Pi92}:
+$$d_{cb}(E, F)=\inf\{\pa r\pa_{cb}\cdot\pa r^{-1}\pa_{cb}: E\stackrel{r}{\cong}F\}.$$
+Let us suppose that we are given a family of operator spaces $\{W_{\alpha}\}_{\alpha\in I}$. We say that an operator space $V$ is finitely representable in $\{W_{\alpha}\}_{\alpha\in I}$ if for every finite-dimensional subspace $L$ of $V$ and $\epsilon>0$, there exists a subspace $S$ of some $W_{\alpha}$ such that $d_{cb}(L, S)<1+\epsilon$.
+
+Turning to an important example, from the work of Kirchberg and Pisier (\cite{Ki93},\cite{Pi92}) we see that an operator space $V$ is exact if and only if it is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$. In \cite{EJR}, Effros, Junge and Ruan proved that an operator space $V$ is finitely representable in $\{T_{n}\}_{n\in\mathbb{N}}$ if and only if there exists an index set $I$ and a free ultrafilter $\mathcal{U}$ on $I$ such that $V$ is completely isometric to a subspace of $\prod_{\mathcal{U}}T_{n(\alpha)}$. In this section, we will consider their analogues in the system of completely integral mapping spaces. Given operator spaces $E, F$, we define
+$$d_{\iota}(E, F)=\inf\{\iota(\varphi)\cdot\iota(\varphi^{-1}): E\stackrel{\varphi}{\cong}F\}.$$
+
+\begin{defi}
+Given a family of operator spaces $\{W_{\alpha}\}_{\alpha\in I}$. We say that an operator space $V$ is finitely representable in $\{W_{\alpha}\}_{\alpha\in I}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if for every finite-dimensional subspace $L$ of $V$ and $\epsilon>0$, there exists a subspace $S$ of some $W_{\alpha}$ such that $d_{\iota}(L, S)<1+\epsilon$.
+\label{defi-finite-representability}\end{defi}
+In this paper, we are mainly interested in the finite-representability in $\{M_{n}\}_{n\in\mathbb{N}}$ and the finite-representability in $\{T_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+
+
+\begin{prop}
+An operator space $V\sub\bh$ is exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{prop-equivalent ci exact defi}\end{prop}
+\begin{proof}
+Suppose that $V\sub\bh$ is exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$. By Definition~\ref{defi-exact}, there exists a diagram of linear mappings with $\iota(\varphi_{\alpha})\leq 1$, $\iota(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&\bh
+\end{array}$$
+which approximately commute in the point-norm topology. Thus for any $\epsilon>0$ and any finite dimensional subspace $L\sub V$, we choose Auerbach basis $\{x_{1},\cdots, x_{n}\}\sub L$ and $\{f_{1},\cdots, f_{n}\}\sub L^{*}$. It follows from the  exactness of $V$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ that we can find linear mappings
+$$\varphi=\varphi_{\alpha}|_{L}: L\stackrel{J_{L}}{\hookrightarrow}V\stackrel{\varphi_{\alpha}}{\ri}M_{n(\alpha)}$$
+and
+$$\psi=\psi_{\alpha}: M_{n(\alpha)}\ri\bh$$
+such that
+$$\sum\limits_{i=1}^{n}\pa f_{i}\pa\cdot\pa \psi\circ\varphi(x_{i})-x_{i}\pa<\epsilon$$
+and $\iota(\varphi)=\iota(\varphi_{\alpha}\circ J_{L})\leq\iota(\varphi_{\alpha})\leq 1$, $\iota(\psi)=\iota(\psi_{\alpha})\leq 1$. Lemma 15.3.3 in \cite{ER00} implies that there is a complete isomorphism $T: \bh\ri\bh$ such that $T(\psi\circ\varphi(x_{i}))=x_{i}$, where $\pa T\pa_{cb}<1+\epsilon$ and $\pa T^{-1}\pa_{cb}<(1-\epsilon)^{-1}$. Thus
+$$\varphi: L\ri\varphi(L)\sub M_{n(\alpha)}$$
+is a linear isomorphism with inverse $\varphi^{-1}=T\circ\psi: \varphi(L)\ri L$ satisfying
+$$\iota(\varphi)\leq 1\q\mbox{and}\q\iota(\varphi^{-1})=\iota(T\circ\psi)\leq\pa T\pa_{cb}\cdot\iota(\psi)<1+\epsilon.$$
+So $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+Conversely, suppose $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$. By Definition~\ref{defi-finite-representability}, for any $\epsilon>0$ and any finite dimensional subspace $L\sub V$, there exist an integer $n$, a subspace $S\sub M_{n}$ and a linear isomorphism
+$$\varphi: L\ri S$$
+such that
+$\iota(\varphi)\cdot\iota(\varphi^{-1})<1+\epsilon.$ Since
+$$\iota(\varphi^{-1}: S\ri\bh)\leq\iota(\varphi^{-1}: S\ri L),$$
+it follows from the injectivity of $\bh$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ that there exists an extension $\Psi\in\i(M_{n}, \bh)$ with
+$$\iota(\Psi)=\iota(\varphi^{-1}: S\ri\bh)\leq\iota(\varphi^{-1}: S\ri L).$$
+Similarly, since
+$$\iota(\varphi: L\ri M_{n})\leq\iota(\varphi: L\ri S),$$
+the injectivity of $M_{n}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ implies that we have an extension $\Phi\in\i(V, M_{n})$ with
+$$\iota(\Phi)=\iota(\varphi: L\ri M_{n})\leq\iota(\varphi: L\ri S).$$
+Thus we have the following diagram
+$$\begin{array}{ccccc}
+&&M_{n}&&\\
+&\stackrel{\Phi}{\nearrow}&&\stackrel{\Psi}{\searrow}&\\
+V&&\hookrightarrow&&\bh
+\end{array}$$
+with $\iota(\Phi)\cdot\iota(\Psi)<1+\epsilon$ and $\Psi\circ\Phi|_{L}=id_{L}$. It is routine to show that $V$ is exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+
+\end{proof}
+
+
+\begin{thm}
+An operator space $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $V=\mathbb{C}$.
+\label{thm-ciexact-C}\end{thm}
+\begin{proof}
+We only need to prove the necessity. For any finite dimensional subspace $L\sub V$, , it follows from Proposition~\ref{prop-equivalent ci exact defi} that for any $\epsilon>0$ there exist an integer $n_{\epsilon}$, a subspace $S\sub M_{n_{\epsilon}}$ and a linear isomorphism $\varphi_{\epsilon}: L\ri S\sub M_{n_{\epsilon}}$ with $\iota(\varphi_{\epsilon})\cdot\iota(\varphi_{\epsilon}^{-1})<1+\epsilon$. Without loss of generality, we can assume that $\iota(\varphi_{\epsilon})\leq 1$ and $\iota(\varphi_{\epsilon}^{-1})<1+\epsilon$. By Corollary~\ref{cor-finite}, $L$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$. So there exists an extension $\varphi'_{\epsilon}: M_{n_{\epsilon}}\ri L$ of $\varphi_{\epsilon}^{-1}$ with $\iota(\varphi'_{\epsilon})=\iota(\varphi_{\epsilon}^{-1})<1+\epsilon$. Thus we have the following diagram with $\iota(\varphi_{\epsilon})\leq 1$ and $\iota(\frac{\varphi'_{\epsilon}}{1+\epsilon})<1$
+$$
+\begin{array}{ccccc}
+&&M_{n_{\epsilon}}&&\\
+&\stackrel{\varphi_{\epsilon}}{\nearrow}&&\stackrel{\frac{\varphi'_{\epsilon}}{1+\epsilon}}{\searrow}&\\
+L&&\stackrel{id_{L}}{\lri}&&L
+\end{array}
+$$
+which approximately commute in the point-norm topology. Therefore $L$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Theorem~\ref{thm-finite cinuclear} imply that $L=\mathbb{C}$. Thus $\mathbb{C}$ is the unique finite dimensional subspace of $V$. Therefore $V=\mathbb{C}$.
+\end{proof}
+
+\begin{cor}
+$\mathbb{C}$ is the unique exact operator space in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-exact}\end{cor}
+
+In general, we have the following relationship between local reflexivity, exact and nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$:
+$$\mbox{nuclearity}\Leftrightarrow \mbox{exactness}\Rightarrow \mbox{locally reflexivity}.$$
+As we have seen, the local theory in the system $(\i(\cdot, \cdot), \iota(\cdot))$ is quite different from the original local theory in the system $(CB(\cdot, \cdot), \pa\cdot\pa_{cb})$.
+
+\begin{lem}
+For any finite-dimensional operator space $L$, if $L$ is finitely representable in $\{T_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$, then there exists a diagram of linear mappings with $\iota(\varphi_{\alpha})\leq 1$, $\iota(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&T_{n_{\alpha}}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+L&&\stackrel{id_{L}}{\lri}&&L
+\end{array}$$
+which approximately commute in the point-norm topology.
+\label{lem-finite-equivalence}\end{lem}
+\begin{proof}
+Suppose that $L$ is finitely representable in $\{T_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$. It follows from Definition~\ref{defi-finite-representability} that for any $\epsilon>0$ there exist an integer $n_{\epsilon}$,
+ a subspace $S\sub T_{n_{\epsilon}}$ and a linear isomorphism $\varphi_{\epsilon}: L\ri S\sub T_{n_{\epsilon}}$ with $\iota(\varphi_{\epsilon})\cdot\iota(\varphi_{\epsilon}^{-1})<1+\epsilon$. Without loss of generality, we can assume that $\iota(\varphi_{\epsilon})\leq 1$ and $\iota(\varphi_{\epsilon}^{-1})<1+\epsilon$. By Corollary~\ref{cor-finite}, $L$ is injective in the system $(\i(\cdot, \cdot), \iota(\cdot))$. So there exists an extension $\varphi'_{\epsilon}: T_{n_{\epsilon}}\ri L$ of $\varphi_{\epsilon}^{-1}$ with $\iota(\varphi'_{\epsilon})=\iota(\varphi_{\epsilon}^{-1})<1+\epsilon$. Thus we have the following diagram with $\iota(\varphi_{\epsilon})\leq 1$ and $\iota(\frac{\varphi'_{\epsilon}}{1+\epsilon})<1$
+$$
+\begin{array}{ccccc}
+&&T_{n_{\epsilon}}&&\\
+&\stackrel{\varphi_{\epsilon}}{\nearrow}&&\stackrel{\frac{\varphi'_{\epsilon}}{1+\epsilon}}{\searrow}&\\
+L&&\stackrel{id_{L}}{\lri}&&L
+\end{array}
+$$
+which approximately commute in the point-norm topology.
+
+
+
+
+
+\end{proof}
+
+\begin{lem}
+Suppose that $L$ is a finite dimensional Banach space and $\{f_{\alpha}\}\sub L^{*}, f\in L^{*}$ with $f_{\alpha}\ri f$ pointwisely, then $\pa f_{\alpha}-f\pa\ri 0$.
+\label{lem-finite-top}\end{lem}
+\begin{proof}
+Suppose that $\dim L=n$. We choose a vector basis $\{e_{j}\}_{j=1}^{n}$ for $L$. The dual basis $\{f_{i}\}_{i=1}^{n}$ for $L^{*}$ is determined by
+$$f_{i}(e_{j})=\delta_{ij}.$$
+Thus
+$$f_{\alpha}=\sum_{i=1}^{n}f_{\alpha}(e_{i})\cdot f_{i}$$
+and
+$$f=\sum_{i=1}^{n}f(e_{i})\cdot f_{i}.$$
+By assumption, we have
+$$\begin{array}{rcl}
+\pa f_{\alpha}-f\pa&=&\pa\sum_{i=1}^{n}(f_{\alpha}(e_{i})-f(e_{i}))\cdot f_{i}\pa\\
+&\leq&\sum_{i=1}^{n}\pa f_{\alpha}(e_{i})-f(e_{i})\pa\cdot\pa f_{i}\pa\ri 0.
+\end{array}$$
+
+
+\end{proof}
+
+\begin{thm}
+An operator space $V$ is finitely representable in $\{T_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if and only if $V=\mathbb{C}$.
+\label{thm-finite-unique}\end{thm}
+\begin{proof}
+We only need to prove the necessity. Suppose that $V$ is finitely representable in $\{T_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$. For any finite-dimensional subspace $L\sub V$, it follows from Definition~\ref{defi-finite-representability} that $L$ is finitely representable in $\{T_{n}\}_{n\in\mathbb{N}}$ in the system $(\i(\cdot, \cdot), \iota(\cdot))$. From Lemma~\ref{lem-finite-equivalence},
+there exists a diagram of linear mappings with $\iota(\varphi_{\alpha})\leq 1$, $\iota(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&T_{n_{\alpha}}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+L&&\stackrel{id_{L}}{\lri}&&L
+\end{array}$$
+which approximately commute in the point-norm topology.
+
+
+By taking adjoint, we have the following diagram
+$$\begin{array}{ccccc}
+&&M_{n_{\alpha}}&&\\
+&\stackrel{\varphi_{\alpha}^{*}}{\swarrow}&&\stackrel{\psi_{\alpha}^{*}}{\nwarrow}&\\
+L^{*}&&\stackrel{id_{L^{*}}}{\longleftarrow}&&L^{*}.
+\end{array}$$
+For any $x^{*}\in L^{*}$ and $x\in L$, we have
+$$(\varphi_{\alpha}^{*}\circ\psi_{\alpha}^{*})(x^{*})(x)=x^{*}((\psi_{\alpha}\circ\varphi_{\alpha})(x))\ri x^{*}(x).$$
+It follows from Lemma~\ref{lem-finite-top} that for any $x^{*}\in L^{*}$
+$$\pa\varphi_{\alpha}^{*}\circ\psi_{\alpha}^{*})(x^{*})-x^{*}\pa\ri 0.$$
+Since any finite-dimensional operator space is locally reflexive, it follows from Proposition 15.4.4 in \cite{ER00} that $\iota(\varphi_{\alpha}^{*})=\iota(\varphi_{\alpha})\leq 1$ and $\iota(\psi_{\alpha}^{*})=\iota(\psi_{\alpha})\leq 1$.
+Therefore $L^{*}$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Theorem~\ref{thm-finite cinuclear} imply that $L^{*}=\mathbb{C}$. Thus $L=\mathbb{C}$ is the unique finite dimensional subspace of $V$. Therefore $V=\mathbb{C}$.
+
+\end{proof}
+
+
+\section{QWEP Conjecture}
+
+About twenty years ago, Kirchberg conjectured that exactness is equivalent to local reflexivity for $C^{*}$-algebras. There is no substantial progress in this direction. The following result shows that in the system of completely integral mapping spaces Kirchberg's conjecture is not true. That is: there exists a $C^{*}$-algebra $\a$ which is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$ but is not exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+
+
+\begin{cor}
+There exists a $C^{*}$-algebra $\mathcal{A}$ which is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$ and is not exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\label{cor-kirchberg}\end{cor}
+\begin{proof}
+It follows from Corollary~\ref{cor-Creflexive} and Corollary~\ref{cor-example} that $M_{n}$ is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$ and not exact in the system $(\i(\cdot, \cdot), \iota(\cdot))$ for any $n\geq 2$.
+\end{proof}
+
+
+A $C^{*}$-algebra $\a\sub\bh$ has the WEP (Weak Expectation Property) if there is a completely positive and completely contractive map $\Phi: \bh\ri\a^{**}$ such that $\Phi(a)=a$ for all $a\in\a$. We say a $C^{*}$-algebra $\a$ is QWEP if it is a quotient of a $C^{*}$-algebra with the WEP.  Kirchberg's QWEP conjecture asserts that every $C^{*}$-algebra is QWEP, i.e. a quotient of a $C^{*}$-algerba with the WEP. Similarly we can define WEP in the system $(\i(\cdot, \cdot), \iota(\cdot))$ and investigate the QWEP conjecture in this system.
+
+\begin{defi}
+A $C^{*}$-algebra $\a\sub\bh$ has the WEP in the system $(\i(\cdot, \cdot), \iota(\cdot))$ if there is a completely positive map $\Phi: \bh\ri\a^{**}$ with $\iota(\Phi)\leq 1$ and $\Phi(a)=a$ for all $a\in\a$.
+\label{defi-WEP}\end{defi}
+We also can ask if every $C^{*}$-algebra is a quotient of a $C^{*}$-algerba with the WEP in the system $(\i(\cdot, \cdot), \iota(\cdot))$ (QWEP conjecture in the system $(\i(\cdot, \cdot), \iota(\cdot))$). However the following result shows that the QWEP conjecture in the system $(\i(\cdot, \cdot), \iota(\cdot))$ is false.
+
+\begin{thm}
+If a $C^{*}$-algebra $\a\sub\bh$ has the WEP in the system $(\i(\cdot, \cdot), \iota(\cdot))$, then $\a=\mathbb{C}$.
+\label{thm-QWEP}\end{thm}
+\begin{proof}
+By Definition~\ref{defi-WEP}, there exists a completely positive map $\Phi: \bh\ri\a^{**}$ with $\iota(\Phi)\leq 1$ and $\Phi(a)=a$ for all $a\in\a$. Let $J: \a\hookrightarrow\bh$ be the inclusion and $j: \a\hookrightarrow\a^{**}$ be the canonical inclusion. Thus $j\circ id_{\a}=\Phi\circ J$. It follows from Lemma12.3.2 in \cite{ER00} that
+$$
+\begin{array}{rcl}
+\iota(id_{\a}: \a\ri\a)&=&\iota(j\circ id_{\a}:\a\ri\a^{**})\\
+&=&\iota(\Phi\circ J:\a\ri\a^{**})\\
+&\leq&\iota(\Phi)\cdot\pa J\pa_{cb}\\
+&\leq& 1.
+\end{array}
+$$
+Corollary~\ref{cor-nuclear-exact} implies that the $C^{*}$-algebra $\a$ is nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Therefore by Theorem~\ref{thm-finite cinuclear}, $\a=\mathbb{C}$.
+
+\end{proof}
+
+
+\section{$\lambda$-Nuclearity}
+
+\hskip\parindent
+\par
+
+
+\begin{defi}
+An operator space $V$ is $\lambda$-nuclear in the system of completely integral mapping spaces $(\i(\cdot, \cdot), \iota)$ if there exists a diagram of complete contractions with $\iota(\varphi_{\alpha})\leq\lambda$, $\iota(\psi_{\alpha})\leq\lambda$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\longrightarrow}&&V\end{array}$$
+which approximately commute in the point-norm topology.
+\label{defi-lambda-nuclear}\end{defi}
+It is clear that nuclearity in $(\i_{1}(\cdot, \cdot), \iota)$ are equivalent to 1-nuclearity in $(\i(\cdot, \cdot), \iota)$ respectively.
+
+
+\begin{lem}
+An operator space $V$ is $\lambda$-nuclear in the system of $(\i(\cdot, \cdot), \iota)$ if and only if $V$ is nuclear and $\iota(id_{V})\leq\lambda$.
+\label{lem-lambda-nuclear}\end{lem}
+\begin{proof}
+The proof is similar to that of Theorem~\ref{thm-cnuclear-nuclear}. Suppose that $V$ is $\lambda$-nuclear in the system of $(\i(\cdot, \cdot), \iota)$, it follows from Definition~\ref{defi-lambda-nuclear} that $V$ is nuclear and there exists a diagram of complete contractions with $\iota(\varphi_{\alpha})\leq\lambda$, $\iota(\psi_{\alpha})\leq\lambda$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Thus we have $\nu(\psi_{\alpha}\circ\varphi_{\alpha})\leq\iota(\psi_{\alpha}\circ\varphi_{\alpha})\leq\pa\psi_{\alpha}\pa_{cb}\cdot\iota(\varphi_{\alpha})\leq\lambda$. Since the net $\psi_{\alpha}\circ\varphi_{\alpha}$ converges to $id_{V}$ in the point-norm topology, it follows from Lemma 12.3.1 in \cite{ER00} that $\iota(id_{V})\leq\lambda$.
+
+
+
+Conversely, suppose that $V$ is nuclear and $\iota(id_{V})\leq\lambda$. By nuclearity of $V$, there exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Thus we have
+$$\iota(\varphi_{\alpha})=\iota(\varphi_{\alpha}\circ id_{V})\leq \pa\varphi_{\alpha}\pa_{cb}\cdot\iota(id_{V})\leq\lambda$$
+and
+$$\iota(\psi_{\alpha})=\iota(id_{V}\circ\psi_{\alpha})\leq\iota(id_{V})\cdot\pa\psi_{\alpha}\pa_{cb}\leq\lambda.$$
+Therefore $V$ is $\lambda$-nuclear in the system of $(\i(\cdot, \cdot), \iota)$.
+
+\end{proof}
+
+From the proof of Lemma~\ref{lem-lambda-nuclear}, we can obtain that in the Definition~\ref{defi-lambda-nuclear} the condition $\iota(\psi_{\alpha})\leq\lambda, \iota(\varphi_{\alpha})\leq\lambda$ is equivalent to the condition $\iota(\psi_{\alpha})\leq\lambda$ or $\iota(\varphi_{\alpha})\leq\lambda$.
+
+\begin{lem}
+$\iota(id_{M_{n,k}})=\sqrt{nk}.$
+\label{lem-Mnk}\end{lem}
+\begin{proof}
+Since $M_{n,k}$ is nuclear and finite-dimensional, it follows from Corollary 15.5.3 that
+$$\i(M_{n,k}, M_{n,k})=\n(M_{n,k}, M_{n,k})=T_{n,k}\ha M_{n,k}=T_{n,k}(M_{n,k}).$$
+Thus
+$$\iota(id_{M_{n,k}})=\nu(id_{M_{n,k}})=\pa\sum\limits_{i,j}E_{i,j}\otimes E_{i,j}\pa_{1}=\sqrt{nk},$$
+where $E_{i,j}$ are the $n\times k$ matrix units and $\pa\cdot\pa_{1}$ is the norm on $T_{n,k}(M_{n,k})$.
+\end{proof}
+
+
+\begin{thm}
+For any given $\lambda>0$, $M_{n,k}$ is $\lambda$-nuclear in the system $(\i(\cdot, \cdot), \iota)$ if and only if $\sqrt{nk}\leq\lambda$
+\label{thm-lambda-nuclear}\end{thm}
+\begin{proof}
+It follows from Lemma~\ref{lem-lambda-nuclear} and Lemma~\ref{lem-Mnk} directly.
+\end{proof}
+
+
+
+
+
+
+
+
+\begin{thebibliography}{999}
+\bibitem{BP} D.Blecher and V.Paulsen, Tensor products of operator spaces,
+J. Funct. Anal. 99 (1991), 262-292.
+\bibitem{Bl} D.Blecher, Tensor products of operator spaces II, Canad. J.
+Math. 44 (1992), 75--90.
+\bibitem{CE76} M.-D.Choi and E.G.Effros, Separable nuclear $C^{*}$-algebras and
+injectivity, Duke Math. J. 43 (1976), 309--322.
+\bibitem{CE77a} M.-D.Choi and E.G.Effros, Nuclear $C^{*}$-algebras and
+injectivity: The general case, Indiana Univ. Math. J. 26 (1977),
+443--446.
+\bibitem{CE77b} M.-D.Choi and E.G.Effros, Injectivity and operator spaces,
+J. Funct. Anal. 24 (1977), 156--209.
+\bibitem{Co} A.Connes, Classification of injective factors, Ann. of
+Math. 104 (1976), 585--609.
+\bibitem{DR} Z.Dong and Z.-J. Ruan,  Weak* exactness for dual operator spacesùùJ. Funct. Anal. 253 (2007), 373-397.
+\bibitem{ER94a} E.G.Effros and Z.-J.Ruan, Mapping spaces and lifting for
+operator spaces, Proc. London Math. Soc. 69 (1994), 171--197.
+\bibitem{ER94b} E.G.Effros and Z.-J.Ruan, The Grothendieck-Pietsch and
+Dvoretzky-Rogers theorem for operator spaces, J. Funct. Anal. 122
+(1994), 428--450.
+\bibitem{ER97} E.G.Effros and Z.-J.Ruan, On the analogues of integral mappings and local reflexivity
+for operator spaces, Indiana Univ. Math. J. 46(1997), 1289--1310.
+\bibitem{ER00} E.G.Effros and Z.-J.Ruan, {\it Operator Spaces}, London
+Mathematical Society Monographs, New Series, 23, The Clarendon
+Press, Oxford University Press, New York, 2000.
+\bibitem{EJR} E.G.Effros, M.Junge and Z.-J.Ruan, Integral mapping and the
+principle of local reflexivity for non-commutative $L^{1}$ spaces,
+Ann. of Math. 151 (2000), 59--92.
+\bibitem{EOR} E.G.Effros, N.Ozawa and Z.-J.Ruan, On injectivity and
+nuclearity for operator spaces, Duke Math. J. 110 (2001),
+489--521.
+\bibitem{Gr55} A.Grothendieck, {\it Products tensoriels topologiques et espaces nuclearies}, Memoirs of the American Mathematical Society,16. Providence, Rhode Island, 1955.
+\bibitem{He80} S.Heinrich, Ultraproducts in Banach space theory, J. Reine Angew Math. 313 (1980), 72--104.
+\bibitem{Ja72} R.C.James, Some self-dual properties of norm linear spaces, in Symp. on Infinite-Dimensional Topology, Ann. of Math. Srudies, No.69, Princeton Univ. Press, Princeton, N.J., 1972, 159--175.
+\bibitem{Ki93} E.Kirchberg, On nonsemisplit extensions, tensor products and
+exactness of group $C^{*}$-algebras, Invent. Math. 112 (1993),
+449--489.
+\bibitem{Ki95} E.Kirchberg, On subalgebras of the CAR-algebra, J. Funct.
+Anal. 129 (1995), 35--63.
+\bibitem{La} E.C.Lance, On nuclear $C^{*}$-algebras, J. Funct. Anal. 12
+(1973), 157--176.
+\bibitem{Pi92} G.Pisier, Exact operator spaces, Recent advances in operator
+algebras (Orl$\acute{e}$an, 1992), Ast$\acute{e}$risque 232,
+159--186.
+\bibitem{Pi03} G.Pisier, {\it Introduction to operator space theory},
+London Math. Soc. Lecture Notes Series, 294, Cambridge University
+Press, Cambridge, 2003.
+\bibitem{Ru88} Z.-J.Ruan, Subspaces of $C^{*}$-algebras, J. Funct. Anal. 76
+(1988), 217--230.
+\bibitem{Ru89} Z.-J.Ruan, Injectivity of operator spaces, Trans. Amer.
+Math. Soc. 315 (1989), 89--104.
+
+
+\end{thebibliography}
+
+
+\noindent
+Zhe Dong\\
+School of Mathematical Sciences\\
+Zhejiang University\\
+Hangzhou 310027,China\\
+E-mail address: dongzhe@zju.edu.cn\\
+\vskip 0.5cm
+\noindent
+Jicheng Tao\\
+Department of Mathematics\\
+China Jiliang University\\
+Hangzhou 310018,China\\
+E-mail address: taojc@cjlu.edu.cn
+\vskip 0.5cm
+\noindent
+Yafei Zhao\\
+Department of Mathematics\\
+Zhejiang International Studies University\\
+Hangzhou 310012,China\\
+E-mail address: zhaoyafei\underline{ }zju@163.com
+
+\end{document}

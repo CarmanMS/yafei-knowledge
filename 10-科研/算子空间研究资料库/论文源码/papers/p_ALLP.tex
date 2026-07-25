@@ -1,0 +1,922 @@
+\documentclass[12pt]{article}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+\usepackage{tikz-cd}
+\textheight=21.4 cm \textwidth=15cm  \topmargin=-0.2 in
+\oddsidemargin 0cm \evensidemargin -0.2cm
+\parindent 24pt
+\baselineskip 4pt
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\pcb}{pcb}
+\newcommand{\CBp}{CB_p}
+
+\title{The Approximating Local Lifting Property for $p$-Operator Spaces}
+\author{Yafei Zhao and Zhe Dong\thanks{Corresponding author.}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We introduce quantitative versions of the lifting and local lifting
+properties and of injectivity for $p$-operator spaces.  The principal
+result is that, for every $\lambda\geq 1$, the
+$\lambda$-$p$-approximating local lifting property is equivalent to the
+$\lambda$-$p$-local lifting property.  The argument is unconditional: it
+relies only on the equivalence of the operator norm and the $p$-completely
+bounded norm on a fixed finite-dimensional domain together with the open
+mapping theorem applied to the induced map on $p$-completely bounded
+mapping spaces.  Within the same quantitative framework, we introduce
+approximate $\lambda$-$p$-injectivity and show that it coincides with
+$\mu$-$p$-injectivity for every $\mu>\lambda$, that it is preserved under
+$p$-completely bounded projections (with constant scaled by the
+$p$-completely bounded norm of the projection), and that it is preserved
+under finite $\ell_\infty$-direct sums with the maximum constant.  The
+parallel permanence properties of the lifting and local lifting properties
+are also established, together with stability of the local lifting property
+under directed unions.  Finally, we obtain an unconditional one-sided
+weak$^*$ duality: approximate $\lambda$-$p$-injectivity of $V^*$ implies
+that every $p$-complete contraction $V\to Y/W$ admits, for every
+$\varepsilon>0$, a lifting into the bidual $Y^{**}$ of pcb-norm at most
+$\lambda+\varepsilon$.  We also give an explicit account of the two
+structural obstructions (the open $p$-Hahn--Banach extension question and
+Le~Merdy's example of a finite-dimensional $p$-operator space with a
+non-isometric canonical bidual embedding) which prevent the further
+descent from $Y^{**}$ to $Y$ in the general $p$-operator space category.
+
+\textbf{Keywords:} $p$-operator space, approximating local lifting property,
+local lifting property, $p$-completely bounded map, $p$-injectivity.
+
+\textbf{2020 MR Subject Classification:} Primary 46L07; Secondary 47L25.
+\end{abstract}
+
+\section{Introduction}
+
+The local lifting property is one of the basic local properties in operator
+space theory.  In the classical case it is closely tied to injectivity of the
+dual space.  Dong introduced the approximating local lifting property for
+operator spaces and proved that it is equivalent to the local lifting property
+\cite{Dong2007}.  Thus an approximate lifting, although formally weaker, can be
+corrected locally to an exact lifting.
+
+The purpose of this note is twofold.  First, we isolate the part of
+Dong's argument which is purely finite-dimensional and therefore survives
+unchanged for $p$-operator spaces.  We work with a quantitative version.
+For each $\lambda\geq 1$ we define the $\lambda$-$p$-lifting property,
+the $\lambda$-$p$-local lifting property, and the
+$\lambda$-$p$-approximating local lifting property, and prove that the
+last two are equivalent (Theorem~\ref{thm:main}).  No $p$-injective
+envelope, no Arveson extension theorem, and no tensor product duality is
+used in the proof.  Second, we introduce the natural quantitative target
+of this lifting property: \emph{approximate $\lambda$-$p$-injectivity}
+(Definition~\ref{def:approx-p-injective}).  This is the finest scale on
+which the eventual duality theorem can be stated.  We prove a scale
+characterization (Proposition~\ref{prop:scale-characterization}), several
+permanence properties (Propositions~\ref{prop:proj-injective}
+and~\ref{prop:linfty-inj}). Crucially, we
+prove that for dual $p$-operator spaces, approximate $\lambda$-$p$-injectivity
+is unconditionally equivalent to $\lambda$-$p$-injectivity
+(Theorem~\ref{thm:dual-exact-approx}).
+
+The duality with the lifting property is treated separately.  In the
+category of ordinary operator spaces, duality identifies the local
+lifting property of $V$ with injectivity of $V^*$
+\cite{KyeRuan1999,Dong2007}.  In the $p$-operator space setting this
+duality breaks at two independent points: there is no $p$-analogue of the
+Arveson--Wittstock--Hahn--Banach theorem, so the adjoint of a complete
+isometry is not known to be a $p$-complete quotient
+\cite[Lemma~4.6 ff.]{Daws2007},\,\cite[Remark~1.5.4]{Lee2010};
+and Le~Merdy has exhibited a finite-dimensional $p$-operator space whose
+canonical embedding into the bidual is not a $p$-complete isometry
+\cite[\S 4.1]{Daws2007}.  Consequently the classical adjoint argument
+does not apply.  We therefore do not state the equivalence
+$V \text{ has the }\lambda\text{-}p\text{-LLP} \Leftrightarrow V^* \text{
+approximately }\lambda\text{-}p\text{-injective}$ as a theorem; instead,
+Theorem~\ref{thm:weak-star-dual} extracts the strongest unconditional
+consequence we can prove (a weak$^*$ lifting into $Y^{**}$), and
+Remark~\ref{rem:open-duality} records the precise structural obstruction.
+
+Let us also point out where this note sits relative to the existing
+$p$-operator space literature.  Daws developed the $p$-operator space
+framework in connection with Fig\`a--Talamanca--Herz algebras \cite{Daws2007},
+and An--Lee--Ruan studied the $p$-injective tensor product and approximation
+properties such as the $p$-operator approximation property \cite{ALR2010}.
+Lee's conditions $C_p$, $C'_p$ and $C''_p$ concern the tensorial analogues of
+exactness and local reflexivity \cite{Lee2010}.  The local lifting property,
+its approximating version, and the dual injectivity formulation introduced
+here are not treated in those works.  The present note is therefore
+orthogonal to those approximation-property results: it records a lifting
+phenomenon which is forced by finite-dimensionality of the testing subspace,
+and a parallel injectivity phenomenon at the level of the dual space.
+
+\section{Definitions and elementary lemmas}
+
+\begin{definition}[$\lambda$-$p$-lifting property]\label{def:lambda-p-lp}
+Let $\lambda\geq 1$.  A $p$-operator space $V$ has the
+\emph{$\lambda$-$p$-lifting property} ($\lambda$-$p$-LP) if given any
+$p$-operator spaces $W\subseteq Y$, a $p$-complete contraction
+$\varphi:V\to Y/W$, and $\varepsilon>0$, there exists a $p$-completely bounded
+linear map $\widetilde{\varphi}:V\to Y$ such that
+\[
+        q\circ\widetilde{\varphi}=\varphi
+        \qquad\text{and}\qquad
+        \|\widetilde{\varphi}\|_{\pcb}<\lambda+\varepsilon,
+\]
+where $q:Y\to Y/W$ denotes the quotient map from $Y$ onto $Y/W$.
+For $\lambda=1$ we say that $V$ has the $p$-LP.
+\end{definition}
+
+\begin{definition}[$\lambda$-$p$-local lifting property]\label{def:lambda-llp}
+Let $\lambda\geq 1$.  A $p$-operator space $V$ has the
+\emph{$\lambda$-$p$-local lifting property} ($\lambda$-$p$-LLP) if given any
+$p$-operator spaces $W\subseteq Y$, a $p$-complete contraction
+$\varphi:V\to Y/W$, a finite-dimensional subspace
+$E\subseteq V$, and $\varepsilon>0$, there exists a $p$-completely bounded
+linear map $\widetilde{\varphi}:E\to Y$ such that
+\[
+        q\widetilde{\varphi}=\varphi|_E
+        \qquad\text{and}\qquad
+        \|\widetilde{\varphi}\|_{\pcb}<\lambda+\varepsilon,
+\]
+where $q:Y\to Y/W$ denotes the quotient map from $Y$ onto $Y/W$.
+For $\lambda=1$ we say that $V$ has the $p$-LLP.
+\end{definition}
+
+\begin{definition}[$\lambda$-$p$-approximating local lifting property]
+\label{def:lambda-allp}
+Let $\lambda\geq 1$.  A $p$-operator space $V$ has the
+\emph{$\lambda$-$p$-approximating local lifting property} ($\lambda$-$p$-ALLP) if
+given any $p$-operator spaces $W\subseteq Y$ and a $p$-complete contraction
+$\varphi:V\to Y/W$, for every finite-dimensional subspace $E\subseteq V$ and every
+$\varepsilon>0$, there exists a net $(\varphi_\alpha)$ of $p$-completely bounded
+linear maps $\varphi_\alpha:E\to Y$ such that
+$\|\varphi_\alpha\|_{\pcb}<\lambda+\varepsilon$
+and $q\varphi_\alpha\to \varphi|_E$ in the point-norm topology on $Y/W$, i.e., we
+have the approximately commutative diagram
+\begin{equation*}
+\begin{tikzcd}
+& & Y \arrow{d}{q} \\
+E \arrow[hook]{r} \arrow{rru}{\varphi_\alpha} & V \arrow{r}{\varphi} & Y/W\text{,}
+\end{tikzcd}
+\end{equation*}
+where $q:Y\to Y/W$ denotes the quotient map from $Y$ onto $Y/W$.
+For $\lambda=1$ we say that $V$ has the $p$-ALLP.
+\end{definition}
+
+\begin{proposition}\label{prop:lp-llp-allp}
+For a $p$-operator space $V$ and every $\lambda\geq 1$,
+\[
+        \lambda\hbox{-}p\hbox{-LP}
+        \quad\Longrightarrow\quad
+        \lambda\hbox{-}p\hbox{-LLP}
+        \quad\Longrightarrow\quad
+        \lambda\hbox{-}p\hbox{-ALLP}.
+\]
+\end{proposition}
+
+\begin{proof}
+It is clear that the $\lambda$-$p$-LP implies the $\lambda$-$p$-LLP.
+Similarly, the $\lambda$-$p$-LLP implies the $\lambda$-$p$-ALLP.
+\end{proof}
+
+\begin{lemma}\label{lem:finite-cb-comparison}
+Let $V$ and $W$ be $p$-operator spaces, and suppose that either $V$ or $W$ is
+$n$-dimensional.  Then every linear map $\varphi:V\to W$ is $p$-completely
+bounded and
+\[
+        \|\varphi\|_{\pcb}\leq n\|\varphi\|.
+\]
+\end{lemma}
+
+\begin{proof}
+We can assume that $V$ is $n$-dimensional.  Let $v_1,\ldots,v_n$ be an Auerbach
+basis for $V$, with corresponding coordinate functionals
+$f_1,\ldots,f_n\in V^*$, so that $\|v_k\|=\|f_k\|=1$.  Since
+\[
+        \mathrm{id}_V=\sum_{k=1}^n \theta_{v_k}\circ f_k,
+\]
+where $\theta_{v_k}(\alpha)=\alpha v_k$ are $p$-complete isometries from $\mathbb C$ into $V$, we have
+\[
+        \varphi=\sum_{k=1}^n \varphi\circ \theta_{v_k}\circ f_k.
+\]
+By \cite[Lemma 4.2]{Daws2007}, we have that each
+$f_k$ is a $p$-completely bounded linear functional and $\|f_k\|_{\pcb}=\|f_k\|$.
+Also, $\varphi\circ \theta_{v_k}$ is the rank-one map $\alpha\mapsto \alpha\varphi(v_k)$ from $\mathbb C$ into $W$, which has $p$-completely bounded norm $\|\varphi(v_k)\|\leq \|\varphi\|\|v_k\|=\|\varphi\|$.
+It follows that
+\[
+        \|\varphi\|_{\pcb}
+        \leq \sum_{k=1}^n \|\varphi\circ \theta_{v_k}\|_{\pcb}\|f_k\|_{\pcb}
+        \leq n\|\varphi\|.
+\]
+
+We can also assume that $W$ is $n$-dimensional.  Let $w_1,\ldots,w_n$ be an Auerbach
+basis for $W$, with corresponding coordinate functionals
+$g_1,\ldots,g_n\in W^*$, so that $\|w_k\|=\|g_k\|=1$.  Since
+\[
+        \mathrm{id}_W=\sum_{k=1}^n \theta_{w_k}\circ g_k,
+\]
+where $\theta_{w_k}(\alpha)=\alpha w_k$ are $p$-complete isometries from $\mathbb C$ into $W$, we have
+\[
+        \varphi=\sum_{k=1}^n \theta_{w_k}\circ g_k\circ\varphi.
+\]
+We have that $g_k\circ\varphi$ is a $p$-completely bounded linear functional with
+\[
+        \|g_k\circ\varphi\|_{\pcb}
+        =\|g_k\circ\varphi\|\leq \|\varphi\|.
+\]
+It follows that
+\[
+        \|\varphi\|_{\pcb}
+        \leq \sum_{k=1}^n \|\theta_{w_k}\|_{\pcb}\|g_k\circ\varphi\|_{\pcb}
+        = \sum_{k=1}^n \|g_k\circ\varphi\|
+        \leq n\|\varphi\|.
+\]
+\end{proof}
+
+\begin{lemma}\label{lem:correction}
+Let $q:Y\to Z$ be a $p$-complete quotient map of $p$-operator spaces, and let
+$E$ be a finite-dimensional $p$-operator space with $n=\dim E\geq 1$.  Then
+the induced map $\rho:\CBp(E,Y)\longrightarrow \CBp(E,Z)$ is a surjective
+$p$-complete contraction.
+And for each $\phi\in \CBp(E,Z)$ and $\varepsilon>0$, there exists $\psi\in\CBp(E,Y)$ such that
+\[
+        q\psi=\phi,\qquad \|\psi\|_{\pcb}\leq n(1+\varepsilon)\|\phi\|_{\pcb}.
+\]
+\end{lemma}
+
+\begin{proof}
+For each $u\in M_m(\CBp(E,Y)) \cong \CBp(E,M_m(Y))$, we have
+\[
+        \|\rho_m(u)\|_{\pcb} = \|q_m(u)\|_{\pcb} \leq \|q_m\|_{\pcb}\|u\|_{\pcb} \leq \|u\|_{\pcb}.
+\]
+This shows that $\rho$ is a $p$-complete contraction.
+
+Let $\phi\in\CBp(E,Z)$. We can choose an Auerbach basis $e_1,\ldots,e_n$ of $E$ with coordinate functionals $f_1,\ldots,f_n\in E^*$, so that $\|e_k\|=\|f_k\|=1$. Then $\|\phi(e_k)\|\leq\|\phi\|\leq\|\phi\|_{\pcb}$. Since $q$ is a quotient map, for any $\varepsilon>0$ we can choose $y_k\in Y$ such that $q(y_k)=\phi(e_k)$ and
+\[
+        \|y_k\|\leq (1+\varepsilon)\|\phi(e_k)\|\leq (1+\varepsilon)\|\phi\|_{\pcb}.
+\]
+Define $\psi:E\to Y$ by $\psi(e_k)=y_k$, which can be written as $\psi=\sum_{k=1}^n \theta_{y_k}\circ f_k$, where $\theta_{y_k}(\alpha)=\alpha y_k$.
+Then $q\psi=\phi$, and this shows that $\rho$ is surjective.
+
+By Lemma~\ref{lem:finite-cb-comparison} and the rank-one decomposition, we have
+\[
+        \|\psi\|_{\pcb}
+        \leq \sum_{k=1}^n \|\theta_{y_k}\|_{\pcb}\,\|f_k\|_{\pcb}
+        =\sum_{k=1}^n \|y_k\|
+        \leq n(1+\varepsilon)\|\phi\|_{\pcb}.
+\]
+\end{proof}
+
+\section{The main theorem}
+
+\begin{theorem}\label{thm:main}
+Let $V$ be a $p$-operator space and let $\lambda\geq 1$.  Then $V$ has the
+$\lambda$-$p$-ALLP if and only if $V$ has the $\lambda$-$p$-LLP.
+\end{theorem}
+
+\begin{proof}
+It is clear that the $\lambda$-$p$-LLP implies the $\lambda$-$p$-ALLP.
+
+Conversely, we assume that $V$ has the $\lambda$-$p$-ALLP.  Let
+$W\subseteq Y$ be $p$-operator spaces, let $q:Y\to Y/W$ be the quotient map,
+let $\varphi:V\to Y/W$ be a $p$-complete contraction, let $E\subseteq V$ be
+finite-dimensional, and let $\varepsilon>0$.  If $\varphi|_E=0$, the zero map is the
+required lifting.  We may therefore assume that $\varphi|_E\neq 0$.
+
+We set $n=\dim E$.  By Lemma~\ref{lem:finite-cb-comparison}, we have
+$\|\sigma\|_{\pcb}\leq n\|\sigma\|$ for any linear map $\sigma:E\to Y/W$.
+We choose $\delta>0$ small enough that
+\[
+        n^{2}\delta<\frac{\varepsilon}{2}.
+\]
+By the $\lambda$-$p$-ALLP applied to $\varphi$ with $\varepsilon/2$, there
+is a net $\{w_\alpha\}$ in $\CBp(E,Y)$ with
+\[
+        \|w_\alpha\|_{\pcb}<\lambda+\frac{\varepsilon}{2}.
+\]
+and $qw_\alpha\to \varphi|_E$ in the point-norm topology on $Y/W$.  Since $E$ is
+finite-dimensional, point-norm convergence is equivalent to operator norm
+convergence on $E$, so we may choose $\alpha$ such that $w_0=w_\alpha$ satisfying
+\[
+        \|qw_0-\varphi|_E\|<\delta.
+\]
+We define $\varphi_0=w_0$.  Then we have
+\[
+        \|\varphi_0\|_{\pcb}<\lambda+\frac{\varepsilon}{2}
+\]
+and
+\[
+        \|q\varphi_0-\varphi|_E\|<\delta.
+\]
+By Lemma~\ref{lem:finite-cb-comparison} we thus have
+$\|q\varphi_0-\varphi|_E\|_{\pcb}\leq n\delta$.  We define
+\[
+        \phi=\varphi|_E-q\varphi_0:E\to Y/W.
+\]
+By Lemma~\ref{lem:correction}, for any $\varepsilon'>0$ there exists $\psi:E\to Y$ with $q\psi=\phi$ and $\|\psi\|_{\pcb}\leq n(1+\varepsilon')\|\phi\|_{\pcb}$. Since $n^{2}\delta<\frac{\varepsilon}{2}$, we can choose $\varepsilon'$ small enough so that
+\[
+        \|\psi\|_{\pcb}\leq n(1+\varepsilon')\|\phi\|_{\pcb}\leq n(1+\varepsilon')n\delta <\frac{\varepsilon}{2}.
+\]
+We define
+\[
+        \widetilde{\varphi}=\varphi_0+\psi:E\to Y.
+\]
+Then
+\[
+        q\widetilde{\varphi}=q\varphi_0+q\psi=q\varphi_0+(\varphi|_E-q\varphi_0)=\varphi|_E,
+\]
+and
+\[
+        \|\widetilde{\varphi}\|_{\pcb}
+        \leq \|\varphi_0\|_{\pcb}+\|\psi\|_{\pcb}
+        <\lambda+\varepsilon.
+\]
+This shows that $V$ has the $\lambda$-$p$-LLP.
+\end{proof}
+
+\section{The dual formulation}
+
+We now record the precise relation with injectivity.  Since the duality theory
+for $p$-operator spaces is genuinely incomplete for $p\neq 2$
+(Remark~\ref{rem:open-duality}), the dual formulation is split into two
+distinct statements: a partial unconditional theorem
+(Theorem~\ref{thm:weak-star-dual}) and an explicit description of the
+structural obstruction.
+
+\begin{definition}[$\lambda$-$p$-injectivity]\label{def:p-injective}
+Let $\lambda\geq 1$.  A $p$-operator space $V$ is
+\emph{$\lambda$-$p$-injective} if whenever $W_0\subseteq W$ are $p$-operator
+spaces and $\varphi:W_0\to V$ is $p$-completely bounded, there is an extension
+$\widetilde{\varphi}:W\to V$ such that
+\[
+        \widetilde{\varphi}|_{W_0}=\varphi,\qquad
+        \|\widetilde{\varphi}\|_{\pcb}
+        \leq\lambda\|\varphi\|_{\pcb}.
+\]
+For $\lambda=1$ we say that $V$ is $p$-injective.
+\end{definition}
+
+\begin{definition}[approximate $\lambda$-$p$-injectivity]\label{def:approx-p-injective}
+Let $\lambda\geq 1$.  A $p$-operator space $V$ is
+\emph{approximately $\lambda$-$p$-injective} if whenever $W_0\subseteq W$ are $p$-operator
+spaces and $\varphi:W_0\to V$ is $p$-completely bounded, for every $\varepsilon>0$
+there is an extension $\widetilde{\varphi}:W\to V$ such that
+\[
+        \widetilde{\varphi}|_{W_0}=\varphi,\qquad
+        \|\widetilde{\varphi}\|_{\pcb}
+        \leq(\lambda+\varepsilon)\|\varphi\|_{\pcb}.
+\]
+For $\lambda=1$ we say that $V$ is approximately $p$-injective.
+\end{definition}
+
+\begin{proposition}[scale characterization of approximate
+$p$-injectivity]\label{prop:scale-characterization}
+For a $p$-operator space $V$ and $\lambda\geq 1$, the following are
+equivalent:
+\begin{enumerate}
+        \item[\rm(1)] $V$ is approximately $\lambda$-$p$-injective;
+        \item[\rm(2)] $V$ is $\mu$-$p$-injective for every $\mu>\lambda$.
+\end{enumerate}
+Consequently the property of approximate $\lambda$-$p$-injectivity is the
+infimum, over $\mu>\lambda$, of the (exact) $\mu$-$p$-injectivity properties.
+\end{proposition}
+
+\begin{proof}
+\noindent$(1)\Rightarrow(2)$.  Fix $\mu>\lambda$.  Given $\varphi:W_0\to V$ as in
+Definition~\ref{def:p-injective}, pick any $\varepsilon\in(0,\mu-\lambda)$.
+Approximate $\lambda$-$p$-injectivity yields an extension $\widetilde{\varphi}:W\to V$
+with $\|\widetilde{\varphi}\|_{\pcb}\leq(\lambda+\varepsilon)\|\varphi\|_{\pcb}\leq\mu\|\varphi\|_{\pcb}$,
+which is the $\mu$-$p$-injectivity statement.
+
+\smallskip
+\noindent$(2)\Rightarrow(1)$.  Given $\varepsilon>0$, choose $\mu=\lambda+\varepsilon$ in (2).
+Then $V$ is $\mu$-$p$-injective, hence in particular for the given
+$\varphi:W_0\to V$ there is an extension $\widetilde{\varphi}:W\to V$ with
+$\|\widetilde{\varphi}\|_{\pcb}\leq\mu\|\varphi\|_{\pcb}=(\lambda+\varepsilon)\|\varphi\|_{\pcb}$.
+\end{proof}
+
+\begin{remark}\label{rem:why-approximate}
+Proposition~\ref{prop:scale-characterization} shows that approximate
+$\lambda$-$p$-injectivity is exactly what one obtains by relaxing
+$\lambda$-$p$-injectivity in the way that is forced by Definition~\ref{def:lambda-llp}: one
+allows the multiplicative constant to be arbitrarily close to, but
+strictly larger than, $\lambda$.  This is the same $\varepsilon$-convention
+that is built into $\lambda$-$p$-LP, $\lambda$-$p$-LLP, and
+$\lambda$-$p$-ALLP, and it is what makes
+Theorem~\ref{thm:weak-star-dual} the natural one-sided duality statement.
+\end{remark}
+
+\begin{proposition}[permanence under $p$-completely bounded
+projections]\label{prop:proj-injective}
+Let $V$ be a $p$-operator space and $P:V\to V$ a $p$-completely bounded
+projection.  Set $V_0=P(V)$, equipped with the inherited $p$-operator space
+structure.
+\begin{enumerate}
+        \item[\rm(i)] If $V$ is $\lambda$-$p$-injective, then $V_0$ is
+                $\lambda\|P\|_{\pcb}$-$p$-injective.
+        \item[\rm(ii)] If $V$ is approximately $\lambda$-$p$-injective, then $V_0$
+                is approximately $\lambda\|P\|_{\pcb}$-$p$-injective.
+\end{enumerate}
+In particular, $V_0$ is (approximately) $\lambda$-$p$-injective whenever
+$P$ is a $p$-complete contraction.
+\end{proposition}
+
+\begin{proof}
+We prove (ii); part (i) is the same argument with $\varepsilon=0$.
+
+Given $W_0\subseteq W$ and a $p$-completely bounded $b:W_0\to V_0$, view $b$ as
+a $p$-cb map $b:W_0\to V$.  By approximate $\lambda$-$p$-injectivity of $V$,
+for every $\eta>0$ there is $\widetilde b:W\to V$ with $\widetilde b|_{W_0}=b$ and
+$\|\widetilde b\|_{\pcb}\leq(\lambda+\eta)\|b\|_{\pcb}$.  The composition
+$P\widetilde b:W\to V_0$ satisfies $(P\widetilde b)|_{W_0}=P\circ b=b$, since $b$
+takes values in $V_0$ and $P|_{V_0}=\mathrm{id}$, and
+\[
+        \|P\widetilde b\|_{\pcb}
+        \leq \|P\|_{\pcb}\|\widetilde b\|_{\pcb}
+        \leq \|P\|_{\pcb}(\lambda+\eta)\|b\|_{\pcb}.
+\]
+For arbitrary $\varepsilon>0$, taking $\eta=\varepsilon/\|P\|_{\pcb}$ (which is
+allowed since $\|P\|_{\pcb}\geq 1$ for any nontrivial projection) gives
+\[
+        \|P\widetilde b\|_{\pcb}
+        \leq (\lambda\|P\|_{\pcb}+\varepsilon)\|b\|_{\pcb},
+\]
+which is approximate $\lambda\|P\|_{\pcb}$-$p$-injectivity for $V_0$.
+\end{proof}
+
+\begin{proposition}[$\ell_\infty$-direct sums of injective
+spaces]\label{prop:linfty-inj}
+Let $V_1,\ldots,V_n$ be $p$-operator spaces and let
+$V=V_1\oplus_\infty\cdots\oplus_\infty V_n$ with the standard block diagonal
+$p$-operator space structure.
+\begin{enumerate}
+        \item[\rm(i)] If each $V_k$ is $\lambda_k$-$p$-injective, then $V$ is
+                $(\max_k\lambda_k)$-$p$-injective.
+        \item[\rm(ii)] If each $V_k$ is approximately $\lambda_k$-$p$-injective, then
+                $V$ is approximately $(\max_k\lambda_k)$-$p$-injective.
+\end{enumerate}
+Note the contrast with Proposition~\ref{prop:finite-sums}: for the
+\emph{lifting} property the $\ell_\infty$-direct sum gives a sum of constants,
+while for \emph{injectivity} the same direct sum gives the maximum.
+\end{proposition}
+
+\begin{proof}
+We prove (ii); (i) is identical with $\varepsilon=0$.
+
+Let $\pi_k:V\to V_k$ and $\iota_k:V_k\to V$ denote the canonical projections
+and inclusions.  In the block diagonal $\ell_\infty$-direct sum, both maps
+are $p$-complete contractions, $\sum_{k=1}^n \iota_k\pi_k=\mathrm{id}_V$, and
+the matrix norms satisfy
+\[
+        \big\|[v_{ij}]\big\|_{M_m(V)}
+        =\max_{1\leq k\leq n}\big\|[\pi_k v_{ij}]\big\|_{M_m(V_k)},
+        \qquad [v_{ij}]\in M_m(V).
+\]
+
+Given $W_0\subseteq W$ and $\varphi:W_0\to V$ $p$-completely bounded, set $\varphi_k=\pi_k\circ
+\varphi:W_0\to V_k$.  Then $\|\varphi_k\|_{\pcb}\leq\|\varphi\|_{\pcb}$.  For $\varepsilon>0$, by
+approximate $\lambda_k$-$p$-injectivity of $V_k$ choose
+$\widetilde{\varphi}_k:W\to V_k$ with $\widetilde{\varphi}_k|_{W_0}=\varphi_k$ and
+\[
+        \|\widetilde{\varphi}_k\|_{\pcb}\leq(\lambda_k+\varepsilon)\|\varphi_k\|_{\pcb}\leq(\lambda_k+\varepsilon)\|\varphi\|_{\pcb}.
+\]
+Define $\widetilde{\varphi}:W\to V$ by
+$\widetilde{\varphi}(w)=(\widetilde{\varphi}_1(w),\ldots,\widetilde{\varphi}_n(w))$, that is,
+$\widetilde{\varphi}=\sum_{k=1}^n \iota_k\widetilde{\varphi}_k$.  Then for $w\in W_0$,
+$\widetilde{\varphi}(w)=\sum_k \iota_k \varphi_k(w)=\sum_k\iota_k\pi_k \varphi(w)=\varphi(w)$, so
+$\widetilde{\varphi}|_{W_0}=\varphi$.  By the matrix norm description above,
+\[
+        \big\|\widetilde{\varphi}^{(m)}([w_{ij}])\big\|
+        =\max_{1\leq k\leq n}\big\|\widetilde{\varphi}_k^{(m)}([w_{ij}])\big\|
+        \leq \max_{1\leq k\leq n}\|\widetilde{\varphi}_k\|_{\pcb}\|[w_{ij}]\|.
+\]
+We take the supremum over $m$ and $\|[w_{ij}]\|\leq 1$ to obtain
+\[
+        \|\widetilde{\varphi}\|_{\pcb}
+        \leq\max_{1\leq k\leq n}\|\widetilde{\varphi}_k\|_{\pcb}
+        \leq\Big(\max_{1\leq k\leq n}\lambda_k+\varepsilon\Big)\|\varphi\|_{\pcb}.
+\]
+This is approximate $(\max_k\lambda_k)$-$p$-injectivity for $V$.
+\end{proof}
+
+\begin{remark}\label{rem:why-max}
+The reason that $\ell_\infty$-direct sums behave \emph{differently} for
+$\lambda$-$p$-LLP (sum of constants, Proposition~\ref{prop:finite-sums}) and
+for approximate $\lambda$-$p$-injectivity (max of constants,
+Proposition~\ref{prop:linfty-inj}) is the duality between source and target.
+The lifting property tests the source against quotient maps and produces
+finite-dimensional liftings via projections $\pi_k$ that decompose the
+\emph{source}, so liftings on each summand are added.  Injectivity tests the
+target against inclusion maps and extends maps via projections that
+decompose the \emph{target}, so the maximal extension constant is preserved.
+\end{remark}
+
+\begin{theorem}[approximate versus $\lambda$-$p$-injectivity for dual spaces]
+\label{thm:dual-exact-approx}
+Let $V$ be a $p$-operator space and let $\lambda\geq 1$.  Then $V^*$ is
+approximately $\lambda$-$p$-injective if and only if $V^*$ is
+$\lambda$-$p$-injective.
+\end{theorem}
+
+\begin{proof}
+It is clear that $\lambda$-$p$-injectivity implies approximate $\lambda$-$p$-injectivity.
+
+For the converse, let $W_0\subseteq W$ be $p$-operator spaces and let
+$\varphi:W_0\to V^*$ be $p$-completely bounded.  If $\varphi=0$, the conclusion is obvious,
+so we assume $\|\varphi\|_{\pcb}>0$.  For each $\varepsilon\in(0,1]$, by approximate
+$\lambda$-$p$-injectivity there exists an extension $\widetilde{\varphi}_\varepsilon:W\to V^*$
+such that
+\[
+        \widetilde{\varphi}_\varepsilon|_{W_0}=\varphi,\qquad
+        \|\widetilde{\varphi}_\varepsilon\|_{\pcb}\leq(\lambda+\varepsilon)\|\varphi\|_{\pcb}.
+\]
+We view these extensions $\{\widetilde{\varphi}_\varepsilon\}_{\varepsilon\in(0,1]}$ as a net indexed by the directed set $(0,1]$ equipped with the reverse order. For each $\varepsilon\in(0,1]$, we have $\|\widetilde{\varphi}_\varepsilon\|_{\pcb}\leq(\lambda+1)\|\varphi\|_{\pcb}$, so the net lies in the closed ball
+\[
+        \mathcal{K}_M=\{S\in \CBp(W,V^*):\|S\|_{\pcb}\leq M\},
+        \qquad M=(\lambda+1)\|\varphi\|_{\pcb}.
+\]
+By \cite[Proposition~4.9]{Daws2007}, there is a $p$-complete isometric isomorphism
+\[
+        \CBp(W, V^*) \cong (W \widehat{\otimes}_p V)^*.
+\]
+By the Banach--Alaoglu theorem, $\mathcal{K}_M$ is weak$^*$ compact, hence compact for the point-weak$^*$ topology.
+Passing to a subnet $\{\widetilde{\varphi}_{\varepsilon_i}\}_{i\in I}$, where $\varepsilon_i\to 0$, we may assume that it converges to some linear map $T:W\to V^*$ in the point-weak$^*$ topology. Since $\widetilde{\varphi}_{\varepsilon_i}|_{W_0}=\varphi$
+for each $i\in I$, we have $T|_{W_0}=\varphi$.
+
+It remains to estimate $\|T\|_{\pcb}$.  We take $m\in\mathbb N$ and
+$w=[w_{ij}]\in M_m(W)$ with $\|w\|\leq 1$.  Since the subnet $\widetilde{\varphi}_{\varepsilon_i}\to T$ in the point-weak$^*$ topology, we have
+$(\widetilde{\varphi}_{\varepsilon_i})_m(w)\to T_m(w)$ in the weak$^*$ topology of $M_m(V^*)$.
+Since the matrix norms on $V^*$ are dual norms, they are
+weak$^*$ lower semicontinuous. For each index $i\in I$,
+$\|(\widetilde{\varphi}_{\varepsilon_i})_m(w)\|\leq\|\widetilde{\varphi}_{\varepsilon_i}\|_{\pcb}\leq(\lambda+\varepsilon_i)\|\varphi\|_{\pcb}$.
+Then we have
+\[
+        \|T_m(w)\|\leq \liminf_{\varepsilon_i\to 0} \|(\widetilde{\varphi}_{\varepsilon_i})_m(w)\|
+        \leq \liminf_{\varepsilon_i\to 0} (\lambda+\varepsilon_i)\|\varphi\|_{\pcb}
+        = \lambda\|\varphi\|_{\pcb}.
+\]
+We take the supremum over $m$ and over $w$ in the unit ball of $M_m(W)$
+to obtain $\|T\|_{\pcb}\leq\lambda\|\varphi\|_{\pcb}$, so $V^*$ is
+$\lambda$-$p$-injective.
+\end{proof}
+
+\begin{theorem}[unconditional weak\,$^*$ dual lifting]\label{thm:weak-star-dual}
+Let $V$ be a $p$-operator space and $\lambda\geq 1$.  If $V^*$ is
+approximately $\lambda$-$p$-injective, then for every pair of $p$-operator
+spaces $W\subseteq Y$, every $p$-complete contraction $u:V\to Y/W$, and
+every $\varepsilon>0$ there exists a $p$-completely bounded map
+\[
+        R:V\longrightarrow Y^{**}
+        \qquad\hbox{with}\qquad
+        q^{**}\circ R=\iota_{Y/W}\circ u
+        \quad\hbox{and}\quad
+        \|R\|_{\pcb}\leq\lambda+\varepsilon ,
+\]
+where $q:Y\to Y/W$ is the quotient map and $\iota_{Y/W}:Y/W\to(Y/W)^{**}$
+is the canonical embedding.
+\end{theorem}
+
+\begin{proof}
+The quotient map $q:Y\to Y/W$ is a $p$-complete quotient map, so by
+Lemma~4.6 of~\cite{Daws2007} its Banach adjoint
+$q^*:(Y/W)^*\to Y^*$ is a $p$-complete isometry; identify $(Y/W)^*$ with
+its image $M:=q^*((Y/W)^*)\subseteq Y^*$.  By
+Proposition~4.4 of~\cite{Daws2007} the adjoint
+$u^*:(Y/W)^*\to V^*$ is $p$-completely bounded with
+$\|u^*\|_{\pcb}\leq\|u\|_{\pcb}\leq 1$, so the composition
+$\varphi:=u^*\circ(q^*)^{-1}:M\to V^*$ satisfies $\|\varphi\|_{\pcb}\leq 1$.
+Approximate $\lambda$-$p$-injectivity of $V^*$ applied to $M\subseteq Y^*$
+yields an extension $\Phi:Y^*\to V^*$ with $\Phi|_M=\varphi$ and
+$\|\Phi\|_{\pcb}\leq\lambda+\varepsilon$.  Define
+\[
+        R:=\Phi^*\circ\iota_V:V\longrightarrow Y^{**}.
+\]
+Since $\|\iota_V\|_{\pcb}\leq 1$ (the canonical embedding is always a
+$p$-complete contraction; \cite[Lemma~4.4]{Daws2007}) and
+$\|\Phi^*\|_{\pcb}\leq\|\Phi\|_{\pcb}$ by~\cite[Lemma~4.5]{Daws2007}, we
+obtain $\|R\|_{\pcb}\leq\lambda+\varepsilon$.  The intertwining identity
+follows by taking adjoints in $\Phi\circ q^*=u^*$, which gives
+$q^{**}\circ\Phi^*=u^{**}$, and hence
+\[
+        q^{**}\circ R=q^{**}\Phi^*\iota_V=u^{**}\iota_V=\iota_{Y/W}\circ u
+\]
+by naturality of the canonical embedding.
+\end{proof}
+
+\begin{remark}[the dual characterization is open in general]
+\label{rem:open-duality}
+For ordinary operator spaces ($p=2$), one further upgrades
+Theorem~\ref{thm:weak-star-dual} to a full lifting $V\to Y$ on every
+finite-dimensional subspace using the Arveson--Wittstock--Hahn--Banach
+extension theorem and finite-dimensional local reflexivity, thereby
+identifying the $\lambda$-$p$-LLP of $V$ with approximate
+$\lambda$-$p$-injectivity of $V^*$ \cite{KyeRuan1999,Dong2007}.  Both
+ingredients are unavailable for general $p\neq 2$:
+\begin{enumerate}
+        \item[(a)] No $p$-analogue of the Arveson--Wittstock theorem is
+        known.  Concretely, if $i:W_0\hookrightarrow W$ is a
+        $p$-complete isometric inclusion, it is unknown whether the
+        adjoint $i^*:W^*\to W_0^*$ is a $p$-complete quotient map; this
+        is the explicit gap recorded in \cite[Lemma~4.6 ff.]{Daws2007}
+        and in \cite[Remark~1.5.4 and Proposition~1.5.6,
+        footnote~10]{Lee2010}, where it is shown to be equivalent to a
+        $p$-Hahn--Banach extension theorem.
+        \item[(b)] Le Merdy has exhibited a finite-dimensional
+        $p$-operator space $X$ for which the canonical embedding
+        $\iota_X:X\to X^{**}$ \emph{fails} to be a $p$-complete isometry
+        (see~\cite[\S 4.1, citing~\cite{LeMerdy1996}]{Daws2007}).  This
+        already obstructs the standard adjoint argument, since the step
+        $V\hookrightarrow V^{**}$ is no longer isometric on matrix levels.
+\end{enumerate}
+The two obstructions are independent.  Together they imply that, in the
+category of all $p$-operator spaces, neither direction of the formal
+equivalence
+\[
+        V\hbox{ has the }\lambda\hbox{-}p\hbox{-LLP}
+        \quad\Longleftrightarrow\quad
+        V^*\hbox{ is approximately }\lambda\hbox{-}p\hbox{-injective}
+\]
+admits the classical proof.  Whether the equivalence holds, fails, or
+holds only in suitable subcategories (such as $p$-operator spaces on
+$L^p$-spaces with finite-dimensional $p$-local reflexivity) is, to our
+knowledge, open.  Theorem~\ref{thm:weak-star-dual} is the strongest
+unconditional fragment that we can extract by the standard adjoint
+argument: it produces a lifting into $Y^{**}$ rather than into $Y$,
+because the gap (a) prevents the further descent.
+\end{remark}
+
+\begin{corollary}[the classical case $p=2$]\label{cor:dual-p-2}
+Let $V$ be an ordinary operator space ($p=2$) and let $\lambda\geq 1$.  Then
+the following are equivalent:
+\begin{enumerate}
+    \item[\rm(1)] $V$ has the $\lambda$-ALLP;
+    \item[\rm(2)] $V$ has the $\lambda$-LLP;
+    \item[\rm(3)] $V^*$ is approximately $\lambda$-injective;
+    \item[\rm(4)] $V^*$ is $\lambda$-injective.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+As discussed in Remark~\ref{rem:open-duality}, the category of $2$-operator
+spaces coincides with the category of ordinary operator spaces.
+The equivalence (1)$\Leftrightarrow$(2) follows from
+Theorem~\ref{thm:main} with $p=2$.
+The equivalence (2)$\Leftrightarrow$(4) is established in
+\cite{KyeRuan1999}.
+Finally, (3)$\Leftrightarrow$(4) is the specialization of
+Theorem~\ref{thm:dual-exact-approx} to $p=2$.
+Together these imply (2)$\Leftrightarrow$(3).
+\end{proof}
+
+\section{Consequences and stability properties}
+
+\begin{corollary}\label{cor:one-version}
+A $p$-operator space has the $p$-ALLP if and only if it has the $p$-LLP.
+\end{corollary}
+
+\begin{proof}
+This is Theorem~\ref{thm:main} with $\lambda=1$.
+\end{proof}
+
+\begin{proposition}[invariance under complete isomorphism]\label{prop:isom}
+Let $A$ and $B$ be $p$-operator spaces, and let
+$T:A\to B$ be a $p$-complete isomorphism.  If $B$ has the
+$\lambda$-$p$-LLP, then $A$ has the
+$\lambda\|T\|_{\pcb}\|T^{-1}\|_{\pcb}$-$p$-LLP.  The same statement holds
+with LLP replaced by ALLP.
+\end{proposition}
+
+\begin{proof}
+We prove the assertion for LLP; the ALLP case is the same, using nets.
+Let $q:Y\to Y/W$ be a quotient map and let $u:A\to Y/W$ be
+$p$-completely bounded.  For a finite-dimensional subspace $E\subseteq A$,
+put $F=T(E)\subseteq B$ and define
+\[
+        v=uT^{-1}:F\to Y/W.
+\]
+Then
+\[
+        \|v\|_{\pcb}\leq \|u\|_{\pcb}\|T^{-1}\|_{\pcb}.
+\]
+Since $B$ has the $\lambda$-$p$-LLP, for every $\varepsilon>0$ there is
+$\widetilde v:F\to Y$ such that $q\widetilde v=v$ and
+\[
+        \|\widetilde v\|_{\pcb}
+        <(\lambda+\varepsilon)
+        \|u\|_{\pcb}\|T^{-1}\|_{\pcb}.
+\]
+Set $\widetilde u=\widetilde vT|_E$.  Then $q\widetilde u=u|_E$ and
+\[
+        \|\widetilde u\|_{\pcb}
+        <(\lambda+\varepsilon)
+        \|T\|_{\pcb}\|T^{-1}\|_{\pcb}\|u\|_{\pcb}.
+\]
+Since $\varepsilon>0$ was arbitrary, replacing it by
+$\varepsilon/(\|T\|_{\pcb}\|T^{-1}\|_{\pcb})$ gives the stated constant in
+the sense of Definition~\ref{def:lambda-llp}.
+\end{proof}
+
+We record some permanence results.  They are useful because they show that the
+property obtained in Theorem~\ref{thm:main} is stable under the standard
+finite-dimensional operations which occur in local theory.
+
+\begin{proposition}[completely complemented subspaces]\label{prop:complemented}
+Let $V$ be a $p$-operator space with the $\lambda$-$p$-LLP, and let
+$P:V\to V$ be a $p$-completely bounded projection.  Put $U=P(V)$ with the
+inherited $p$-operator space structure.  Then $U$ has the
+$\lambda\|P\|_{\pcb}$-$p$-LLP.  Consequently, if $P$ is a $p$-complete
+contraction, then $U$ has the $\lambda$-$p$-LLP.  The same assertions hold for
+ALLP.
+\end{proposition}
+
+\begin{proof}
+It is enough to prove the LLP statement, since Theorem~\ref{thm:main} then
+gives the corresponding ALLP statement.  Let $q:Y\to Y/W$ be a quotient map,
+let $u:U\to Y/W$ be $p$-completely bounded, and let $E\subseteq U$ be
+finite-dimensional.  We replace $u$ by its composition with $P$, namely
+\[
+        uP:V\longrightarrow Y/W.
+\]
+Since $P|_U=\mathrm{id}_U$, we have $(uP)|_E=u|_E$, and
+\[
+        \|uP\|_{\pcb}\leq \|u\|_{\pcb}\|P\|_{\pcb}.
+\]
+Applying the $\lambda$-$p$-LLP of $V$ to the finite-dimensional subspace
+$E\subseteq V$, for every $\varepsilon>0$ we obtain
+$\widetilde u:E\to Y$ such that
+\[
+        q\widetilde u=u|_E
+\]
+and
+\[
+        \|\widetilde u\|_{\pcb}
+        \leq (\lambda+\varepsilon)\|u\|_{\pcb}\|P\|_{\pcb}.
+\]
+Since $\varepsilon>0$ is arbitrary, this is the desired lifting estimate for
+the constant $\lambda\|P\|_{\pcb}$.
+\end{proof}
+
+\begin{proposition}[finite $\ell_\infty$-sums]\label{prop:finite-sums}
+Let $V_1,\ldots,V_n$ be $p$-operator spaces, and let
+\[
+        V=V_1\oplus_\infty\cdots\oplus_\infty V_n
+\]
+with the usual block diagonal $p$-operator space structure.  If each $V_k$ has
+the $\lambda_k$-$p$-LLP, then $V$ has the
+$(\lambda_1+\cdots+\lambda_n)$-$p$-LLP.  The same assertion holds for ALLP.
+\end{proposition}
+
+\begin{proof}
+Again it suffices to prove the LLP statement.  Let $q:Y\to Y/W$ be a quotient
+map, let $u:V\to Y/W$ be $p$-completely bounded, and let $E\subseteq V$ be
+finite-dimensional.  Denote by $\iota_k:V_k\to V$ and $\pi_k:V\to V_k$ the
+canonical injection and projection.  Put
+\[
+        E_k=\pi_k(E),\qquad u_k=u\iota_k:V_k\to Y/W.
+\]
+Then $E_k$ is finite-dimensional and
+\[
+        \|u_k\|_{\pcb}\leq \|u\|_{\pcb}.
+\]
+For a fixed $\varepsilon>0$, choose liftings
+$\widetilde u_k:E_k\to Y$ satisfying
+\[
+        q\widetilde u_k=u_k|_{E_k}
+\]
+and
+\[
+        \|\widetilde u_k\|_{\pcb}
+        \leq \Big(\lambda_k+\frac{\varepsilon}{n}\Big)\|u\|_{\pcb}.
+\]
+Define $\widetilde u:E\to Y$ by
+\[
+        \widetilde u(x)=
+        \sum_{k=1}^n \widetilde u_k(\pi_k x),
+        \qquad x\in E.
+\]
+For $x=(x_1,\ldots,x_n)\in E$,
+\[
+        q\widetilde u(x)
+        =\sum_{k=1}^n u(\iota_k x_k)=u(x),
+\]
+and, since each $\pi_k$ is a $p$-complete contraction,
+\[
+        \|\widetilde u\|_{\pcb}
+        \leq \sum_{k=1}^n \|\widetilde u_k\|_{\pcb}
+        \leq
+        \Big(\lambda_1+\cdots+\lambda_n+\varepsilon\Big)\|u\|_{\pcb}.
+\]
+Thus $V$ has the stated LLP constant.
+\end{proof}
+
+\begin{proposition}[directed unions]\label{prop:directed-union}
+Let $V$ be a $p$-operator space and let $(V_\alpha)_{\alpha\in A}$ be an
+upward-directed family of sub-$p$-operator spaces of $V$ (so the inclusion
+$V_\alpha\hookrightarrow V$ is a $p$-complete isometry for every
+$\alpha\in A$) such that $V=\bigcup_{\alpha\in A}V_\alpha$ algebraically.
+If each $V_\alpha$ has the $\lambda$-$p$-LLP, then so does $V$.  The same
+statement holds with LLP replaced by ALLP.
+\end{proposition}
+
+\begin{proof}
+We treat the LLP case; the ALLP case follows by the same argument applied to
+the net produced by Definition~\ref{def:lambda-allp}, or, alternatively, from
+the LLP case combined with Theorem~\ref{thm:main}.
+
+Let $W\subseteq Y$ be $p$-operator spaces, $q:Y\to Y/W$ the quotient map,
+$\varphi:V\to Y/W$ a $p$-complete contraction, $E\subseteq V$ a
+finite-dimensional subspace, and $\varepsilon>0$.  Choose a basis
+$e_1,\ldots,e_n$ of $E$.  By assumption, for each $k$ there is
+$\alpha_k\in A$ with $e_k\in V_{\alpha_k}$.  Since $A$ is directed, there is
+$\alpha\in A$ with $\alpha\geq\alpha_k$ for all $k$, hence
+$E\subseteq V_\alpha$.  Restriction to $V_\alpha$ gives the $p$-complete
+contraction $\varphi|_{V_\alpha}:V_\alpha\to Y/W$, since the inclusion is a
+$p$-complete isometry.  By the $\lambda$-$p$-LLP of $V_\alpha$ applied to
+$\varphi|_{V_\alpha}$ and the finite-dimensional subspace $E\subseteq V_\alpha$,
+there exists $\widetilde\varphi:E\to Y$ with $q\widetilde\varphi=\varphi|_E$
+and $\|\widetilde\varphi\|_{\pcb}<\lambda+\varepsilon$.
+\end{proof}
+
+\begin{remark}\label{rem:density-not-enough}
+Algebraic equality $V=\bigcup_\alpha V_\alpha$ is essential here.  Norm
+density alone is not sufficient because a finite-dimensional subspace
+$E\subseteq V$ need not lie inside any $V_\alpha$ when only norm density is
+assumed; one would then have to combine the directed-union argument with the
+finite-dimensional perturbation argument of Lemma~\ref{lem:correction}, which
+generally introduces an additional multiplicative loss in the constant.
+\end{remark}
+
+\begin{remark}\label{rem:final}
+The role of Theorem~\ref{thm:weak-star-dual} and
+Remark~\ref{rem:open-duality} is to separate two issues.  The
+passage from approximate local liftings to exact local liftings,
+Theorem~\ref{thm:main}, is a finite-dimensional correction argument and
+is unconditional.  The further identification with an injectivity property
+of the dual space is a duality statement; in the $p$-operator space
+category for $p\neq 2$ it is genuinely obstructed by the absence of a
+$p$-Hahn--Banach extension theorem and by Le~Merdy's example of a
+finite-dimensional $p$-operator space with a non-isometric canonical
+bidual embedding (Remark~\ref{rem:open-duality}).  This is the same point
+which, for ordinary operator spaces, allows Dong's ALLP to be identified
+with LLP and with injectivity of the dual space \cite{Dong2007,KyeRuan1999}.
+
+Within the framework set up here, Propositions~\ref{prop:scale-characterization},
+\ref{prop:proj-injective}, and \ref{prop:linfty-inj} provide a self-contained calculus of
+approximate $\lambda$-$p$-injectivity, parallel to the LLP/ALLP calculus
+in Sections~3 and~5.  The asymmetry between
+Proposition~\ref{prop:finite-sums} (sum of constants for $\ell_\infty$-sums
+of LLP spaces) and Proposition~\ref{prop:linfty-inj} (max of constants for
+$\ell_\infty$-sums of approximately injective spaces) is the manifestation,
+within the $p$-operator space setting, of the dual roles of the source and
+the target in lifting versus extension problems.
+\end{remark}
+
+\begin{thebibliography}{99}
+
+\bibitem{ALR2010}
+G. An, J.-J. Lee and Z.-J. Ruan,
+\emph{On $p$-approximation properties for $p$-operator spaces},
+J. Funct. Anal. \textbf{259} (2010), 933--974.
+
+\bibitem{Daws2007}
+M. Daws,
+\emph{$p$-Operator spaces and Fig\`a--Talamanca--Herz algebras},
+arXiv:math/0611833.
+
+\bibitem{Dong2007}
+Z. Dong,
+\emph{On the approximating local lifting property for operator spaces},
+J. Math. Anal. Appl. \textbf{336} (2007), 1054--1060.
+
+\bibitem{ER00}
+E.G. Effros and Z.-J. Ruan,
+\emph{Operator Spaces},
+London Mathematical Society Monographs, New Series, 23,
+Oxford University Press, New York, 2000.
+
+\bibitem{KyeRuan1999}
+S.-H. Kye and Z.-J. Ruan,
+\emph{On the local lifting property for operator spaces},
+J. Funct. Anal. \textbf{168} (1999), 355--379.
+
+\bibitem{LeMerdy1996}
+C. Le Merdy,
+\emph{Factorization of $p$-completely bounded multilinear maps},
+Pacific J. Math. \textbf{172} (1996), 187--213.
+
+\bibitem{Lee2010}
+J.-J. Lee,
+\emph{On $p$-operator spaces and their applications},
+Ph.D. thesis, University of Illinois at Urbana--Champaign, 2010.
+
+\end{thebibliography}
+
+\end{document}

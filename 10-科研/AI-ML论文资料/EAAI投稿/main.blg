@@ -1,0 +1,76 @@
+This is BibTeX, Version 0.99d (TeX Live 2020)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+The style file: elsarticle-harv.bst
+Database file #1: ref.bib
+Repeated entry---line 578 of file ref.bib
+ : @inproceedings{walsh2009exploring
+ :                                  ,
+I'm skipping whatever remains of this entry
+Warning--I didn't find a database entry for "shirmarz2021novel"
+Name 1 in "Recent Advances in Recommender Systems: Matrices, Bandits, and Blenders" has a comma at the end for entry Koutrika2018re
+while executing---line 1485 of file elsarticle-harv.bst
+Name 1 in "Recent Advances in Recommender Systems: Matrices, Bandits, and Blenders" has a comma at the end for entry Koutrika2018re
+while executing---line 1485 of file elsarticle-harv.bst
+Name 1 in "Basu, Chumki, Haym Hirsh, and William Cohen" has a comma at the end for entry Basu1998Recommendation
+while executing---line 1485 of file elsarticle-harv.bst
+Name 1 in "Basu, Chumki, Haym Hirsh, and William Cohen" has a comma at the end for entry Basu1998Recommendation
+while executing---line 1485 of file elsarticle-harv.bst
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Warning--empty pages in ban2021local
+Name 1 in "Basu, Chumki, Haym Hirsh, and William Cohen" has a comma at the end for entry Basu1998Recommendation
+while executing---line 1576 of file elsarticle-harv.bst
+Name 1 in "Basu, Chumki, Haym Hirsh, and William Cohen" has a comma at the end for entry Basu1998Recommendation
+while executing---line 1576 of file elsarticle-harv.bst
+Warning--empty pages in Basu1998Recommendation
+Warning--empty pages in chu2009acase
+Warning--empty pages in lee2020contextual
+Warning--empty pages in 2010Unbiased
+Name 1 in "Recent Advances in Recommender Systems: Matrices, Bandits, and Blenders" has a comma at the end for entry Koutrika2018re
+while executing---line 1576 of file elsarticle-harv.bst
+Name 1 in "Recent Advances in Recommender Systems: Matrices, Bandits, and Blenders" has a comma at the end for entry Koutrika2018re
+while executing---line 1576 of file elsarticle-harv.bst
+Warning--empty booktitle in walsh2009exploring
+Warning--empty pages in walsh2009exploring
+You've used 49 entries,
+            2990 wiz_defined-function locations,
+            887 strings with 14827 characters,
+and the built_in function-call counts, 37389 in all, are:
+= -- 3017
+> -- 1474
+< -- 47
++ -- 580
+- -- 516
+* -- 3855
+:= -- 5215
+add.period$ -- 113
+call.type$ -- 49
+change.case$ -- 415
+chr.to.int$ -- 48
+cite$ -- 56
+duplicate$ -- 2805
+empty$ -- 2675
+format.name$ -- 695
+if$ -- 7311
+int.to.chr$ -- 2
+int.to.str$ -- 1
+missing$ -- 498
+newline$ -- 226
+num.names$ -- 196
+pop$ -- 1076
+preamble$ -- 1
+purify$ -- 368
+quote$ -- 0
+skip$ -- 1111
+stack$ -- 0
+substring$ -- 1663
+swap$ -- 2006
+text.length$ -- 29
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 435
+warning$ -- 7
+while$ -- 243
+width$ -- 0
+write$ -- 656
+(There were 9 error messages)

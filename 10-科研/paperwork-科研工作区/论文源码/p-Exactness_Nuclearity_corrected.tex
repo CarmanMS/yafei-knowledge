@@ -1,0 +1,347 @@
+\documentclass[UTF8]{ctexart}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{定理}[section]
+\newtheorem{proposition}[theorem]{命题}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{说明}
+
+\newcommand{\pcb}{\mathrm{pcb}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Mn}{M_n}
+\newcommand{\eps}{\varepsilon}
+
+\title{关于 $p$-核性、$p$-正合性与 $p$-局部自反性的一个严格修正版}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本文对一个草稿性论证作严格修正。原先的论证试图证明
+\[
+\text{$p$-核性} \Longrightarrow \text{$p$-正合性}
+\quad\text{以及}\quad
+\text{$p$-正合性} \Longrightarrow \text{$p$-局部自反性}.
+\]
+但是，若仅以点范数拓扑中的近似分解作为 $p$-核性的定义，则从点范数控制提升到所有矩阵层级上的 $p$-完全有界控制，需要额外论证；而第二个推论则需要一个并未在现有文献线索中得到支持的嵌入定理。因此，本文不强行保留原命题，而是做如下修正：
+\begin{enumerate}[label=(\arabic*)]
+\item 引入一个足以支撑证明的强化版本，称为\emph{强 $p$-核性}；
+\item 严格证明强 $p$-核性蕴含 $p$-正合性；
+\item 说明 $p$-正合性确实给出有限维层面的局部模型，但在没有额外假设时，不能直接推出整体的 $p$-局部自反性；
+\item 给出一个条件型结论：如果某个 $p$-正合空间另外已知可以 $p$-完全等距嵌入到一个 $p$-局部自反空间中，那么它当然是 $p$-局部自反的。
+\end{enumerate}
+这样处理以后，全文中的每一步都有明确依据，不再依赖未经证明的跳步。
+\end{abstract}
+
+\section{预备定义}
+
+全文固定 $1<p<\infty$。我们只讨论定义在 $L_p$ 空间上的 $p$-算子空间。对两个 $p$-算子空间 $X,Y$，记 $CB_p(X,Y)$ 为所有 $p$-完全有界映射的空间，范数记为 $\|\cdot\|_{\pcb}$。
+
+\begin{definition}[$p$-局部自反性]
+设 $W$ 是一个定义在 $L_p$ 空间上的 $p$-算子空间。若对任意有限维 $p$-算子空间 $L$，以及任意 $p$-完全收缩映射
+\[
+\varphi:L\to W^{**},
+\]
+都存在一族线性映射 $\varphi_\alpha:L\to W$，满足 $\|\varphi_\alpha\|_{\pcb}\le 1$，并且 $\varphi_\alpha$ 在点-弱$^\ast$拓扑下收敛到 $\varphi$，则称 $W$ 是 \emph{$p$-局部自反} 的。
+\end{definition}
+
+这正是 Zhao--Dong 在 `p-mapping spaces for p-operator spaces on $L_p$ spaces' 中使用的定义。
+
+\begin{definition}[$p$-正合性]
+设 $V$ 是一个定义在 $L_p$ 空间上的 $p$-算子空间。若对任意有限维子空间 $E\subseteq V$ 以及任意 $\eps>0$，存在某个正整数 $n$、某个子空间 $S\subseteq M_n$，以及线性同构
+\[
+\phi:E\to S
+\]
+使得
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}<1+\eps,
+\]
+则称 $V$ 是 \emph{$p$-正合} 的。
+\end{definition}
+
+\begin{remark}
+上面的定义是经典 operator space 理论中 exactness 的局部 Banach--Mazur 型刻画在 $p$-框架下的直接类比。这个定义本身没有问题；问题出在如何从某种“核性”严格推出它。
+\end{remark}
+
+\begin{definition}[强 $p$-核性]
+设 $V$ 是一个定义在 $L_p$ 空间上的 $p$-算子空间。若对任意有限维子空间 $E\subseteq V$ 和任意 $\eta>0$，存在某个正整数 $n$ 以及线性映射
+\[
+\alpha:V\to M_n,\qquad \beta:M_n\to V
+\]
+满足
+\begin{enumerate}[label=(\roman*)]
+\item $\|\alpha\|_{\pcb}\,\|\beta\|_{\pcb}\le 1+\eta$；
+\item 在子空间 $E$ 上有
+\[
+\|(\beta\circ\alpha)|_E-\id_E\|_{\pcb}<\eta.
+\]
+\end{enumerate}
+则称 $V$ 是 \emph{强 $p$-核} 的。
+\end{definition}
+
+\begin{remark}
+这个定义比“存在通过矩阵代数分解的有限秩映射网，并在点范数拓扑下逼近恒等映射”的朴素版本更强。这里的加强点恰恰是：我们直接要求在每个有限维子空间上有 \emph{$p$-完全有界范数意义} 的近似，而不只是逐点的 Banach 空间范数近似。这样一来，后面的 exactness 证明才可以做得完全严密。
+\end{remark}
+
+\section{有限维空间的 $p$-局部自反性}
+
+\begin{lemma}\label{lem:finite-dim-lr}
+每个有限维的、定义在 $L_p$ 空间上的 $p$-算子空间都是 $p$-局部自反的。
+\end{lemma}
+
+\begin{proof}
+设 $F$ 是一个有限维的、定义在 $L_p$ 空间上的 $p$-算子空间。由于 $F$ 有限维，作为 Banach 空间自然有 $F^{**}=F$。另一方面，Daws 的结果表明：对定义在 $L_p$ 空间上的 $p$-算子空间，规范嵌入
+\[
+\kappa_F:F\to F^{**}
+\]
+是 $p$-完全等距的。由于 $F$ 与 $F^{**}$ 维数相同，$\kappa_F$ 实际上是到 $F^{**}$ 的 $p$-完全等距同构。
+
+现在取任意有限维 $p$-算子空间 $L$ 以及任意 $p$-完全收缩映射
+\[
+\varphi:L\to F^{**}.
+\]
+借助上面的识别，我们可以把 $\varphi$ 直接看成一个从 $L$ 到 $F$ 的 $p$-完全收缩映射。于是取常值网
+\[
+\varphi_\alpha=\varphi \qquad (\forall \alpha),
+\]
+它显然满足 $\|\varphi_\alpha\|_{\pcb}\le 1$，并且在点-弱$^\ast$拓扑下收敛到 $\varphi$。因此 $F$ 是 $p$-局部自反的。
+\end{proof}
+
+\begin{corollary}\label{cor:Mn-lr}
+对每个 $n\in\mathbb N$，矩阵代数 $M_n=B(\ell_p^n)$ 是 $p$-局部自反的；更一般地，$M_n$ 的每个有限维子空间也都是 $p$-局部自反的。
+\end{corollary}
+
+\begin{proof}
+矩阵代数 $M_n$ 本身是有限维 $p$-算子空间，所以由引理 \ref{lem:finite-dim-lr} 立得。其任意子空间仍然是有限维的、且仍然定义在 $L_p$ 空间上，因此同样适用引理 \ref{lem:finite-dim-lr}。
+\end{proof}
+
+\section{强 $p$-核性推出 $p$-正合性}
+
+\begin{theorem}\label{thm:strong-nuclear-implies-exact}
+每个强 $p$-核的 $p$-算子空间都是 $p$-正合的。
+\end{theorem}
+
+\begin{proof}
+设 $V$ 是强 $p$-核的。为证明 $V$ 是 $p$-正合的，取任意有限维子空间 $E\subseteq V$ 和任意 $\eps>0$。我们需要找到某个 $n$、某个子空间 $S\subseteq M_n$ 以及一个同构 $\phi:E\to S$，使得
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}<1+\eps.
+\]
+
+先取 $0<\eta<1$，并要求
+\[
+\frac{1+\eta}{1-\eta}<1+\eps.
+\]
+这是可以做到的，因为当 $\eta\downarrow 0$ 时，上式左边趋于 $1$。
+
+由强 $p$-核性的定义，存在某个 $n$ 以及映射
+\[
+\alpha:V\to M_n,\qquad \beta:M_n\to V
+\]
+满足
+\begin{equation}\label{eq:ab-bound}
+\|\alpha\|_{\pcb}\,\|\beta\|_{\pcb}\le 1+\eta
+\end{equation}
+以及
+\begin{equation}\label{eq:approx-on-E}
+\|(\beta\circ\alpha)|_E-\id_E\|_{\pcb}<\eta.
+\end{equation}
+
+记
+\[
+S:=\alpha(E)\subseteq M_n,
+\qquad
+\phi:=\alpha|_E:E\to S.
+\]
+我们将证明 $\phi$ 是所需的同构。
+
+\medskip
+\noindent\textbf{第一步：证明 $\phi$ 单射。}
+
+若 $x\in E$ 且 $\phi(x)=\alpha(x)=0$，则由 \eqref{eq:approx-on-E} 得
+\[
+\|x\|
+=\|x-\beta\alpha(x)\|
+\le \|(\id_E-\beta\alpha)(x)\|
+\le \|(\id_E-\beta\alpha)|_E\|_{\pcb}\,\|x\|
+<\eta\|x\|.
+\]
+由于 $\eta<1$，只能有 $x=0$。因此 $\phi$ 是单射，从而是 $E$ 到其像 $S$ 的线性同构。
+
+\medskip
+\noindent\textbf{第二步：控制 $\phi^{-1}$ 的 $p$-完全有界范数。}
+
+任取 $m\in\mathbb N$ 以及 $x\in M_m(E)$。由 \eqref{eq:approx-on-E} 在第 $m$ 层放大后可得
+\[
+\|x-(\beta\alpha)_m(x)\|
+\le \|(\id_E-\beta\alpha)_m\|\,\|x\|
+\le \|(\id_E-\beta\alpha)|_E\|_{\pcb}\,\|x\|
+<\eta\|x\|.
+\]
+另一方面，
+\[
+\|(\beta\alpha)_m(x)\|
+\le \|\beta\|_{\pcb}\,\|\alpha_m(x)\|.
+\]
+于是
+\[
+\|x\|
+\le \|x-(\beta\alpha)_m(x)\|+\|(\beta\alpha)_m(x)\|
+< \eta\|x\|+\|\beta\|_{\pcb}\,\|\alpha_m(x)\|.
+\]
+移项得到
+\[
+(1-\eta)\|x\|<\|\beta\|_{\pcb}\,\|\alpha_m(x)\|,
+\]
+也就是
+\[
+\|\alpha_m(x)\|>\frac{1-\eta}{\|\beta\|_{\pcb}}\|x\|.
+\]
+由于 $\phi_m=\alpha_m|_{M_m(E)}:M_m(E)\to M_m(S)$，上式说明
+\[
+\|\phi_m^{-1}\|
+\le \frac{\|\beta\|_{\pcb}}{1-\eta}
+\qquad (\forall m\in\mathbb N).
+\]
+对所有 $m$ 取上确界，得到
+\begin{equation}\label{eq:inv-bound}
+\|\phi^{-1}\|_{\pcb}\le \frac{\|\beta\|_{\pcb}}{1-\eta}.
+\end{equation}
+
+\medskip
+\noindent\textbf{第三步：控制 $\phi$ 的 $p$-完全有界范数。}
+
+由于 $\phi$ 只是 $\alpha$ 的限制，所以
+\begin{equation}\label{eq:phi-bound}
+\|\phi\|_{\pcb}\le \|\alpha\|_{\pcb}.
+\end{equation}
+
+\medskip
+\noindent\textbf{第四步：合并估计。}
+
+由 \eqref{eq:ab-bound}、\eqref{eq:inv-bound} 和 \eqref{eq:phi-bound} 得
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}
+\le
+\|\alpha\|_{\pcb}\cdot \frac{\|\beta\|_{\pcb}}{1-\eta}
+\le
+\frac{1+\eta}{1-\eta}
+<1+\eps.
+\]
+因此，$E$ 与某个矩阵代数子空间 $S\subseteq M_n$ 在 $p$-完全有界 Banach--Mazur 距离意义下可以做到任意接近于 $1$。按定义，$V$ 是 $p$-正合的。
+\end{proof}
+
+\begin{remark}
+上面这个证明之所以是严密的，关键在于近似条件 \eqref{eq:approx-on-E} 本身就是 \emph{$\|\cdot\|_{\pcb}$-意义下} 的。原草稿中的漏洞，正是把“逐点 Banach 范数近似恒等”直接替换成了“在所有矩阵层级上均可控的近似恒等”，这一步若无额外定理支持，是不能直接跳过去的。
+\end{remark}
+
+\section{$p$-正合性真正能够推出什么}
+
+\begin{proposition}\label{prop:exact-local-model}
+设 $V$ 是一个 $p$-正合的 $p$-算子空间。则对任意有限维子空间 $E\subseteq V$ 和任意 $\eps>0$，存在某个有限维的 $p$-局部自反空间 $F$ 以及线性同构
+\[
+\phi:E\to F
+\]
+使得
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}<1+\eps.
+\]
+\end{proposition}
+
+\begin{proof}
+由 $p$-正合性的定义，存在某个 $n$、某个子空间 $S\subseteq M_n$，以及线性同构
+\[
+\phi:E\to S
+\]
+满足
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}<1+\eps.
+\]
+令 $F=S$。由于 $S$ 是有限维的、定义在 $L_p$ 空间上的 $p$-算子空间，依引理 \ref{lem:finite-dim-lr}，$F$ 是 $p$-局部自反的。命题得证。
+\end{proof}
+
+\begin{remark}\label{rem:false-second-theorem}
+命题 \ref{prop:exact-local-model} 给出的只是一个\emph{局部}结论：$V$ 的每个有限维片段都可以几乎等距地放进一个有限维、因而 $p$-局部自反的模型中。这并不自动推出 $V$ 自身是 $p$-局部自反的。
+
+原草稿中试图使用如下链条：
+\[
+\text{$p$-正合}
+\Longrightarrow
+\text{嵌入某个矩阵超积}
+\Longrightarrow
+\text{目标空间 $p$-局部自反}
+\Longrightarrow
+\text{原空间 $p$-局部自反}.
+\]
+其中真正缺失的是第一箭头和第二箭头背后的严格定理。就本文核查到的材料而言：
+\begin{enumerate}[label=(\roman*)]
+\item Zhao--Dong 证明了 $p$-局部自反性对子空间封闭；
+\item 有限维矩阵代数确实是 $p$-局部自反的；
+\item 但我们没有找到一个可直接引用的结果来证明“由上述 exactness 定义可推出 $V$ 可 $p$-完全等距嵌入某个由矩阵代数构造出的全局 $p$-局部自反空间”。
+\end{enumerate}
+因此，在不额外添加新的深结果之前，不能把“每个 $p$-正合空间都是 $p$-局部自反的”当作本文中的无条件定理。
+\end{remark}
+
+\begin{proposition}\label{prop:conditional-lr}
+设 $V$ 是一个定义在 $L_p$ 空间上的 $p$-算子空间。若存在某个 $p$-局部自反空间 $W$ 与一个 $p$-完全等距嵌入
+\[
+j:V\hookrightarrow W,
+\]
+则 $V$ 也是 $p$-局部自反的。
+\end{proposition}
+
+\begin{proof}
+这是 Zhao--Dong 文中关于 $p$-局部自反性的子空间稳定性结论的直接应用：如果 $W$ 是 $p$-局部自反的，则它的任意子空间也都是 $p$-局部自反的。由于 $j$ 是 $p$-完全等距嵌入，$V$ 可以视为 $W$ 的一个子空间，因此 $V$ 是 $p$-局部自反的。
+\end{proof}
+
+\begin{corollary}
+若某个 $p$-正合空间 $V$ 另外还满足：它可以 $p$-完全等距嵌入到某个 $p$-局部自反空间中，那么 $V$ 是 $p$-局部自反的。
+\end{corollary}
+
+\begin{proof}
+由命题 \ref{prop:conditional-lr} 立即得到。
+\end{proof}
+
+\section{结论}
+
+\begin{remark}
+综上，原先的两条断言应当修正为如下形式：
+\begin{enumerate}[label=(\arabic*)]
+\item 若把“$p$-核性”加强为本文定义的\emph{强 $p$-核性}，那么可以严格证明
+\[
+\text{强 $p$-核性}\Longrightarrow \text{$p$-正合性}.
+\]
+\item 由 $p$-正合性本身，我们可以严格得到的是有限维层面的局部 $p$-局部自反模型，而\emph{不能}在现有论证基础上无条件推出整体的 $p$-局部自反性。
+\item 若额外知道该空间可嵌入某个 $p$-局部自反空间，则可借助子空间稳定性推出它本身 $p$-局部自反。
+\end{enumerate}
+这样的表述与目前掌握到的论据是匹配的，既保留了真正能证明的核心内容，也避免了把尚未补足的深层步骤误写成定理。
+\end{remark}
+
+\begin{thebibliography}{99}
+
+\bibitem{Da}
+M. Daws,
+\emph{$p$-Operator spaces and Fig\`a-Talamanca--Herz algebras},
+J. Operator Theory \textbf{63} (2010), 47--83.
+
+\bibitem{Lee}
+J.-J. Lee,
+\emph{Conditions $C_p$, $C'_p$, and $C''_p$ for $p$-operator spaces},
+Operators and Matrices \textbf{8} (2014), 1079--1093.
+
+\bibitem{ZD}
+Y.-F. Zhao and Z. Dong,
+\emph{$p$-Mapping spaces for $p$-operator spaces on $L_p$ spaces},
+Illinois Journal of Mathematics \textbf{58} (2014), 1071--1091.
+
+\end{thebibliography}
+
+\end{document}

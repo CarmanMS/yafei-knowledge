@@ -1,0 +1,571 @@
+
+\documentclass[12pt]{article}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+\textheight=21.4 cm \textwidth=15cm  \topmargin=-0.2 in
+\oddsidemargin 0cm \evensidemargin -0.2cm
+\parindent 24pt
+\baselineskip 4pt
+
+\def\h{\mathcal{H}}
+\def\r{\mathcal{R}}
+\def\k{\mathcal{K}}
+\def\a{\mathcal{A}}
+\def\b{\mathcal{B}}
+\def\i{\mathcal{I}}
+\def\n{\mathcal{N}}
+\def\t{\mathcal{T}}
+\def\u{\mathcal{U}}
+\def\j{\mathcal{J}}
+\def\bh{\mathcal{B(H)}}
+
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\ck{\check{\otimes}}
+\def\ha{\hat{\otimes}}
+\def\hha{\stackrel{h}{\otimes}}
+\def\bck{\stackrel{\lambda}{\otimes}}
+\def\bha{\stackrel{\gamma}{\otimes}}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{con}[thm]{Conjecture}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defi}[thm]{Definition}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{exam}[thm]{Example}
+\newtheorem{prop}[thm]{Proposition}
+
+
+
+
+\title{The Local Theory of Completely 1-Summing Mapping Spaces\footnote{The
+project was partially supported by Zhejiang Provincial Natural Science Foundation of China under Grant No. LQ21A010015.}}
+\author{Yafei Zhao and Yuanyi Wang\thanks{Corresponding author}}
+%\author{\uppercase{Yafei Zhao}             %%%  1st Author's information   %%%
+  %  {Department of Mathematics\\Zhejiang International Studies University\\Hangzhou 310023,China\\E-mail\,$:$ zhaoyafei\underline{ }zju@163.com}}
+
+%\author{\uppercase{Yuanyi Wang\thanks{Corresponding author}}}
+    %{School of foundation, College of Science and Technology, Ningbo University\\Ningbo 315300,China\\E-mail\,$:$ wangyuanyi@nbu.edu.cn}}
+\date{}
+
+
+\begin{document}
+\maketitle
+%------------------------------------------
+\begin{center}
+\begin{minipage}{11.5cm}
+{\bf Abstract:In this paper, we investigate local properties in the system of completely 1-summing mapping spaces. We introduce notions of injectivity, local reflexivity, exactness, nuclearity and finite-representability in the system of completely 1-summing mapping spaces. First we obtain that if $V$ has WEP, $V$ is locally reflexive in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if it is locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$. Furthermore we prove that an operator space $V\sub\bh$ is exact in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$. At last, we show that an operator space $V$ is  finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if $V=\mathbb{C}$.}
+
+
+\par
+
+{\bf Keywords:} Completely 1-summing mapping space, injectivity, nuclearity, local reflexivity, exactness, finite-representability and operator space
+\par
+{\bf 2020 MR Subject Classification:} Primary46L07
+
+\end{minipage}
+\end{center}
+
+
+\section{Introduction}
+\hskip\parindent
+\par
+The theory of operator spaces is a natural non-commutative quantization of
+Banach space theory. Many problems in operator spaces are
+naturally motivated from both Banach space theory and operator
+algebra theory. Some local properties such
+as injectivity, nuclearity, local reflexivity and exactness have
+been intensively studied in \cite{EJR} \cite{EOR} \cite{Pi92}. In particular, we have for any operator space $V$,
+\begin{equation}\label{eq1}
+V\;\mbox{is nuclear}\Rightarrow V\;\mbox{is exact}\Rightarrow V\;\mbox{is locally reflexive}.
+\end{equation}
+The first implication of (\ref{eq1}) was proved in \cite{Pi92} and the second in \cite{EOR}. In
+\cite{EOR}, Effros, Ozawa and Ruan showed that an operator space $V$ is
+nuclear if and only if $V$ is locally reflexive and $V^{**}$ is
+injective. As pointed out in \cite{EOR}, local reflexivity is an
+essential condition in this result since Kirchberg \cite{Ki95} has
+constructed a separable non-nuclear operator space $V$ for which
+$V^{**}=\prod_{n=1}^{+\infty} M_{n}$. Turning to $C^{*}$-algebra
+theory, using Conne's deep work in \cite{Co}, Choi and Effros proved the
+following result in \cite{CE76} \cite{CE77a}:
+
+$$\mbox{A}\: C^{*} \mbox{-algerba}\: \mathcal{A}\: \mbox{is nuclear}\Leftrightarrow
+\mbox{its second dual}\: \mathcal{A}^{**}\: \mbox{is injective}.$$
+In \cite{DR}, Dong and Ruan showed that an operator space $V$ is exact if and only if $V$ is locally reflexive and $V^{**}$ is weak* exact.
+
+For the convenience of the readers, we recall some basic notations and results in operator spaces, the details of which can be found in \cite{ER00} \cite{Pi03}. Given abstract operator spaces $V$ and $W$ and a linear mapping $\varphi :V\to
+W$, for each $n \in {\Bbb N}$
+there is a corresponding linear mapping
+$\varphi _{n}:M_{n}(V)\to M_{n}(W)$ defined by
+\[
+\varphi _{n}(v)=[\varphi (v_{i,j})]
+\]
+for all $v=[v_{i,j}]\in M_{n}(V)$. We define the completely
+bounded norm of $\varphi $ by
+\[
+\Vert \varphi \Vert _{cb}=\text{sup}\{\Vert \varphi _{n}\Vert :n\in {\Bbb N}
+\}
+\]
+(this might be infinite). It is evident that the norms $\Vert
+\varphi _{n}\Vert $ form an increasing sequence
+\[
+\Vert \varphi \Vert \leq \Vert \varphi _{2}\Vert \leq \cdots \leq \Vert
+\varphi _{n}\Vert \leq \cdots \leq \Vert \varphi \Vert _{cb}\,.
+\]
+We say that $\varphi $ is completely bounded
+(respectively,
+ completely contractive) if $\Vert \varphi \Vert
+_{cb}<\infty
+$ (respectively, $\Vert \varphi \Vert _{cb}\leq 1$). It is a simple matter to
+verify that $\Vert \cdot \Vert _{cb}$ is a norm on the linear space $\mathcal{CB}(V,W)$ of completely bounded linear mappings $\varphi :V\to W$. We say that $\varphi $ is a
+complete quotient mapping if each
+$\varphi
+_{n}$ is a quotient mapping (i.e. $\varphi _{n}$
+maps $M_{n}(V)_{\left\| \,\cdot \,\right\| < 1}$ onto $M_{n}(W)_{\left\| \,\cdot
+\,\right\| < 1}$), and that $\varphi $ is an exact complete
+quotient
+mapping if each $\varphi _{n}$ is an
+exact
+quotient mapping (i.e. $\varphi _{n}$
+maps $M_{n}(V)_{\left\| \,\cdot \,\right\| \leq 1}$ onto $M_{n}(W)_{\left\| \,\cdot
+\,\right\| \leq 1}$).
+
+We use the notations $V\ck W$ and
+$V\ha W$ for the injective, projective operator space tensor
+products (see \cite{BP} \cite{Bl}).
+In the following, we give some definitions of local properties in the system $(CB(\cdot, \cdot), \pa\cdot\pa_{cb})$ for
+operator spaces. Given an operator space $V$, we define:
+\\
+(a) Injectivity (see \cite{ER00}). If for any operator space $X\subseteq Y$ and a complete contraction $\varphi: X\ri V$, there is a completely contractive extension $\tilde{\varphi}: Y\ri V$.
+\\
+(b) Local reflexivity (see \cite{ER00}). If for any
+finite dimensional operator space $L$, every complete contraction
+$\varphi: L\rightarrow V^{**}$ is the point-weak$^{*}$ limit of a
+net of complete contractions $\varphi_{\alpha}: L\rightarrow V$.
+It follows from Theorem 14.3.1 in \cite{ER00} that an operator space $V$ is locally reflexive if and only if $CB(L, V^{**})=CB(L, V)^{**}$ for any finite dimensional operator space $L$.
+\\
+(c) Exactness (see \cite{ER00} or \cite{Pi03}). If for any finite dimensional
+subspace $L$ of $V$ and every $\epsilon>0$, there exist an integer
+$n$ and a subspace $S\sub M_{n}$ such that $d_{cb}(L,
+S)<1+\epsilon$. This is equivalent to the following definition: there exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&\bh\end{array}$$
+which approximately commute in the point-norm topology.
+\\
+(d) Nuclearity (see \cite{ER00}). There exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\longrightarrow}&&V\end{array}$$
+which approximately commute in the point-norm topology.
+\\
+(e) Finitely representable in $\{W_{\alpha}\}_{\alpha\in I}$ (see \cite{EJR}, \cite{Pi92}). Given operator spaces $E$ and $F$, we define the completely bounded Banach-Mazur distance introduced in \cite{Pi92}:
+\begin{equation}\label{eq2}
+d_{cb}(E, F)=\inf\{\pa r\pa_{cb}\cdot\pa r^{-1}\pa_{cb}: E\stackrel{r}{\cong}F\}.
+\end{equation}
+Given a family of operator spaces $\{W_{\alpha}\}_{\alpha\in I}$ and the distance (\ref{eq2}), for every finite-dimensional subspace $L$ of $V$ and $\epsilon>0$, there exists a subspace $S$ of some $W_{\alpha}$ such that $d_{cb}(L, S)<1+\epsilon$.
+\\
+(f) The weak expectation property (or simply, WEP)(see \cite{ER00}). Given an operator space $V$, for any completely isometric inclusion $\tau: V\hookrightarrow\bh$, there exists a completely contractive mapping $P: \bh\ri V^{**}$ such that $P\circ\tau=\l_{V}$, where $\l_{V}: V\hookrightarrow V^{**}$ is the canonical inclusion.
+
+
+Mapping spaces naturally arise in both the theory and applications of
+functional analysis. Grothendieck introduced the theory of nuclear mapping spaces $\n^{B}(\cdot, \cdot)$, integral
+mapping spaces $\i^{B}(\cdot, \cdot)$ and 1-summing mapping spaces $\Pi_{1}^{B}(\cdot, \cdot)$ in \cite{Gr55}.
+Nuclear mappings play an important part in the theory of Schwartz spaces and their applications to differential equations and quantum field theory. Grothendieck also used 1-summing mappings to investigate the Dvoretzky-Rogers theorem. It has been said that Grothendieck's theory  of 1-summing mappings is in some sense at the heart of Banach space theory.
+
+
+ With the results in \cite{ER94a} \cite{ER94b} \cite{ER97}, it is now evident that major components of Grothendieck's program make sense in the context of operator spaces. An operator space mapping space ${\cal O}$ is an
+assignment to each pair of operator spaces $V, W$ of a linear
+space ${\cal O}(V, W)$ of completely bounded mapping $\varphi:
+V\ri W$, together with an operator space matrix norm
+$\pa\cdot\pa_{{\cal O}}$, such that for each $\varphi\in
+M_{n}({\cal O}(V, W))$,
+\\
+(a) $\pa\varphi\pa_{cb}\leq\pa\varphi\pa_{{\cal O}},$ and
+\\
+(b) for any linear mapping $r: U\ri V$ and $s: W\ri X$,
+$$\pa s_{n}\circ\varphi\circ r\pa_{{\cal O}}\leq
+\pa s\pa_{cb}\cdot\pa\varphi\pa_{{\cal O}}\cdot\pa r\pa_{cb}.$$ We
+define the completely nuclear mapping space $\n(V, W)$ to be the image
+of the canonical mapping $\Phi: V^{*}\ha W\ri V^{*}\ck W\sub CB(V,
+W)$, with the quotient operator space structure determined by the
+identification
+$$\n(V, W)\cong{{V^{*}\ha W}\over{\ker\Phi}}.$$
+We let $\nu$ be the corresponding norm on $\n(V, W)$.
+\par
+Given operator spaces $V$ and $W$, we define a mapping $\varphi:
+V\ri W$ to be completely integral if
+$$\iota(\varphi)=\sup\{\nu(\varphi|_{S}): \mbox{finite dimensional}\:S\sub V\}<\infty.$$
+We let $\i(V, W)$ denote the set of all completely integral
+mappings from $V$ into $W$.
+It is known from Lemma 12.3.1 in \cite{ER00} that the following assertions are equivalent:
+\\ (a) $\iota(\varphi)\leq 1;$
+\\ (b) for all finite dimensional operator spaces $L$,
+$$\pa id_{L}\otimes\varphi: L\ck V\ri L\ha W\pa\leq 1;$$
+\\ (c) for all operator spaces $U$,
+$$\pa id_{U}\otimes\varphi: U\ck V\ri U\ha W\pa\leq 1;$$
+if $\varphi: V\ri W$ is a linear mapping of operator spaces, then
+we define $\pi_{1}(\varphi)$ in $[0, \infty]$ by
+\begin{equation}\label{eq3}
+ \begin{array}{rcl}
+\pi_{1}(\varphi)&=&\pa id_{T_{\infty}}\otimes\varphi:
+T_{\infty}\ck V\ri T_{\infty}\ha W\pa\\
+&=&\sup\{\pa id_{T_{r}}\otimes\varphi: T_{r}\ck V\ri T_{r}\ha
+W\pa: r\in\mathbf{N}\}.\end{array}
+\end{equation}
+If $\pi_{1}(\varphi)<\infty$,
+we say that $\varphi$ is a completely 1-summing mapping from $V$
+into $W$ and we refer to (\ref{eq3}) as the completely 1-summing norm of $\varphi$. We let $\Pi_{1}(V, W)$ denote the space of all
+completely 1-summing mappings from $V$ into $W$.
+
+For given operator spaces $V$ and $W$, analogues of four of the most important Banach mapping spaces (nuclear mapping spaces, integral mapping spaces, absolutely summing mapping spaces and bounded mapping spaces) are the completely nuclear mapping spaces ($\mathcal{N}(V, W), \nu$), the completely integral mapping spaces ($\mathcal{I}(V, W), \iota$), the completely 1-summing mapping spaces ($\Pi_{1}(V, W), \pi_{1}$) and the completely bounded mapping spaces ($CB(V, W), \pa\cdot\pa_{cb}$). We have the following contractive inclusions:
+$$\mathcal{N}(V, W)\subseteq\mathcal{I}(V, W)\subseteq\Pi_{1}(V, W)\subseteq CB(V, W).$$
+
+
+As we know, mapping spaces provide a fundamental tool for studying Banach spaces and operator spaces. In this note, we are interested in the local properties in the system of completely 1-summing mapping spaces $(\Pi_{1}(\cdot, \cdot), \pi_{1})$. As we have seen, the local theory in the system of completely 1-summing mapping spaces is quite different from the original local theory of completely bounded mapping spaces.
+\par
+
+\section{Completely 1-summing mapping space}
+\hskip\parindent
+\par
+
+We let $\Pi_{1}(V,W)$ denote the space of all completely 1-summing mappings from $V$ into $W$. This is again an operator space since we may use
+the embedding
+$$\Pi_{1}(V,W)\hookrightarrow CB(
+T_{\infty}\ck V, T_{\infty}\ha W): \phi\mapsto id\otimes\phi.$$
+For any matrix $\phi=[\phi_{i,j}]\in M_{m}(\Pi_{1}(V,W))$,
+$$\pi_{1,m}(\varphi)=\pa id\otimes\varphi=[id\otimes\phi_{i,j}]:
+T_{\infty}\ck V\ri M_{m}(T_{\infty}\ha W)\pa_{cb}.$$
+Let $r:V\to V, s:W\to X, \phi:V\to M_{m}(W)$,
+$$T_{\infty}\ck V \xrightarrow{id\otimes r} T_{\infty}\ha V\xrightarrow{id\otimes \phi}M_{m}(T_{\infty}\ha W)\xrightarrow{(id\otimes s)_{m}}M_{m}((T_{\infty}\ha X)).$$
+We have $\pi_{1,m}(s_{m}\circ\phi\circ r)\leq\|s\|_{cb}\pi_{1,m}(\phi)\|r\|_{cb}$.
+
+Hahn-Banach theorem is the key initial ingredient of classical functional analysis. So we first investigate its analogue in the system of completely 1-summing mapping spaces.
+
+\begin{defi}
+We say an operator space $V$ is injective in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if for any operator spaces $W_{0}\sub W$, every completely 1-summing mapping $\varphi_{0}\in\Pi_{1}(W_{0}, V)$ has a linear extension $\varphi\in\Pi_{1}(W, V)$ satisfying $\pi_{1}(\varphi)=\pi_{1}(\varphi_{0})$.
+\label{defi-injective}\end{defi}
+
+
+
+
+\begin{lem}
+A nuclear operator space $V$ is injective in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if for any inclusion of operator spaces $W_{0}\sub W$, the restriction mapping
+$$\rho: \Pi_{1}(W, V)\ri\Pi_{1}(W_{0}, V)$$
+is an exact completely quotient mapping.
+\label{lem-restriction}\end{lem}
+\begin{proof}
+From Corollary 15.5.3 in \cite{ER00}, if $V$ is a nuclear operator space, then we have the isometry $\i(V,W)=\Pi_{1}(V,W)$ for all operator space W. By the Lemma 2.2 in \cite{DTZ23}, we get the conclusion.
+\end{proof}
+
+
+\begin{prop}
+If an operator space $U$ is injective in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ and $\Phi: U\ri V$ is a completely contractive projection, then $V=\Phi(U)$ is again injective in the system $(\Pi_{1}(\cdot, \cdot), \pi(\cdot))$.
+\label{prop-projection}\end{prop}
+\begin{proof}
+Let $W_{0}\sub W$ and $\varphi_{0}\in\Pi_{1}(W_{0}, V)$ with $\pi_{1}(\varphi_{0})\leq 1$.
+$$\begin{array}{ccccc}
+&&W_{0}&\hookrightarrow&W\\
+&&\varphi_{0}\downarrow&&\downarrow\varphi\\
+U&\stackrel{J}{\hookleftarrow}&V&\stackrel{\Phi}{\leftarrow}&U,
+\end{array}$$
+where $J$ is the inclusion mapping.
+It follows from the completely 1-summing injectivity of $U$ that there exists an extension $\varphi\in\Pi_{1}(W, U)$ with $\varphi|_{W_{0}}=J\circ\varphi_{0}$ and $$\pi_{1}(\varphi)=\pi_{1}(J\circ\varphi_{0})\leq\pi_{1}(\varphi_{0})\leq 1.$$
+Since for any $w_{0}\in W_{0}$, $\varphi_{0}(w_{0})\in V=\Phi(U)$. Thus we have
+$$\Phi\circ\varphi(w_{0})=\Phi\circ J\circ\varphi_{0}(w_{0})=\Phi\circ\varphi_{0}(w_{0})=\varphi_{0}(w_{0})$$
+and this implies that $\Phi\circ\varphi: W\ri V$ is an extension of $\varphi_{0}: W_{0}\ri V$ with
+$$\pi_{1}(\Phi\circ\varphi)\leq\pa\Phi\pa_{cb}\cdot\pi_{1}(\varphi)\leq\pi_{1}(\varphi)\leq 1.$$
+Therefore $V=\Phi(U)$ is again injective in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$.
+\end{proof}
+
+\begin{defi} (Definition 2.1 in \cite{DZ20})
+An operator space $V$ is nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if there exists a diagram of linear mappings with $\pi_{1}(\varphi_{\alpha})\leq 1$, $\pi_{1}(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&V
+\end{array}$$
+which approximately commute in the point-norm topology.\label{defi-nuclear}\end{defi}
+
+
+\begin{thm}
+An operator space $V$ is nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if $V$ is nuclear and $\pi_{1}(id_{V})\leq 1$.
+\label{thm-cnuclear-nuclear}\end{thm}
+\begin{proof}
+From Corollary 13.2.2 in \cite {ER00}, we have $\pi_{1}(\psi)\le\iota(\psi)$. If an operator space $V\sub\bh$ is nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$,
+it is nuclear  in the system $(\i(\cdot, \cdot), \iota(\cdot))$. By Theorem 3.4 in \cite{DTZ23}, we have  $V$ is nuclear and $\iota(id_{V})\leq 1$. We get  $\pi_{1}(id_{V})\leq 1$.
+Conversely, suppose that $V$ is nuclear and $\pi_{1}(id_{V})\leq 1$. By nuclearity of $V$, there exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Thus we have
+$$\pi_{1}(\varphi_{\alpha})=\pi_{1}(\varphi_{\alpha}\circ id_{V})\leq \pa\varphi_{\alpha}\pa_{cb}\cdot\pi_{1}(id_{V})\leq 1$$
+and
+$$\pi_{1}(\psi_{\alpha})=\pi_{1}(id_{V}\circ\psi_{\alpha})\leq\pi_{1}(id_{V})\cdot\pa\psi_{\alpha}\pa_{cb}\leq 1.$$
+Therefore $V$ is nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$.
+\end{proof}
+
+\begin{defi}(Definition 3.1 in \cite{DZ20})
+An operator space $V$ is $\lambda-$nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if there exists a diagram of linear mappings with $\pi_{1}(\varphi_{\alpha})\leq \lambda$, $\pi_{1}(\psi_{\alpha})\leq \lambda$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&V
+\end{array}$$
+which approximately commute in the point-norm topology.\label{defi-exact}\end{defi}
+
+\begin{thm}
+An operator space $V$ is $\lambda-$nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if $V$ is nuclear and $\pi_{1}(id_{V})\leq \lambda$.
+\label{thm-cnuclear-nuclear}\end{thm}
+
+\begin{proof}
+The proof is similar to that of Theorem 2.5.
+\end{proof}
+
+
+\begin{defi}
+An operator space $V$ is locally reflexive in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$  if for
+any finite dimensional operator space $L$,
+$$\Pi_{1}(L,V^{**})=\Pi_{1}(L,W)^{**}.$$\label{defi-locally reflexive}\end{defi}
+
+\begin{prop}
+If $V$ has WEP, $V$ is locally reflexive in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if it is
+locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{prop}
+
+\begin{proof}
+From Corollary 15.5.2 in \cite{ER00}, if $V$ has WEP, we have the isometry $\i(L,V)=\Pi_{1}(L,V)$ for all operator spaces $L$.
+\end{proof}
+
+
+\begin{prop}
+If $\mathscr{A}$ is an injective $C^{*}$-algebra, $\mathscr{A}$ is locally reflexive in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if it is
+locally reflexive in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{prop}
+
+\begin{proof}
+From Proposition 15.5.1 in \cite{ER00}, $\mathscr{A}$ is an injective $C^{*}$-algebra, we have the isometry $\i(L,\mathscr{A})=\Pi_{1}(L,\mathscr{A})$ for all operator spaces $L$.
+\end{proof}
+
+
+\begin{defi}
+An operator space $V\sub\bh$ is exact in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if there exists a diagram of linear mappings with $\pi_{1}(\varphi_{\alpha})\leq 1$, $\pi_{1}(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&\bh
+\end{array}$$
+which approximately commute in the point-norm topology.\label{defi-exact}\end{defi}
+
+
+\begin{prop}
+An operator space $V$ is nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$, then it is
+nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{prop}
+
+\begin{proof}
+From Corollary 13.2.2 in \cite{ER00},  we have  $\pi_{1}(\psi)\le\iota(\psi)$.
+\end{proof}
+
+
+\begin{prop}
+An operator space $V$ is exact in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$, then it is
+nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{prop}
+
+\begin{proof}
+From Corollary 13.2.2 in \cite{ER00},  we have  $\pi_{1}(\psi)\le\iota(\psi)$.
+\end{proof}
+
+\begin{cor}
+An operator space $V$ is nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if $V=\mathbb{C}$.
+\label{thm-finite cinuclear}\end{cor}
+
+\begin{proof}
+From Proposition 2.12,  the operator space $V$ is also nuclear in the system  $(\i(\cdot, \cdot), \iota(\cdot))$. From Theorem 3.11 in \cite{DTZ23}, we have $V=\mathbb{C}$.
+The converse is obvious.
+\end{proof}
+
+From the work of Kirchberg and Pisier (\cite{Pi92}, \cite{Ki93}) we see that an operator space $V$ is exact if and only if it is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$. In this note, we will consider the analogue in the system of completely 1-summing mapping spaces. Given operator spaces $E, F$, we define
+$$d_{\pi_{1}}(E, F)=\inf\{\pi_{1}(\varphi)\cdot\pi_{1}(\varphi^{-1}): E\stackrel{\varphi}{\cong}F\}.$$
+
+\begin{defi}
+Given a family of operator spaces $\{W_{\alpha}\}_{\alpha\in I}$. We say that an operator space $V$ is finitely representable in $\{W_{\alpha}\}_{\alpha\in I}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if for every finite-dimensional subspace $L$ of $V$ and $\epsilon>0$, there exists a subspace $S$ of some $W_{\alpha}$ such that $d_{\pi_{1}}(L, S)<1+\epsilon$.
+\label{defi-finite-representability}\end{defi}
+
+In this paper, we are mainly interested in the finite-representability in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$.
+
+\begin{thm}
+An operator space $V\sub\bh$ is exact in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$.
+\label{prop-equivalent ci exact defi}\end{thm}
+\begin{proof}
+Suppose that $V\sub\bh$ is exact in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$. By Definition~\ref{defi-exact}, there exists a diagram of linear mappings with $\pi_{1}(\varphi_{\alpha})\leq 1$, $\pi_{1}(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{J}{\hookrightarrow}&&\bh
+\end{array}$$
+which approximately commute in the point-norm topology. Thus for any $\epsilon>0$ and any finite dimensional subspace $L\sub V$, we choose Auerbach basis $\{x_{1},\cdots, x_{n}\}\sub L$ and $\{f_{1},\cdots, f_{n}\}\sub L^{*}$. It follows from the  exactness of $V$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ that we can find linear mappings
+$$\varphi=\varphi_{\alpha}|_{L}: L\stackrel{J_{L}}{\hookrightarrow}V\stackrel{\varphi_{\alpha}}{\ri}M_{n(\alpha)}$$
+and
+$$\psi=\psi_{\alpha}: M_{n(\alpha)}\ri\bh$$
+such that
+$$\sum\limits_{i=1}^{n}\pa f_{i}\pa\cdot\pa \psi\circ\varphi(x_{i})-x_{i}\pa<\epsilon$$
+and $\pi_{1}(\varphi)=\pi_{1}(\varphi_{\alpha}\circ J_{L})\leq\pi_{1}(\varphi_{\alpha})\leq 1$, $\pi_{1}(\psi)=\pi_{1}(\psi_{\alpha})\leq 1$. Lemma 15.3.3 in \cite{ER00} implies that there is a complete isomorphism $T: \bh\ri\bh$ such that $T(\psi\circ\varphi(x_{i}))=x_{i}$, where $\pa T\pa_{cb}<1+\epsilon$ and $\pa T^{-1}\pa_{cb}<(1-\epsilon)^{-1}$. Thus
+$$\varphi: L\ri\varphi(L)\sub M_{n(\alpha)}$$
+is a linear isomorphism with inverse $\varphi^{-1}=T\circ\psi: \varphi(L)\ri L$ satisfying
+$$\pi_{1}(\varphi)\leq 1\q\mbox{and}\q\pi_{1}(\varphi^{-1})=\pi_{1}(T\circ\psi)\leq\pa T\pa_{cb}\cdot\pi_{1}(\psi)<1+\epsilon.$$
+So $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$.
+
+Conversely, suppose that $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))$.
+ By Definition~\ref{defi-finite-representability}, for any $\epsilon>0$ and any finite dimensional subspace $L\sub V$, there exist an integer $n$, a subspace $S\sub M_{n}$ and a linear isomorphism
+$$\varphi: L\ri S$$
+such that
+$\pi_{1}(\varphi)\cdot\pi_{1}(\varphi^{-1})<1+\epsilon.$ Since
+$$\pi_{1}(\varphi^{-1}: S\ri\bh)\leq\pi_{1}(\varphi^{-1}: S\ri L),$$
+it follows from the injectivity of $\bh$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ that there exists an extension $\Psi\in\Pi_{1}(M_{n}, \bh)$ with
+$$\pi_{1}(\Psi)=\pi_{1}(\varphi^{-1}: S\ri\bh)\leq\pi_{1}(\varphi^{-1}: S\ri L).$$
+Similarly, since
+$$\pi_{1}(\varphi: L\ri M_{n})\leq\pi_{1}(\varphi: L\ri S),$$
+the injectivity of $M_{n}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ implies that we have an extension $\Phi\in\Pi_{1}(V, M_{n})$ with
+$$\pi_{1}(\Phi)=\pi_{1}(\varphi: L\ri M_{n})\leq\pi_{1}(\varphi: L\ri S).$$
+Thus we have the following diagram
+$$\begin{array}{ccccc}
+&&M_{n}&&\\
+&\stackrel{\Phi}{\nearrow}&&\stackrel{\Psi}{\searrow}&\\
+V&&\hookrightarrow&&\bh
+\end{array}$$
+with $\pi_{1}(\Phi)\cdot\pi_{1}(\Psi)<1+\epsilon$ and $\Psi\circ\Phi|_{L}=id_{L}$. It is routine to show that $V$ is exact in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$.
+
+
+\end{proof}
+
+
+\begin{prop}
+An operator space $V$ is finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$, then it is
+nuclear in the system $(\i(\cdot, \cdot), \iota(\cdot))$.
+\end{prop}
+\begin{proof}
+From Corollary 13.2.2 in \cite{ER00},  we have  $\pi_{1}(\psi)\le\iota(\psi)$.
+\end{proof}
+
+\begin{cor}
+An operator space $V$ is  finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1}(\cdot))$ if and only if $V=\mathbb{C}$.
+\label{thm-finite cinuclear}\end{cor}
+
+\begin{proof}
+From the above proposition,  the operator space $V$ is also  finitely representable in $\{M_{n}\}_{n\in\mathbb{N}}$ in the system  $(\i(\cdot, \cdot), \iota(\cdot))$. From Theorem 4.3 in \cite{DTZ23}, we have $V=\mathbb{C}$.
+The converse is obvious.
+\end{proof}
+
+\section{Conclusion}
+\hskip\parindent
+\par
+In this paper, we have investigate local properties in the system of completely 1-summing mapping spaces. Combined with the work of
+\cite{DTZ23} \cite{DZ20}, we have provided a very complete characterization of the locally properties of completely 1-summing mapping spaces, completely nuclear mapping spaces and  completely Integral Mapping Spaces. We have found if an operator is WEP, the locally reflexive property is equivalent in completely 1-summing mapping space and completely nuclear mapping spaces. And if an operator is exact, the finitely representable property is equivalent in completely 1-summing mapping space and completely nuclear mapping spaces.
+
+
+In future work, we will apply the theories of completely 1-summing mapping spaces to the category of C*-algebras.
+For example, we will study the Kirchberg’s conjecture and QWEP conjecture in the system of completely 1-summing mapping spaces.
+In addition, we will intensively study the relationship between Various mapping spaces.
+
+
+\begin{thebibliography}{999}
+
+\bibitem{EJR} E.G. Effros, M. Junge and Z.-J.Ruan: Integral mapping and the
+principle of local reflexivity for non-commutative $L^{1}$ spaces.
+\emph{Ann. of Math.},\textbf{151}, 59--92(2000)
+
+\bibitem{EOR} E.G. Effros, N. Ozawa and Z.-J.Ruan: On injectivity and
+nuclearity for operator spaces. \emph{Duke Math. J.},\textbf{110}, 489--521(2001)
+
+\bibitem{Pi92} G. Pisier: Exact operator spaces. \emph{Recent advances in operator
+algebras},\textbf{Ast$\acute{e}$risque 232}, 159--186(Orl$\acute{e}$an, 1992)
+
+\bibitem{Ki95} E. Kirchberg: On subalgebras of the CAR-algebra. \emph{J. Funct.
+Anal.},\textbf{129}, 35--63(1995)
+
+\bibitem{Co} A. Connes: Classification of injective factors. \emph{Ann. of
+Math.},\textbf{104}, 585--609(1976)
+
+\bibitem{CE76} M.-D. Choi and E.G. Effros: Separable nuclear $C^{*}$-algebras and
+injectivity. \emph{Duke Math. J.},\textbf{43}, 309--322(1976)
+
+\bibitem{CE77a} M.-D. Choi and E.G. Effros: Nuclear $C^{*}$-algebras and
+injectivity: The general case. \emph{Indiana Univ. Math. J.},\textbf{26}, 443--446(1977)
+
+\bibitem{DR} Z. Dong and Z.-J. Ruan:  Weak* exactness for dual operator spaces. \emph{J. Funct. Anal.},\textbf{253}, 373-397(2007)
+
+\bibitem{ER00} E.G. Effros and Z.-J. Ruan: {\it Operator Spaces}, London
+Mathematical Society Monographs, New Series, 23, The Clarendon
+Press, Oxford University Press, New York, 2000
+
+\bibitem{Pi03} G. Pisier: {\it Introduction to operator space theory},
+London Math. Soc. Lecture Notes Series, 294, Cambridge University
+Press, Cambridge, 2003
+
+\bibitem{BP} D. Blecher and V. Paulsen: Tensor products of operator spaces.
+\emph{J. Funct. Anal.},\textbf{99}, 262--292(1991)
+
+\bibitem{Bl} D. Blecher: Tensor products of operator spaces II. \emph{Canad. J.
+Math.},\textbf{44}, 75--90(1992)
+
+\bibitem{Gr55} A. Grothendieck: Une caract$\acute{e}$risation vectorielle-m$\acute{e}$trique des espaces $L^{1}$. Canad. J. Math,
+\textbf{7}, 552--561(1955)
+
+\bibitem{ER94a} E.G. Effros, Z.-J. Ruan: Mapping spaces and lifting for
+operator spaces. Proc. London Math. Soc,  1994, \textbf{69}, 171--197(1994)
+
+\bibitem{ER94b} E.G. Effros, Z.-J. Ruan: The Grothendieck-Pietsch and
+Dvoretzky-Rogers theorem for operator spaces. J. Funct. Anal, \textbf{122},
+ 428--450(1994)
+
+\bibitem{ER97} E.G. Effros, Z.-J. Ruan.: On the analogues of integral mappings and local reflexivity
+for operator spaces. Indiana Univ. Math. J, 1997, \textbf{46}, 1289--1310(1997)
+
+\bibitem{DTZ23}Z. Dong, J.-C. Tao and Zhao Y.-F.: Nuclearity and Finite-Representability in the
+System of Completely Integral Mapping Spaces. Acta Mathematica Sinica, English Series, (2022 Published online)
+
+\bibitem{DZ20}Z. Dong. and Y.-F. Zhao: On the nuclearity of completely 1-summing mapping spaces. Acta Mathematica Scientia,\textbf{40(6)},1981--1988(2020)
+
+\bibitem{Ki93} E. Kirchberg: On nonsemisplit extensions, tensor products and
+exactness of group $C^{*}$-algebras. \emph{Invent. Math.},\textbf{112}, 449--489(1993)
+
+
+\end{thebibliography}
+
+
+%\author{\uppercase{Yafei Zhao}             %%%  1st Author's information   %%%
+  %  {Department of Mathematics\\Zhejiang International Studies University\\Hangzhou 310023,China\\E-mail\,$:$ zhaoyafei\underline{ }zju@163.com}}
+
+%\author{\uppercase{Yuanyi Wang\thanks{Corresponding author}}}
+    %{School of foundation, College of Science and Technology, Ningbo University\\Ningbo 315300,China\\E-mail\,$:$ wangyuanyi@nbu.edu.cn}}
+
+\noindent
+Yafei Zhao\\
+Department of Mathematics\\
+Zhejiang International Studies University\\
+Hangzhou 310023,China\\
+E-mail address: zhaoyafei\underline{ }zju@163.com
+\vskip 0.5cm
+\noindent
+Yuanyi Wang\\\
+College of Science and Technology\\
+Ningbo University\\
+Ningbo 315300,China\\
+E-mail address: wangyuanyi@nbu.edu.cn
+
+
+\end{document}

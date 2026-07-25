@@ -1,0 +1,73 @@
+arxiv_id: 1008.2811v2
+generalization_potential: medium
+hidden_assumptions:
+- '发现隐含假设信号: ''we may assume'''
+- '发现隐含假设信号: ''it is easy to see'''
+- '发现隐含假设信号: ''trivially'''
+- '发现隐含假设信号: ''one can show'''
+- '发现隐含假设信号: ''it follows from'''
+main_theorems:
+- content: 'Lemma 2.3. Let R1, R2 and R3 be operator systems and f : R1 →R2 and g
+    : R2 →R3 be unital completely positive maps. If g ◦f : R1 →R3 is a complete order
+    isomorphism (onto its range) then f is a complet'
+  number: '2.3'
+  type: Lemma
+- content: 'Lemma 2.3. Let R1, R2 and R3 be operator systems and f : R1 →R2 and g
+    : R2 →R3 be unital completely positive maps. If g ◦f : R1 →R3 is a complete order
+    isomorphism (onto its range) then f is a complet'
+  number: '2.3'
+  type: Lemma
+- content: sense of Deﬁnition 2.2. The following result of Choi and Eﬀros [4, Theorem
+    4.4] shows that the converse is also true. For an alternative proof of the result,
+    we refer the reader to [16,
+  number: '4.4'
+  type: Theorem
+- content: sense of Deﬁnition 2.2. The following result of Choi and Eﬀros [4, Theorem
+    4.4] shows that the converse is also true. For an alternative proof of the result,
+    we refer the reader to [16,
+  number: '4.4'
+  type: Theorem
+- content: Theorem 13.1].
+  number: '13.1'
+  type: Theorem
+proof_issues:
+- description: 证明可能不完整（缺少结束标记）
+  location: Proposition 5.12
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Proposition 5.12
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Theorem 3.7
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Theorem 3.7
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Corollary 3.9
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Corollary 3.9
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Proposition 4.1
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Proposition 4.1
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Proposition 4.5
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Proposition 4.5
+  type: incomplete_proof
+recommendation: 发现多个潜在问题，建议仔细审查证明 | 与现有论文 Nuclearity_OAP_Exactness_Proof.tex 有技术关联
+  | 存在隐含假设信号，需验证假设必要性
+relation_to_existing:
+- keywords_matched:
+  - nuclearity
+  - exactness
+  paper: Nuclearity_OAP_Exactness_Proof.tex
+  relevance: high
+summary: 共 372 个定理, 447 个潜在问题, 可推广性 medium
+title: Quotients, exactness, and nuclearity in the operator system category

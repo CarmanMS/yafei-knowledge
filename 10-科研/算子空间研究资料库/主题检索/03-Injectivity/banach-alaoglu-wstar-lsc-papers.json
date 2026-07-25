@@ -1,0 +1,87 @@
+{
+  "search_id": "search_9591ab2ee80847f7b11fd6bb07f345e1",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Banach%E2%80%93Alaoglu_theorem",
+      "title": "Banach\u2013Alaoglu theorem - Wikipedia",
+      "publish_date": null,
+      "excerpts": [
+        "Hence bounded sequences of operators have a weak accumulation point. As a consequence, ... {\\displaystyle B(H)} has the Heine\u2013Borel property, if equipped with either the weak operator or the ultraweak topology. The Banach\u2013Alaoglu may be proven by using Tychonoff&#x27;s theorem, which under the"
+      ]
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Banach-AlaogluTheorem.html",
+      "title": "Banach-Alaoglu Theorem -- from Wolfram MathWorld",
+      "publish_date": null,
+      "excerpts": [
+        "For example, the theorem implies that <strong>every bounded sequence in a reflexive Banach space (e.g., when is a Hilbert space) has a weakly convergent subsequence</strong> and hence that the norm-closures of bounded convex sets in such spaces are weakly compact."
+      ]
+    },
+    {
+      "url": "https://heil.math.gatech.edu/6338/summer08/section9f.pdf",
+      "title": "E.7 Alaoglu\u2019s Theorem 359 E.7 Alaoglu\u2019s Theorem",
+      "publish_date": null,
+      "excerpts": [
+        "E.7 Alaoglu\u2019s Theorem \u00b7 If X is a normed space, then the closed unit ball in X or X\u2217is compact if and \u00b7 only if X is \ufb01nite-dimensional (Problem A.25). Even so, Alaoglu\u2019s Theorem \u00b7 states that <strong>the closed unit ball in X\u2217is compact in the weak* topology</strong>."
+      ]
+    },
+    {
+      "url": "https://terrytao.wordpress.com/tag/banach-alaoglu-theorem/",
+      "title": "Banach-Alaoglu theorem | What's new - Terence Tao",
+      "publish_date": null,
+      "excerpts": [
+        "Compactness in the latter topology is usually obtained from the Banach-Alaoglu theorem (and its sequential counterpart), which will be a quick consequence of the Tychonoff theorem (and its sequential counterpart) from the previous lecture. The strong and weak topologies on normed vector spaces also have analogues for the space of bounded linear operators from to , thus supplementing the operator norm topology on that space with two weaker topologies, which (somewhat confusingly) are named the strong operator topology and the weak operator topology."
+      ]
+    },
+    {
+      "url": "https://tqft.net/web/teaching/current/Analysis3/LectureNotes/14.Banach.spaces.pdf",
+      "title": "14 Banach spaces",
+      "publish_date": null,
+      "excerpts": [
+        "<strong>F(x) \u2192\u221eas |x| \u2192\u221e, and such that F is norm lower semicontinuous</strong>. Then F attains its minimum \u00b7 value. Moreover, if F is strictly convex, then the minimum point is unique. Proof: We take a minimizing sequence as before. Since F \u2192\u221eas |x| \u2192\u221e, this minimizing \u00b7 sequence lies in"
+      ]
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/3145567/understanding-banach-alaoglu-theorem",
+      "title": "real analysis - Understanding Banach\u2013Alaoglu theorem - Mathematics Stack Exchange",
+      "publish_date": null,
+      "excerpts": [
+        "Banach\u2013Alaoglu theorem states that: <strong>The closed bounded subsets of $X^*$ is compact with respect to the weak-* topology</strong>. Is closeness and boundedness in weak-* topology on $X^*$? or the norm topol"
+      ]
+    },
+    {
+      "url": "https://proofwiki.org/wiki/Banach-Alaoglu_Theorem",
+      "title": "Banach-Alaoglu Theorem - ProofWiki",
+      "publish_date": null,
+      "excerpts": [
+        "Let $X$ be a separable normed vector space \u00b7 Then the closed unit ball in its normed dual $X^*$ is sequentially compact with respect to the weak-$\\ast$ topology"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/math/comments/1ctxc36/why_is_weak_compactness_given_more_importance/",
+      "title": "r/math on Reddit: Why is weak* compactness given more importance than weak compactness?",
+      "publish_date": null,
+      "excerpts": [
+        "Weak compactness is much harder sometimes - for example, look at L1 where you need uniform integrability and boundedness for weak compactness (dunford pettis theorem). Banach Alaoglu gives that <strong>boundedness gives weak compactness</strong> - that is a"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/1601.00390",
+      "title": "Weak lower semicontinuity of integral functionals and applications",
+      "publish_date": null,
+      "excerpts": [
+        "a Banach space or its dual and \u03c4 is either the weak or the weak\u2217topology. In this case, if Y is bounded, existence of a converging subsequence of the minimizing sequence is immediate from the Banach-Alaoglu \u00b7 theorem."
+      ]
+    },
+    {
+      "url": "https://www.karlin.mff.cuni.cz/~prazak/vyuka/Odr2/Prednaska/alaoglu.pdf",
+      "title": "Banach-Alaoglu theorems L\u00b4aszl\u00b4o Erd\u02ddos Jan 23, 2007 1 Compactness revisited",
+      "publish_date": null,
+      "excerpts": [
+        "Theorem 3.6 (i) <strong>Every weak* convergent sequence (un) \u2282U = X\u2217is bounded</strong>. (ii) If un converges to u in w\u2217-sense, then \u2225u\u2225\u2264lim inf \u2225un\u2225. Proof (i) follows directly from Banach-Steinhaus. For part (ii), for any \u03b4 &gt; 0 take x \u2208X, \u2225x\u2225= 1 with |u(x)| \u2265\u2225u\u2225\u2212\u03b4 (by the def."
+      ]
+    }
+  ],
+  "warnings": []
+}

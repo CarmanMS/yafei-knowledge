@@ -1,0 +1,78 @@
+arxiv_id: 1502.05966v2
+generalization_potential: high
+hidden_assumptions:
+- '发现隐含假设信号: ''it follows from'''
+- '发现隐含假设信号: ''similar to'''
+main_theorems:
+- content: bra O2 [RS, Theorem 6.3.11]; see also [K1,KP]. Furthermore the Kirchberg
+    nuclear embedding theorem asserts that (up to *-isomorphism) the separa- ble nuclear
+    C*-algebras are precisely the C*-subalgebr
+  number: '6.3'
+  type: Theorem
+- content: bra O2 [RS, Theorem 6.3.11]; see also [K1,KP]. Furthermore the Kirchberg
+    nuclear embedding theorem asserts that (up to *-isomorphism) the separa- ble nuclear
+    C*-algebras are precisely the C*-subalgebr
+  number: '6.3'
+  type: Theorem
+- content: range of a (completely) contractive projection [RS, Theorem 6.3.12]. The
+    Cuntz algebra O2, initially introduced and studied in [C], is the C*-algebra generated
+    by two isometries of the Hilbert space w
+  number: '6.3'
+  type: Theorem
+- content: range of a (completely) contractive projection [RS, Theorem 6.3.12]. The
+    Cuntz algebra O2, initially introduced and studied in [C], is the C*-algebra generated
+    by two isometries of the Hilbert space w
+  number: '6.3'
+  type: Theorem
+- content: into an exact C*-algebra by [L3, Corollary 4.16]. In particular NG is not
+    completely isometric to a C*-algebra. A separable operator space is 1-exact if
+    and only if it admits a completely
+  number: '4.16'
+  type: Corollary
+proof_issues:
+- description: 证明可能不完整（缺少结束标记）
+  location: Theorem 1.1
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Theorem 1.1
+  type: incomplete_proof
+- context: "tion (1) there exists a complete contraction g : Mm →Xn+1 such that \r\
+    \r\rg|Em,i −(in ◦πn) ◦f \r\r\r ≤εn. It follows from the universal property of\
+    \ the 1-am"
+  description: '发现隐含假设信号: ''it follows from'''
+  signal: it follows from
+  type: hidden_assumption_signal
+- context: y contractive projection. 2.2. Amalgamation of operator spaces. The proof
+    of the following lemma is similar to the proof of [L2, Lemma 3.1]. We presen
+  description: '发现隐含假设信号: ''similar to'''
+  signal: similar to
+  type: hidden_assumption_signal
+- description: 定理可能引用自身
+  location: Theorem 6.3
+  type: potential_circular
+- description: 定理可能引用自身
+  location: Theorem 6.3
+  type: potential_circular
+- description: 定理可能引用自身
+  location: Theorem 6.3
+  type: potential_circular
+- description: 定理可能引用自身
+  location: Theorem 6.3
+  type: potential_circular
+- description: 定理可能引用自身
+  location: Corollary 4.16
+  type: potential_circular
+- description: 定理可能引用自身
+  location: Corollary 4.16
+  type: potential_circular
+recommendation: 发现多个潜在问题，建议仔细审查证明 | 与 p-operator spaces 高度相关，值得深入研究 | 与现有论文 Nuclearity_OAP_Exactness_Proof.tex
+  有技术关联 | 存在隐含假设信号，需验证假设必要性
+relation_to_existing:
+- keywords_matched:
+  - nuclearity
+  - exactness
+  paper: Nuclearity_OAP_Exactness_Proof.tex
+  relevance: high
+summary: 共 76 个定理, 80 个潜在问题, 可推广性 high
+title: Operator space and operator system analogs of Kirchberg's nuclear embedding
+  theorem

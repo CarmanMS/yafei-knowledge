@@ -1,0 +1,2441 @@
+p-Operator Spaces and Figà-Talamanca-Herz
+Algebras
+Matthew Daws
+
+arXiv:math/0611833v3 [math.OA] 9 Mar 2007
+
+June 14, 2021
+
+Abstract
+We study a generalisation of operator spaces modelled on Lp spaces, instead of Hilbert spaces,
+using the notion of p-complete boundedness, as studied by Pisier and Le Merdy. We show that
+the Figà-Talamanca-Herz Algebras Ap (G) becomes quantised Banach algebras in this framework,
+and that the cohomological notion of amenability of these algebras corresponds to amenability of
+the locally compact group G. We thus argue that we have presented a generalised of the use of
+operator spaces in studying the Fourier algebra A(G), in the spirit of Ruan. Finally, we show
+that various notions of multipliers of Ap (G) (including Herz’s generalisation of the Fourier-Stieltjes
+algebra) naturally fit into this framework.
+2000 Mathematics Subject Classification: Primary 46J99; Secondary 22D12, 43A07, 43A15,
+43A65, 46L07, 47L25
+Keywords: Operator space, locally compact group, SQp -space, Figà-Talamanca-Herz algebra,
+multiplier algebra, amenability.
+
+1
+
+Introduction
+
+The Fourier algebra, A(G), of a locally compact group G is the collection of coefficient
+functionals f : G → C of the form
+f (g) = [λ(g)(x), y]
+
+(g ∈ G),
+
+where x, y ∈ L2 (G) and λ is the left-regular representation of G on L2 (G). Eymard
+defined and studied this commutative Banach algebra in [10]. For an abelian group G,
+the Fourier transform shows that A(G) is nothing by L1 (Ĝ), where Ĝ is the dual group
+of G. As such, A(G) is amenable as a Banach algebra, and for another abelian group
+b
+H, we have that A(G)⊗A(H)
+= A(G × H). However, as first noted by Johnson in [18],
+there exist compact groups G for which A(G) is not amenable. Thus the Banach algebra
+A(G) does not seem to capture some properties of the group G.
+In [29], Ruan showed that when A(G) is considered as an operator space (and hence as
+a quantised Banach algebra), we have that A(G) is amenable if and only if G is amenable,
+b
+and that A(G)⊗A(H)
+= A(G × H) for all locally compact groups G and H (here we use
+the operator space projective tensor product). These results provide some compelling
+evidence that A(G) is best viewed as an operator space, and not simply as a Banach
+algebra.
+In [11], Figà-Talamanca introduced a natural generalisation of the Fourier algebra, for
+abelian and compact groups, by replacing L2 (G) by Lp (G). In [17], Herz extended the
+definition to arbitrary groups, leading to the commutative Banach algebra Ap (G), now
+called the Figà-Talamanca-Herz algebras. In many ways these algebras behave like A(G);
+for example, Leptin’s theorem (see [16, Theorem 6] or [26, Section 10]) states that G is
+an amenable group if and only if Ap (G) has a bounded approximate identity.
+1
+
+There have been a number of attempts to give Ap (G) an operator space structure. In
+[31], Runde used some of Pisier’s work on interpolation spaces to define an operator space
+version of Ap (G), denoted OAp (G). Unfortunately, while OA2(G) = A(G) as Banach
+spaces, the operator space structure can differ; furthermore, OAp (G) can fail to be equal
+to Ap (G), even as a Banach space, for p 6= 2. In [21], the authors use Lambert’s ideas of
+row and column operator spaces to define an operator space structure on Ap (G) which
+turns Ap (G) into a bounded (but not contractive) quantised Banach algebra, and in such
+a way that A2 (G) = A(G) completely isometrically. Furthermore, Ap (G) is amenable in
+this framework if and only if G is an amenable group.
+In this paper, we shall use ideas of Pisier and Le Merdy to define the notion of a poperator space (for 1 < p < ∞, with a 2-operator space being simply an operator space).
+We show that the algebras Ap (G) then carry a natural p-operator space structure. We
+investigate the amenability of Ap (G) in this framework, and also study the p-completely
+bounded multipliers of Ap (G).
+
+2
+
+Banach spaces
+
+In this section we shall gather together some basic results on Banach spaces. Let E be a
+Banach space, and denote by E ′ the dual space of E. For x ∈ E and µ ∈ E ′ , we write
+hµ, xi for µ(x) (we use angle brackets for bilinear products, and occasionally use square
+brackets for sesquilinear products). There is a canonical isometry κE : E → E ′′ defined
+by hκE (x), µi = hµ, xi. When κE is an isomorphism, we say that E is reflexive
+Let E and F be Banach spaces, and consider the algebraic tensor product E ⊗ F . We
+define the projective tensor norm k · kπ on E ⊗ F by
+nX
+o
+X
+kτ kπ = inf
+kxk kkyk k : τ =
+xk ⊗ yk
+(τ ∈ E ⊗ F ).
+k
+
+k
+
+b . It is a simple exercise
+The completion of E ⊗ F with respect to k · kπ is denoted by E ⊗F
+′
+′
+′
+b ) = B(E, F ) ∼
+to show that (E ⊗F
+= B(F, E ) by the identification
+hT, x ⊗ yi = hT (x), yi
+
+(T ∈ B(E, F ′ ), x ∈ E, y ∈ F ).
+
+Here we write B(E, F ) for the Banach space of bounded linear operators from E to F .
+We write B(E) for B(E, E).
+Alternatively, we may embed E ⊗ F into B(E ′ , F ), which leads to the definition of the
+ˇ . Then E ′ ⊗ F can be
+injective tensor norm k · kǫ , and the injective tensor product E ⊗F
+identified with the finite rank operators from E to F , denoted by F (E, F ). The closure
+of F (E, F ) in B(E, F ) is the approximable operators from E to F , denoted by A(E, F ).
+ˇ = A(E, F ).
+Thus E ′ ⊗F
+ˇ = A(E), whose image
+b → E ′ ⊗E
+There is an obvious norm-decreasing map J : E ′ ⊗E
+is the nuclear operators, N (E). We give N (E) the quotient norm coming from N (E) ∼
+=
+b
+E ′ ⊗E/
+ker J. When J is injective, we say that E has the approximation property. See
+[33] or [7] for further details on these ideas.
+
+3
+
+Amenable Banach algebras
+
+We shall eventually apply our results to the study of when certain Banach algebras are
+amenable (in various senses). However, we shall also need some ideas from this area as
+we go along, so we introduce the needed ideas now.
+2
+
+Let A be a Banach algebra, and let E be an A-bimodule. A linear map d : A → E
+is a derivation if d(ab) = a · d(b) + d(a) · b for a, b ∈ A. We shall assume that all our
+derivations are bounded. For x ∈ E, define dx : A → E by dx (a) = a · x − x · a, for a ∈ A.
+Then dx is a derivation, called an inner derivation. A Banach algebra A is amenable
+when every derivation from A to a dual bimodule is inner. See the book [30] for details
+about amenable Banach algebras, for example.
+Johnson showed in [19] that for a locally compact group G, one has that G is amenable
+if and only if the group algebra L1 (G) is amenable. Recall that a group G is amenable
+when there is a left-invariant mean for L∞ (G). See [25] or [26] for details about amenable
+groups. Johnson also provided a useful characterisation of when an algebra is amenable.
+b is an approxDefinition 3.1. Let A be a Banach algebra. A bounded net (dα ) in A⊗A
+imate diagonal if
+lim ka · dα − dα · ak = 0,
+
+lim ka∆A (dα ) − ak = 0
+
+α
+
+α
+
+(a ∈ A).
+
+b → A is the linearisation of the product, defined by ∆A (a ⊗ b) = ab.
+Here ∆A : A⊗A
+
+Theorem 3.2. Let A be a Banach algebra. Then A is amenable if and only if A has an
+approximate diagonal. When G is an amenable group, we may choose an approximate
+diagonal for L1 (G) which is bounded by 1.
+Proof. See [30, Chapter 2] for example.
+Let A be a Banach algebra, and let E be a left A-module. Let AcE = {T ∈ B(E) :
+T (a · x) = a · T (x) (a ∈ A, x ∈ E)}, the commutant of A in E. Then a projection
+Q : B(E) → AcE is a quasi-expectation when Q(T SR) = T Q(S)R for T, R ∈ AcE and
+S ∈ B(E).
+Proposition 3.3. Let A be an amenable Banach algebra, and let E be a reflexive left
+A-module. Then there is a quasi-expectation Q : B(E) → AcE .
+Proof. We sketch a proof (see [30, Theorem 4.4.11] for example). Let (dα ) be an approxP
+(α)
+(α)
+for each α. As E is reflexive, by
+imate diagonal for A, and let dα = ∞
+n=1 an ⊗ bn
+moving to a subnet if necessary, we may define
+hµ, Q(T )(x)i = lim
+α
+
+∞
+X
+
+(α)
+hµ, a(α)
+n · T (bn · x)i
+
+(x ∈ E, µ ∈ E ′ , T ∈ B(E)).
+
+n=1
+
+Then Q is a linear operator, and kQk ≤ lim supα kdα k. Clearly, if T ∈ AcE , then Q(T ) =
+T . Conversely, as dα is an approximate diagonal, for x ∈ E, µ ∈ E ′ , a ∈ A and T ∈ B(E),
+hµ, Q(T )(a · x) − a · Q(T )(x)i = lim
+α
+
+∞
+X
+
+(α)
+(α)
+(α)
+hµ, a(α)
+n · T (bn a · x) − aan · T (bn · x)i = 0,
+
+n=1
+
+so that Q(T ) ∈ AcE .
+
+Thus Q is a projection onto AcE . Similarly, for T, R ∈ AcE and
+S ∈ B(E), it is easy to check that Q(T SR) = T Q(S)R.
+
+It is shown in [5] that, in a certain sense, the converse to the above is true. When
+A is a von Neumann algebra, we follow [30] and define A to be Connes-amenable using
+the same definition as for amenability, but insisting that everything is suitably weak∗ continuous (this is commonly just referred to as the suitable definition of “amenable” for
+von Neumann algebras). Then A is Connes-amenable if and only if there is an expectation
+(that is, a norm-one projection) from B(H) to A, where H is any Hilbert space such that
+A ⊆ B(H) is a concrete realisation of the von Neumann algebra A. It is well-known (see
+[36, Chapter III, Theorem 3.4]) that an expectation is always a quasi-expectation.
+3
+
+4
+
+p-operator spaces
+
+Let SQp be the collection of subspaces of quotients of Lp spaces, where we identify spaces
+which are isometrically isomorphic. Let µ be a measure, and E a Banach space. We
+define a norm on the algebraic tensor product Lp (µ) ⊗ E by embedding Lp (µ) ⊗ E into
+Lp (µ, E) in the obvious way. Let the completion be denoted by Lp (µ) ⊗p E. It is easy
+to see that Lp (µ) ⊗ E is dense in Lp (µ, E), so that Lp (µ) ⊗p E = Lp (µ, E) isometrically.
+An important property of SQp spaces is the following. For E, F ∈ SQp , we have that
+for T ∈ B(Lp (µ)) and S ∈ B(E, F ), the operator T ⊗ S is bounded as an operator from
+Lp (µ) ⊗p E to Lp (µ) ⊗p F , with norm kT kkSk. See [7, Section 7] or the survey paper [8]
+for further information.
+For n ∈ N, let ℓnp be Cn with the ℓp -norm. Similarly, ℓp (I) is the usual ℓp space over
+an index set I; we set ℓp to be ℓp (N). Throughout, we shall let p′ be the conjugate index
+to p, so that p−1 + p′−1 = 1.
+An abstract characterisation of SQp spaces is the following, which goes back to
+Kwapien (see [24, Theorem 3.2] for example). For a square matrix a = (aij ) ∈ Mn ,
+we let a induce an operator on ℓnp , which leads to the norm
+kakB(ℓnp ) = sup
+
+n
+n
+n X
+X
+i=1
+
+j=1
+
+aij xj
+
+p 1/p
+
+: (xj )nj=1 ⊆ C,
+
+n
+X
+j=1
+
+o
+|xj |p ≤ 1 .
+
+We have that E ∈ SQp if and only if, for each n and each a = (aij ) ∈ Mn , we have that
+sup
+
+n
+n
+n X
+X
+i=1
+
+4.1
+
+j=1
+
+aij xj
+
+p 1/p
+
+: (xj )nj=1 ⊆ E,
+
+n
+X
+j=1
+
+o
+kxj kp ≤ 1 ≤ kakB(ℓnp ) .
+
+p-operator spaces
+
+We now introduce some ideas studied in [28], and especially [24], although we introduce
+some new notation. A concrete p-operator space is a closed subspace of B(E), for some
+E ∈ SQp . Notice that we could equally define this by using B(E, F ) instead, for E, F ∈
+SQp . This follows, as we can identify B(E, F ) with a closed subspace of B(E ⊕p F ), where
+E ⊕p F is the direct sum of E and F together with the norm ke ⊕ f k = (kekp + kf kp )1/p
+for e ∈ E and f ∈ F .
+For a concrete p-operator space X ⊆ B(E), for each n > 0, we define a norm k · kn on
+Mn (X) = Mn ⊗ X by identifying Mn (X) as a subspace of B(ℓnp ⊗p E). It is easy to see
+that the norms k · kn satisfy:
+D∞ for u ∈ Mn (X) and v ∈ Mm (X), we have that
+ ku ⊕vkn+m = max(kukn , kvkm ). Here
+u 0
+u ⊕ v ∈ Mn+m (X) has block representation
+.
+0 v
+Mp for u ∈ Mm (X), α ∈ Mn,m and β ∈ Mm,n , we have that kαuβkn ≤ kαkkukmkβk.
+Here αuβ is the obvious matrix product, and we define kαk to be the norm of α as
+n
+a member of B(ℓm
+p , ℓp ), and similarly for β.
+An abstract p-operator space is a Banach space X together with a family of norms
+k · kn defined by Mn (X) satisfying the above two axioms. When p = 2, the above
+axioms are just Ruan’s axioms, and so 2-operator spaces are just operator spaces. Here,
+and throughout, we refer to [9] for details on operator spaces. Then [24, Theorem 4.1]
+shows that an abstract p-operator space X can be isometrically embedded in B(E) for
+some E ∈ SQp , and in such a way that the canonical norms on Mn (X) arising from
+4
+
+this embedding agree with the given norms. Henceforth, we shall just talk of p-operator
+spaces. We shall tend to abuse notation, and write k · k instead of k · kn , where there can
+be no confusion.
+The natural morphisms between p-operator spaces are the p-completely bounded maps,
+as first studied in [28]. A linear map u : X → Y between p-operator spaces induces a
+map (u)n : Mn (X) → Mn (Y ) in an obvious way. We say that u is p-completely bounded
+if kukpcb := supn k(u)n k < ∞. Similarly, we have the notions of p-completely contractive
+and p-completely isometric. We write CB p (X, Y ) for the Banach space of all p-completely
+bounded maps from X to Y .
+Pisier proved a factorisation scheme for p-completely bounded maps. Let E ∈ SQp ,
+let J be some index set, and let φj be a measure, for each j ∈ J. Let U be an ultrafilter
+on J, so that we may form the ultraproduct Ê = (Lp (φj , E))U . Notice that Ê ∈ SQp
+(see [13] for details about ultraproducts of Banach spaces). For each j ∈ J, B(E) acts
+naturally on Lp (φj , E), and so we get a canonical homomorphism π : B(E) → B(Ê).
+Now suppose that X ⊆ B(E) is a p-operator space. Let N ⊆ M ⊆ Ê and N̂ ⊆ M̂ ⊆ Ê
+be closed subspaces such that, for each x ∈ X, π(x) maps N into N̂ and M into M̂ .
+Hence, for each x ∈ X, π(x) naturally induces a map, denoted π̂(x), from G = M/N to
+Ĝ = M̂ /N̂. Notice that G, Ĝ ∈ SQp . We call the map π̂ a p-representation from X to
+B(G, Ĝ).
+Theorem 4.1. Let E, F ∈ SQp , let X ⊆ B(E) be a p-operator space, and let u : X →
+B(F ) be a linear map. Then u is p-completely bounded with kukpcb ≤ C if and only if there
+exists a p-representation π̂ : X → B(G, Ĝ) and operators U : F → G and V : Ĝ → F
+such that
+u(x) = V π̂(x)U
+(x ∈ X).
+Proof. This is [28, Theorem 2.1], although we have followed the presentation of [24].
+As noted by Pisier after the statement of [28, Theorem 2.1], if X ⊆ B(E) is a unital
+closed subalgebra, we may suppose that M = M̂ and N = N̂ , so that G = Ĝ.
+As for operator spaces, we define a norm on Mn (CBp (X, Y )) by identifying this space
+with CB p (X, Mn (Y )). It is then an easy check to see that these norms satisfy the above
+axioms, and so Le Merdy’s theorem tells us that CBp (X, Y ) is itself a p-operator space.
+For the next result, we give C the obvious p-operator space structure: that is, Mn (C) =
+B(ℓnp ).
+Lemma 4.2. Let X be a p-operator space, and let µ ∈ X ′ , the Banach dual space of X.
+Then µ is p-completely bounded as a map to C, and kµkpcb = kµk.
+Proof. We cannot simply follow the usual operator-space proof. In the p = 2 case, we
+have Smith’s Lemma available, which tells us that for a map u : X → Mn , we have that
+kukcb = k(u)n k. An examination of the proof of [9, Lemma 2.2.1] shows that we cannot
+hope for an extension to the general p case.
+We wish to show that (µ)n : Mn (X) → B(ℓnp ) is bounded, with norm kµk. Let
+x = (xij )ni,j=1 ∈ Mn (X), so that (µ)n (x) = (hµ, xij i). Let α = (αi )ni=1 ∈ ℓnp and β =
+(βj )nj=1 ∈ ℓnp′ . Then
+hβ, (µ)n(x)(α)i =
+
+n
+X
+
+βi hµ, xij iαj = hµ,
+
+i,j=1
+
+n
+X
+
+βi xij αj i.
+
+i,j=1
+
+We may regard α as a member of Mn,1 , from which it follows that kαkB(ℓ1p ,ℓnp ) = kαkp ,
+and similarly β ∈ M1,n with kβkB(ℓnp ,ℓ1p ) = kβkp′ . So from axiom Mp it follows that
+5
+
+kβxαk1 ≤ kβkp′ kxkn kαkp , and so
+|hβ, (µ)n(x)(α)i| ≤ kµkkβkp′ kxkn kαkp .
+This implies that k(µ)n (x)k ≤ kµkkxkn , which in turn implies that k(µ)n k ≤ kµk, as
+required.
+As this proof indicates, we shall have significant problems extending many results
+from operator spaces to p-operator spaces. Indeed, the evidence below suggests that the
+current definitions might be wrong, in that we are unable to prove simple properties
+which one would naturally want to hold.
+We may hence identify X ′ with CB p (X, C), and from this it follows that X ′ is also a poperator space. We may use Le Merdy’s Theorem to show that X ′ admits a representation
+X ′ ⊆ B(E) for some E ∈ SQp . In fact, in this special case, we have a more concrete
+embedding.
+Theorem 4.3. Let X be a p-operator space. There exists a p-complete isometry Φ :
+X ′ → B(ℓp (I)) for some index set I.
+Proof. We follow [9, Proposition
+3.2.4]. For each n ∈ N, let sn be the unit sphere of
+S
+Mn (X), and let s = n sn . For x ∈ s, let n(x) ∈ N be such that x ∈ sn(x) . Then let
+n(x)
+E be the ℓp -direct sum of the spaces {ℓp : x ∈ s}, so that E is isometric to ℓp (I) for
+n(x)
+some index set I. For µ ∈ X ′ and x ∈ s, we have that x(µ) ∈ Mn(x) = B(ℓp ), with
+kx(µ)k ≤ kxkkµk = kµk. For a = (ax )x∈s ∈ E and µ ∈ X ′ , we may hence define
+
+Φ(µ)(a) = x(µ)(ax ) x∈s ,
+
+and we see that Φ is norm-decreasing. Indeed, clearly µ attains its norm on s1 , so that
+Φ is an isometry.
+For µ ∈ Mm (X ′ ), by definition,
+kµk = sup{|hhµ, xii| : n ∈ N, x ∈ Mn (X), kxk = 1} = sup{|hhµ, xii| : x ∈ s}.
+Following the notation in [9], for x = (xij ) ∈ Mn (X) and µ = (µkl ) ∈ Mm (X ′ ), we
+let hhµ, xii = (hµkl, xij i)(k,i),(l,j) ∈ Mm ⊗ Mn = Mm×n . We then see that (Φ)n (µ) =
+(hhµ, xii)x∈s , so that (Φ)n is an isometry, and hence Φ is a p-complete isometry as required.
+We now come to our first problem. Let X be a Banach space, and recall the isometric
+map κ = κX : X → X ′′ defined by hκX (x), µi = hµ, xi for x ∈ X and µ ∈ X ′ .
+Proposition 4.4. Let X be a p-operator space. Then κX is a p-complete contraction.
+Furthermore, κX is a p-complete isometry if and only if X ⊆ B(Lp (φ)) p-completely
+isometrically for some measure φ.
+Proof. For x = (xij ) ∈ Mn (X), by definition,
+
+k(κ)n (x)kn = sup khh(κ(xij )), µiik : m ∈ N, µ ∈ Mm (X ′ ), kµkm = 1
+
+= sup khhµ, xiik : m ∈ N, µ ∈ Mm (X ′ ), kµkm = 1 ≤ kxkn ,
+
+so that κ is a p-complete contraction.
+Suppose now that κ is a p-complete isometry. From the above theorem, we know that
+X ′′ ⊆ B(ℓp (I)) for some index set I. Thus X = κ(X) ⊆ B(ℓp (I)), as required.
+Conversely, suppose that X ⊆ B(E) for E = Lp (φ) for some measure φ. To show
+that κ is a p-complete isometry, we need to show that for each x ∈ Mn (X) and ǫ > 0
+6
+
+there exists m ∈ N and a p-complete contraction u ∈ CB p (X, Mm ) = Mm (X ′ ) with
+ku(x)km ≥ kxkn − ǫ. When p = 2, we may use [9, Lemma 2.3.4] and take n = m and
+ǫ = 0. However, for other values of p we have to work harder.
+(xij ) ∈ Mn (X) ⊆ B(ℓnp ⊗p E). For ǫ > 0, there exists (ai )ni=1 ⊆ E with
+PnLet x =
+p
+i=1 kai k ≤ 1 and
+n
+n
+X
+X
+p 1/p
+xij (aj )
+≥ kxkn − ǫ.
+i=1
+
+j=1
+
+Pn
+
+Let bi = j=1 xij (aj ) for 1 ≤ i ≤ n. Let δ > 0 to be chosen later. By standard properties
+of E = Lp (φ), there exists m ∈ N and an isometry U : ℓm
+p → E such that for each j, there
+exists fj ∈ ℓm
+with
+kU(f
+)
+−
+a
+k
+<
+δ.
+Similarly,
+there
+exists a contraction V : E → ℓm
+j
+j
+p
+p
+such that (1 − δ)kbi k ≤ kV (bi )k ≤ (1 + δ)kbi k for each i.
+Define u : X → B(ℓm
+p ) by u(x) = V xU for x ∈ X. A simple calculation shows that u
+is a p-complete contraction, as kUkkV k ≤ 1. Then
+k(u)n (x)k
+
+n
+X
+j=1
+
+kfj k
+
+p
+
+1/p
+
+≥
+
+n
+n
+X
+X
+
+V xij U(fj )
+
+j=1
+
+i=1
+
+p 1/p
+
+≥ kxkn − 2ǫ,
+
+P
+if δ > 0 is sufficiently small. Similarly, if δ > 0 is sufficiently small, then nj=1 kU(fj )kp ≤
+Pn
+p
+j=1 kaj k + ǫ ≤ 1 + ǫ. Hence k(u)n (x)km can be chosen to be arbitrarily close to kxkn ,
+as required.
+The following was communicated to us by Christian Le Merdy. Suppose that X ⊆
+B(Lp (φ)) for some measure φ, and that X is finite dimensional with Mn,1 (X) = ℓnp (X)
+for each n. Pick ǫ > 0, and let (x1 , . . . , xn ) be an ǫ-dense subset of the unit sphere of X
+(which exists as X is finite dimensional). Then
+n
+X
+k=1
+
+kxk kp
+
+1/p
+
+= k(xk )kMn,1 (X) := sup
+
+n
+n X
+k=1
+
+kxk (w)kp
+
+1/p
+
+o
+: w ∈ Lp (φ), kwk ≤ 1 .
+
+There hence exists wǫ ∈ Lp (φ) with kwǫ k = 1 and kxk (wǫ )k ≥ kxk k − ǫ = 1 − ǫ for each
+k. Define Tǫ : X → Lp (φ) by T (x) = x(wǫ ) for x ∈ X. For x ∈ X with kxk = 1, let
+kx − xk k < ǫ, so that
+1 = kxk ≥ kTǫ (x)k = kx(wǫ )k > kxk (wǫ )k − ǫ ≥ 1 − 2ǫ.
+By homogeneity, (1 − 2ǫ)kxk ≤ kTǫ (x)k ≤ kxk for each x ∈ X. A simple ultrapower
+argument then shows that we may construct an isometry X → Lp (ψ) for some measure
+ψ (recall that an ultrapower of Lp (φ) is equal to Lp (ψ) for some ψ).
+m
+Now let E ⊆ ℓm
+p be some subspace. We give ℓp the p-operator space structure given
+m
+m
+by the identification ℓm
+p = B(C, ℓp ), and then make E a subspace. Then Mn,1 (ℓp ) ⊆
+m
+n
+m
+n m
+B(C, ℓp ⊗p ℓp ), so that Mn,1 (ℓp ) = ℓp (ℓp ), and similarly for E. In particular,
+m
+n m
+n
+n m
+Mn,1 (ℓm
+p /E) = Mn,1 (ℓp )/Mn,1 (E) = ℓp (ℓp )/ℓp (E) = ℓp (ℓp /E).
+m
+So, if ℓm
+p /E ⊆ B(Lp (φ)) for some measure φ, then ℓp /E ⊆ Lp (ψ) for some measure ψ.
+However, for suitable chosen E, this is nonsense. In particular, there exist p-operator
+spaces X (which may be finite-dimensional) such that κX is not a p-complete isometry.
+
+Lemma 4.5. Let X and Y be p-operator spaces, and let u ∈ CB p (X, Y ). Then u′ ∈
+CB p (Y ′ , X ′ ) and ku′kpcb ≤ kukpcb.
+7
+
+Proof. This follows as for operator spaces, see [9, Proposition 3.2.2]. We cannot conclude
+that ku′ kpcb = kukpcb because of the problems we encountered above.
+Combining Theorem 4.3 and Proposition 4.4, we see that for every p-operator space
+X, we have that κX ′ : X ′ → X ′′′ is a p-complete isometry. Actually, there is a much
+easier way to see this result. A simple calculation shows that κ′X κX ′ = IX ′ , and as the
+identity map if a p-complete isometry, so also must κX ′ be, as by the lemma, κ′X is a
+p-complete contraction.
+Let X and Y be p-operator spaces, and let u ∈ CB p (X, Y ). The u is a p-complete
+quotient map if, for each n, (u)n takes the open unit ball of Mn (X) onto the open unit
+ball of Mn (Y ).
+Lemma 4.6. Let X and Y be p-operator spaces, and let u : X → Y be a p-complete
+quotient map. Then u′ : Y ′ → X ′ is a p-complete isometry.
+Proof. Let µ ∈ Mn (Y ′ ) and ǫ > 0, so that for some m, there exists y ∈ Mm (Y ) with
+kykm < 1 and |hhµ, yii| ≥ kµkn − ǫ. By assumption, we can find x ∈ Mm (X) with
+kxkm < 1 and u(x) = y, and so
+k(u′ )n (µ)kn ≥ khhµ, u(x)iik ≥ kµkn − ǫ,
+which, as ǫ > 0 was arbitrary, shows that k(u′ )n (µ)kn = kµkn , as required.
+The lack of a suitable Hahn-Banach theorem for p-operator spaces (when p = 2 we
+have the Arveson-Wittstock theorem [9, Theorem 4.1.5]) means that we cannot show the
+converse to the above.
+We define subspaces of p-operator spaces in the obvious way. Given a p-operator space
+X and a closed subspace Y ⊆ X, we define a norm on Mn (X/Y ) by identifying this space
+with Mn (X)/Mn (Y ). Then, as for operator spaces (see [9, Proposition 3.11]) it is easy to
+check that X/Y becomes a p-operator space, and that the quotient map π : X → X/Y
+is a p-complete quotient map. The above lemma then tells us that π ′ : (X/Y )′ → X ′ is
+a p-complete isometry. A simple calculation shows that the image of π ′ is
+Y ⊥ := {µ ∈ X ′ : hµ, yi = 0 (y ∈ Y )},
+so that we may identify (X/Y )′ with Y ⊥ p-completely isometrically. Again, we have no
+such identification of Y ′ with a suitable quotient of X ′ .
+4.2
+
+Tensor products
+
+We define the p-operator space projective tensor norm on the tensor product of two poperator space X and Y to be
+n
+o
+kτ k∧ = inf kαkkukkvkkβk : τ = α(u ⊗ v)β
+(τ ∈ Mn (X ⊗ Y )).
+Here we let u ∈ Mr (X) and v ∈ Ms (Y ), so that u ⊗ v ∈ Mr×s (X ⊗ Y ) in a natural way,
+and we take α ∈ Mn,r×s and β ∈ Mr×s,n , so that α(u ⊗ v)β ∈ Mn (X ⊗ Y ) as required.
+This is exactly the definition for operator spaces, except that as above, we evaluate kαk
+as a member of B(ℓnp , ℓps×r ), and similarly kβk. We shall prove below that k · k∧ gives
+b p Y the completion.
+X ⊗ Y an abstract p-operator space structure. Denote by X ⊗
+
+Proposition 4.7. Let X be a vector space, and for each n, let k · kn : Mn (X) → [0, ∞)
+be a map such that:
+′
+D∞
+for u ∈ Mn (X) and v ∈ Mm (X), we have that ku ⊕ vkn+m ≤ max(kukn , kvkm );
+
+8
+
+Mp for u ∈ Mm (X), α ∈ Mn,m and β ∈ Mm,n , we have that kαuβkn ≤ kαkkukmkβk.
+Then each k·kn is a norm, and the completion of X becomes an abstract p-operator space.
+Proof. This follows exactly as for operator spaces, [9, Proposition 2.3.6].
+Proposition 4.8. Let X and Y be p-operator spaces. Then k · k∧ induces a p-operator
+space structure on X ⊗ Y . Furthermore, k · k∧ is the largest such p-operator space norm
+with the additional property that ku ⊗ vk ≤ kukr kvks for u ∈ Mr (X) and v ∈ Ms (Y ).
+Proof. This follows as for operator space (see [9, Theorem 7.1.1]) with minor alterations.
+In [9], the authors use the C∗ -identity, in the p = 2 case, to estimate the norm of a matrix
+α ∈ Mr,s = B(ℓsp , ℓrp ) of the block form
+
+
+α1 0 0 0
+α=
+.
+0 0 0 α2
+However, we get the entirely elementary estimate that kαk ≤ max(kα1 k, kα2 k), which is
+all that is required.
+Let X, Y and Z be p-operator spaces, and let ψ : X × Y → Z be a bilinear map. We
+define bilinear maps
+
+(ψ)r,s;t,u : Mr,s (X) × Mt,u (Y ) → Mr×t,s×u (Z); (x, y) 7→ ψ(xi,j , yk,l) .
+Then we let (ψ)r;s = (ψ)r,r;s,s, and define
+
+kψkpcb = sup{k(ψ)r;sk : r, s ∈ N}.
+This leads to the definition of CBp (X ×Y, Z), which can be turned into a p-operator space
+in the same way as for CB p .
+Proposition 4.9. Let X, Y and Z be operator spaces. Then we have natural completely
+isometric identifications
+p
+
+b Y, Z) = CB p (X × Y, Z) = CBp (X, CB p (Y, Z)).
+CBp (X ⊗
+
+Proof. This follows as for operator spaces, see [9, Proposition 7.1.2].
+p
+
+b Y )′ = CB p (X, Y ′ ). As for operator spaces (see
+We hence see that, for example, (X ⊗
+b pY = Y ⊗
+b p X naturally, and that the
+[9, Chapter 7]), we can now easily show that X ⊗
+b p is associative. Furthermore, if ui : Xi → Yi are complete contractions for
+operator ⊗
+b p X2 → Y 1 ⊗
+b p Y2 .
+i = 1, 2, then u1 ⊗ u2 extends to a complete contraction X1 ⊗
+Proposition 4.10. Let X, Y, X1 and Y1 be p-operator spaces, and let u : X → X1 and
+b p Y → X1 ⊗
+b p Y1 is also a
+v : Y → Y1 be p-complete quotient maps. Then u ⊗ v : X ⊗
+p-complete quotient map. Furthermore, ker(u ⊗ v) is the closure of the space
+b p Y.
+(ker u) ⊗ Y + X ⊗ (ker v) ⊆ X ⊗
+
+Proof. A careful examination of the proof for operator spaces, [9, Proposition 7.1.7],
+shows that the proof is equally valid for p-operator spaces.
+9
+
+5
+
+Algebras
+
+In this section, we shall study weak∗ -closed subalgebras of B(E) for an SQp space E.
+b
+The starting point is to look at B(E) itself, and in particular, its predual E ′ ⊗E.
+Let φ be a measure, and consider the space N (Lp (φ)) of nuclear operators on Lp (φ),
+so that N (Lp (φ))′ = B(Lp (φ)) as explained above. Thus N (Lp (φ)) carries a natural
+p-operator space structure by duality.
+Lemma 5.1. With notation as above, B(Lp (φ)) = N (Lp (φ))′ p-completely isometrically.
+Proof. To ease notation, write N = N (Lp (φ)) and B = B(Lp (φ)). By definition, for
+τ ∈ Mn (N ), we have that
+kτ kn = sup{khhτ, T iik : m ∈ N, T ∈ Mm (B), kT km ≤ 1}.
+Here we have identified Mn (N ) with a subspace of Mn (B′ ) = CB p (B, Mn ), and it is
+easy to see that this subspace coincides with the space CB σp (B, Mn ) of weak∗ -continuous
+p-completely bounded maps from B to Mn .
+For T ∈ Mn (B), let kT kN ′ be the norm of T considered as a member of Mn (N ′) =
+CB p (N , Mn ), so that
+kT kN ′ = sup{khhτ, T iik : m ∈ N, τ ∈ Mm (N ), kτ k ≤ 1} ≤ kT k.
+To show the converse, for ǫ > 0, we wish to find τ ∈ Mm (N ) = CB σp (B, Mn ) with
+|hhτ, T ii| ≥ kT k − ǫ.
+By Proposition 4.4, we know that there exists τ ∈ CB p (B, Mm ) with this property.
+Following that proof, we see that τ is defined to be τ (T ) = V T U for T ∈ B, for suitable
+m
+U : ℓm
+p → Lp (φ) and V : Lp (φ) → ℓp . A simple calculation shows that such a map is
+σ
+actually in CB p (B, Mn ), which completes the proof.
+It will be useful to have a more concrete description of the norm on N (Lp (φ)). For
+ease of notation, let N = N (Lp (φ)) and B = B(Lp (φ)). Let n ∈ N and τ ∈ Mn (N ).
+Then, as above, kτ kn = sup{khhT, τ iik : T ∈ Mm (B), kT km ≤ 1}. For T ∈ Mm (B), we
+have that
+n X
+m X
+n X
+m
+n X
+o
+X
+X
+′
+khhT, τ iik = sup
+βki hTkl , τij iαlj :
+|αlj |p ≤ 1,
+|βki |p ≤ 1 .
+i=1 k=1 j=1 l=1
+
+l,j
+
+k,i
+
+P
+(ij)
+(ij)
+b p (φ) for each i, j. Treat T = (Tkl ) ∈
+⊗ xr ∈ Lp′ (φ)⊗L
+Suppose that τij = ∞
+r=1 µr
+P
+m
+Mm (B) as an operator on ℓp ⊗p Lp (φ), given by T (δl ⊗ x) = m
+k=1 δk ⊗ Tkl (x). Then
+khhT, τ iik = sup
+
+∞
+n XX
+
+βki hµr(ij) , Tkl (xr(ij) )iαlj :
+
+i,j,k,l r=1
+
+= sup
+= sup
+
+∞
+n XX
+
+n
+
+X
+
+|αlj |p ≤ 1,
+
+i,j,k,l r=1
+∞
+XX
+
+:
+
+X
+
+p
+
+|αlj | ≤ 1,
+
+l,j
+
+hηi ⊗ µr(ij) , T (γj ⊗ xr(ij) )i
+
+:
+
+i,j r=1
+
+X
+
+′
+
+|βki |p ≤ 1
+
+k,i
+
+l,j
+
+hβki δk∗ ⊗ µr(ij) , T (αlj δl ⊗ xr(ij) )i
+
+X
+
+o
+
+X
+
+|βki | ≤ 1
+
+p′
+
+o
+
+p′
+
+k,i
+
+p
+
+kγj k ≤ 1,
+
+j
+
+X
+
+o
+
+kηi k ≤ 1 ,
+
+i
+
+m
+m
+where we have (ηi ) ⊆ ℓm
+p′ and (γj ) ⊆ ℓp . Thus, by the usual duality between N (ℓp ⊗p
+m
+Lp (φ)) and B(ℓp ⊗p Lp (φ)), we see that
+
+kτ kn = sup
+
+∞ X
+n
+n X
+
+r=1 i,j=1
+
+ηi ⊗ µr(ij)
+
+
+
+⊗
+
+γj ⊗ xr(ij)
+10
+
+
+
+π
+
+:
+
+X
+i
+
+p′
+
+kηi k ≤ 1,
+
+X
+j
+
+p
+
+o
+
+kγj k ≤ 1 , (1)
+
+where now m is also free to vary.
+Let Nnp = N (ℓnp ), so by the lemma, (Nnp )′ = B(ℓnp ) = Mn . For a p-operator space X,
+we hence have that
+p
+
+In particular,
+
+b X)′ = CBp (X, (Nnp )′ ) = CBp (X, Mn ) = Mn (X ′ ).
+(Nnp ⊗
+p
+
+b Nmp )′ = Mn ((Nmp )′ ) = Mn (Mm ) = Mn×m ,
+(Nnp ⊗
+
+and so, as everything is finite-dimensional,
+p
+
+completely isometrically.
+
+p
+b Nmp = Nn×m
+Nnp ⊗
+,
+
+Proposition 5.2. We have a natural completely isometric identification
+p
+
+b N (ℓp ) = N (ℓp ⊗p ℓp ).
+N (ℓp )⊗
+
+Proof. We follow the proof of [9, Proposition 7.2.1]. For n ∈ N, let ιn : ℓnp → ℓp be the
+inclusion onto the first n co-ordinates, and let pn : ℓp → ℓnp be the natural projection.
+Thus the maps
+jn : N (ℓnp ) → N (ℓp ); τ 7→ ιn τ pn ,
+Pn : N (ℓp ) → N (ℓnp ); σ 7→ pn σιn ,
+are, respectively, a complete isometry and a complete quotient map such that Pn jn is the
+identity. Thus jn Pn is a completely contractive projection of N (ℓp ) onto Nnp .
+For n, m, we have the commutative diagram
+p
+
+/ N (ℓn ⊗p ℓm )
+
+b Npm
+Npn ⊗
+
+p
+
+p
+
+jn ⊗jm
+
+
+
+
+/ N (ℓp ⊗p ℓp )
+
+p
+
+b N (ℓp )
+N (ℓp )⊗
+
+As above, we know that the top row is a complete isometry. From the previous paragraph,
+we know that jn ⊗jm is a complete isometry, and similarly, the right column is a complete
+b p N (ℓp ), and the
+isometry. The union of the spaces Npn ⊗ Npm is norm dense in N (ℓp )⊗
+union of the spaces N (ℓnp ⊗p ℓm
+p ) is norm dense in N (ℓp ⊗p ℓp ). Hence, as all the maps
+are coherent, we conclude that the bottom row must also be a complete isometry, as
+required.
+Proposition 5.3. Let φ and λ be measures. We have a natural completely isometric
+identification
+b p N (Lp (λ)) = N (Lp (φ × λ)).
+N (Lp (φ))⊗
+
+Proof. Spaces of the form Lp (µ) admit a net of subspaces (Ei ) whose union is dense, and
+such that each Ei is 1-complemented, and isometric to ℓnp for some n. Hence we may
+directly adapt the above proof.
+
+Suppose that such a net of subspaces (Ei ) exists for some E ∈ SQp . Then it is easily
+seen that E is a Lgp,1 space, as defined in [7, Section 23]. By [7, Theorem 23.2], E is thus
+isometric to a 1-complemented subspace of some Lp space, and is thus isometric to an Lp
+space (see [38]). Hence the above proposition is the best we can do, at least using this
+method of proof.
+11
+
+We wish to further study the norm on Mn (N (E)), for E ∈ SQp . Suppose that E has
+the approximation property (eventually, we shall have to assume that E = Lp (φ) anyway)
+so that K(E)′ = N (E). Define Tn (K(E)) to be the vector space Mn (K(E)) together with
+the norm defined by, for K = (kij )ni,j=1,
+ ′o
+1/p  X
+n
+X
+′ 1/p
+,
+|βik |p
+|αik |p
+kKkTn (K(E)) = inf kT km
+i,k
+
+i,k
+
+whereP
+we take the infimum over m ∈ N and T ∈ Mm (K(E)) such that for each i, j,
+kij = m
+k,l=1 βki Tkl αlj . We define a bilinear mapping Mn (N (E)) × Tn (K(E)) → C by
+hτ, Ki =
+
+n
+X
+
+
+τ = (τi,j ) ∈ Mn (N (E)), K = (kij ) ∈ Tn (K(E)) .
+
+hτij , Kij i
+
+i,j=1
+
+By formula (1) it is immediate that |hτ, Ki| ≤ kτ kn kKkTn (K(E)) .
+Let Γ ∈ Tn (K(E))′ , and for each i, j, define τij ∈ N (E) by hτij , ki = hΓ, δij ⊗ ki for
+k ∈ K(E). Here δij ⊗ k ∈ Tn (K(E)) is the matrix with k in the (i, j) entry, and 0
+elsewhere. Then kδij ⊗ kkTn (K(E)) ≤ kkk, so that τij is well-defined, and kτij k ≤ kΓk. Let
+P (ij)
+(ij)
+τ = (τij ) ∈ Mn (N (E)). Let τij = r µr ⊗ xr for each i, j. Then let T ∈ Mm (K(E)),
+so that
+∞
+n XX
+o
+X
+X
+′
+khhT, τ iik = sup
+|αlj |p ≤ 1,
+|βki |p ≤ 1
+βki hµr(ij) , Tkl (xr(ij) )iαlj :
+i,j,k,l r=1
+
+l,j
+
+k,i
+
+= |hτ, Ki|,
+Pm
+By definition,
+where K = (kij ) ∈ Tn (K(E)) is defined by kij =
+k,l=1 βki Tkl αlj .
+kKkTn (K(E)) ≤ 1, so by the definition of Mn (N (E)), we conclude that Tn (K(E))′ =
+Mn (N (E)) isometrically. Here we move from taking a supremum over Mm (B(E)) to
+Mm (K(E)), which we may do by approximation, as E has the (metric) approximation
+property.
+Define Tn (B(E)) in a similar way to the definition of Tn (K(E)). Given T = (Tij ) ∈
+Mn (B(E)) and τ = (τij ) ∈ Mn (N (E)), so that we see that |hT, τ i| ≤ kT kn kτ kn immediately. Proceeding as above, we may at least identify Mn (N (E))′ with Tn (B(E)) as vector
+spaces.
+Proposition 5.4. Let φ be a measure, and let E = Lp (φ). Then Mn (N (E))′ = Tn (B(E))
+isometrically.
+Proof. Suppose firstly that E is finite-dimensional (that is, E = ℓN
+p for some N). Then
+B(E) = K(E), and as the space Mn (N (E)) is finite-dimensional, we see that Mn (N (E))′ =
+Tn (B(E)). The general case then follows by a finite-dimensional decomposition argument,
+as used in Proposition 5.2.
+Indeed, let F ⊆ E be a 1-complemented finite-dimensional subspace. Thus N (ℓm
+p ⊗p
+F ) ⊆ N (ℓm
+⊗
+E)
+isometrically,
+for
+each
+m.
+It
+hence
+follows
+that
+M
+(N
+(F
+))
+⊆
+M
+(N
+(E))
+p
+n
+n
+p
+′
+′
+isometrically, and so the natural map Mn (N (E)) → Mn (N (F )) is a quotient map.
+Similarly, we may check that the natural map Tn (B(E)) → Tn (B(F )) (induced by the
+projection of E onto F ) is a quotient map. Thus we have the following diagram
+Mn (N (F ))′ o
+
+Mn (N (E))′
+
+O
+
+O
+
+∼
+=
+
+Tn (B(F )) o
+
+ψ
+φF
+
+12
+
+Tn (B(E)).
+
+The map on the left is norm-decreasing, while the map on the right is an isometric
+isomorphism. Let T ∈ Tn (B(E)), and we may easily check that
+kT kTn (B(E)) = sup{kφF (T )kTn (B(F )) : F ⊆ E}.
+The supremum is taken over 1-complemented subspaces of E, of course. A similar equality
+holds for ψ(T ), and hence it follows that kψ(T )kMn(N (E))′ = kT kTn (B(E)) , as required.
+As before, this method of proof does not readily generalise to spaces other than Lp (φ).
+5.1
+
+General weak∗ -closed algebras
+
+Let E = Lp (φ) for some measure φ, and let A ⊆ B(E) be a weak∗ -closed algebra. The
+predual of A, denoted A∗ , may be identified with the quotient A∗ = N (E)/⊥ A, where
+⊥
+
+A = {τ ∈ N (E) : ha, τ i = 0 (a ∈ A)}.
+
+Clearly A carries a canonical p-operator space structure, and we can use this to induce a
+p-operator space structure on A∗ . We shall call this the dual structure on A∗ .
+Proposition 5.5. Let A ⊆ B(Lp (φ)) be a weak∗-closed subalgebra, for some measure φ.
+Give A∗ the dual structure. Then A′∗ = A p-completely isometrically.
+Proof. This follows in an analogous way to the proof of Lemma 5.1. To be precise, let
+T ∈ Mn (A) and ǫ > 0. Then there exists m ∈ N and maps U : ℓm
+p → Lp (φ) and
+V : Lp (φ) → ℓm
+such
+that
+kUk
+=
+kV
+k
+=
+1
+and,
+if
+τ
+∈
+CB
+(A,
+M
+p
+m ) is defined by
+p
+τ (a) = V aU, then khha, τ iik ≥ (kak − ǫ)kτ k.
+Define σ ∈ Mm (A∗ ) = CB σp (A, Mm ) by setting
+σij = τij + ⊥ A ∈ N (Lp (φ))/⊥ A = A∗
+
+(1 ≤ i, j ≤ m).
+
+Then hha, τ ii = hha, σii, and we claim that kσk ≤ kτ k, which will complete the proof. To
+show this claim, it suffices to show that as an operator in CB p (A, Mm ), σ is a contraction.
+This is immediate however, as σ agrees with τ on A.
+Notice A∗ is also a quotient of N (E), and so we could define a p-operator space
+structure on A∗ by insisting that the quotient map π : N (E) → A∗ is a p-complete
+quotient mapping. We shall call this the quotient structure. By Lemma 4.6, when A∗
+has the quotient structure, the inclusion π ′ : A = A′∗ → N (E)′ = B(E) is a p-complete
+isometry. Thus A carries the same p-operator space structure, irrespective of the poperator space structure put on A∗ . We also see that, in general, the quotient norm
+dominates the dual norm on Mn (A∗ ) for each n. When p = 2, we may immediate
+conclude that the two structures on A∗ coincide, but for other values of p, the lack of a
+suitable Hahn-Banach result means that we cannot conclude this. We shall later show
+that this problem seems to have some link with amenability (see Theorem 7.1), a result
+we prepare for now.
+Let E = Lp (φ) for some measure φ. From Proposition 5.4, we know that Mn (N (E))′ =
+Tn (B(E)) isometrically. We may regard (π)n as a map from Mn (N (E)) to Mn (A∗ ),
+which is defined to be a quotient map when A∗ carries the quotient structure. Thus
+(π)′n : Mn (A∗ )′ → Mn (N (E))′ = Tn (B(E)) is an isometry which maps onto (ker(π)n )⊥ .
+It is easy to see that τ ∈ Mn (N (E)) lies in ker(π)n if and only if τij ∈ ker π for each i, j.
+Hence it follows that T ∈ Tn (B(E)) lies in the image of (π)′n if and only if Tij ∈ A for
+each i, j.
+13
+
+From the definition of Tn (B(E)), we see that the quotient structureP
+norm on Mn (A∗ )
+may be computed by considering matricies T = (Tij ) such that Tij = k,l βik Skl αlj ∈ A
+for some S ∈ Mm (B(E)) of norm one, and suitable α and β. By definition, the dual
+structure norm may be computed by exactly the same method, only now we must ensure
+that Skl ∈ A for each k, l, and not only that Tij ∈ A for each i, j.
+Proposition 5.6. Let A and A∗ be as above, and suppose that there is a p-completely
+contractive projection from B(E) onto A. Then the two p-operator space structures on
+A∗ coincide.
+P
+Proof. This is immediate, as given T = (Tij ) with Tij = k,l βik Skl αlj ∈ A for each i, j,
+P
+then we have that P (Tij ) = k,l βik P (Skl )αlj ∈ A, where P (Skl ) ∈ A for each k, l. As
+k(P (Skl ))kn = k(P )n (S)kn ≤ kP kpcbkSkn = kSkn , the claim follows.
+
+6
+
+Tensor products of algebras
+
+For two von Neumann algebras R and S, there is a natural tensor product of their preduals
+R∗ and S∗ such that R∗ ⊗ S∗ is the predual of the von Neumann algebra tensor product
+¯
+b 2 S∗ agrees with
+R⊗S.
+A key fact about operator spaces ([9, Theorem 7.2.4]) is that R∗ ⊗
+¯
+the predual of R⊗S.
+In this section, we shall explore how this result is proved, and shall
+lay the foundations for analogous proofs, in the p 6= 2 case, in some rather special cases.
+We shall now study Slice Maps, following the presentation in [9, Section 7.2]. Let
+φ1 , φ2 be measures, and set E = Lp (φ1 ) and F = Lp (φ2 ). Let w1 ∈ N (E), so that we
+have a map w1 ⊗ I : B(E) ⊗ B(F ) → B(F ) given by (w1 ⊗ I)(T ⊗ S) = hT, w1 iS.
+Lemma 6.1. There exists a weak∗ -continuous map R(w1 ) : B(E ⊗p F ) → B(F ) such
+that R(w1 ), when restricted to B(E) ⊗ B(F ), agrees with w1 ⊗ I. Furthermore, R(w1 ) is
+p-completely bounded with kR(w1 )kpcb = kw1 k.
+Proof. For u ∈ B(E ⊗p F ), define R(w1 )(u) ∈ B(F ) = N (F )′ by
+hR(w1 )(u), τ i = hu, w1 ⊗ τ i
+
+(τ ∈ N (F )).
+
+Then clearly R(w1 )(u) ∈ B(F ) and kR(w1 )(u)k ≤ kukkw1k. Obviously R(w1 ) : B(E ⊗p
+F ) → B(F ) is linear, and is thus a bounded operator which clearly extends w1 ⊗ I.
+Furthermore, we may define r(w1 ) : N (F ) → N (E ⊗p F ) by
+r(w1)(τ ) = w1 ⊗ τ ∈ N (E) ⊗ N (F ) ⊆ N (E ⊗p F )
+
+(τ ∈ N (F )),
+
+and then we clearly see that r(w1 )′ = R(w1 ), so that R(w1 ) is weak∗ -continuous.
+b p N (F ) = N (E⊗p F ), and so B(E⊗p F ) = CB p (N (E), B(F ))
+By Proposition 5.3, N (E)⊗
+p-completely isometrically. Concretely, this second identification is given as follows. For
+u ∈ B(E ⊗p F ), we define Λ(u) ∈ CBp (N (E), B(F )) by
+Λ(u)(w1) = R(w1 )(u)
+
+(w1 ∈ N (E)).
+
+Let U ∈ Mn (B(E ⊗p F )) so that (R(w1 ))n (U) ∈ Mn (B(F )). Then
+(R(w1 ))n (U) = (R(w1 )(Uij )) = (Λ(Uij )(w1 )) = (Λ)n (U)(w1 ),
+so that k(R(w1 ))n (U)k = k(Λ)n (U)(w1 )k ≤ kΛkpcbkUkkw1 k = kUkkw1 k, and so k(R(w1 ))n k ≤
+kw1 k, implying that kR(w1 )kpcb ≤ kw1 k. Clearly then kR(w1 )kpcb = kw1 k, as required.
+14
+
+Similarly, we may work “on the left”, leading to the definition of L(w2 ) : B(E ⊗p F ) →
+B(E) for w2 ∈ N (F ).
+¯ to be the
+Given weak∗ -closed subalgebras A ⊆ B(E) and B ⊆ B(F ), we define A⊗B
+∗
+weak -closure of A ⊗ B in B(E ⊗p F ) = B(Lp (φ1 × φ2 )). We define the Fubini product
+A ⊗F B to be the subspace
+{u ∈ B(E ⊗p F ) : R(w1 )(u) ∈ B, L(w2 )(u) ∈ A (w1 ∈ N (E), w2 ∈ N (F ))}.
+¯ ⊆ A ⊗F B.
+As R(w1 ) and L(w2 ) are weak∗ -continuous, we immediately see that A⊗B
+¯
+In general, we can only say a little about A⊗B.
+Let w1 ∈ N (E), and consider the
+∗
+¯
+map R(w1 ) restricted to A⊗B, which by weak -continuity maps into B. Suppose that
+w2 ∈ N (E) is such that w1 − w2 ∈ ⊥ A. Then, for any τ ∈ N (F ), clearly (w1 − w2 ) ⊗ τ
+annihilates A ⊗ B, and so
+hR(w1 − w2 )(T ), τ i = hT, (w1 − w2 ) ⊗ τ i = 0
+
+¯
+(T ∈ A⊗B).
+
+¯ B), and similarly
+Hence R becomes a well-defined map N (E)/⊥ A = A∗ → CB p (A⊗B,
+for L.
+¯ → (A∗ ⊗
+b p B∗ )′ = CB p (B∗ , A) by
+Now define a map δ : A⊗B
+hδ(T ), τ ⊗ σi = hR(τ )(T ), σi = hL(σ)(T ), τ i
+
+¯ τ ∈ A∗ , σ ∈ B∗ ).
+(T ∈ A⊗B,
+
+b p B∗ )′ with CB p (B∗ , A), instead of CBp (A∗ , B), for convenience, as
+Here we identify (A∗ ⊗
+above we have been working mainly with the map R, and not L. The other choice follows
+by symmetry, of course.
+Proposition 6.2. With notation as above, and giving A∗ and B∗ the dual structures, we
+have that δ is a p-complete contraction.
+¯
+Proof. Let T ∈ Mn (A⊗B),
+let σ ∈ Mm (B∗ ), and let a = ((δ)n (T ))m (σ) ∈ Mn×m (A).
+Notice that
+aik,jl = δ(Tij )(σkl ) = L(σkl )(Tij )
+
+(1 ≤ i, j ≤ n, 1 ≤ k, l ≤ m).
+
+We shall, for the proof, give A∗ the quotient structure in order to evaluate the norm on
+Mn×m (A). Let τ ∈ Mr (A∗ ), and let ǫ > 0. We may find τ̂ ∈ Mr (N (E)) such that τ̂ maps
+to τ , and kτ̂ kr ≤ kτ kr + ǫ. As in the proof of Lemma 6.1, we p-completely isometrically
+identify B(E ⊗p F ) with CB p (N (E), B(F )) by the map Λ. Then we have that
+khha, τ ik = hhL(σkl )(Tij ), τst ii = hhR(τst )(Tij ), σkl ii = hhΛ(Tij )(τ̂st ), σkl ii
+≤ ((Λ)n (T ))r (τ̂ ) n×r kσkm ≤ ((Λ)n (T )) n kτ̂ kr kσkm
+≤ kΛkpcbkT kn kτ̂ kr kσkm ≤ kT kn kσkm (kτ kr + ǫ).
+As τ was arbitrary, we see that kakn×m ≤ kT kn kσkm . As σ was arbitrary, we see that
+k(δ)n (T )kpcb ≤ kT kn . Finally, as T was arbitrary, we conclude that δ is a p-complete
+contraction, as required.
+Now give A∗ and B∗ the quotient structures. Then by Proposition 4.10, the obvious
+map
+b p N (F ) → A∗ ⊗
+b p B∗
+π∗ : N (E)⊗
+
+is a p-complete quotient map. Thus
+
+is a p-complete isometry.
+
+b p B∗ )′ → B(E ⊗p F )
+π := π∗′ : (A∗ ⊗
+15
+
+Theorem 6.3. With notation as above, the map π is a weak∗ -homeomorphic p-completely
+isometric map with range equal to A ⊗F B. Furthermore, π takes A ⊗ B, defined to be
+b p B∗ )′ , onto A⊗B.
+¯
+the weak∗ -closure of A ⊗ B in (A∗ ⊗
+b p which we established
+Proof. This follows as for operator spaces (given properties of ⊗
+in Proposition 4.10), see [9, Proposition 7.2.3].
+Finally, we study maps on algebras, and links to complete boundedness.
+
+Theorem 6.4. Let φ1 and φ2 be measures, and let E = Lp (φ1 ) and F = Lp (φ2 ). Let
+A ⊆ B(E) be a weak∗-closed algebra, and let M ∈ CB p (A) be weak∗ -continuous. For any
+¯
+weak∗ -closed algebra B ⊆ B(F ), there exists a weak∗-continuous map M̂ ∈ B(A⊗B)
+such
+that M̂ (a ⊗ b) = M(a) ⊗ b for a ∈ A and b ∈ B, and kM̂k ≤ kMkpcb .
+Proof. We may suppose that φ1 = φ2 is the counting measure on N. The general case
+will follow in the same way as Proposition 5.3 follows from Proposition 5.2. Hence
+E = F = ℓp .
+Let Pn : ℓp → ℓnp be the projection onto the first n coordinates, and ιn : ℓnp → ℓp be
+n
+¯
+the canonical inclusion map. Define αn : B(ℓp (N × N)) → B(ℓp )⊗B(ℓ
+p ) = Mn (B(ℓp )) by
+
+αn (T ) = L(Pn′ (δi∗ ) ⊗ ιn (δj ))(T ) ij
+(T ∈ B(ℓp (N × N)), 1 ≤ i, j ≤ n).
+P
+Let x = (xj )nj=1 ⊆ ℓp and µ = (µi )ni=1 ⊆ ℓp′ , and define y = nj=1 xj ⊗ ιn (δj ) ∈ ℓp ⊗p ℓp
+P
+and λ = ni=1 µi ⊗ Pn′ (δi∗ ). Then
+n
+n
+X
+
+1/p
+X
+kyk = (I ⊗ ιn )
+xj ⊗ δj
+≤
+kxj kp
+,
+p′
+
+and similarly kλk ≤
+|hµ, αn (T )(x)i| =
+
+j=1
+
+P
+
+i kµi k
+
+n
+X
+
+p′
+
+j=1
+
+. Then
+
+hµi , L(Pn′ (δi∗ ) ⊗ ιn (δj ))(T )(xj )i
+
+i,j=1
+
+=
+
+n
+X
+
+hT,
+
+
+
+(µi ⊗ xj ) ⊗ Pn′ (δi∗ ) ⊗ ιn (δj ) i
+
+i,j=1
+
+= |hT, λ ⊗ yi| ≤ kT k
+
+n
+X
+i=1
+
+kµi kp
+
+= hT,
+
+n
+X
+
+(µi ⊗ Pn′ (δi∗ )) ⊗ (xj ⊗ ιn (δj ))i
+
+i,j=1
+
+n
+ ′ X
+′ 1/p
+
+kxj kp
+
+j=1
+
+1/p
+
+.
+
+Thus kα(T )k ≤ kT k, so that α is a contraction. It is easy to show that α is weak∗ continuous. We have defined α in such a way that α(T ⊗S) = T ⊗Pn Sιn for S, T ∈ B(ℓp ).
+In a similar way, we may define a weak∗ -continuous contraction β : Mn (B(ℓp )) →
+B(ℓp (N × N)) such that β(T ⊗ S) = T ⊗ ιn SPn for T ∈ B(ℓp ) and S ∈ Mn .
+¯
+By weak∗ -continuity, we see that αn (T ) ∈ Mn (A) for T ∈ A⊗B(ℓ
+p ). As M ∈ CB p (A),
+¯
+by definition, we have that (M ⊗ In )αn : A⊗B(ℓ
+p ) → Mn (A) is bounded, with k(M ⊗
+¯
+¯
+In )αn k ≤ kMkpcb. Thus βn (M ⊗ In )αn : A⊗B(ℓ
+)
+p → A⊗B(ℓ
+p ) is bounded with kβn (M ⊗
+∗
+In )αn k ≤ kMkpcb. As αn , βn and M ⊗ In are weak -continuous, so is βn (M ⊗ In )αn .
+Let (nα ) be a subnet of N such that the net βnα (M ⊗ Inα )αnα (T ) converges in the
+¯
+¯
+weak∗ -topology, for each T ∈ A⊗B(ℓ
+p ), say converging to M0 (T ) ∈ A⊗B(ℓ
+p ). Then M0
+is linear and bounded, with kM0 k ≤ kMkpcb . Then, for i, j, k, l ∈ N, a ∈ A and S ∈ B(ℓp ),
+lim hδi∗ ⊗ δj∗ , βnα (M ⊗ Inα )αnα (a ⊗ S)(δk ⊗ δl )i
+α
+
+= lim hδi∗ , M(a)(δk )ihδj∗ , ιnα Pnα Sιnα Pnα (δl )i
+α
+
+= hδi∗ , M(a)(δk )ihδj∗ , S(δl )i,
+16
+
+as eventually, ιnα Pnα (δl ) = δl and so forth. Thus
+M0 (a ⊗ S) = lim βnα (M ⊗ Inα )αnα (a ⊗ S) = M(a) ⊗ S
+α
+
+(a ∈ A, S ∈ B(ℓp )),
+
+with the limit taken in the weak∗ -topology.
+Let A∗ = N (ℓp )/⊥ A be the predual of A, and let m ∈ B(A∗ ) be such that m′ = M.
+⊥
+¯
+Let θ : A∗ ⊗ N (ℓp) → (A⊗B(ℓ
+p ))∗ = N (ℓp (N × N))/ (A ⊗ B(ℓp )) be the canonical map
+given by
+ha ⊗ S, θ(τ ⊗ σ)i = ha, τ ihS, σi
+
+(a ∈ A, S ∈ B(ℓp ), τ ∈ A∗ , σ ∈ N (ℓp )).
+
+Then θ is injective, and we claim that θ has dense range. If not, then there exists a
+¯
+non-zero T ∈ A⊗B(ℓ
+p ) such that hT, θ(τ ⊗ σ)i = 0 for τ ∈ A∗ and σ ∈ N (ℓp ). There
+6 0. By approximation, we
+hence exists x ∈ ℓp ⊗p ℓp and µ ∈ ℓp′ ⊗p′ ℓp′ with hµ, T (x)i =
+PM
+PN
+may suppose that x = n=1 xn ⊗ yn and µ = m=1 µm ⊗ λm . Then
+X
+X
+
+0 6=
+hµm ⊗ λm , T (xn ⊗ yn )i =
+hT, θ (µm ⊗ xn + ⊥ A) ⊗ (λm ⊗ yn ) i,
+n,m
+
+n,m
+
+a contradiction. For a ∈ A, S ∈ B(ℓp ), τ ∈ A∗ and σ ∈ N (ℓp ), we have that
+hM0 (a ⊗ S), θ(τ ⊗ σ)i = ha, m(τ )ihS, σi = ha ⊗ S, θ(m(τ ) ⊗ σ)i.
+¯
+We hence see that m ⊗ I extends continuously to a bounded map on (A⊗B(ℓ
+p ))∗ , and so
+∗
+∗
+by weak -density, M0 is weak -continuous.
+¯ ⊆ A⊗B(ℓ
+¯
+Finally, for a ∈ A and b ∈ B, we have that a ⊗ b ∈ A⊗B
+p ), and M0 (a ⊗ b) =
+∗
+¯
+¯ and so we
+M(a) ⊗ b. As M0 is weak -continuous, we hence see that M0 (A⊗B)
+⊆ A⊗B,
+¯ completing the proof.
+may set M̂ to be M0 restricted to A⊗B,
+
+7
+
+Figà-Talamanca-Herz algebras
+
+We shall briefly introduce the Figà-Talamanca-Herz algebras, following the notation of
+[17] (which means that, compared to some authors, we swap the indexes p and p′ ).
+Let G be a locally compact group, and let λp : G → B(Lp (G)) be the left regular
+representation, defined by
+λp (s)(f )(t) = f (s−1t)
+
+(s, t ∈ G, f ∈ Lp (G)).
+
+We shall also need to use the right regular representation, which is defined by
+ρp (s)(f )(t) = f (ts)∆G (s)1/p
+
+(s, t ∈ G, f ∈ Lp (G)),
+
+where ∆G is the modular function of G. See Section 8 for further details about group
+representations. Let C(G) be the space of continuous functions from G to C, let C00 (G) ⊆
+C(G) be the subspace of functions with compact support, and let C0 (G) be its closure.
+b p (G) → C0 (G) by
+We then define a map Λp : Lp′ (G)⊗L
+Λp (g ⊗ f )(s) = hg, λp (s)(f )i
+
+(s ∈ G, f ∈ Lp (G), g ∈ Lp′ (G)).
+
+That Λp maps into C(G) follows as λp is continuous; that Λp maps into C0 (G) follows as
+C00 (G) is dense in Lp (G) and Lp′ (G). Then Ap (G) is defined to be the coimage of Λp .
+b p (G)/ ker Λp , the
+That is, we identify the image of Λp with the Banach space Lp′ (G)⊗L
+latter defining the norm on Ap (G). As shown in [17], Ap (G) becomes a Banach algebra
+17
+
+under pointwise operations. When p = 2, A2 (G) agrees with the Fourier Algebra A(G),
+as studied in [10].
+By standard Banach space results, we see that the dual of Ap (G) may be identified
+with the space
+P Mp (G) = {T ∈ B(Lp (G)) : hT, τ i = 0 (τ ∈ ker Λp )}.
+Notice that λp (G) = {λp (s) : s ∈ G} ⊆ P Mp (G), and that the weak∗ -closure of λp (G)
+is equal to P Mp (G). It is then easy to show that P Mp (G) is a subalgebra of B(Lp (G))
+(see, for example, [26, Section 10]). When p = 2, we have that P M2 (G) = V N(G), the
+group von Neumann algebra of G. The duality between Ap (G) and P Mp (G) is
+hT, Λp (g ⊗ f )i = hg, T (f )i
+
+(T ∈ P Mp (G), g ∈ Lp′ (G), f ∈ Lp (G)).
+
+As P Mp (G) ⊆ B(Lp (G)), we see that P Mp (G) carries a natural p-operator space
+structure. As in Section 5.1, we may hence induce the dual p-operator space structure on
+Ap (G). Alternatively, we may induce the quotient structure on Ap (G), by defining the
+map Λp : N (Lp (G)) → Ap (G) to be a p-complete quotient map.
+When G is amenable, the algebra P Mp (G) is easier to handle. In particular, we
+have [16, Theorem 5], which shows that when G is amenable, we have that P Mp (G) =
+CONVp (G) := {T ∈ B(E) : T ρp (s) = ρp (s)T (s ∈ G)}
+Theorem 7.1. Let G be an amenable locally compact group. Then the two natural poperator space structures on Ap (G), as defined above, agree.
+Proof. Let E = Lp (G). By Proposition 5.6, it suffices to prove that there is a p-completely
+contractive projection from B(E) onto P Mp (G). We shall now show that when G is
+amenable, such a projection exists.
+We may E as a left L1 (G)-module for the ρp action, so that L1 (G)cE = CONVp (G), in
+the notation of Section 3. Combining Theorem 3.2 and Proposition 3.3 yields that there
+is a contractive projection Q : B(E) → CONVp (G) = P Mp (G).
+However, we need to show that Q is actually p-completely contractive. Let (dα )
+P
+(α)
+(α)
+be an approximate diagonal of bound one for L1 (G), and let dα = ∞
+∈
+n=1 an ⊗ bn
+n
+n
+′
+b
+L1 (G)⊗L1 (G) for each α. Let T ∈ Mn (B(E)), let (xj )j=1 ⊆ E, and let (µi )i=1 ⊆ E , so
+that
+n
+X
+
+hµi , Q(Tij )(xj )i = lim
+α
+
+i,j=1
+
+≤ lim
+α
+
+≤ lim
+α
+
+n
+X
+
+X
+
+kT kn
+
+(α)
+
+k
+
+(α)
+
+(α)
+
+hρp (ak )′ (µi ), Tij ρp (bk )(xj )i
+n
+X
+
+′
+(α)
+kρp (ak )′ (µi )kp
+
+i=1
+
+k
+
+≤ kT kn lim
+α
+
+≤ kT kn
+
+i,j=1
+
+(α)
+
+hµi , ρp (ak )Tij ρp (bk )(xj )i
+
+i,j=1
+
+k
+
+X
+
+n X
+X
+
+X
+
+n
+X
+i=1
+
+n
+X
+i=1
+
+k
+
+′
+
+1/p
+
+kρp (bk )(xj )kp
+
+1/p
+
+n
+1/p′  X
+
+1/p
+
+(α)
+
+j=1
+
+(α)
+(α)
+kρp (ak )kkρp (bk )k
+
+kµi kp
+
+n
+1/p′  X
+
+n
+′ X
+
+kxj kp
+
+j=1
+
+Thus kQkn ≤ 1, and so kQkpcb = 1, as required.
+18
+
+1/p
+
+.
+
+kµi k
+
+p′
+
+j=1
+
+kxj kp
+
+In [25, Section 1.31], the class of groups G such that P F2 (G) is an amenable Banach algebra is discussed: it is somewhat larger than the class of amenable groups.
+When P F2 (G) is amenable, by weak∗ -density, we see that V N(G) = P M2 (G) is Connesamenable, and this is enough to ensure a projection B(L2 (G)) to P M2 (G) (actually, such
+a projection is automatically completely positive, and hence completely contractive, see
+[37, Chapter XV, Corollary 1.3]). For example, [25, Page 84] shows that V N(SL(2, R))
+is Connes-amenable, while SL(2, R) is not amenable. Of course, in the p = 2 case the
+above theorem is not necessary. In the p 6= 2 case, we are not aware of a systematic investigation of when P Mp (G), for p 6= 2, is Connes-amenable (see [30, Theorem 4.4.13] for
+some partial results). Furthermore, even if we have a projection B(Lp (G)) → P Mp (G), it
+is unclear that this projection is necessarily p-completely contractive. It seems possible
+that the above proof could hence be extended to some non-amenable groups.
+However, the existence of a projection onto P Mp (G) is very far from being necessary,
+so it also seems possible that another method of proof could extend the above result to
+a much larger class of groups (or even maybe all groups).
+We know that p-operator spaces are much easier to work with when they embed into
+an Lp space. Henceforth, we shall assume that Ap (G) carries the dual structure. We shall
+resort to the above theorem when it is necessary to use the quotient structure (which is
+in many ways the more natural structure).
+Our next task is to show that Ap (G) is an algebra is the category of p-operator
+spaces. This is equivalent to saying that the algebra product defines a bounded (inb p Ap (G) → Ap (G). Suppose that ∆′ : P Mp (G) →
+deed, contractive) map ∆ : Ap (G)⊗
+b p (G))′ = CB p (Ap (G), Ap (G)′ ) = CB p (Ap (G), P Mp (G)) is a p-complete contrac(Ap (G)⊗A
+tion. Then so is ∆′′ , and hence also ∆′′ κAp (G)⊗b p Ap (G) = κAp (G) ∆. As κAp (G) is a p-complete
+isometry, we conclude that ∆ is a p-complete contraction.
+¯ Mp (G) ⊆ B(Lp (G × G)), as in Section 6.
+Define P Mp (G)⊗P
+¯ Mp (H) =
+Proposition 7.2. Let G and H be locally compact groups. Then P Mp (G)⊗P
+P Mp (G × H).
+¯ Mp (H) is the weak∗ -closure of P Mp (G) ⊗ P Mp (G) in
+Proof. By definition, P Mp (G)⊗P
+B(Lp (G) ⊗p Lp (H)) = B(Lp (G × H)). For this proof, let λG
+p : G → B(Lp (G)) be the
+G×H
+H
+similarly. Then it is simple to verify
+left-regular representation, and define λp and λp
+that
+H
+G×H
+λG
+(s, t)
+(s ∈ G, t ∈ H).
+p (s) ⊗ λp (t) = λp
+¯ Mp (H), as P Mp (G × H) is
+Hence we see immediately that P Mp (G × H) ⊆ P Mp (G)⊗P
+∗
+G×H
+the weak -closure of the span of the image of λp .
+Conversely, we shall show that λG
+p (G) ⊗ P Mp (H) ⊆ P Mp (G × H), and by symmetry
+H
+that P Mp (G) ⊗ λp (H) ⊆ P Mp (G × H). Thus, for S ∈ P Mp (G) and T ∈ P Mp (H), we
+have that
+G
+S ⊗ T = (S ⊗ λH
+p (eH ))(λp (eG ) ⊗ T ) ∈ P Mp (G × H),
+where eG , eH , is the unit of G, respectively H. As P Mp (G × H) is weak∗ -closed, we
+¯ Mp (H) ⊆ P Mp (G × H), completing the proof.
+conclude that P Mp (G)⊗P
+G
+To show that λp (G) ⊗ P Mp (H) ⊆ P Mp (G × H) we shall show that ker ΛG×H
+⊆
+p
+P∞
+G×H
+⊥ G
+⊆ Lp′ (G × H) ⊗ Lp (G × H).
+(λp (G) ⊗ P Mp (H)). Let τ = n=1 µn ⊗ xn ∈ ker Λp
+We regard Lp (G × H) as Lp (G, Lp (H)), and so we regard each xn as a function from G
+to Lp (H). Similarly Lp′ (G × H) = Lp′ (G, Lp′ (H)). Fix u ∈ G, so that
+∞ Z
+X
+G
+H
+−1
+0 = hλp (u) ⊗ λp (v), τ i =
+hµn (s), λH
+(v ∈ H).
+p (v)(xn (u s))i ds
+n=1
+
+G
+
+19
+
+For each n, define yn ∈ Lp (G, Lp (H)) by yn (s) = xn (u−1 s) for s ∈ G. Thus
+0=
+
+∞
+X
+
+hµn , (I ⊗ λH
+p (v))(yn )i
+
+(v ∈ H).
+
+n=1
+
+By using Herz’s ideas in [17, Lemma 0], this implies that
+0=
+
+∞
+X
+
+hµn , (I ⊗ T )(yn )i = hλG
+p (u) ⊗ T , τ i
+
+(T ∈ P Mp (H)).
+
+n=1
+
+As u ∈ G was arbitrary, the proof is complete.
+Define W : Lp (G × G) → Lp (G) by
+(W f )(s, t) = f (s, st)
+
+(f ∈ Lp (G × G), s, t ∈ G),
+
+so that W is an invertible isometry. Define
+¯ Mp (G);
+Γ : P Mp (G) → P Mp (G)⊗P
+
+T 7→ W −1 (T ⊗ I)W
+
+(T ∈ P Mp (G)).
+
+Let f ∈ Lp (G × G) and s ∈ G. Then
+
+
+Γ(λp (s))(f ) (r, t) = W −1 (λp (s) ⊗ I)W (f ) (r, t)
+
+= (λp (s) ⊗ I)W (f ) (r, r −1 t)
+
+= (W f )(s−1r, r −1 t) = f (s−1 r, s−1 t),
+
+for r, t ∈ G. Thus Γ(λp (s)) = λp (s) ⊗ λp (s).
+¯ Mp (G) → (Ap (G)⊗
+b p Ap (G))′ , which is
+Recall the definition of the map δ : P Mp (G)⊗P
+a p-complete contractive by Proposition 6.2. For a, b ∈ Ap (G) and s ∈ G, we have that
+hδΓ(λp (s)), a ⊗ bi = hλp (s) ⊗ λp (s), a ⊗ bi = a(s)b(s) = (ab)(s) = hλp (s), ∆(a ⊗ b)i.
+
+Thus ∆′ = δΓ. In particular, as Γ is clearly a p-complete contraction, so is ∆′ , as required.
+b p Ap (H) =
+Theorem 7.3. Let G and H be amenable locally compact groups. Then Ap (G)⊗
+Ap (G × H).
+
+Proof. This proof is an adaptation of [9, Theorem 7.2.4]. By Theorem 7.1, we have that
+the two p-operator space structures agree on Ap (G) and Ap (H). By Theorem 6.3, the
+b p N (Lp (H)) → Ap (G)⊗
+b p Ap (H) is a p-complete quotient map, so
+map π∗ : N (Lp (G))⊗
+b p Ap (H))′ → B(Lp (G × H)) is a p-complete isometry onto its range,
+that π = π∗′ : (Ap (G)⊗
+which is P Mp (G) ⊗F P Mp (H).
+For w ∈ N (Lp (G)), recall the definition of R(w) from Section 6. Let T ∈ P Mp (G) ⊗F
+P Mp (H) ⊆ B(Lp (G) ⊗p Lp (H)), so by definition R(w)(T ) ∈ P Mp (H) = CONVp (H)
+for each w ∈ N (Lp (G)). Thus, for s ∈ H, R(w)(T )ρp (s) = ρp (s)R(w)(T ). By weak∗ continuity, this implies that
+
+
+R(w) T (I ⊗ ρp (s)) = R(w) (I ⊗ ρp (s))T .
+As w is arbitrary, this is that T (I ⊗ρp (s)) = (I ⊗ρp (s))(T ) for each s ∈ H. By symmetry,
+we also see that (ρp (t) ⊗ I)T = T (ρp (t) ⊗ I) for t ∈ G. Consequently T commutes with
+ρp ((t, s)) for (t, s) ∈ G × H, that is, T ∈ CONVp (G × H) = P Mp (G × H), as G × H is
+amenable.
+¯ Mp (H) = P Mp (G×H). As π is a homeomorThus P Mp (G)⊗F P Mp (H) = P Mp (G)⊗P
+p
+b Ap (H))′ = Ap (G × H)′ = P Mp (G × H) p-completely
+phism, we conclude that (Ap (G)⊗
+isometrically. As the quotient and dual structures agree on Ap (G × H), and π = π∗′ is
+b p Ap (H) = Ap (G × H), as required.
+weak∗ -continuous, this implies that Ap (G)⊗
+20
+
+In the above proof we use the fact that when G is an amenable group, we have that
+P Mp (G) = CONVp (G). As communicated to us by Professor Figà-Talamanca, in [3],
+Cowling shows that P Mp (G) = CONVp (G) for G = SL(2, R) and G = F2 . Actually, the
+proof for F2 is not correct, but can be corrected using results of Haagerup, as done in
+[12, Theorem 4.9, Chapter 8]. It is apparently unknown if P Mp (G) = CONVp (G) for all
+groups G. We conclude that the main sticking point in this section is Theorem 7.1.
+Finally, we shall show that Ap (G) is amenable in the category of p-operator spaces if
+and only if G is an amenable group. By “amenable in the category of p-operator spaces”,
+we mean that every p-completely bounded derivation from Ap (G) to a p-completely contractive dual Ap (G)-bimodule is inner. The equivalence of this to Ap (G) having an
+b p Ap (G) follows from exactly the same argument as used
+approximate diagonal in Ap (G)⊗
+for amenability of Banach algebras (compare with [29, Section 2]). We shall make heavy
+use of the already established result in the p = 2 case, which is [29, Theorem 3.6].
+Theorem 7.4. Let G be a locally compact group. Then Ap (G) is p-operator space
+amenable if and only if G is an amenable group.
+Proof. Suppose that Ap (G) is p-operator space amenable. Then, in particular, Ap (G) has
+a bounded approximate identity, and so by Leptin’s Theorem (compare [16, Theorem 6])
+G is amenable.
+b p Ap (G) = Ap (G ×G).
+Conversely, suppose that G is an amenable group. Then Ap (G)⊗
+As G × G is amenable, by [17, Theorem C], identification of functions gives a normdecreasing homomorphism A2 (G × G) → Ap (G × G) which has dense range. By Ruan’s
+b 2 A2 (G) contains a bounded approximate diagonal, and
+Theorem, A2 (G × G) = A2 (G)⊗
+hence so does Ap (G × G). Thus Ap (G) is p-operator space amenable.
+7.1
+
+Further homological properties
+
+Amenability fits into the study of Hochschild cohomology of Banach algebras, and there
+are further (co)homological properties of Banach algebras which are widely studied. See
+[30, Chapter 4] for an introduction to these ideas. As for amenability, when A(G) is
+considered as an operator space, homological properties of A(G) depend upon the group
+G in the same (or dual) way to the way that properties of L1 (G) depend upon G.
+In [39], Wood considers biprojectivity, and shows that A(G) is biprojective (with the
+operator space structure) if and only if G is discrete. Conversely, Helemskii (see [14])
+showed that L1 (G) is biprojective (as a Banach alegbra) if and only if G is compact (and
+we view discreteness and compactness as being dual properties, as in the abelian case).
+First, some terminology. Let A be a Banach algebra, let E and F be A-bimodules,
+and let θ ∈ B(E, F ). We say that θ is an module homomorphism if θ(a · x · b) = a · θ(x) · b
+for a, b ∈ A and x ∈ E. We say that θ is admissible if there exists φ ∈ B(F, E) with
+θφθ = θ. We say that an A-bimodule E is biprojective when, given A-bimodules F and
+G, a surjective, admissible module map φ : F → G and a module map θ : E → G, there
+exists a module map ψ : E → F with φψ = θ.
+In [39], Wood first adapts these ideas to the category of operator spaces. Subject to
+some technicalities (as usual, to do with duality) it seems rather likely that this carries
+over easily to the p-operator space situtation. Wood next proves that the multiplication
+b 2 A(G) → A(G) is surjective. Thus uses a number of results, including that
+map A(G)⊗
+b 2 A(G) = A(G × G) for all groups G, which we have not been able to generalise to
+A(G)⊗
+the Ap (G) case. Furthermore, this fact is again used in the proof of the main theorem,
+[39, Theorem 4.5].
+21
+
+A Banach algebra A is weakly-amenable when every bounded derivation to A′ is inner.
+When A is commutative, this is equiavlent to the (more natural) condition that every
+derivation into a symmetric A-bimodule E is zero. Here an A-bimodule E is symmetric
+if a · x = x · a for each a ∈ A and x ∈ E. It is easy to translate these conditions into
+the category of operator spaces, and in [35] Spronk shows that A(G) is always weaklyamenable in the category of operator spaces.
+Again, we can translate these ideas over to p-operator spaces, but, again, we find
+that we need properties of the projective tensor norm which we have not been able to
+establish in full generality (it is, of course, pointless to restrict to amenable groups G, as
+then Ap (G) is amenable, and so trivially weakly-amenable). Furthermore, Spronk uses
+simple facts about representations on Hilbert spaces which seem unlikely to hold for SQp
+spaces, as we lack things like orthogonal projections. ??It would be interesting to see if
+a different approach could be found to deal with the p 6= 2 case??
+In [34], Samei develops the theory of algebras he called hyper-Tauberian, and uses this
+theory to give a simple and elegant proof that A(G) is weakly-amenable, as an operator
+space. Indeed, Samei’s argument easily extends to the Ap (G) algebras, when given the
+operator space structure constructed in [21]. This operator space structure suffers from
+b 2 Ap (G) need not, semmingly, be anything useful,
+the same issue we have, in that Ap (G)⊗
+when G is not amenable. Samei sidesteps this issue by first working with A(G) and then
+transfering the result to Ap (G), see [34, Theorem 28] for details.
+We can immediately adapt Samei’s definition of what it means to be hyper-Tauberian
+to the p-operator space setting, and show that a hyper-Tauberian algebra is weaklyamenable. It remains to show that Ap (G) is indeed hyper-Tauberian as a p-operator
+space. Unfortunately, we again hit a problem here, as we cannot lift results from A(G)
+to Ap (G) (as A(G) is not a p-operator space!) and a direct argument, at least following
+b p Ap (G) is. It at least seems possible
+Samei, would again require us to know what Ap (G)⊗
+that a new direct argument could work for Ap (G) in the p-operator space setting, but we
+have not been able to make progress in this direction.
+
+8
+
+Multipliers
+
+In this section we shall study multipliers of Figà-Talamanca-Herz Algebras. Much of the
+hard work is already in the literature, but often without direct connections being drawn.
+We try to collect together these results in a unified setting here.
+It shall be helpful to sketch some results on group representations. Let G be a locally
+compact group, and let E be a reflexive Banach space. We shall define a group representation of G on E to be a group homomorphism π : G → B(E) such that π(s) is an isometry
+for each s ∈ G, and for each x ∈ E and µ ∈ E ′ , the map G → C; s 7→ hµ, π(s)(x)i is
+continuous. Then π extends to a norm-decreasing homomorphism π : L1 (G) → B(E) by
+integration.
+We show now sketch the converse to this, which is folklore. Let π : L1 (G) → B(E) be
+a norm-decreasing homomorphism. As is standard (see [4, Theorem 3.3.23] for example)
+L1 (G) contains an approximate identity (eα ) of bound 1. For s ∈ G and f ∈ L1 (G),
+define s · f ∈ L1 (G) by (s · f )(t) = f (s−1 t) for t ∈ G. We may define a map σ : G → B(E)
+by
+hµ, σ(s)(x)i = lim hµ, (s · eα )(x)i
+(x ∈ E, µ ∈ E ′ ).
+α
+
+Then there exists a subspace F of E such that, by restriction, σ becomes a group representation σ : G → B(F ). In fact, there is a contractive projection P : E → F such that
+P π(f )P = π(f ) for f ∈ L1 (G), so that the action of π on the kernel of P is trivial, and
+22
+
+so we loose nothing by restricting to F . Applying the previous paragraph to σ yields the
+homomorphism π, restricted to F . By the Cohen Factorisation Theorem, we have that
+F = {π(f )(x) : x ∈ E, f ∈ L1 (G)}.
+b → C(G) by
+Now define a map Π : E ′ ⊗E
+Π(µ ⊗ x)(s) = hµ, π(s)(x)i
+
+b s ∈ G).
+(µ ⊗ x ∈ E ′ ⊗E,
+
+Here C(G) is the space of continuous functions on G; that Π maps into C(G) follows by
+the continuity assumption on π. We let A(π) be the co-image of Π: that is, A(π) is the
+image of Π in C(G), but with the norm induced by identifying A(π) with the quotient
+b
+E ′ ⊗E/
+ker Π. As explained by Herz in [17], the obvious definition of equivalent group
+representations is a rather strong condition, while A(π) gives a more interesting notion
+of equivalence (for example, A(π) is one-dimensional if and only if π is trivial).
+Recall the left-regular representation λp : G → B(Lp (G)). Then Ap (G) = A(λp ).
+Let π : G → B(E) be some group representation, and let IE : G → B(E) be the
+trivial representation on E. Herz shows that λp has the useful property that A(λp ⊗ π) =
+A(λp ⊗IE ) (this is also referred to as Fell’s absorption principle). Furthermore, if E ∈ SQp
+(or, in Herz’s terminology, E is a p-space) then A(λp ⊗ IE ) = A(λp ) ([17, Lemma 0]).
+For a commutative Banach algebra A, we say that a linear map T : A → A is a
+multiplier, denoted by T ∈ M(A), if T (ab) = aT (b) for a, b ∈ A. Then M(A) becomes
+a Banach algebra with respect to the operator norm. For a locally compact group G,
+using the fact that Ap (G) is a regular tauberian algebra (see [16, Section 3]), we may
+use the Closed Graph Theorem to show that each multiplier on Ap (G) is bounded, and
+furthermore, each multiplier is given by pointwise multiplication by some (necessarily
+continuous) function u : G → C. Henceforth we shall treat M(Ap (G)) as a subspace of
+C(G), with the norm
+kukM = sup{kuakAp : a ∈ Ap (G), kakAp ≤ 1}
+
+(u ∈ M(Ap (G))).
+
+It is common in the literature to write Bp (G) for M(Ap (G)). This is confusing, as it
+is standard to denote by B(G) the Fourier-Stieltjes Algebra of G. However, by results of
+Nebbia and Losert (see [23]) we have that B2 (G) = B(G) if and only if G is amenable (see
+[25, Page 187] for an example where this confusion arises). To further confuse the issue,
+Herz himself defined a space Bp (G) in [15], using a notion of Schur multipliers (which we
+shall study further below). Finally, Runde defined a generalisation of B(G) in [32] which
+he, reasonably, denotes by Bp (G). We shall stick to writing M(Ap (G)).
+In [6], De Cannière and Haagerup study completely bounded multipliers of Ap (G),
+denoted by M0 (Ap (G)). We have that B2 (G) = M0 (Ap (G)) in Herz’s notation (see [2]
+where unpublished results of J. Gilbert are used to show this). Similar ideas are explored
+[20]. We use [6] and [20] to motivate to make the following definitions.
+Definition 8.1. Let G be a locally compact group, let 1 < p < ∞, and let u ∈ M(Ap (G)).
+Then u ∈ Mcb(Ap (G)) if and only if u defines a member of CB p (Ap (G)) where Ap (G) is
+given the dual p-operator space structure. We give Mcb (Ap (G)) the p-completely bounded
+norm.
+We define M0 (Ap (G)) to be the space of those functions u : G → C such that there
+exists E ∈ SQp and bounded continuous maps α : G → E and β : G → E ′ such that
+u(ts−1 ) = hβ(t), α(s)i for s, t ∈ G. We give M0 (Ap (G)) the obvious norm.
+Then, for example, Jolissaint shows in [20] that M0 (A2 (G)) = Mcb(A2 (G)).
+Lemma 8.2. Let G be a locally compact group, and let u : G → C be a function. Then
+the following are equivalent:
+23
+
+1. u ∈ M(Ap (G));
+2. There exists a bounded, weak∗ -continuous operator M : P Mp (G) → P Mp (G) such
+that M(λp (s)) = u(s)λp (s) for s ∈ G.
+Proof. Suppose that (1) holds, let m ∈ B(Ap (G)) be the operator defined by pointwise multiplication by u, and let M = m′ ∈ B(P Mp (G)). Then obviously M(λp (s)) =
+u(s)λp (s) for s ∈ G.
+Conversely, if (2) holds, then as M is weak∗ -continuous, there exists m ∈ B(Ap (G))
+with m′ = M. For a ∈ Ap (G), we then have that
+u(s)a(s) = hM(λp (s)), ai = hλp (s), m(a)i = m(a)(s)
+
+(s ∈ G),
+
+so that u is pointwise multiplication by u, and hence u ∈ M(Ap (G)).
+When p = 2 the above can be significantly improved, essentially because A(G) is a
+closed ideal in B(G); see [6, Proposition 1.2].
+Theorem 8.3. Let G be a locally compact group, and let 1 < p < ∞. Then M0 (Ap (G))
+and Mcb (Ap (G)) are commutative Banach algebras. Furthermore, Mcb (Ap (G)) = M0 (Ap (G))
+isometrically, and Mcb (Ap (G)) ⊆ M(Ap (G)) contractively.
+Proof. For the proof, write M for M(Ap (G)) and so forth. Obviously Mcb ⊆ M contractively, from which it follows easily that Mcb is a commutative Banach algebra. For
+E, F ∈ SQp , by considering the space E ⊕ F with the ℓp norm k(x, y)k = (kxkp + kykp)1/p
+for x ∈ E, y ∈ F , it follows that M0 is a vector space. Similarly, by considering the
+infinite ℓp sum of a countable family (En )∞
+n=1 ⊆ SQp , it follows that M0 is a Banach
+space. Finally, by using a suitable tensor product construction for SQp spaces (see [32,
+Section 3]) it follows that M0 is a commutative Banach algebra.
+Now let u ∈ M0 be defined by u(ts−1 ) = hβ(t), α(s)i, using some E ∈ SQp . Let
+x ∈ Lp (G) and µ ∈ Lp′ (G), and let a = Λp (µ ⊗ x) ∈ Ap (G). Define x̂ ∈ Lp (G, E) =
+Lp (G) ⊗p E and µ̂ ∈ Lp′ (G, E ′ ) by
+x̂(s) = x(s)α(s−1 ),
+
+µ̂(s) = µ(s)β(s−1)
+
+(s ∈ G).
+
+Then kx̂k ≤ kαk∞ kxk, kµ̂k ≤ kβk∞ kµk, and for s ∈ G,
+Z
+Z
+−1
+hµ̂, (λp (s) ⊗ IE )(x̂)i =
+hµ̂(t), x̂(s t)i dt =
+hβ(t−1), α(t−1 s)iµ(t)x(s−1 t) dt
+G
+ZG
+−1
+−1
+=
+u(tt s)µ(t)x(s t) dt = u(s)a(s).
+G
+
+By Herz, we have that A(λp ⊗ IE ) = Ap (G), so that ua ∈ Ap (G) and kuakAp ≤
+kαk∞ kβk∞ kxkkµk. As u was arbitrary, and by linearity and the definition of the norms
+on Ap (G) and M0 , we see that M0 ⊆ M is a norm-decreasing inclusion.
+We can “amplify” this argument to show that M0 ⊆ Mcb contractively. Let u ∈ M0
+be as before, and let M ∈ B(P Mp (G)) be induced by u, as given by the previous lemma.
+Given x ∈ Lp (G) and µ ∈ Lp′ (G), define x̂ ∈ Lp (G, E) and µ̂ ∈ Lp′ (G, E ′) as above. It is
+a simple calculation to show that
+hµ, M(T )(x)i = hµ̂, (T ⊗ IE )(x̂)i
+
+(T ∈ P Mp (G)).
+
+Let n ∈ N and let T = (Tij ) ∈ Mn (P Mp (G)). Let µ = (µi )ni=1 ∈ Lp′ (G) ⊗p ℓnp′ and
+P
+x = (xj )nj=1 ∈ Lp (G) ⊗p ℓnp . Define x̂ ∈ Lp (G) ⊗p E ⊗p ℓnp by x̂ = nj=1 x̂j ⊗ δj , so that
+kx̂k =
+
+n
+X
+j=1
+
+kx̂j k
+
+p
+
+1/p
+
+≤ kαk∞
+
+n
+X
+j=1
+
+24
+
+kxj k
+
+p
+
+1/p
+
+= kαk∞ kxk.
+
+Similarly define µ̂, so that kµ̂k ≤ kβk∞ kµk. Finally, define S ∈ B(Lp (G) ⊗p E ⊗p ℓnp ) by
+S(x ⊗ y ⊗ δj ) =
+
+n
+X
+
+Tij (x) ⊗ y ⊗ δi
+
+(x ∈ Lp (G), y ∈ E, 1 ≤ j ≤ n).
+
+i=1
+
+If φ : Lp (G)⊗p E ⊗p ℓnp → Lp (G)⊗p ℓnp ⊗p E is the canonical isometry, then φSφ−1 = T ⊗IE ,
+so that kSk = kT k. Then
+|hµ, (M)n (T )(x)i| =
+
+n
+X
+
+hµi , M(Tij )(xj )i =
+
+n
+X
+
+hµ̂i , (Tij ⊗ IE )(x̂j )i
+
+i,j=1
+
+i,j=1
+
+= |hµ̂, S(x̂)i| ≤ kµ̂kkx̂kkSk ≤ kαk∞ kβk∞ kT kkµkkxk,
+so that M ∈ CBp (P Mp (G)) with kMkpcb ≤ kαk∞ kβk∞ , as required.
+To show that Mcb ⊆ M0 , one can easily adapt Jolissaint’s proof in [20] by combining
+it with Pisier’s representation theorem for p-completely bounded maps (Theorem 4.1),
+a task we now sketch. Let u ∈ Mcb ⊆ M, and let M ∈ B(P Mp (G)) be given as
+in the lemma above. By definition, M ∈ CB p (P Mp (G)), so as P Mp (G) is a unital
+algebra, by the comment after Theorem 4.1, there exists E ∈ SQp , a p-representation
+π̂ : P Mp (G) → B(E) and U : Lp (G) → E and V : E → Lp′ (G) with kUkkV k ≤ kMkpcb ,
+such that M(T ) = V π̂(T )U for T ∈ P Mp (G). It is clear from the definitions that π̂ is
+a norm-decreasing algebra homomorphism, and so π̂ ◦ λp : L1 (G) → B(E) is a normdecreasing algebra homomorphism. By the discussion at the beginning of this section,
+there hence exists a one-complemented subspace F of E and a group representation
+σ : G → B(F ). As the action of π̂◦λp is only non-trivial of F , and F is one-complemented,
+we loose nothing by assuming that actually E = F . We then notice that
+V σ(s)U = u(s)λp (s)
+
+(s ∈ G).
+
+Choose µ0 ∈ Lp′ (G) and x0 ∈ Lp (G) with kx0 k = kµ0 k = hµ0 , x0 i = 1, and define
+α : G → E and β : G → E ′ by
+α(s) = σ(s−1 )Uλp (s)(x0 ),
+
+β(s) = σ(s)′ V ′ λp (s−1 )′ (µ0 )
+
+(s ∈ G),
+
+so that kαk∞ ≤ kUk and kβk∞ ≤ kV k. Hence, for s, t ∈ G, we have that
+hβ(t), α(s)i = hσ(t)′ V ′ λp (t−1 )′ (µ0 ), σ(s−1 )Uλp (s)(x0 )i
+= hµ0 , λp (t−1 )V σ(ts−1 )Uλp (s)(x0 )i
+= u(ts−1 )hµ0 , λp (t−1 )λp (ts−1 )λp (s)(x0 )i = u(ts−1 ).
+It remains to show that α and β are continuous. However, this follows immediately,
+as a weakly-continuous group representation is strongly continuous. Thus Mcb ⊆ M0
+contractively, completing the proof.
+8.1
+
+Herz’s Multiplier algebras
+
+We shall now show how these ideas relate to Herz’s algebras Bp (G). To avoid confusion,
+we shall write instead HSp (G), for Herz-Schur multiplier. Let I be an index set, and let
+ψ : I × I → C be a function. We say that ψ ∈ Vp (I) if and only if, for each T ∈ B(ℓp (I)),
+we have that T ψ ∈ B(ℓp (I)), where T ψ is defined by
+hδi∗ , (T ψ)(δj )i = ψ(i, j)hδi∗ , T (δj )i
+25
+
+(i, j ∈ I).
+
+By the closed-graph theorem, Vp (I) ⊆ B(B(ℓp (I))), which gives the obvious norm on
+Vp (I).
+Let X be a separable locally compact space, and let Xd be the space X equipped with
+the discrete topology. Then we set Vp (X) to be C(X × X) ∩ Vp (Xd ). Finally, suppose
+that G is a separable locally compact group, and let u ∈ F Sp (G) if and only if ψ ∈ Vp (G)
+where ψ is defined by ψ(s, t) = u(st−1 ) for s, t ∈ G. For an arbitrary G, recall that
+there is an open and closed separable subgroup H such that G is the union of left cosets
+of H. As such, we can reduce topological questions about G to questions about H, as
+G/H has the discrete topology. To avoid tedious calculations, we shall not mention such
+topological issues further.
+Proposition 8.4. Let I be an index set, let ψ : I × I → C be a function, and let C > 0.
+Then the following are equivalent:
+1. ψ ∈ Vp (I) and kψkVp ≤ C;
+2. There is a measure space (Ω, ν) and elements (xj )j∈I ⊆ Lp (ν) and (µi )i∈I ⊆ Lp′ (ν)
+such that ψ(i, j) = hµi , xj i for each i, j ∈ I, and supi kµi k supj kxj k ≤ C;
+3. ψ is a p-completely bounded multiplier on B(ℓp (I)), with kψkpcb ≤ C.
+Proof. These follow from Theorems 5.11 and 8.2 in [27].
+Notice that if G is a discrete group, then using conditions (2) and (3) above, it is
+easy to show that F Sp (G) = M0 (Ap (G)) with equal norms. However, for general G,
+we have the problem that the above proposition works with Gd , hence losing continuity
+conditions.
+Herz shows in [15, Lemme 1] and [15, Lemme 2] that we have the following alternative
+definition of Vp (X).
+Proposition 8.5. Let X be a separable locally compact space, and let µ be a Radon
+measure on X such that each non-empty open subset of X has non-zero µ-measure. Then
+ψ ∈ Vp (X) if and only if ψ is continuous and there exists C > 0 such that for µ ∈ Lp′ (X, µ)
+∞
+and x ∈ Lp (X, µ), there exists (µn )∞
+n=1 ⊆ Lp′ (X, µ) and (xn )n=1 ⊆ Lp (X, µ) with
+µ(s)x(t)ψ(s, t) =
+
+∞
+X
+
+µn (s)xn (t)
+
+(s, t ∈ X),
+
+n=1
+
+almost everywhere in µ, with
+
+P∞
+
+n=1 kµn kp′ kxn kp ≤ Ckµkp′ kxkp .
+
+b p (X, µ),
+That is, Vp (X) coincides with the space of continuous multipliers of Lp′ (X, µ)⊗L
+once we have made sense of what this means. Let G be a locally compact group with the
+Haar measure. Then the above applies to Vp (G), and hence also to F Sp (G).
+Let G be a locally compact group, let ψ ∈ Vp (G), and let n ∈ N. Let Gn =
+G × {1, 2, . . . , n} where {1, 2, . . . , n} is given the counting measure, so that Lp (G ×
+{1, 2, . . . , n}) = Lp (G) ⊗p ℓnp . Define ψn : Gn × Gn → C by
+
+ψn (s, i), (t, j) = ψ(s, t)
+(s, t ∈ G, 1 ≤ i, j ≤ n),
+so that ψn is continuous. We shall now show that ψn ∈ Vp (Gn ), using the original
+definition of Vp . Let T ∈ B(ℓp (Gn )), so we may also view T as a member of Mn (B(ℓp (G))),
+say T = (Tij ), where
+hδs∗ , Tij (δt )i = hδs∗ ⊗ δi∗ , T (δt ⊗ δj )i
+26
+
+(s, t ∈ G, 1 ≤ i, j ≤ n).
+
+Let S = ψn · T , so viewing S ∈ Mn (B(ℓp (G))),
+hδs∗ , Sij (δt )i = hδs∗ ⊗ δi∗ , (ψn · T )(δt ⊗ δj )i
+= ψn ((s, i), (t, j))hδs∗ ⊗ δi∗ , T (δt ⊗ δj )i = ψ(s, t)hδs∗, Tij (δt )i,
+for s, t ∈ G and 1 ≤ i, j ≤ n. By Proposition 8.4, as ψ is automatically p-completely
+bounded, we see that ψn ∈ Vp (Gn ) with kψn kVp ≤ kψkVp .
+Now let u ∈ F Sp (G), so that when ψ(s, t) = u(st−1 ) for s, t ∈ G, we have that
+b p (G)) be the multiplier defined by ψ, using Herz’s
+ψ ∈ Vp (G). Let Mu ∈ B(Lp′ (G)⊗L
+alternative definition of Vp (G) as shown in Proposition 8.5. Let x ∈ Lp (G) and µ ∈
+Lp′ (G), so that a = Λp (µ ⊗ x) ∈ Ap (G). Then
+Z
+
+Λp Mu (µ ⊗ x) (s) =
+u(tt−1 s)µ(t)x(s−1 t) dt = u(s)a(s)
+(s ∈ G),
+G
+
+so that Mu drops under Λp to pointwise multiplication of Ap (G) by u. We hence immediately see that F Sp (G) ⊆ M(Ap (G)) contractively. Combining this observation with the
+previous paragraph, we immediately have the following.
+Theorem 8.6. Let G be a locally compact group. Then F Sp (G) = Mcb (Ap (G)) isometrically.
+8.2
+
+Algebraic definitions
+
+In [6], a more group-theoretic characterisation of Mcb (Ap (G)) is shown, and this is used
+in [2] to show that F S2 (G) = Mcb (A(G)) (which we generalised above, using another
+method).
+Given sets I and J and functions u : I → C, v : J → C, let u × v : I × J → C be
+defined by (u × v)(i, j) = u(i)v(j) for i ∈ I and j ∈ J.
+Proposition 8.7. Let G be a locally compact group, let 1 < p < ∞, and let u ∈
+Mcb (Ap (G)). Then, for every locally compact group H, u × 1H ∈ M(Ap (G × H)) and
+ku × 1H kM ≤ kukpcb.
+¯ Mp (H) = P Mp (G × H). By
+Proof. By Proposition 7.2, we know that P Mp (G)⊗P
+∗
+the above lemma, there exists a weak -continuous map M ∈ B(P Mp (G)) such that
+M(λp (s)) = u(s)λp (s) for s ∈ G. Again, by the lemma, we wish to show that there exists
+a weak∗ -continuous map M̂ ∈ P Mp (G × H), such that
+M̂ (T ⊗ S) = M(T ) ⊗ S
+
+(T ∈ P Mp (G), S ∈ P Mp (H)).
+
+However, this follows immediately from Theorem 6.4, which also shows that ku×1H kM =
+kM̂ k ≤ kMkpcb = kukpcb.
+In [6], the converse to the above is shown in the case p = 2. Furthermore, to check
+that u is completely-bounded, it suffices to check that u × 1K ∈ M(Ap (G × K)) in the
+special case that K = SU(2). However, we do not have a simple description of what
+P Mp (SU(2)) is, unless p = 2.
+8.3
+
+Multipliers and amenability
+
+In [32], Runde suggests a definition of a p-generalisation of the Fourier-Stieltjes algebra,
+which he denotes by Bp (G). In what follows, we shall follow the conventions of Herz,
+27
+
+which means that we sometimes swap p with p′ as compared to Runde. We define
+Bp (G) ⊆ C(G) to be functions of the form
+a(s) = hµ, π(s)(x)i
+
+(s ∈ G),
+
+where π : G → B(E) is a representation on some E ∈ SQp , and x ∈ E, µ ∈ E ′ . We
+set kakBp = inf{kµkkxk} where the infimum runs over all representations. Runde shows
+that Bp (G) is a commutative Banach algebra. It is immediate that Bp (G) ⊆ M0 (Ap (G))
+contractively.
+It is shown in [32, Corollary 5.3] that when G is an amenable locally compact group,
+we have that M(Ap (G)) = Bp (G) isometrically, where Bp (G) is Runde’s generalisation
+of the Fourier-Stieltjes algebra. We thus immediately have the following.
+Proposition 8.8. Let G be an amenable locally compact group, and let 1 < p < ∞.
+Then Bp (G) = Mcb(Ap (G)) = M(Ap (G)) isometrically.
+As stated above, Nebbia and Losert (see [23]) show that M(A(G)) = B(G) if and only
+if G is amenable. In [1], Bożejko showed that for a discrete group G, Mcb (A(G)) = B(G)
+if and only if G is amenable. A key point in the proof is that, as a Banach space, B(G)
+has cotype 2. We conjecture that Runde’s algebra Bp (G) has cotype max(p, p′ ), but we
+seem to be rather far from having the tools available to prove this.
+In unpublished lecture notes, [22], Losert shows in full generality that Mcb(A(G)) =
+B(G) only when G is amenable. The arguments are very close to those used in [23], but
+it appears that it is not possible to simply take the result of [23] and directly deduce the
+corresponding result for Mcb(A(G)). Furthermore, Losert’s arguments in [23] seem to
+depend upon the Hilbert space basis of A(G) much more than Nebbia’s and Bożejko’s
+arguments. We hence seem to be rather far from being able to show that Mcb (Ap (G)) =
+Bp (G) only when G is amenable, when p 6= 2.
+
+9
+
+Conclusions
+
+Compared to the operator space structure on Ap (G) considered in [21], we get a contractive quantised Banach algebra, and not just a bounded algebra product. It could also
+be argued that our approach is more natural, as Ap (G) is an Lp -space generalisation of
+A(G), so arguably Lp spaces should be used to define a quantised structure on Ap (G).
+However, our approach seems to require amenability to be introduced to get the theory
+to work perfectly. We are not aware of anyone considering multipliers in the framework
+of [21]. It would be interesting to see if Herz’s ideas appear naturally in that setting, as
+they do in our setting.
+It would be interesting to investigate if Theorem 7.3 holds for any non-amenable
+groups, when p 6= 2. Furthermore, it would be interesting to try to extend the tentative
+results in Section 8.2. Surely a first step in this programme would be to study the
+algebras P Mp (G) for, say, G = SU(2). Finally, surely the ideas in Section 7.1 have scope
+for further study.
+We have hinted that perhaps the definition of a p-operator space is not correct. To be
+precise, for operators spaces, we consider not just a space E, but also the spaces ℓn2 ⊗ E.
+This is reasonable, as ℓn2 is (up to isometric isomorphism) the only n-dimensional Hilbert
+space. For p-operator spaces, we replace ℓn2 with ℓnp , but we have less justification for
+this, as there are many n-dimensional SQp spaces. Of course, Pisier’s and Le Merdy’s
+results suggest that maybe this is enough, as we do get an intrinsic characterisation of
+SQp spaces, for example. A more technical problem here is seemingly we do not have a
+28
+
+well-defined way to define a tensor product of two SQp spaces. In [32, Section 3], Runde
+shows that given E, F ∈ SQp , we may define a completion of E ⊗ F in such a way as
+to get another SQp space, and with a suitable mapping property holding. However, it
+seems that Runde’s construction depends upon the chosen representation of E and F as
+subspaces of quotients of Lp spaces.
+
+10
+
+Acknowledgements
+
+I would like to thank Christian Le Merdy for useful correspondence, and for supplying
+me with the counter-example detailed after Proposition 4.4. I would like to thank Viktor
+Losert for sending me a copy of his lecture notes [22]. I would like to thank Alessandro
+Figà-Talamanca for giving me the reference to the rarely cited paper [11]. Finally, I would
+like to thank Volker Runde for sending me the references which lead to Section 7.1.
+
+References
+[1] M. Bożejko, ‘Positive definite bounded matrices and a characterization of amenable groups’, Proc.
+Amer. Math. Soc. 95 (1985) 357–360.
+[2] M. Bożejko, G. Fendler, ‘Herz-Schur multipliers and completely bounded multipliers of the
+Fourier algebra of a locally compact group’, Boll. Un. Mat. Ital. A 3 (1984) 297–302.
+[3] M. Cowling, ‘La synthse des convoluteurs de Lp de certains groupes pas moyennables’, Boll. Un.
+Mat. Ital. A (5) 14 (1977) 551–555.
+[4] H. G. Dales, Banach algebras and automatic continuity, (Clarendon Press, Oxford, 2000).
+[5] M. Daws, ‘Dual Banach algebras: representations and injectivity’, Studia Math. 178 (2007) 231-275.
+[6] J. De Cannière, U. Haagerup, ‘Multipliers of the Fourier algebras of some simple Lie groups
+and their discrete subgroups’, Amer. J. Math. 107 (1985) 455–500.
+[7] A. Defant, K. Floret, Tensor norms and operator ideals, (North-Holland Publishing Co., Amsterdam, 1993).
+[8] A. Defant, K. Floret, ‘Continuity of tensor product operators between spaces of Bochner integrable functions’, in Progress in functional analysis (Peñı́scola, 1990), 367–381, North-Holland
+Math. Stud., 170, (North-Holland, Amsterdam, 1992).
+[9] E. G. Effros, Z.-J. Ruan, Operator spaces, (Oxford University Press, New York, 2000).
+[10] P. Eymard, ‘L’algèbre de Fourier d’un groupe localement compact’, Bull. Soc. Math. France 92
+(1964) 181–236.
+[11] A. Figà-Talamanca, ‘Translation invariant operators in Lp ’, Duke Math. J. 32 (1965) 495–501.
+[12] A. Figà-Talamanca, M. Picardello, Harmonic analysis on free groups, (Lecture Notes in Pure
+and Applied Mathematics, 87. Marcel Dekker, Inc., New York, 1983).
+[13] S. Heinrich, ‘Ultraproducts in Banach space theory’, J. Reine Angew. Math. 313 (1980) 72–104.
+[14] A. Ya. Helemskii, The homology of Banach and topological algebras, (Kluwer Academic Publishers
+Group, Dordrecht, 1989).
+[15] C. Herz, ‘Une généralisation de la notion de transformée de Fourier-Stieltjes’, Ann. Inst. Fourier
+24 (1974) 145–157.
+[16] C. Herz, ‘Harmonic synthesis for subgroups’, Ann. Inst. Fourier 23 (1973) 91–123.
+[17] C. Herz, ‘The theory of p-spaces with an application to convolution operators’, Trans. Amer. Math.
+Soc. 154 (1971) 69–82.
+29
+
+[18] B. E. Johnson, ‘Non-amenability of the Fourier algebra of a compact group’, J. London Math. Soc.
+50 (1994) 361–374.
+[19] B. E. Johnson, Cohomology in Banach algebras, (Memoirs of the American Mathematical Society,
+No. 127, 1972).
+[20] P. Jolissaint, ‘A characterization of completely bounded multipliers of fourier algebras’, Colloq.
+Math. 63 (1992) 311–313.
+[21] A. Lambert, M. Neufang, V. Runde, ‘Operator space structure and amenability for FigàTalamanca-Herz algebras’, J. Funct. Anal. 211 (2004) 245–269.
+[22] V. Losert, ‘Fourier-Algebra und mittelbare Gruppen’, Lectures as Heidelberg University, 1985.
+[23] V. Losert, ‘Properties of the Fourier algebra that are equivalent to amenability’, Proc. Amer.
+Math. Soc. 92 (1984) 347–354.
+[24] C. Le Merdy, ‘Factorization of p-completely bounded multilinear maps’, Pacific J. Math. 172
+(1996) 187–213.
+[25] A.L.T. Paterson, Amenability, (Mathematical surveys and monographs 29, American Mathematical Society, Providence, R.I. 1998).
+[26] J.-P. Pier, Amenable locally compact groups, (John Wiley & Sons, Inc., New York, 1984).
+[27] G. Pisier, Similarity problems and completely bounded maps. Second, expanded edition, (Lecture
+Notes in Mathematics, 1618. Springer-Verlag, Berlin, 2001).
+[28] G. Pisier, ‘Completely bounded maps between sets of Banach space operators’, Indiana Univ.
+Math. J. 39 (1990) 249–277.
+[29] Z.-J. Ruan, ‘The operator amenability of A(G)’, Amer. J. Math. 117 (1995) 1449–1474.
+[30] V. Runde, Lectures on Amenablility, (Lecture Notes in Mathematics, 1774. Springer-Verlag, Berlin,
+2002).
+[31] V. Runde, ‘Operator Figà-Talamanca–Herz algebras’, Studia Math. 155 (2003) 153–170.
+[32] V. Runde, ‘Representations of locally compact groups on QSLp -spaces and a p-analog of the FourierStieltjes algebra’, Pacific J. Math. 221 (2005) 379–397.
+[33] R. Ryan, Introduction to Tensor Products of Banach Spaces, (Springer-Verlag, London, 2002).
+[34] E. Samei, ‘Hyper-Tauberian algebras and weak amenability of Figà-Talamanca-Herz algebras’, J.
+Funct. Anal. 231 (2006) 195–220.
+[35] N. Spronk, ‘Operator weak amenability of the Fourier algebra’, Proc. Amer. Math. Soc. 130 (2002)
+3609–3617.
+[36] M. Takesaki, Theory of Operator Algebras I, (Springer-Verlag, New York, 1979).
+[37] M. Takesaki, Theory of Operator Algebras III, (Springer-Verlag, New York, 2003).
+[38] L. Tzafriri, ‘Remarks on contractive projections in Lp -spaces’, Israel J. Math. 7 (1969) 9–15.
+[39] P. J. Wood, ‘The operator biprojectivity of the Fourier algebra’, Canad. J. Math. 54 (2002) 1100–
+1120.
+
+Author’s Address: St. John’s College,
+Oxford,
+OX1 3JP,
+United Kingdom.
+Email: matt.daws@cantab.net
+
+30
+
+

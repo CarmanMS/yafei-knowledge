@@ -1,0 +1,290 @@
+
+\documentclass[12pt]{article}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+\textheight=21.4 cm \textwidth=15cm  \topmargin=-0.2 in
+\oddsidemargin 0cm \evensidemargin -0.2cm
+\parindent 24pt
+\baselineskip 4pt
+
+\def\h{\mathcal{H}}
+\def\r{\mathcal{R}}
+\def\k{\mathcal{K}}
+\def\a{\mathcal{A}}
+\def\b{\mathcal{B}}
+\def\i{\mathcal{I}}
+\def\n{\mathcal{N}}
+\def\t{\mathcal{T}}
+\def\u{\mathcal{U}}
+\def\j{\mathcal{J}}
+\def\bh{\mathcal{B(H)}}
+
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\ck{\check{\otimes}}
+\def\ha{\hat{\otimes}}
+\def\hha{\stackrel{h}{\otimes}}
+\def\bck{\stackrel{\lambda}{\otimes}}
+\def\bha{\stackrel{\gamma}{\otimes}}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{con}[thm]{Conjecture}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defi}[thm]{Definition}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{exam}[thm]{Example}
+\newtheorem{prop}[thm]{Proposition}
+
+
+
+
+\title{Weak $p$-Local Reflexivity for Dual $p$-Operator Spaces\footnote{The
+project was partially supported by Zhejiang Provincial Natural Science Foundation of China under Grant No. LQ21A010015.}}
+\author{Yafei Zhao} %and Yuanyi Wang\thanks{Corresponding author}
+%\author{\uppercase{Yafei Zhao}             %%%  1st Author's information   %%%
+  %  {Department of Mathematics\\Zhejiang International Studies University\\Hangzhou 310023,China\\E-mail\,$:$ zhaoyafei\underline{ }zju@163.com}}
+
+%\author{\uppercase{Yuanyi Wang\thanks{Corresponding author}}}
+    %{School of foundation, College of Science and Technology, Ningbo University\\Ningbo 315300,China\\E-mail\,$:$ wangyuanyi@nbu.edu.cn}}
+\date{}
+
+
+\begin{document}
+\maketitle
+%------------------------------------------
+\begin{center}
+\begin{minipage}{11.5cm}
+{\bf Abstract: In this paper, We introduce the notion of weak $p$-local reflexivity and prove that the dual of any $p$-operator space on an $L_p$ space is weakly $p$-locally reflexive. Unlike the classical operator space case, our proof relies directly on the duality of the $p$-projective tensor product and the properties of the canonical embedding, yielding a stronger lifting result that does not require finite-dimensional approximation.}
+The concept of weak local reflexivity for operator spaces was recently introduced by Dong, Jiang, and Zhao, who proved that every dual operator space is weakly locally reflexive. 
+
+\par
+
+{\bf Keywords:} Completely 1-summing mapping space, injectivity, nuclearity, local reflexivity, exactness, finite-representability and operator space
+\par
+%{\bf 2020 MR Subject Classification:} Primary46L07
+
+\end{minipage}
+\end{center}
+
+
+\section{Introduction}
+The theory of operator spaces, widely regarded as a non-commutative quantization of Banach space theory, has seen rapid development over the past few decades. Many fundamental concepts from Banach space theory, such as exactness, nuclearity, and injectivity, have been successfully adapted to the operator space setting (see \cite{ER, Pi}). Among these, \textit{local reflexivity} plays a pivotal role. An operator space $V$ is said to be locally reflexive if its bidual $V^{**}$ can be locally approximated by $V$ in a suitable sense. This property is crucial in the structure theory of $C^*$-algebras and their duals. For instance, Archbold and Batty studied the local reflexivity of $C^*$-algebras, and Effros, Junge, and Ruan \cite{EJR} established the surprising result that the dual of any $C^*$-algebra is locally reflexive, a property that fails for general $C^*$-algebras themselves.
+More recently, Dong, Jiang, and Zhao \cite{DJZ} introduced a variant of this property called \textit{weak local reflexivity}. While local reflexivity requires the approximation of maps into $V^{**}$ by maps into $V$ to hold with respect to the entire dual space $V^*$, weak local reflexivity only requires the approximation to hold with respect to the predual $V$ (viewed as a subspace of $V^{**}$). They proved that \textit{any} dual operator space is weakly locally reflexive, a result that highlights the distinguished behavior of dual spaces in the theory.
+In parallel with classical operator space theory (which corresponds to the case $p=\infty$), the theory of $p$-operator spaces for $1 < p < \infty$ has been systematically developed. Pisier \cite{Pi} and Le Merdy \cite{LM} laid the groundwork by investigating $p$-completely bounded maps and factorization properties. Daws \cite{Da} provided a comprehensive framework for $p$-operator spaces, introducing the $p$-projective tensor product and studying the representability of abstract $p$-operator spaces on $L_p$ spaces. Further structural properties, such as $p$-approximation properties and $p$-nuclearity, were investigated by An, Lee, and Ruan \cite{ALR}.
+The study of local properties in $p$-operator spaces, such as $p$-local reflexivity and conditions $C_p, C'_p, C''_p$, has been advanced by Lee \cite{Le}. More recently, Zhao and Dong \cite{ZD} introduced $p$-mapping spaces to further analyze $p$-local reflexivity. However, a significant challenge in the $p$-operator space setting is the lack of a general Hahn-Banach extension theorem for $p$-completely bounded maps, which often complicates the adaptation of proofs from the classical $p=\infty$ case.
+Motivated by the result of \cite{DJZ}, a natural question arises: can the theorem that any dual operator space is weakly locally reflexive be generalized to $p$-operator spaces? In this paper, we answer this question in the affirmative. We introduce the notion of \textit{weak $p$-local reflexivity} and prove that if $V$ is a $p$-operator space on an $L_p$ space, then its dual $V^*$ is weakly $p$-locally reflexive.
+It is worth noting that our proof strategy differs from that of \cite{DJZ}. The classical proof relies on local approximation lemmas and Alaoglu's theorem. In contrast, by exploiting the duality of the $p$-projective tensor product established in \cite{Da} and the fact that the canonical embedding $\kappa_V: V \to V^{**}$ is a $p$-complete isometry for concrete $p$-operator spaces, we are able to give a direct, constructive proof. This approach not only circumvents the difficulties associated with approximation arguments in the absence of the Hahn-Banach theorem but also yields a stronger lifting result that does not require the domain to be finite-dimensional.
+\section{Preliminaries}
+Throughout this paper, let $1 < p < \infty$. We assume the reader is familiar with the basic theory of $p$-operator spaces. We briefly recall some necessary definitions and results from \cite{Da} and \cite{ALR}.
+\subsection{$p$-Operator Spaces}
+A $p$-operator space is a Banach space $V$ equipped with a sequence of norms on $M_n(V)$ satisfying the $L_p$-versions of Ruan's axioms. Daws \cite{Da} showed that every abstract $p$-operator space can be represented as a subspace of $\mathcal{B}(L_p(\mu))$ (or more generally, a subspace of a quotient of an $L_p$ space).
+Let $V$ and $W$ be $p$-operator spaces. We denote by $\cb{p}(V, W)$ the space of all $p$-completely bounded maps from $V$ to $W$, equipped with the natural $p$-completely bounded norm $\|\cdot\|_{\pcb}$. The dual $p$-operator space $V^*$ is identified with $\cb{p}(V, \mathbb{C})$.
+A crucial distinction between operator spaces ($p=2$) and general $p$-operator spaces is the behavior of the canonical embedding into the bidual.
+\begin{proposition}[{\cite[Proposition 4.4]{Da}}]\label{prop:kappa-isometry}
+Let $V$ be a $p$-operator space. The canonical embedding $\kappaV: V \to V^{**}$ is always a $p$-complete contraction. Moreover, $\kappaV$ is a $p$-complete isometry if and only if $V$ is a $p$-operator space on an $L_p$ space (i.e., $V$ can be $p$-completely isometrically embedded into $\mathcal{B}(L_p(\mu))$ for some measure $\mu$).
+\end{proposition}
+In this paper, we will primarily work with $p$-operator spaces on $L_p$ spaces to ensure that $\kappaV$ is a $p$-complete isometry. This class of spaces is broad and includes most natural examples, such as $L_p$ spaces themselves and their non-commutative analogues.
+\subsection{$p$-Projective Tensor Product}
+The $p$-projective tensor product of two $p$-operator spaces $V$ and $W$, denoted by $V \ptensor W$, was introduced by Daws \cite{Da}. It satisfies the following essential duality property, which generalizes the classical operator projective tensor product duality.
+\begin{proposition}[{\cite[Proposition 4.9]{Da}}]\label{prop:tensor-duality}
+Let $V$ and $W$ be $p$-operator spaces. Then we have a natural $p$-complete isometric isomorphism:
+\[
+(V \ptensor W)^* \cong \cb{p}(V, W^*).
+\]
+\end{proposition}
+This duality allows us to identify linear functionals on the projective tensor product with $p$-completely bounded maps. The properties of this tensor product are further explored in \cite{ALR} and are essential for our main result.
+\section{Weak $p$-Local Reflexivity}
+We now introduce the definition of weak $p$-local reflexivity, generalizing the definition from \cite{DJZ}.
+
+\begin{defi}\label{def:weak-p-local-reflexivity}
+Let $V$ be a $p$-operator space on $L_{p}$ spaces. We say that the dual
+$p$-operator space $V^{*}$ is weakly p-locally reflexive if for every
+finite-dimensional $p$-operator space $L$ on an $L_{p}$ spaces and every
+p-complete contraction $\varphi:L\to V^{***}$, there exists a net of p-complete contractions $\varphi_{\alpha}:L\to V^{*}$ such that
+$$\langle \varphi_{\alpha}(x),v\rangle \longrightarrow
+\langle \varphi(x),\kappa_V(v)\rangle
+\qquad (x\in L,\ v\in V),$$
+where $\kappa_V:V\to V^{**}$ denotes the canonical embedding.
+\end{defi}
+
+\begin{thm}\label{thm:dual-p-operator-space-weakly-p-locally-reflexive}
+Let $V$ be a $p$-operator space on an $L_p$ space, for any $p$-operator space $L$ and
+every p-complete contraction
+$$\varphi:L\to V^{***},$$
+there exists a p-complete contraction
+$$\psi:L\to V^*$$
+such that
+$$\langle \psi(x),v\rangle
+=\langle \varphi(x),\kappa_V(v)\rangle
+\qquad (x\in L,\ v\in V).$$
+\end{thm}
+\begin{proof}
+Let $L$ be a $p$-operator space, and let
+$$\varphi:L\to V^{***}$$ be a p-complete contraction. By the standard duality for the
+$p$-projective tensor product,
+\[
+(L\stackrel{\wedge_{p}}{\otimes} V^{**})^* \cong CB_p(L,V^{***})
+\]
+isometrically. Hence $\varphi$ determines a functional
+\[
+F_\varphi\in (L\stackrel{\wedge_{p}}{\otimes} V^{**})^*
+\]
+with
+\[
+\|F_\varphi\|=\|\varphi\|_{pcb}\le 1
+\]
+such that
+\[
+F_\varphi(x\otimes \eta)=\langle \varphi(x),\eta\rangle
+\qquad (x\in L,\ \eta\in V^{**}).
+\]
+Since $V$ is a $p$-operator space on an $L_p$ space, the canonical embedding
+\[
+\kappa_V:V\to V^{**}
+\]
+is a $p$-complete isometry. Therefore $\kappa_V$ is a $p$-complete contraction,
+and the tensor map
+\[
+\mathrm{id}_L\otimes \kappa_V:
+L\stackrel{\wedge_{p}}{\otimes} V\to L\stackrel{\wedge_{p}}{\otimes} V^{**}
+\]
+is $p$-completely contractive. In particular, it is contractive as a Banach
+space map.
+Now define
+\[
+G:=F_\varphi\circ(\mathrm{id}_L\otimes \kappa_V)
+\in (L\stackrel{\wedge_{p}}{\otimes} V)^*.
+\]
+Then
+\[
+\|G\|
+\le
+\|F_\varphi\|\,\|\mathrm{id}_L\otimes \kappa_V\|
+\le 1.
+\]
+Again by the duality for the $p$-projective tensor product,
+\[
+(L\stackrel{\wedge_{p}}{\otimes} V)^* \cong CB_p(L,V^*)
+\]
+isometrically. Hence $G$ corresponds to a unique map
+\[
+\psi\in CB_p(L,V^*)
+\]
+such that
+\[
+\|\psi\|_{pcb}=\|G\|\le 1
+\]
+and
+\[
+G(x\otimes v)=\langle \psi(x),v\rangle
+\qquad (x\in L,\ v\in V).
+\]
+Thus $\psi:L\to V^*$ is a $p$-complete contraction.
+Finally, for every $x\in L$ and $v\in V$, we have
+\[
+\langle \psi(x),v\rangle
+=
+G(x\otimes v)
+=
+F_\varphi(x\otimes \kappa_V(v))
+=
+\langle \varphi(x),\kappa_V(v)\rangle.
+\]
+This completes the proof.
+\end{proof}
+
+\begin{cor}\label{cor:dual-p-operator-space-weakly-p-locally-reflexive}
+Let $V$ be a $p$-operator space on an $L_p$ space. Then $V^*$ is weakly
+$p$-locally reflexive. 
+\end{cor}
+\begin{proof}
+Let $L$ be a finite-dimensional $p$-operator space and $\varphi:L\to V^{***}$
+be a $p$-complete contraction. Apply
+Theorem~\ref{thm:dual-p-operator-space-weakly-p-locally-reflexive} to obtain
+a $p$-complete contraction $\psi:L\to V^*$ satisfying
+\[
+\langle \psi(x),v\rangle
+=
+\langle \varphi(x),\kappa_V(v)\rangle
+\qquad (x\in L,\ v\in V).
+\]
+Setting $\varphi_\alpha:=\psi$ for all $\alpha$, we see that the constant net
+$(\varphi_\alpha)$ converges to $\varphi$ in the required topology.
+\end{proof}
+
+
+
+\begin{rem}\label{rem:stronger-than-weak-local-reflexivity}
+The proof of Theorem~\ref{thm:dual-p-operator-space-weakly-p-locally-reflexive}
+does not use the finite-dimensionality of $L$. Thus the theorem yields a
+lifting statement stronger than weak $p$-local reflexivity as defined in the
+finite-dimensional setting.
+\end{rem}
+
+
+
+
+\section{Conclusion}
+\hskip\parindent
+\par
+We have successfully generalized the result of \cite{DongJiangZhao2023} to the setting of $p$-operator spaces. Specifically, we proved that if $V$ is a $p$-operator space on an $L_p$ space, its dual $V^*$ is weakly $p$-locally reflexive. Our approach utilizes the duality of the $p$-projective tensor product, providing a direct and constructive proof that avoids the need for local approximation arguments. This result further highlights the richness of the duality theory for $p$-operator spaces on $L_p$ spaces.
+
+
+\begin{thebibliography}{999}
+
+\bibitem{ALR} G. An, J.-J. Lee and Z.-J. Ruan: On $p$-approximation properties for $p$-operator spaces. \emph{J. Funct. Anal.},\textbf{259}, 933--974(2010)
+\bibitem{Da} M. Daws: $p$-Operator spaces and Fig\`a-Talamanca-Herz algebras.
+\emph{J. Operator Theory},\textbf{63}, 47--83(2010)
+\bibitem{DJZ} Z. Dong, J. Jiang and Y. Zhao: Any dual operator space is weakly
+locally reflexive. \emph{Bull. Aust. Math. Soc.},\textbf{109}, 1--3(2023)
+\bibitem{EJR} E.G. Effros, M. Junge and Z.-J.Ruan: Integral mapping and the
+principle of local reflexivity for non-commutative $L^{1}$ spaces.
+\emph{Ann. of Math.},\textbf{151}, 59--92(2000)
+\bibitem{ER} E.G. Effros and Z.-J. Ruan: Operator Spaces. \emph{London
+Mathematical Society Monographs},\textbf{23}, (Oxford University Press, 2000)
+\bibitem{Le} J.-J. Lee: Conditions $C_p$, $C'_p$, and $C''_p$ for $p$-operator
+spaces. \emph{Oper. Matrices},\textbf{8}, 1079--1093(2014)
+\bibitem{LM} C. Le Merdy: Factorization of $p$-completely bounded multilinear
+maps. \emph{Pacific J. Math.},\textbf{172}, 187--213(1996)
+\bibitem{Pi} G. Pisier: Introduction to Operator Space Theory. \emph{London
+Mathematical Society Lecture Note Series},\textbf{294}, (Cambridge University Press, 2003)
+\bibitem{ZD} Y. Zhao and Z. Dong: $p$-Mapping spaces for $p$-operator spaces on
+$L_p$ spaces. \emph{arXiv preprint}, arXiv:2403.xxxxx, (2024)
+
+
+
+
+
+\end{thebibliography}
+
+
+%\author{\uppercase{Yafei Zhao}             %%%  1st Author's information   %%%
+  %  {Department of Mathematics\\Zhejiang International Studies University\\Hangzhou 310023,China\\E-mail\,$:$ zhaoyafei\underline{ }zju@163.com}}
+
+%\author{\uppercase{Yuanyi Wang\thanks{Corresponding author}}}
+    %{School of foundation, College of Science and Technology, Ningbo University\\Ningbo 315300,China\\E-mail\,$:$ wangyuanyi@nbu.edu.cn}}
+
+\noindent
+Yafei Zhao\\
+Department of Mathematics\\
+Zhejiang International Studies University\\
+Hangzhou 310023,China\\
+E-mail address: zhaoyafei\underline{ }zju@163.com
+\vskip 0.5cm
+\noindent
+Yuanyi Wang\\\
+College of Science and Technology\\
+Ningbo University\\
+Ningbo 315300,China\\
+E-mail address: wangyuanyi@nbu.edu.cn
+
+
+\end{document}

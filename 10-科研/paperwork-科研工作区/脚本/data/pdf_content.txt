@@ -1,0 +1,1349 @@
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp
+SPACES
+Y.F. ZHAO AND Z. DONG
+Abstract. In this paper, we introduce p-mapping spaces for p-operator
+spaces on Lp spaces, which can be regarded as p-generalization of map-
+ping spaces for operator spaces. We then apply p-mapping spaces to
+study the p-local reﬂexivity for p-operator spaces on Lp spaces.
+1. Introduction
+Throughout this writing, we always assume 1 < p < ∞unless stated oth-
+erwise. Given p, its conjugate exponent is denoted by p′ so that 1/p+1/p′ = 1.
+Some fundamental results (p-completely bounded maps, p-Haagerup and p-
+projective tensor products) for p-operator spaces have been studied by Pisier
+[14], Le Merdy [10], and Daws [2]. In [1], the p-injective tensor product was
+introduced for p-operator spaces, and various properties related to this tensor
+product were studied, including the p-approximation property for p-operator
+spaces on Lp spaces. The p-operator space tensor products are crucial in this
+paper.
+In Section 2, we recall some basic notations and properties of p-operator
+spaces developed by Le Merdy [10] and Daws [2]. Obviously, certain operator
+space properties may fail for general p-operator spaces. For instance, there is
+non-existence of the corresponding Arveson-Wittstock-Hahn-Banach theorem
+for p-completely bounded maps (see Lee [13]). The p-Haagerup tensor product
+for p-operator spaces is not injective anymore (see Le Merdy [10]).
+The theory of mapping spaces for operator spaces arose from [5], [6], [7], [4]
+and [8]. The most successful application of mapping spaces in operator spaces
+is to show that the dual of every C∗-algebra is locally reﬂexive in [4]. We ﬁrst
+in Theorem 3.4 introduce a natural isometry Tn(V ) ∼= Tn
+∧p
+⊗V . The analysis
+of p-completely 1-summing mappings rests upon a careful study of Tn(V ).
+Here we respectively explore the p-completely nuclear mappings in Section
+3, the p-completely integral mappings in Section 4 and the p-completely 1-
+summing and ∞-summing mappings in Section 5, for p-operator spaces on
+2000 Mathematics Subject Classiﬁcation. 46L06, 46L07.
+Partially supported by the National Natural Science Foundation of China (No.11271321)
+and the Fundamental Research Funds for the Central Universities.
+1
+2
+Y.F. ZHAO AND Z. DONG
+Lp spaces. In Section 6, we then apply these p-mapping spaces to the study
+of the p-local reﬂexivity for p-operator spaces on Lp spaces.
+We prove in
+Theorem 6.2 the equivalence with the isometric conditions.
+However, due
+to the lack of the corresponding Arveson-Wittstock-Hahn-Banach theorem
+for p-completely bounded maps, it is not clear whether this is true for the p-
+completely isometric conditions. Finally, we end the Section by an observation
+on p-completely 1-summing and ∞-summing mappings in the condition of the
+p-local reﬂexivity.
+2. p-Operator spaces
+Let 1 < p < ∞. A p-operator space is a Banach space V together with a
+matrix norm, i.e. a norm ∥· ∥n on each matrix space Mn(V ), which satisﬁes
+the following two conditions
+D∞:∥x ⊕y ∥n+m= max{∥x ∥n, ∥y ∥m} for x ∈Mn(V ) and y ∈Mm(V ),
+Mp : ∥αxβ ∥n≤∥α ∥∥x ∥n∥β ∥for x ∈Mn(V ) and α, β ∈Mn = B(ln
+p ).
+When V is a p-operator subspace of some B(Lp(µ)), then we say that V
+is a p-operator space on Lp space. Unlike operator spaces, there exists a p-
+operator space V such that the inclusion κV : V →V ∗∗is not p-completely
+isometric (see Daws [2]). By Proposition 4.9 in [2], however, κV is a p-complete
+isometry if and only if V is a p-operator space on Lp space.
+In [2], Daws deﬁned and studied the p-projective tensor product.
+The
+p-projective tensor product preserves most of properties of operator space
+projective tensor product.
+For instance, the tensor product of p-complete
+contractions (respectively, p-complete quotients) is again a p-complete con-
+traction(respectively, a p-complete quotient). The p-projective tensor product
+is associative, i.e. (V
+∧p
+⊗W)
+∧p
+⊗Z = V
+∧p
+⊗(W
+∧p
+⊗Z), and commutative, i.e.
+V
+∧p
+⊗W = W
+∧p
+⊗V . We also have the p-completely isometric identiﬁcations
+CBp(X
+∧p
+⊗Y, Z) = CBp(X × Y, Z) = CBp(X, CBp(Y, Z)).
+In particular,
+(X
+∧p
+⊗Y )∗= CBp(X, Y ∗).
+In [1], the authors introduced the p-injective tensor product. The tensor
+product of p-complete contractions under the p-injective tensor product is
+again a p-complete contraction. In particular, if V and W are p-operator
+spaces, the bilinear mapping
+V × W →V ⊗∨p W : (v, w) 7→v ⊗w
+is p-completely contractive, and thus determines a p-complete contraction
+Φ : V
+∧p
+⊗W →V
+∨p
+⊗W.
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+3
+Let V, W be p-operator spaces on Lp spaces. It was known from [1] that for
+each u ∈Mn(V ⊗W), the p-injective tensor norm ∥u ∥∨p can be expressed
+by
+∥u ∥∨p= sup{∥(ϕ ⊗ψ)n(u) ∥: ϕ ∈Mm(V ∗)1, ψ ∈Mk(W ∗)1, m, k ∈N}.
+If V ⊆B(Lp(µ)), then we have a p-completely isometric isomorphism
+Mn(V ) = Mn
+∨p
+⊗V.
+Let V, W be p-operator spaces on Lp spaces, then the canonical inclusion
+V ∗∨p
+⊗W ,→CBp(V, W)
+is a p-completely isometric injection. We do not know whether the p-injective
+tensor product is injective. But if all p-operator spaces under consideration
+are on Lp spaces, then the p-injective tensor product is injective (see [12]).
+Theorem 2.1. Suppose that V, W, and X are p-operator spaces. Then the
+natural mappings
+V ⊗∧p (W ⊗∨p X) →(V ⊗∧p W) ⊗∨p X
+are p-completely contractive.
+Proof. we let Z = W ⊗∨p X. Given u ∈Mn(V ⊗Z) and ε > 0, we may
+assume that
+u = α(v ⊗z)β = [
+X
+i,j,k,l
+αg,(i,k)(vij ⊗zkl)β(j,l),h],
+where v ∈Mr(Z), z ∈Mq(Z), α ∈Mn,r×q, and β ∈Mr×q,n satisfy
+∥α ∥∥v ∥∥z ∥∨p∥β ∥<∥u ∥∧p +ε.
+We let z = [zkl], where
+zkl =
+X
+t
+w(t)
+kl ⊗x(t)
+kl ,
+with w(t)
+kl ∈W and x(t)
+kl ∈X. Then we have
+u = [
+X
+i,j,k,l,t
+αg,(i,k)((vij ⊗w(t)
+kl ) ⊗x(t)
+kl )β(j,l),h].
+If ∥v ∥=0, it is easy see that
+∥u ∥V ⊗∧p(W ⊗∨pX)=∥u ∥(V ⊗∧pW )⊗∨pX .
+So here, we can assume ∥v ∥>0.
+4
+Y.F. ZHAO AND Z. DONG
+From Deﬁnition 2.5 (see [12]),
+∥u ∥(V ⊗∧pW )⊗∨pX
+= sup{∥[
+X
+i,j,k,l,t
+αg,(i,k)est(vij ⊗w(t)
+kl )x(t)
+kl β(j,l),h] ∥Mmn(X):
+m ∈N, e = [est] ∈Mm((V ⊗∧p W)∗)1}
+where Mm((V ⊗∧p W)∗)1 denotes the closed unit ball of
+Mm((V ⊗∧p W)∗) = CBp((V ⊗∧p W), Mm).
+If we ﬁx such element e, e determines a p-complete contraction
+E ∈CBp(V, CBp(W, Mm)),
+where
+E(v0)(w0) = e(v0 ⊗w0)
+for any v0 ∈V and w0 ∈W. Thus, if fij = E(vij)/ ∥v ∥,then
+f = [fij] ∈Mr(CBp(W, Mm)) = CBp(W, Mr×m)
+satisﬁes
+∥f ∥pcb≤1.
+So we have
+∥[
+X
+i,j,k,l,t
+αg,(i,k)est(vij ⊗w(t)
+kl )x(t)
+kl β(j,l),h] ∥Mmn(X)
+=∥[
+X
+i,j,k,l,t
+αg,(i,k)E(vij)(w(t)
+kl )x(t)
+kl β(j,l),h] ∥
+=∥[
+X
+i,j,k,l
+αg,(i,k)(
+X
+t
+fij(w(t)
+kl )x(t)
+kl β(j,l),h] ∥∥v ∥
+≤∥α ∥∥z ∥∨p∥β ∥∥v ∥
+<∥u ∥∧p +ε.
+It follows that
+∥u ∥(V ⊗∧pW )⊗∨pX≤∥u ∥V ⊗∧p(W ⊗∨pX) .
+Thus we obtain the desired inequality.
+□
+Theorem 2.2. Let V, W, and X be p-operator spaces on Lp spaces. Then we
+have the p-completely isometric isomorphisms
+V
+∨p
+⊗W ∼= W
+∨p
+⊗V
+and
+(V
+∨p
+⊗W)
+∨p
+⊗X ∼= V
+∨p
+⊗(W
+∨p
+⊗X).
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+5
+Proof. Given any index set I, J, and K, we have the natural isometries
+(lp(I) ⊗p lp(J)) ⊗p lp(K) ∼= lp(I) ⊗p (lp(J) ⊗p lp(K))
+and
+lp(I) ⊗p lp(J) ∼= lp(J) ⊗p lp(I).
+Thus , the results follow from Proposition 3.3 in [1].
+□
+Theorem 2.3. Let V, W be p-operator spaces on Lp spaces with V or W
+ﬁnite-dimensional. Then we have the p-complete isometry
+V ∗∨p
+⊗W ∼= CBp(V, W).
+Proof. We have the p-completely isometric inclusion
+V ∗∨p
+⊗W ,→CBp(V, W).
+Hence to prove the identiﬁcation, it suﬃces to show
+ϕ : V ∗∨p
+⊗W ,→CBp(V, W)
+is surjective. Since V or W is ﬁnite-dimensional, we have the identiﬁcation
+V ∗⊗W ∼= FCBp(V, W). Thus, we obtain that ϕ is surjective.
+□
+3. p-Completely nuclear mappings
+Deﬁnition 3.1. Let V, W, U, X be p-operator spaces on Lp spaces.
+A p-
+operator space mapping ideal O is an assignment to each pair of p-operator
+spaces V, W of a linear space O of p-completely bounded mappings ϕ : V →W,
+together with a p-operator space matrix norm ∥· ∥O, such that for each
+ϕ ∈Mn(O),
+(a) ∥ϕ ∥pcb≤∥ϕ ∥O and
+(b) for any linear mappings r : U →V and s : W →X,
+∥sn ◦ϕ ◦r ∥O≤∥s ∥pcb∥ϕ ∥O∥r ∥pcb .
+We say the p-operator space mapping ideal O is local if for each linear mapping
+ϕ : V →W,
+∥ϕ∥O = sup{∥ϕ|L∥O : for any ﬁnite-dimensional subspace L ⊆V }.
+Deﬁnition 3.2. Let V, W be p-operator spaces on Lp spaces.
+Guided by
+operator spaces, we deﬁne the p-completely nuclear mappings Np(V, W) to be
+the image of the mapping
+Φ : V ∗∧p
+⊗W →V ∗∨p
+⊗W ⊆CBp(V, W)
+with the quotient p-operator space structure determined by the identiﬁcation
+Np(V, W) ∼= V ∗∧p
+⊗W
+kerΦ
+.
+6
+Y.F. ZHAO AND Z. DONG
+Let νp
+n be the matrix norm on Mn(Np(V, W)).
+For exploring the identiﬁcations in the p-completely nuclear mappings, we
+deﬁne the following spaces with a norm similar to ∥· ∥1 in operator space
+theory, which has been introduced by Lee [11].
+Deﬁnition 3.3. For a p-operator space V , let Tn(V ) denote a Banach space
+(Mn(V ), ∥· ∥1,n),
+where ∥· ∥1,n is deﬁned by
+∥v ∥1,n =
+inf{∥α ∥p′∥w ∥∥β ∥p: r ∈N, v = αwβ,
+α ∈Mn,r, β ∈Mr,n, w ∈Mr(V )}.
+For a p-operator space V , Tn(V )∗∼= Mn(V ∗) ∼= CBp(V, Mn) are isometric
+([12], Lemma 3.4). Also, these identiﬁcations are p-completely isometric. Let
+nuclear operators N(ln
+p ) to be the image of the mapping
+Φ : (ln
+p )∗∧p
+⊗ln
+p →(ln
+p )∗∨p
+⊗ln
+p ⊆B(ln
+p )
+with the quotient norm coming from N(ln
+p ) ∼=
+(ln
+p )∗
+∧p
+⊗ln
+p
+kerΦ
+. If we use
+Tn ∼= N(ln
+p ), Mn(C) ∼= B(ln
+p ),
+then by Proposition 2.2 in [1] we have
+Tn ∼= M ∗
+n, Mn ∼= T ∗
+n,
+and
+T∞∼= M ∗
+∞, M∞∼= T ∗
+∞.
+Let V be a p-operator space on Lp space. By Theorem 3.6 in [1] we have the
+isometric isomorphism
+(Mn
+∨p
+⊗V )∗∼= Tn
+∧p
+⊗V ∗.
+We may use the following corollary to deﬁne a p-operator space matrix
+norm on Tn(V ).
+Theorem 3.4. Let V be a p-operator space. We have a natural isometry
+Tn(V ) ∼= Tn
+∧p
+⊗V .
+Proof. We have the p-complete isometries
+(Tn
+∧p
+⊗V )∗∼= CBp(V, Mn) ∼= Mn(V ∗) ∼= (Tn(V ))∗.
+Then, we obtain Tn(V ) ∼= Tn
+∧p
+⊗V .
+□
+Lemma 3.5. Let V, W be p-operator spaces on Lp spaces. Given linear map-
+pings ϕn : Mn(V ) →Mn(W) and Tn(ϕ) : Tn(V ) →Tn(W) for a ﬁxed integer
+n. If Tn(ϕ) is an isometric injection, then so is ϕn.
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+7
+Proof. We may prove that if ϕn is a quotient mapping, then so is Tn(ϕ). Let us
+suppose that ϕn is a quotient mapping. For any w ∈Tn(W) with ∥w ∥1,n< 1,
+w = α ewβ, where ew ∈Mn(W), and α, β ∈Mn satisfy ∥ew ∥, ∥α ∥p′, ∥β ∥p< 1.
+By hypothesis, we may choose an element ev ∈Mn(V ) with ∥ev ∥< 1, for
+which ϕn(ev) = ew. If we let v = αevβ, then it follows that ∥v ∥1,n< 1 and
+Tn(ϕ)(v) = w. So Tn(ϕ) is a quotient mapping.
+We have the isometric isomorphisms
+Mn(V )∗∼= (Mn
+∨p
+⊗V )∗∼= Tn
+∧p
+⊗V ∗∼= Tn(V ∗).
+We can note that Tn(ϕ)∗= (ϕ∗)n and (ϕn)∗= Tn(ϕ∗). Thus, Tn(ϕ) is an
+isometric injection ⇒(ϕ∗)n is a quotient mapping ⇒Tn(ϕ∗) is a quotient
+mapping ⇒ϕn is an isometric injection.
+□
+Theorem 3.6. Let V be a p-operator space on Lp space. We have the fol-
+lowing p-completely isometric identiﬁcations
+Mn(V )∗∗∼= Mn(V ∗∗)
+and
+Mn(V )∗∼= Tn(V ∗).
+Proof. We have the isometric isomorphism
+Mn(V )∗∼= (Mn
+∨p
+⊗V )∗∼= Tn
+∧p
+⊗V ∗∼= Tn(V ∗).
+It is easy to see that Mn(V )∗∗∼= Mn(V ∗∗) is p-completely isometric. Then
+we just need to show that
+Mr(Tn(V ∗)) →Mr(Mn(V )∗)
+is isometric for each r ∈N. To see this, it suﬃces to show that the correspond
+mapping
+Tr
+∧p
+⊗Tn
+∧p
+⊗V ∗→Tr
+∧p
+⊗Mn(V )∗
+is isometric. This is apparent from the commutative diagram
+Tr
+∧p
+⊗Tn
+∧p
+⊗V ∗−−−−→Tr
+∧p
+⊗Mn(V )∗
+y
+y
+Tr×n
+∧p
+⊗V ∗
+−−−−→
+(Mr×n(V ))∗
+since we can obtain that the bottom and vertical mappings are isometric, we
+have Mn(V )∗∼= Tn(V ∗) is p-completely isometric.
+□
+8
+Y.F. ZHAO AND Z. DONG
+We can obtain the p-completely isometric identiﬁcations
+Tn(Np(V, W)) ∼= Np(V, Tn(W)) ∼= Np(Mn(V ), W)
+which is evident from the diagram
+Tn
+∧p
+⊗(V ∗∧p
+⊗W)
+V ∗∧p
+⊗Tn(W)
+Mn(V )∗∧p
+⊗W
+y
+y
+y
+Tn
+∧p
+⊗Np(V, W)
+Np(V, Tn(W))
+Np(Mn(V ), W)
+in which the column mappings are p-complete quotient mappings, and their
+null spaces are the same.
+Theorem 3.7. Np is a p-operator space mapping ideal.
+Proof. Let us suppose that we are given ϕ ∈Mn(Np(V, W)) and linear map-
+pings r : U →V and s : W →X.
+Since Φ : V ∗∧p
+⊗W →V ∗∨p
+⊗W is
+p-completely contractive, we have ∥ϕ∥pcb ≤νp(ϕ). If we choose
+u ∈Mn(V ∗∧p
+⊗W)
+with ϕ = Φn(u), it follows that
+sn ◦ϕ ◦r = Φn(u′),
+where
+u′ = (r∗⊗s)n(u) ∈Mn(U ∗∧p
+⊗X),
+and thus
+νp
+n(sn ◦ϕ ◦r) ≤∥u′∥∧p ≤∥s∥pcb∥u∥∧p∥r∥pcb.
+Taking the inﬁmum over all u with ϕ = Φn(u), we have that
+νp
+n(sn ◦ϕ ◦r) ≤∥s∥pcbνp
+n(ϕ)∥r∥pcb.
+So we conclude that Np is a p-operator space mapping ideal.
+□
+Lemma 3.8. Let V, W be p-operator spaces on Lp spaces. If ϕ∗: W ∗→V ∗
+is a p-complete quotient mapping, then ϕ : V →W is a p-complete isometry.
+Proof. By Lemma 4.6 in [2], the mapping ϕ∗∗: V ∗∗→W ∗∗is p-completely
+isometric. We have a commutative diagram
+V
+−−−−→
+W
+y
+y
+V ∗∗−−−−→W ∗∗
+where the columns are p-completely isometric inclusions, and the bottom
+row is p-completely isometric. It follows that ϕ : V →W is p-completely
+isometric.
+□
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+9
+Lemma 3.9. Let V, W be p-operator spaces on Lp spaces. Then the usual
+inclusion mapping ι : V ,→V ∗∗induces the p-completely isometric injection
+V
+∧p
+⊗W ,→V ∗∗∧p
+⊗W.
+Proof. By Lemma 4.5 in [2], the mapping ι∗: V ∗∗∗→V ∗is p-completely
+contractive.
+For any n ∈N, the mapping ϕ →(ι∗)n◦ϕ provides us with a quotient mapping
+in the top row of the diagram
+CBp(W, Mn(V ∗∗∗)) −−−−→CBp(W, Mn(V ∗))
+
+
+Mn((V ∗∗∧p
+⊗W)∗)
+−−−−→
+Mn((V
+∧p
+⊗W)∗)
+,
+since we are given a p-complete contraction ψ ∈CBp(W, Mn(V ∗)), then
+(ιV ∗)n ◦ψ is the p-completely contractive preimage. Thus the bottom row
+is also a quotient mapping. It follows that (V ∗∗∧p
+⊗W)∗→(V
+∧p
+⊗W)∗is a
+p-completely quotient mapping.
+Owing to Lemma 3.8, we have that V
+∧p
+⊗W ,→V ∗∗∧p
+⊗W is p-completely
+isometric.
+□
+Proposition 3.10. Let V, W be p-operator spaces on Lp spaces and ϕ : V →
+W is a p-completely bounded mapping, then ϕ∗: W ∗→V ∗satisﬁes
+νp(ϕ∗) ≤νp(ϕ).
+If V or W is ﬁnite-dimensional, then νp(ϕ∗) = νp(ϕ).
+Proof. The result follows from Lemma 3.9 and a commutative diagram
+V ∗∧p
+⊗W
+−−−−→V ∗∧p
+⊗W ∗∗
+y
+y
+Np(V, W) −−−−→Np(W ∗, V ∗)
+.
+□
+Proposition 3.11. Suppose that L is a ﬁnite-dimensional p-operator space
+on Lp space.
+Then for any p-operator space W on Lp space, the natural
+injection
+Np(L, W) →Np(L, W ∗∗)
+is p-completely isometric.
+10
+Y.F. ZHAO AND Z. DONG
+Proof. The result follows from Lemma 3.9 and a commutative diagram
+L∗∧p
+⊗W
+−−−−→L∗∧p
+⊗W ∗∗
+y
+y
+Np(L, W) −−−−→Np(L, W ∗∗)
+.
+□
+4. p-Completely integral mappings
+Deﬁnition 4.1. Let V, W be p-operator spaces on Lp spaces.
+We deﬁne
+the mapping ϕ : V →W with a p-operator space matrix norm ιp(·) to be
+p-completely integral, which
+ιp(ϕ) = sup{νp(ϕ|L) : for any ﬁnite-dimensional subspace L ⊆V } < ∞.
+And let Ip(V, W) denote the p-completely integral mapping spaces.
+Given ϕ ∈Mn(Ip(V, W)), we deﬁne
+ιp
+n(ϕ) = sup{νp
+n(ϕ|L) : for any ﬁnite-dimensional subspace L ⊆V } < ∞.
+Given a linear mapping ϕ : V →W and a ﬁnite-dimensional subspace L of V
+we have ϕ|L = ϕ ◦r, where r : L →V is the inclusion mapping, and thus
+∥ϕ|L∥pcb ≤νp(ϕ|L) ≤νp(ϕ)∥r∥pcb = νp(ϕ).
+From this we infer that
+∥ϕ∥pcb ≤ιp(ϕ) ≤νp(ϕ).
+If V is ﬁnite-dimensional, then from the deﬁnition νp(ϕ) ≤ιp(ϕ). So we have
+an isometric identiﬁcation Ip(V, W) ∼= Np(V, W).
+Theorem 4.2. Ip is a local p-operator space mapping ideal.
+Proof. To see this let us suppose that we are given ϕ ∈Mn(Ip(V, W)) and
+linear mappings r : U →V and s : W →X. If K is a ﬁnite-dimensional
+subspace of U and we let L = r(K), then
+νp
+n(sn ◦ϕ ◦r|K) ≤∥s∥pcbνp
+n(ϕ|L)∥r∥pcb ≤∥s∥pcbιp
+n(ϕ)∥r∥pcb,
+and thus
+ιp
+n(sn ◦ϕ ◦r) ≤∥s∥pcbιp
+n(ϕ)∥r∥pcb.
+Since ∥ϕ∥pcb ≤ιp(ϕ), we have that Ip is a p-operator space mapping ideal.
+Then from Deﬁnition 4.1, we have that this p-mapping ideal is local.
+□
+Theorem 4.3. Let V, W be p-operator spaces on Lp spaces.
+The natural
+mapping Ip(V, W) →Ip(V, W ∗∗) is p-completely isometric.
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+11
+Proof. Since Ip is a p-mapping ideal, this mapping is a p-complete contrac-
+tion. On the other hand, letting λ : W →W ∗∗be the canonical injection, let
+us suppose that ιp
+n(λn ◦ϕ) ≤1. Given a ﬁnite-dimensional subspace L ⊆V ,
+it follows from Proposition 3.11 that
+νp
+n(ϕ|L) = νp
+n(λn ◦ϕ|L) ≤1,
+and thus ιp
+n(ϕ) ≤1.
+□
+Let V, W be p-operator spaces on Lp spaces. We have a natural diagram
+of p-complete contractions
+Np(V, W ∗)
+⊆Ip(V, W ∗) ⊆
+CBp(V, W ∗)
+bΦ↑
+↓S
+V ∗∧p
+⊗W ∗
+θ→(V
+∨p
+⊗W)∗
+Φ∗
+→(V
+∧p
+⊗W)∗
+where S : CBp(V, W ∗) ∼= (V
+∧p
+⊗W)∗is a p-completely isometry determined
+by
+S(ϕ) : V ⊗W →C : v ⊗w 7→ϕ(v)(w),
+Φ : V
+∧p
+⊗W →V
+∨p
+⊗W and bΦ : V ∗∧p
+⊗W ∗→Np(V, W ∗) are the canonical
+mappings. The map θ is determined by the fact that the bilinear mapping
+V ∗× W ∗→(V
+∧p
+⊗W)∗
+is p-completely contractive in the sense that
+∥f ⊗g∥≤∥f∥∥g∥
+for f ∈Mr(V ∗) and g ∈Ms(W ∗). The diagram commutes since it is im-
+mediate that S(bΦ(F)) = Φ∗(θ(F)) for F = f ⊗g (f ∈V ∗, g ∈W ∗), and
+extending linearly and using continuity, we ﬁnd that this relation holds for all
+F ∈V ∗∧p
+⊗W ∗.
+Lemma 4.4. Let V, W be p-operator spaces on Lp spaces.
+There is a p-
+completely contractive mapping
+Sint : Ip(V, W ∗) →(V
+∨p
+⊗W)∗
+for which the following diagram commutes
+Np(V, W ∗)
+⊆
+Ip(V, W ∗)
+⊆
+CBp(V, W ∗)
+bΦ↑
+↓Sint
+↓S
+V ∗∧p
+⊗W ∗
+θ→
+(V
+∨p
+⊗W)∗
+Φ∗
+→
+(V
+∧p
+⊗W)∗
+.
+Proof. Our task is to show that for any φ ∈Mn(Ip(V, W ∗)),
+Sp(φ) : V ⊗∨p W →Mn
+satisﬁes ∥Sn(φ)∥pcb ≤ιp
+n(φ). From this it will follow that the restriction Sint
+of S is p-completely contractive.
+12
+Y.F. ZHAO AND Z. DONG
+Given φ ∈Mn(CBp(V, W ∗)) with ιp
+n(φ) ≤1, there is by deﬁnition a net
+ψα(v) ∈Mn(W ∗) converges to φ(v) in norm for all v ∈V . It follows that
+the net of scalar matrices (Sn(ψα))m(u) converges to (Sn(φ))m(u) for any
+u ∈Mm(V ⊗W). Letting ψα = bΦn(Fα) with ∥Fα∥∧p ≤1 we have
+∥(Sn(ψα))m(u)∥= ∥(θn(Fα))m(u)∥≤∥Fα∥∧p∥u∥∨p < ∥u∥∨p.
+Taking the limit, we see that ∥Sn(φ)(u)∥pcb ≤∥u∥∨p, and thus
+∥Sn(φ)∥pcb ≤1.
+□
+Lemma 4.5. Let V, W be p-operator spaces on Lp spaces. Then the compo-
+sition
+S0 : Ip(V, W) ,→Ip(V, W ∗∗) →(V
+∨p
+⊗W ∗)∗
+is isometric.
+Proof. By Theorem 4.3 and Lemma 4.4, we have the composition is contrac-
+tive. Let us suppose that ϕ ∈Ip(V, W) satisﬁes ∥S0(ϕ)∥≤1.
+Since
+W ∗∨p
+⊗V ∼= V
+∨p
+⊗W ∗,→CBp(W, V ∗∗) ∼= (V ∗∧p
+⊗W)∗
+are p-completely isometric, we may identify W ∗∨p
+⊗V with a p-operator sub-
+space of (V ∗∧p
+⊗W)∗. It follows from the Hahn-Banach theorem that S0(ϕ)
+has a contractive extension
+Fϕ ∈(V ∗∧p
+⊗W)∗∗.
+From the bipolar theorem, we may choose a net of elements
+uλ ∈V ∗∧p
+⊗W
+such that
+∥uλ∥
+V ∗
+∧p
+⊗W < 1
+and uλ converges to Fϕ in the point-norm topology on (V ∗∧p
+⊗W)∗∗. It follows
+that
+ϕλ = Φ(uλ) ∈Np(V, W)
+is a net with νp(ϕλ) < 1, and for each v ∈V and g ∈W ∗,
+ϕλ(v)(g) = uλ(v ⊗g) = S0(ϕ)(v ⊗g) = ϕ(v)(g).
+Therefore, ϕλ converges to ϕ in the point-weak topology, and thus ιp(ϕ) ≤1.
+We conclude that the composition is isometric.
+□
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+13
+Theorem 4.6. If L is a ﬁnite-dimensional p-operator space on Lp space, then
+for any p-operator spaces on Lp space V we have the isometry
+Sint : Ip(V, L∗) ∼= (V
+∨p
+⊗L)∗.
+Proof. It is immediate from Lemma 4.5.
+□
+Given p-operator spaces V and W, Lee deﬁned V ∗∗:
+∨p
+⊗: W ∗∗, V
+∨p
+⊗: W ∗∗
+and V ∗∗:
+∨p
+⊗W, which were called the p-augmented, p-right augmented and
+p-left augmented injective tensor products respectively (see [12]).
+Theorem 4.7. For any p-operator spaces V and W on Lp spaces, the mapping
+Sint : Ip(V, W ∗) →(V
+∨p
+⊗W)∗
+is an isometric surjection if and only if we have the natural isometric isomor-
+phism
+V
+∨p
+⊗: W ∗∗∼= V
+∨p
+⊗W ∗∗.
+Proof. Let us suppose that we have V
+∨p
+⊗: W ∗∗∼= V
+∨p
+⊗W ∗∗. For any
+ϕ ∈Ip(V, W ∗),
+Fϕ = Sint(ϕ) = S(ϕ) is determined by ⟨Fϕ, v⊗w⟩= ϕ(v)(w) (see Lemma 4.4).
+From Lemma 4.5, we have the natural isometry
+S0 : Ip(V, W ∗) ,→(V
+∨p
+⊗W ∗∗)∗.
+It follows that
+ιp(ϕ)
+=
+sup{|⟨Fϕ, u⟩| : u ∈V ⊗W ∗∗, ∥u∥
+V
+∨p
+⊗W ∗∗≤1}
+=
+sup{|⟨Fϕ, u⟩| : u ∈V ⊗W ∗∗, ∥u∥
+V
+∨p
+⊗:W ∗∗≤1}
+Since the closed unit ball of V ⊗∨p W is weak∗dense in the closed unit ball
+of (V
+∨p
+⊗W)∗∗,
+ιp(ϕ) = sup{|⟨Fϕ, u⟩| : u ∈V ⊗W, ∥u∥
+V
+∨p
+⊗W ≤1} = ∥Fϕ∥.
+To prove that Sint is a surjection, let us suppose that f ∈(V
+∨p
+⊗W)∗. Then
+since the mapping S : CBp(V, W ∗) ∼= (V
+∧p
+⊗W)∗is a p-completely isometric
+surjection and Φ : V
+∧p
+⊗W →V
+∨p
+⊗W is contractive, there is a p-complete
+contraction ϕ : V →W ∗such that S(ϕ) = Φ∗(f). Restricting to the algebraic
+tensor product V ⊗W, we have Fϕ = f, and thus from the above calculations
+we obtain ιp(ϕ) = ∥f∥< ∞. We conclude that ϕ ∈Ip(V, W ∗) and Sint(ϕ) =
+f.
+14
+Y.F. ZHAO AND Z. DONG
+Conversely, let us suppose that
+Sint : Ip(V, W ∗) →(V
+∨p
+⊗W)∗
+is an isometric surjection. Then we have the commutative diagram
+Ip(V, W ∗)
+Sint
+−−−−→
+(V
+∨p
+⊗W)∗
+Φ∗
+−−−−→
+(V
+∧p
+⊗W)∗∼= CBp(V, W ∗)
+e
+J
+y
+y
+Ip(V, W ∗∗∗)
+eSint
+−−−−→(V
+∨p
+⊗W ∗∗)∗−−−−→(V
+∧p
+⊗W ∗∗)∗∼= CBp(V, W ∗∗∗)
+where eJ is the isometry described in Theorem 4.3, and the right column is
+the obvious isometric inclusion. Thus, if we let
+η = eSint ◦eJ ◦S−1
+int,
+then we obtain a diagram of contractions
+(V
+∨p
+⊗W)∗
+Φ∗
+−−−−→
+(V
+∧p
+⊗W)∗∼= CBp(V, W ∗)
+η
+y
+y
+(V
+∨p
+⊗W ∗∗)∗−−−−→(V
+∧p
+⊗W ∗∗)∗∼= CBp(V, W ∗∗∗)
+If we take the adjoints of the mappings in this diagram, then we obtain the
+commutative diagram
+V ⊗W ∗∗
+→
+(V
+∧p
+⊗W ∗∗)∗∗
+→
+(V
+∨p
+⊗W ∗∗)∗∗
+↘
+↓
+↓
+(V
+∧p
+⊗W)∗∗
+→
+(V
+∨p
+⊗W)∗∗
+The bottom composition has range V ⊗:∨p W ∗∗.
+On the other hand,
+V ⊗W ∗∗in (V ⊗:∨p W ∗∗)∗∗, and thus the algebraic identiﬁcation V ⊗∨pW ∗∗=
+V ⊗:∨p W ∗∗is isometric.
+□
+The conditions Cp, C′
+p and C′′
+p of p-operator spaces on Lp spaces have been
+studied by Lee (see [12]). Let V be a p-operator space on Lp space. We say
+V satisﬁes condition Cp if we have the isometry V ∗∗:
+∨p
+⊗: W ∗∗∼= V ∗∗∨p
+⊗W ∗∗
+for all p-operator spaces W on Lp spaces. It is equivalent to suppose that the
+isometry is a p-complete isometry, since Theorem 3.6 and the isometry imply
+that
+Mn(V ∗∗:
+∨p
+⊗: W ∗∗) ∼= V ∗∗:
+∨p
+⊗: Mn(W)∗∗∼= Mn(V ∗∗∨p
+⊗W ∗∗).
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+15
+Similarly, we say V satisﬁes condition C
+′
+p if we have the isometry V
+∨p
+⊗: W ∗∗∼=
+V
+∨p
+⊗W ∗∗for all p-operator spaces W on Lp spaces.
+We say V satisﬁes
+condition C
+′′
+p if we have the isometry V ∗∗:
+∨p
+⊗W ∼= V ∗∗∨p
+⊗W for all p-operator
+spaces W on Lp spaces. Once again, these conditions are stable in the sense
+that if they hold, then these identiﬁcations are p-completely isometric.
+Corollary 4.8. Let V be a p-operator space on Lp space.
+(1) V satisﬁes condition C′
+p if and only Ip(V, W ∗) ∼= (V
+∨p
+⊗W)∗is an
+isometry for all p-operator spaces W on Lp spaces;
+(2) V satisﬁes condition C′′
+p if and only if Ip(W, V ∗) ∼= (V
+∨p
+⊗W)∗is an
+isometry for all p-operator spaces W on Lp spaces.
+Proof. This is an immediate consequence of Theorem 4.7 and the deﬁnitions
+of the conditions C′
+p and C′′
+p .
+□
+5. p-completely 1-summing and ∞-summing mappings
+Completely 1-summing mappings have been studied by Eﬀros and Ruan
+[6] and completely ∞-summing mappings have been considered by Dong [3].
+In this section, we will deﬁne and study p-completely 1-summing and ∞-
+summing mappings.
+Deﬁnition 5.1. If ϕ : V →W is a linear mapping of p-operator spaces on
+Lp spaces, then we deﬁne πp
+1(ϕ) in [0, ∞] by
+πp
+1(ϕ)
+=
+∥idT∞⊗ϕ : T∞
+∨p
+⊗V →T∞
+∧p
+⊗W∥
+=
+sup{∥idTr ⊗ϕ : Tr
+∨p
+⊗V →Tr
+∧p
+⊗W∥: r ∈N}.
+If πp
+1(ϕ) < ∞, we say that ϕ is p-completely 1-summing norm of ϕ and we
+refer to πp
+1(ϕ) as the p-completely 1-summing norm of ϕ. We let Πp
+1(V, W)
+denote the space of all p-completely 1-summing mappings from V into W.
+Theorem 5.2. For any p-operator spaces on Lp spaces V and W, a linear
+mapping ϕ : V →W satisﬁes πp
+1(ϕ) < 1 if and only if for each n ∈N and
+p-complete contraction θ : Mn →V , νp(ϕ ◦θ) ≤1.
+Proof. This is apparent from the commutative diagram
+Tn
+∨p
+⊗V
+id⊗ϕ
+−−−−→
+Tn
+∧p
+⊗W
+y
+y
+CBp(Mn, V ) −−−−→Np(Mn, W)
+.
+□
+16
+Y.F. ZHAO AND Z. DONG
+Corollary 5.3. Let V and W be p-operator spaces on Lp spaces. The bifunc-
+tor Πp
+1 : (V, W) 7→(Πp
+1(V, W), Πp
+1) is a local p-operator space mapping ideal,
+and for any linear mapping ϕ : V →W, πp
+1(ϕ) ≤ιp(ϕ).
+Proof. If r = 1, we have ∥idTr : Tr
+∨p
+⊗V →Tr
+∧p
+⊗W∥.
+Then we have
+∥ϕ∥≤πp
+1(ϕ). Suppose linear mappings r : U →V and s : W →X. Then it
+is apparent from the diagram
+T∞
+∨p
+⊗U
+id⊗r
+→T∞
+∨p
+⊗V
+id⊗ϕ
+→T∞
+∧p
+⊗W
+id⊗s
+→T∞
+∧p
+⊗X
+that
+πp
+1(s ◦ϕ ◦r) ≤∥s∥πp
+1(ϕ)∥r∥.
+Therefore Πp
+1 is a p-mapping ideal. Since Πp
+1 has the p-ideal property, it is
+clear that for every ﬁnite-dimensional p-operator subspace L ⊆V ,
+πp
+1(ϕ|L) ≤πp
+1(ϕ).
+On the other hand, suppose that for any ﬁnite-dimensional p-operator sub-
+space L ⊆V , πp
+1(ϕ|L) ≤1.
+For any n ∈N and p-complete contraction
+ψ : Mn →V , we set L = ψ(Mn). Since πp
+1(ϕ|L) ≤1, it follows from Theo-
+rem 5.2 that
+νp(ϕ ◦ψ) = νp(ϕ|L ◦ψ) ≤1.
+Theorem 5.2 shows that πp
+1(ϕ) ≤1 and therefore Πp
+1 is local.
+If νp(ϕ) ≤1, then for any n ∈N and each p-complete contraction ψ :
+Mn →V
+νp(ϕ ◦ψ) ≤νp(ϕ) · ∥ψ∥pcb ≤1
+and from Theorem 5.2,
+πp
+1(ϕ) ≤νp(ϕ).
+Since Πp
+1 and Ip are local,
+πp
+1(ϕ)
+=
+sup{πp
+1(ϕ|L) : for any ﬁnite-dimensional subspace L ⊆V }
+≤
+sup{νp(ϕ|L) : for any ﬁnite-dimensional subspace L ⊆V }
+=
+ιp(ϕ).
+□
+Deﬁnition 5.4. If ϕ : V →W is a linear mapping of p-operator spaces on
+Lp spaces, then we deﬁne πp
+∞(ϕ) in [0, ∞] by
+πp
+∞(ϕ)
+=
+∥idM∞⊗ϕ : M∞
+∨p
+⊗V →M∞
+∧p
+⊗W∥
+=
+sup{∥idMr ⊗ϕ : Mr
+∨p
+⊗V →Mr
+∧p
+⊗W∥: r ∈N}.
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+17
+This deﬁnition is ‘stable’ in the sense that we may replace the bounded
+norms with p-completely bounded norms. To see this, let us suppose that
+πp
+∞(ϕ) ≤1. Let us ﬁx r. We have
+∥idMr ⊗ϕ∥pcb =sup{∥idMn ⊗idMr ⊗ϕ :
+Mn
+∨p
+⊗(Mr
+∨p
+⊗V ) →Mn
+∨p
+⊗(Mr
+∧p
+⊗W)∥: n ∈N}.
+From Theorem 2.1 and the deﬁnition of πp
+∞, the two mappings in the
+diagram
+Mn
+∨p
+⊗(Mr
+∨p
+⊗V ) = Mnr
+∨p
+⊗V
+→
+Mnr
+∧p
+⊗W = (Mn
+∨p
+⊗Mr)
+∧p
+⊗W
+→
+Mn
+∨p
+⊗(Mr
+∧p
+⊗W)
+are contractions, and thus ∥idMr ⊗ϕ∥pcb ≤1. If we let r = 1, then ∥ϕ∥pcb ≤1,
+and thus ∥ϕ∥pcb ≤πp
+∞(ϕ). If πp
+∞(ϕ) < ∞, we say that ϕ is p-completely ∞-
+summing norm of ϕ and we refer to πp
+∞(ϕ) as the p-completely ∞-summing
+norm of ϕ. We let Πp
+∞(V, W) denote the space of all p-completely ∞-summing
+mappings from V into W.
+Theorem 5.5. For any p-operator spaces V and W on Lp spaces, a linear
+mapping ϕ : V →W satisﬁes πp
+∞(ϕ) < 1 if and only if for each n ∈N and
+p-complete contraction θ : Tn →V , νp(ϕ ◦θ) ≤1.
+Proof. This is apparent from the commutative diagram
+Mn
+∨p
+⊗V
+id⊗ϕ
+−−−−→
+Mn
+∧p
+⊗W
+y
+y
+CBp(Tn, V ) −−−−→Np(Tn, W)
+.
+□
+Corollary 5.6. Let V and W be p-operator spaces on Lp spaces. The bi-
+functor Πp
+∞: (V, W) 7→(Πp
+∞(V, W), Πp
+∞) is a local p-operator space mapping
+ideal, and for any linear mapping ϕ : V →W, πp
+∞(ϕ) ≤ιp(ϕ).
+Proof. We may use the argument for the p-completely 1-summing norm.
+□
+Theorem 5.7. Given p-operator spaces on Lp spaces V, W and a linear map-
+ping ϕ : V →W, we have πp
+1(ϕ) ≤πp
+∞(ϕ∗). Moreover, we have πp
+1(ϕ) =
+πp
+∞(ϕ∗) for any p-operator space W and linear mapping ϕ : V →W if and
+only if Ip(V, Mn) = Np(V, Mn) for any n ∈N.
+18
+Y.F. ZHAO AND Z. DONG
+Proof. Since Mn
+∧p
+⊗V ∗→(Tn
+∨p
+⊗V )∗is norm-decreasing, we conclude that
+πp
+1(ϕ)
+=
+sup{∥idTn ⊗ϕ : Tn
+∨p
+⊗V →Tn
+∧p
+⊗W∥: n ∈N}
+=
+sup{∥(idTn ⊗ϕ)∗: (Tn
+∧p
+⊗W)∗→(Tn
+∨p
+⊗V )∗∥: n ∈N}
+≤
+sup{∥idMn ⊗ϕ∗: Mn
+∨p
+⊗W ∗→Mn
+∧p
+⊗V ∗∥: n ∈N}
+=
+πp
+∞(ϕ∗).
+If Ip(V, Mn) = Np(V, Mn), then Mn
+∧p
+⊗V ∗→(Tn
+∨p
+⊗V )∗is isometric, and
+the above calculation implies that πp
+1(ϕ) = πp
+∞(ϕ∗).
+Conversely, we ﬁrst prove Πp
+∞(Tn, V ∗) = Np(Tn, V ∗). In fact, it follows
+from Corollary 5.6 that πp
+∞(ψ) ≤ιp(ψ) ≤νp(ψ) for any ψ : Tn →V ∗.
+Suppose that πp
+∞(ψ) ≤1 for any ψ : Tn →V ∗. Theorem 5.5 shows that for
+idTn : Tn →Tn,
+νp(ψ) = νp(ψ ◦idTn) ≤1.
+Therefore, νp(ψ) = πp
+∞(ψ) and Πp
+∞(Tn, V ∗) = Np(Tn, V ∗).
+Thus we have the isometries
+Πp
+1(V, Mn) = Πp
+∞(Tn, V ∗) = Np(Tn, V ∗) = Np(V, Mn),
+where the ﬁrst equation follows from the hypothesis and the third from Propo-
+sition 3.10. Then, it follows from Corollary 5.6 we easily have
+Πp
+1(V, Mn) = Ip(V, Mn) = Np(V, Mn).
+□
+6. p-local reflexivity
+Deﬁnition 6.1. We say that a p-operator space W on Lp space is p-locally
+reﬂexive if for any ﬁnite-dimensional p-operator space L on Lp space, every
+p-complete contraction ϕ : L →W ∗∗is the point-weak∗limit of a net of linear
+mappings ϕα : L →W with ∥ϕα∥pcb ≤1.
+Theorem 6.2. Suppose that W is a p-operator space on Lp space. Then the
+following are equivalent:
+(1) W is p-locally reﬂexive;
+(2) For any ﬁnite-dimensional p-operator space L on Lp space, we have the
+isometry
+L∗∧p
+⊗W ∗∼= (L
+∨p
+⊗W)∗;
+(2)′ For any ﬁnite-dimensional p-operator space L on Lp space, we have
+the isometry
+Ip(W, L∗) ∼= Np(W, L∗);
+(3) For any p-operator space V on Lp space, we have the isometry
+Ip(V, W ∗) ∼= (V
+∨p
+⊗W)∗;
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+19
+(4) W satisﬁes condition C′′
+p .
+Proof. We have already proved (3) ⇔(4) (see Corollary 4.8).
+(2) ⇔(2)′ It is immediate from Theorem 4.6.
+(1) ⇔(2) Since for any ﬁnite-dimensional p-operator space L on Lp space,
+(L∗∧p
+⊗W ∗)∗∼= CBp(L∗, W ∗∗) ∼= L
+∨p
+⊗W ∗∗,
+(2)holds if and only if we have the natural isometric isomorphism
+L
+∨p
+⊗W ∗∗∼= (L
+∨p
+⊗W)∗∗.
+The corresponding is explicitly given by the norm-increasing linear isomor-
+phism
+τ : L
+∨p
+⊗W ∗∗→(L
+∨p
+⊗W)∗∗.
+Thus, the relation is isometric if and only if
+ϕ ∈(L
+∨p
+⊗W ∗∗)∥·∥≤1 ∼= CBp(L∗, W ∗∗)∥·∥pcb≤1.
+implies that
+ϕ ∈(L
+∨p
+⊗W)∗∗
+∥·∥≤1.
+From the bipolar theorem, the latter is the case if and only if ϕ is a weak∗
+limit of elements in
+(L
+∨p
+⊗W)∥·∥≤1 ∼= CBp(L∗, W)∥·∥pcb≤1.
+Since it is evident that
+τ : CBp(L∗, W ∗∗) →(L
+∨p
+⊗W)∗∗
+is a homeomorphism in the point-weak∗and weak∗topologies, we are done.
+(3) ⇒(2) For any ﬁnite-dimensional p-operator space L on Lp space, we
+have the isometries
+L∗∧p
+⊗W ∗∼= Np(L, W ∗) ∼= Ip(L∗, W ∗) ∼= (L
+∨p
+⊗W)∗.
+(2) ⇒(3) From Lemma 4.4 we have seen that
+Sint : Ip(V, W ∗) →(V
+∨p
+⊗W)∗
+is a contractive injection. Let us suppose that the mapping in (2) is isometric.
+If we have a contractive functional F ∈(V
+∨p
+⊗W)∗, then F = S(ϕ) for some
+ϕ : V →W ∗(see Lemma 4.4). For any ﬁnite-dimensional subspace L ⊆V
+and p-complete contraction ψ : L →V , we have
+F ◦(ψ ⊗idW ) ∈(V
+∨p
+⊗W)∗and ϕ ◦ψ : L →W ∗.
+Since for any x ∈L, y ∈W
+(F ◦(ψ ⊗idW ))(x ⊗y) = F(ψ(x) ⊗y) = ϕ(ψ(x))(y),
+20
+Y.F. ZHAO AND Z. DONG
+we have F ◦(ψ⊗idW ) = S(ϕ◦ψ). Thus from (2) and L∗∧p
+⊗W ∗∼= Np(L, W ∗),
+νp(ϕ ◦ψ) = ∥F ◦(ψ ⊗idW )∥≤∥F∥.
+From the deﬁnition of ιp(ϕ), we have ιp(ϕ) ≤∥F∥. Therefore ιp(ϕ) = ∥F∥
+for ϕ ∈Ip(V, W ∗) and thus Ip(V, W ∗) ∼= (V
+∨p
+⊗W)∗.
+□
+Corollary 6.3. Suppose that W is a p-operator space on Lp space. If W is
+p-locally reﬂexive, then any subspace X ⊆W is p-locally reﬂexive.
+Proof. For any ﬁnite-dimensional p-operator space L on Lp space, from The-
+orem 6.2, we have the isometry
+L∗∧p
+⊗W ∗∼= (L
+∨p
+⊗W)∗.
+Since
+(L∗∧p
+⊗W ∗)∗∼= CBp(L∗, W ∗∗) ∼= L
+∨p
+⊗W ∗∗,
+L∗∧p
+⊗W ∗∼= (L
+∨p
+⊗W)∗holds if and only if we have the natural isometric
+isomorphism
+L
+∨p
+⊗W ∗∗∼= (L
+∨p
+⊗W)∗∗.
+Then X is p-locally reﬂexive from Theorem 6.2 and the commutative diagram
+L
+∨p
+⊗X∗∗−−−−→(L
+∨p
+⊗X)∗∗
+y
+y
+L
+∨p
+⊗W ∗∗−−−−→(L
+∨p
+⊗W)∗∗
+.
+in which the columns are isometric.
+□
+Corollary 6.4. Suppose that W is a p-operator space on Lp space. If W is
+p-locally reﬂexive, then Πp
+1(W, V ) ∼= Πp
+∞(V ∗, W ∗) for any p-operator space V
+on Lp space and linear mapping ϕ : W →V .
+Proof. It follows from Theorem 5.7 and Theorem 6.2 immediately.
+□
+References
+[1] G. An, J.-J. Lee and Z.-J. Ruan, On p-approximation properties for p-operator
+spaces, J. Funct. Anal. 259 (2010), 933–974.
+[2] M. Daws, p-Operator spaces and Fig`a-Talamanca-Herz algebras, J. Operator
+Theory 63 (2010), 47-83.
+[3] Z. Dong, The OLLP and τ-local reﬂexivity of operator spaces, Illinois Journal of
+Mathematics 51 (2007), 1103–1122.
+[4] E. G. Eﬀros, M. Junge and Z.-J. Ruan, Intergral mappings and the principle of
+local reﬂexivity for non-commutative L1 space, Ann. of Math. 151 (2000), 59–92.
+[5] E. G. Eﬀros and Z.-J. Ruan, Mapping spaces and liftings for operator spaces,
+Proc. London Math. Soc. 69 (1994a), 171–197.
+P-MAPPING SPACES FOR P-OPERATOR SPACES ON Lp SPACES
+21
+[6]
+, The Grothendieck-Pietsh and Dvoretzky-Rogers Theorems for operator
+spaces, J. Funct. Anal. 69 (1994b), 171–197.
+[7]
+, On the analogues of integral mappings and local reﬂexivity for operator
+spaces, Indiana Univ. Math. J. 46 (1997), 1289–1310.
+[8]
+, Operator Spaces, London Mathematical Society Monographs. New Se-
+ries, vol. 23, Oxford University Press, New York, 2000.
+[9] A. Grothendieck, Products tensoriels topologiques et espaces nucl´aaires, Mem.
+Amer. Math. Soc., vol. 16, 1955.
+[10] C. Le Merdy, Factorization of p-completely bounded multilinear maps, Paciﬁc J.
+Math. 172 (1996), 187-213.
+[11] J.-J. Lee, On p-Operator Spaces and their Applications, PhD Thesis, University
+of Illinois (Urbana-Champaign), 2010.
+[12]
+, Conditions Cp, C
+′
+p, and C
+′′
+p
+for p-operator spaces, arXiv preprint
+arXiv:1209.1864, 2012.
+[13]
+, Hahn-Banach type extension theorems on p-operator spaces, arXiv
+preprint arXiv:1303.3513, 2013.
+[14] G. Pisier, Completely bounded maps between sets of Banach space operators,
+Indiana Univ. Math. J. 39 (1990), 249-277.
+Department of Mathematics, Zhejiang University, Hangzhou 310027, P.R.China
+E-mail address: zhaoyafei zju@163.com
+Department of Mathematics, Zhejiang University, Hangzhou 310027, P.R.China
+E-mail address: dongzhe@zju.edu.cn

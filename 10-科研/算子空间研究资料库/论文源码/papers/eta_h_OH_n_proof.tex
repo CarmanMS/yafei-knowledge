@@ -1,0 +1,116 @@
+% ============================================================
+%  Drop-in section: the self-dual Hilbert space  OH_n
+%  Add this to Section 5.2 of
+%  "Haagerup-Nuclear Mappings, Column Geometry, and Complete Integrality"
+%  It proves  eta_h(OH_n) = sqrt(n),  the missing "intermediate" example.
+% ============================================================
+
+\paragraph{The self-dual Hilbert space.}
+Pisier's $n$-dimensional self-dual Hilbert operator space $OH_n$ satisfies
+$\overline{OH_n}\cong OH_n^*$ completely isometrically.  We compute its
+Haagerup identity invariant.
+
+\begin{proposition}\label{P:etaOH}
+For every $n\ge 1$,
+\[
+\eta_h(OH_n)=\sqrt{n}\, .
+\]
+\end{proposition}
+
+\begin{proof}
+Since $OH_n$ is finite-dimensional, Corollary \ref{C:trace} gives
+\[
+\eta_h(OH_n)=\|\mathrm{tr}_{OH_n}\|_{(OH_n\otimes_h OH_n^*)^*}\, .
+\]
+By the self-duality $OH_n^*\cong\overline{OH_n}$ and the finite-dimensional
+self-duality of the Haagerup tensor product (Corollary \ref{P5.4h}, which is
+the complete isometry $V^*\otimes_h W^*\cong(V\otimes_h W)^*$ when $V$ or
+$W$ is finite-dimensional),
+\[
+(OH_n\otimes_h OH_n^*)^*
+   \cong OH_n^*\otimes_h OH_n
+   \cong \overline{OH_n}\otimes_h OH_n .
+\]
+Under this identification the canonical trace functional is represented by
+the identity element
+\[
+I=\sum_{i=1}^{n}\bar e_i\otimes e_i\in\overline{OH_n}\otimes_h OH_n ,
+\]
+where $(e_i)$ is an orthonormal basis and $\bar e_i$ denotes the
+corresponding basis vector of the conjugate space $\overline{OH_n}$.
+Hence
+\[
+\eta_h(OH_n)=\Bigl\|\sum_{i=1}^{n}\bar e_i\otimes e_i\Bigr\|
+               _{\overline{OH_n}\otimes_h OH_n}.
+\tag{1}
+\]
+
+\smallskip
+\noindent
+\textit{Upper bound.}
+Write the element in (1) as a column--row product
+\[
+\sum_{i=1}^{n}\bar e_i\otimes e_i
+   =c\cdot r,\qquad
+c=\begin{bmatrix}\bar e_1\\ \vdots\\ \bar e_n\end{bmatrix}\in M_{n,1}(\overline{OH_n}),\quad
+r=\begin{bmatrix}e_1&\cdots&e_n\end{bmatrix}\in M_{1,n}(OH_n).
+\]
+The Haagerup norm satisfies $\|c\cdot r\|_h\le\|c\|\,\|r\|$.
+To compute $\|c\|$, embed it as the first column of an $n\times n$ matrix
+$C\in M_n(\overline{OH_n})$; then $\|c\|=\|C\|_{M_n(\overline{OH_n})}$.
+Writing $C=\sum_{h=1}^{n}\alpha^{(h)}\otimes\bar e_h$ with
+$\alpha^{(h)}=E_{h1}$, the $OH$ matrix norm yields
+\[
+\|C\|_{M_n(OH_n)}
+   =\bigl\|\langle\langle C\mid C\rangle\rangle\bigr\|^{1/2}
+   =\Bigl\|\sum_{h=1}^{n}E_{h1}\otimes E_{h1}\Bigr\|^{1/2}.
+\]
+The operator $\sum_{h=1}^{n}E_{h1}\otimes E_{h1}$ acts on
+$\mathbb C^n\otimes\mathbb C^n$ by sending $|1\rangle|1\rangle$ to
+$\sum_{h=1}^{n}|h\rangle|h\rangle$ (norm $\sqrt n$) and all other basis
+vectors to $0$; hence its operator norm is $\sqrt n$.  Consequently
+$\|c\|=n^{1/4}$, and by the same argument $\|r\|=n^{1/4}$.  Thus
+\[
+\eta_h(OH_n)\le n^{1/4}\cdot n^{1/4}=\sqrt n .
+\]
+
+\smallskip
+\noindent
+\textit{Lower bound.}
+Consider $z=\sum_{i=1}^{n}e_i\otimes\bar e_i\in OH_n\otimes_h\overline{OH_n}$.
+The identical column--row estimate gives $\|z\|_h\le\sqrt n$, while
+\[
+\mathrm{tr}_{OH_n}(z)=\sum_{i=1}^{n}\langle e_i,e_i\rangle=n .
+\]
+Therefore, by the dual-norm definition of $\eta_h(OH_n)$,
+\[
+\eta_h(OH_n)=\|\mathrm{tr}\|
+   \ge \frac{|\mathrm{tr}(z)|}{\|z\|_h}
+   \ge \frac{n}{\sqrt n}=\sqrt n .
+\]
+This completes the proof.
+\end{proof}
+
+\begin{remark}
+The same conclusion follows immediately from Pisier's complete isometry
+\[
+\overline{OH_n}\otimes_h OH_n\;\cong\; S_2(n)=HS_n,\qquad
+\bar x\otimes y\longmapsto \bar x\,y^{t},
+\]
+where $S_2(n)$ is the space of $n\times n$ Hilbert--Schmidt matrices.
+Under this map $I=\sum_i\bar e_i\otimes e_i$ corresponds to the identity
+matrix $I_n$, whose Hilbert--Schmidt norm is $\|I_n\|_2=\sqrt n$.
+The direct argument above avoids citing this identification and uses only
+the $OH$ matrix norm and the column--row description of the Haagerup norm.
+\end{remark}
+
+\begin{corollary}
+For the three fundamental finite-dimensional Hilbertian operator spaces one has
+\[
+\eta_h(R_n)=1,\qquad \eta_h(OH_n)=\sqrt n,\qquad \eta_h(C_n)=n,
+\]
+strictly ordered for $n>1$.  In particular, $\eta_h$ distinguishes the
+self-dual geometry of $OH_n$ from both the row and the column extremes,
+whereas the classical completely integral invariant satisfies
+$\nu(id_{R_n})=\nu(id_{C_n})=n$ and is blind to this distinction.
+\end{corollary}

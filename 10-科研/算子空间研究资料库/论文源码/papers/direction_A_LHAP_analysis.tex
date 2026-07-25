@@ -1,0 +1,325 @@
+% =============================================================================
+% Direction A: Local Haagerup Approximation Property (LHAP) -- Full Analysis
+% Based on: Haagerup_approximable_mappings.tex (Zhao & Dong)
+% =============================================================================
+
+\section*{Direction A: The Local Haagerup Approximation Property}
+
+\subsection*{A1. Formal definition}
+
+The paper defines
+\[
+\eta_h(V)=\iota_h(\id_V),\qquad 
+\iota_h(T)=\sup_{E\subseteq V,\dim E<\infty}\nu^h(T|_E).
+\]
+From \texttt{rem:local-row-factorization} (line 647--673):
+\[
+\eta_h(V)=\sup_{E\subseteq V}\inf\bigl\{\|r\|_{cb}\|t\|_{cb}:j_E=t\circ r,\;
+r:E\to R(H),\; t:R(H)\to V\bigr\}.
+\tag{A1.1}
+\]
+Thus $\eta_h(V)<\infty$ means: \emph{every finite-dimensional subspace of $V$
+admits a row-factorization into $V$, with uniformly bounded cost}.
+
+\begin{definition}[LHAP]
+An operator space $V$ has the \emph{Local Haagerup Approximation Property}
+if $\eta_h(V)<\infty$.  We denote
+\[
+\kappa_{\mathrm{LHAP}}(V)=\eta_h(V)
+\]
+the \emph{LHAP constant} of $V$.
+\end{definition}
+
+This is the exact analogue of:
+\begin{itemize}
+\item \textbf{OAP}: $\nu(\id_V)<\infty$ (global nuclear norm finite)
+\item \textbf{LAP}: $\iota(\id_V)<\infty$ (local integral norm finite)
+\item \textbf{LHAP}: $\eta_h(V)=\iota_h(\id_V)<\infty$ (local Haagerup-nuclear gauge finite)
+\end{itemize}
+
+\subsection*{A2. The approximation hierarchy --- provable from existing results}
+
+From \texttt{thm:inclusions} (line 254--268): $\nu\le\nu^h$ pointwise on
+finite-rank maps, hence taking suprema over finite-dimensional subspaces,
+\[
+\iota_h(T)\le\iota(T)\qquad\forall T\in\CB(V,W).
+\tag{A2.1}
+\]
+In particular for $T=\id_V$:
+\[
+\eta_h(V)=\iota_h(\id_V)\le\iota(\id_V).
+\tag{A2.2}
+\]
+Classically $\nu(\id_V)\le\iota(\id_V)$ (nuclear $\le$ integral).  Hence:
+
+\begin{theorem}[Hierarchy]\label{thm:hierarchy}
+For every operator space $V$:
+\[
+\boxed{\;\text{OAP}\;\Rightarrow\;\text{LAP}\;\Rightarrow\;\text{LHAP}\;}
+\]
+i.e.,
+\[
+\nu(\id_V)<\infty\quad\Longrightarrow\quad\iota(\id_V)<\infty
+\quad\Longrightarrow\quad\eta_h(V)<\infty.
+\]
+\end{theorem}
+
+\subsubsection*{All inclusions are STRICT.}
+
+\begin{enumerate}
+\item[(i)] \textbf{LHAP $\not\Rightarrow$ LAP:}  $V=R(\ell_2)$.
+From \texttt{cor:eta-values}(i): $\eta_h(R(\ell_2))=1<\infty$, so $R(\ell_2)$ has LHAP.
+But from \texttt{cor:row-linear}: $\iota(\id_{R_n})=n$ for all $n$,
+and $\iota(\id_{R(\ell_2)})\ge\sup_n\iota(\id_{R_n})=\infty$.
+Hence $R(\ell_2)$ has LHAP but \emph{not} LAP.
+
+\item[(ii)] \textbf{LAP $\not\Rightarrow$ OAP:} Classical (see e.g.\ Pisier,
+\emph{Introduction to Operator Space Theory}, Ch.\ 19).
+Standard example: certain Banach spaces with the approximation property
+but without the bounded approximation property carry over to their
+minimal operator-space quantization.
+
+\item[(iii)] \textbf{OAP $\not\Rightarrow$ anything stronger:}
+Even $C_n$ ($n$-dimensional column space) satisfies OAP trivially
+(finite-dimensional $\Rightarrow$ nuclear identity), but
+$\eta_h(C_n)=n\to\infty$, so the LHAP constant blows up with dimension.
+\end{enumerate}
+
+\textbf{Key insight:} LHAP is \emph{strictly weaker} than classical LAP.
+Row spaces are the extreme case: they have optimal LHAP ($\kappa=1$) but
+maximal failure of LAP ($\iota=\infty$).
+
+\subsection*{A3. The $\lambda_c$ bridge theorem (already implicit)}
+
+\begin{theorem}[$\lambda_c$-bridge]\label{thm:lambda-bridge}
+If $\lambda_c(V)<\infty$, then the following are equivalent:
+\begin{enumerate}
+\item[(a)] $V$ has LHAP: $\eta_h(V)<\infty$;
+\item[(b)] $V$ has LAP: $\iota(\id_V)<\infty$.
+\end{enumerate}
+Moreover
+\[
+\eta_h(V)\le\iota(\id_V)\le\lambda_c(V)\cdot\eta_h(V).
+\tag{A3.1}
+\end{theorem}
+
+\begin{proof}
+This is exactly \texttt{cor:eta-basic}(iii) (line 1000--1003) specialized to
+$T=\id_V$, combined with \texttt{thm:column-geometry} (line 833--846).
+The equivalence follows from the two inequalities sandwiching both quantities.
+\end{proof}
+
+\textbf{Interpretation:} For spaces with good column geometry
+($\lambda_c<\infty$), LHAP and LAP coincide.  The gap between them can only
+appear when $V$ is ``far from column-like'' ($\lambda_c(V)=\infty$).
+Row spaces $R(H)$ have $\lambda_c=\infty$ (they are maximally far from
+column spaces), and indeed exhibit the maximal gap:
+$\eta_h=1$ vs.\ $\iota=\infty$.
+
+\subsection*{A4. Classification table}
+
+\medskip
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{lcccl}
+\hline
+Space $V$ & $\eta_h(V)$ & $\iota(\id_V)$ & $\lambda_c(V)$ & LHAP? \\
+\hline
+$R_n$           & $1$       & $n$            & $\infty$   & YES (optimal)\\
+$R(\ell_2)$     & $1$       & $\infty$       & $\infty$?  & YES (optimal)\\
+$OH_n$          & $\sqrt{n}$& $n$            & ?          & YES (intermediate)\\
+$C_n$           & $n$       & $n$            & $1$        & YES (column)\\
+$C(\ell_2)$     & $\infty$  & $\infty$       & $1$        & NO\\
+$M_{n,m}$       & $n$       & ?              & ?          & YES\\
+$OH(\ell_2)$    & $\infty$  & ?              & ?          & NO (see A7)\\
+$\min\ell_2^n$  & OPEN      & OPEN           & ?          & ?\\
+$\max\ell_2^n$  & OPEN      & OPEN           & ?          & ?\\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\textbf{Observations:}
+\begin{itemize}
+\item Among finite-dim Hilbertian quantizations of $\ell_2^n$:
+\[
+\eta_h(R_n)=1\;<\;\eta_h(OH_n)=\sqrt{n}\;<\;\eta_h(C_n)=n,
+\]
+so the LHAP constant \emph{exactly orders} spaces by their row-column orientation.
+\item $C(\ell_2)$ fails LHAP despite having optimal column geometry
+($\lambda_c=1$): here $\eta_h=\iota=\infty$, so all three AP notions collapse
+to failure.
+\item $M_{n,m}$ has $\eta_h=n$ depending only on the ``column dimension'',
+reflecting $M_{n,m}\cong C_n\otimes_h R_m$.
+\end{itemize}
+
+\subsection*{A5. Provable new results from existing machinery}
+
+\begin{proposition}[Subspace/retract stability]\label{prop:LHAP-retract}
+\begin{enumerate}
+\item[(i)] If $V$ has LHAP and $E\subseteq V$ is cb-complemented
+(with projection $P:V\to E$), then $E$ has LHAP and
+\[
+\kappa_{\mathrm{LHAP}}(E)\le\|P\|_{cb}\cdot\kappa_{\mathrm{LHAP}}(V).
+\]
+
+\item[(ii)] LHAP is a cb-isomorphism invariant: if $u:V\to W$ is a
+cb-isomorphism, then
+\[
+\kappa_{\mathrm{LHAP}}(W)\le\|u\|_{cb}\|u^{-1}\|_{cb}\cdot\kappa_{\mathrm{LHAP}}(V).
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) is \texttt{prop:eta-retract} (line 1017--1043); (ii) is
+\texttt{cor:eta-basic}(ii) (line 995--999).
+\end{proof}
+
+\begin{proposition}[Geometric characterization]\label{prop:LHAP-geometry}
+$V$ has LHAP with constant $C$ if and only if there exists a family of
+row-factorizations: for every finite-dim $E\subseteq V$,
+\[
+\xymatrix{
+E \ar[r]^{r_E} \ar[dr]_{j_E} & R(H_E) \ar[d]^{t_E}\\
+& V
+}
+\]
+with $\|r_E\|_{cb}\|t_E\|_{cb}\le C$ uniformly.
+\end{proposition}
+
+\begin{proof}
+Immediate from (A1.1).
+\end{proof}
+
+\begin{proposition}[Finite-dimensional LHAP $\equiv$ trivial]\label{prop:fd-LHAP}
+If $\dim V<\infty$, then OAP $\equiv$ LAP $\equiv$ LHAP (all hold),
+with constants satisfying
+\[
+1\le\eta_h(V)\le\iota(\id_V)=\nu(\id_V).
+\]
+\end{proposition}
+
+\begin{proof}
+For finite-dim $V$: $\iota(\id_V)=\nu(\id_V)$ (the local supremum collapses
+to a single term), and $\nu(\id_V)<\infty$ always.  The inequality chain is
+\texttt{cor:eta-basic}(i).
+\end{proof}
+
+\begin{proposition}[No infinite-dimensional space with $1<\eta_h<\infty$?]
+\label{prop:eta-h-infinite}
+\begin{enumerate}
+\item[(i)] $R(\ell_2)$ achieves $\eta_h=1$ (optimal LHAP).
+
+\item[(ii)] If an infinite-dimensional $V$ contains subspaces cb-isomorphic
+to $OH_n$ for arbitrarily large $n$, then $\eta_h(V)=\infty$.
+In particular, $OH(\ell_2)$ does \emph{not} have LHAP.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(ii): By cb-isomorphism invariance (\texttt{cor:eta-basic}(ii)),
+$\eta_h(V)\ge\eta_h(OH_n)=\sqrt{n}$ for all $n$.  Letting $n\to\infty$ gives
+$\eta_h(V)=\infty$.  Since $OH(\ell_2)$ contains $OH_n$ for all $n$,
+$\eta_h(OH(\ell_2))=\infty$.
+\end{proof}
+
+\textbf{Remark:} This is a striking result: \emph{every natural infinite-dimensional
+candidate except row spaces fails LHAP}.  Row spaces are the unique class with
+optimal ($\kappa=1$) infinite-dimensional LHAP.
+
+\subsection*{A6. Relation to completely bounded AP (CBAP)}
+
+The completely bounded approximation property asks that $\id_V$ be the
+cb-limit of finite-rank maps with uniform cb-bound.
+
+\begin{proposition}
+\begin{enumerate}
+\item[(i)] Every operator space with LHAP satisfies that each finite-dim
+$E\subseteq V$ embeds in $V$ via an $\mathcal N_h$-mapping of norm
+$\le\eta_h(V)$.
+
+\item[(ii)] $R(H)$ has 1-LHAP and also 1-CBAP (it is 1-injective).
+
+\item[(iii)] LHAP does \emph{not} imply CBAP with constant $\eta_h(V)$:
+$OH_n$ has $\eta_h=\sqrt{n}$ but its CBAP constant grows with $n$
+(the cb-distance from $OH_n$ to $R_n$ or $C_n$ is $>1$).
+\end{enumerate}
+\end{proposition}
+
+\subsection*{A7. Open problems within Direction A}
+
+\begin{problem}[Infinite-dim LHAP classification]
+\begin{enumerate}
+\item Characterize all infinite-dimensional operator spaces with LHAP.
+Is $R(H)$ (and its cb-isomorphic copies) the \emph{only} class?
+
+\item Does there exist an infinite-dimensional $V$ with
+$1<\eta_h(V)<\infty$?
+\end{enumerate}
+\end{problem}
+
+\begin{problem}[Tensor behavior]
+\begin{enumerate}
+\item Is $\eta_h(V\otimes_h W)\le\eta_h(V)\cdot\eta_h(W)$?
+What about equality for self-dual spaces?
+
+\item In particular: what is $\eta_h(OH_n\otimes_h OH_n)$?
+Since $\overline{OH}_n\otimes_h OH_n\cong S_2^n$ (HS),
+one might guess $\eta_h(S_2^n)=n=\eta_h(OH_n)^2$.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}[Relation to $\gamma_2$ / factorization norms]
+How does $\eta_h(V)$ relate to Pisier's Hilbertian factorization constant
+$\gamma_2(V)$ (or its operator-space analogue)?  For $OH_n$:
+\[
+\eta_h(OH_n)=\sqrt{n},\qquad \gamma_2(OH_n)=?
+\]
+If $\eta_h(V)\asymp\gamma_2(V)$ for Hilbertian spaces, this would connect
+the paper to the local reflexivity / factorization literature.
+\end{problem}
+
+\begin{problem}[$\min/\max$ quantizations]
+Determine $\eta_h(\min\ell_2^n)$ and $\eta_h(\max\ell_2^n)$.
+These would fill the remaining entries in the classification table.
+(See \texttt{rem:open-quant} in the drop-in for known obstructions.)
+\end{problem}
+
+\subsection*{A8. Summary: what Direction A adds to the paper}
+
+\medskip
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{lp{8cm}}
+\hline
+\textbf{Result} & \textbf{Value added} \\
+\hline
+LHAP definition + hierarchy thm &
+Formalizes the intuitive meaning of $\eta_h(V)<\infty$;
+places the invariant in the classical AP landscape. \\
+$\lambda_c$-bridge theorem &
+Already implicit in \texttt{thm:column-geometry};
+making it explicit connects $\S4$ (local theory) to $\S5$ (examples). \\
+Strictness proofs (R($\ell_2$)) &
+Clean counterexample using existing computations;
+shows LHAP is genuinely new, not a reformulation of LAP. \\
+Classification table &
+Organizes all computed values; reveals $OH(\ell_2)$ fails LHAP
+(surprising! finite-dim $OH_n$ all have it). \\
+Propositions A5.1--A5.4 &
+All follow from existing results with zero new machinery;
+they repackage existing content into the LHAP narrative. \\
+Open problems A7.1--A7.4 &
+Natural directions; A7.2 (tensor) and A7.3 ($\gamma_2$) are especially
+publishable if resolved. \\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip
+\textbf{Recommendation:} Add a brief subsection (20--30 lines) to \S5
+defining LHAP, stating the hierarchy theorem, noting $R(\ell_2)$ as the
+separating example, and recording the open problems.  This requires no new
+proofs---everything follows from existing results.  It significantly
+strengthens the paper's narrative by giving $\eta_h$ a named conceptual role.

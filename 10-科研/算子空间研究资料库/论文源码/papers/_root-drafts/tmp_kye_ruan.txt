@@ -1,0 +1,1149 @@
+Journal of Functional Analysis 168, 355379 (1999)
+Article ID jfan.1999.3475, available online at http:www.idealibrary.com on
+
+
+
+
+     On the Local Lifting Property for Operator Spaces
+                                    Seung-Hyeok Kye 1
+       Department of Mathematics, Seoul National University, Seoul 1512-742, Korea
+                             E-mail: kyemath.snu.ac.kr
+
+                                              and
+
+                                     Zhong-Jin Ruan 2
+          Department of Mathematics, University of Illinois, Urbana, Illinois 61801
+                             E-mail: ruanmath.uiuc.edu
+                                 Communicated by D. Sarason
+                         Received July 6, 1998; accepted June 1, 1999
+
+
+        We study the local lifting property for operator spaces. This is a natural non-
+     commutative analogue of the Banach space local lifting property, but is very dif-
+     ferent from the local lifting property studied in C*-algebra theory. We show that
+     an operator space has the *-local lifting property if and only if it is an L1 1, * space.
+     These operator space are *-completely isomorphic to the operator subspaces of
+     the operator preduals of von Neumann algebras, and thus *-locally reflexive.
+     Moreover, we show that an operator space V has the *-local lifting property if and
+     only if its operator space dual V* is *-injective.  1999 Academic Press
+
+
+
+                                  1. INTRODUCTION
+
+  The theory of operator spaces is a recently arising area in modern
+analysis, which is a natural non-commutative quantization of Banach space
+theory. Many problems in operator spaces are naturally motivated from
+both Banach space theory and operator algebra theory. Recently, there has
+been a very important development in the local theory of operator spaces.
+Some local properties such as local reflexivity, exactness, finite represent-
+ability, and OLp spaces have been intensively studied in [4, 5, 7, 1013,
+1720, 23]. In this paper, we study the local lifting property for operator
+  1
+    The first author is partially supported by BSRI-MOE and GARC-KOSEF. Most of this
+work was done when the first author was visiting the University of Illinois at Urbana-
+Champaign from January 1997 to January 1998. He expresses his deep gratitude for the kind
+hospitality of the second author during his stay at Urbana-Champaign and the financial
+support from the Yonam Foundation.
+  2
+    The second author is partially supported by the National Science Foundation.
+                                               355
+                                                                                  0022-123699 30.00
+                                                                       Copyright  1999 by Academic Press
+                                                             All rights of reproduction in any form reserved.
+356                                     KYE AND RUAN
+
+
+spaces. This property is a natural non-commutative analogue of the
+Banach space local lifting property, but is very different from the local
+lifting property studied in C*-algebra theory. In fact, we will show in
+Section 6 that a C*-algebra has the local lifting property if and only if it
+is one dimensional.
+    Let us recall from the Banach space theory that a Banach space V is said
+to have the lifting property if given any Banach spaces WY, a linear con-
+traction .: V Ä YW, and =>0, there is a bounded linear map .~: V Ä Y
+such that &.~&<1+= and q b .~ =., where q: Y Ä YW denotes the quotient
+map from Y onto YW. Grothendieck [15] showed that a Banach space V
+has the lifting property if and only if V is isometrically isomorphic to l1 (I )
+for some index set I. It is known from the Grothendieck's result that given
+a measure space (X, M, +), the Banach space L 1 (X, M, +) need not have
+the lifting property. But, one can show that L 1 (X, M, +) has the local lift-
+ing property in the sense that given any Banach spaces WY and a con-
+traction .: L 1 (X, M, +) Ä YW, for every finite dimensional subspace E of
+L 1 (X, M, +) and =>0, there exists a bounded linear map .~: E Ä Y such
+that &.~&<1+= and q b .~ =. |E , i.e., we have the commutative diagram
+
+
+
+
+This is mainly due to the local structure of L 1 (X, M, +). A Banach space
+V is called an L1, * space for some *>1 if for every finite dimensional sub-
+space E of V, there exists a finite dimensional subspace F of V containing
+E such that the BanachMazur distance d(F, l1 (n))<*, where n=dim F. It
+was shown in [22] that L 1 (X, M, +) spaces are exactly L1, 1+= spaces for
+every =>0. Therefore, the lifting property of l1 (n) spaces implies the local
+lifting property of L 1 (X, M, +).
+    The operator space version of the lifting property has been studied by
+Blecher [1] under the name of projectivity. For our convenience, we will
+keep using the name ``lifting property'' instead of ``projectivity'' in this
+paper. We recall from [1] that an operator space V has the lifting property
+(or simply LP) if given any operator spaces WY, a complete contraction
+.: V Ä YW and =>0, there exists a completely bounded linear map
+.~: V Ä Y such that q b .~ =. and &.~& cb <1+=, where q: Y Ä YW denotes
+the complete quotient map from Y onto YW.
+    For any index set I, the space T I =T(l2 (I )) of all trace class operators
+on l2 (I ) is the natural non-commutative analog of l1 (I ), and T I becomes
+an operator space with the canonical operator space matrix norm obtained
+
+
+
+
+File: 580J 347502 . By:XX . Date:21:10:99 . Time:07:29 LOP8M. V8.B. Page 01:01
+Codes: 3092 Signs: 2454 . Length: 45 pic 0 pts, 190 mm
+                LIFTING PROPERTY FOR OPERATOR SPACES                      357
+
+by identifying T I with the operator predual of the operator space B(l2 (I ))
+of all bounded linear operators. It was shown in [1] that for each positive
+n # N, T n has the LP since we have the complete isometries
+
+                CB(T n , YW)=M n (YW)=M n (Y)M n (W)
+                              =CB(T n , Y)CB(T n , W).
+
+However, in contrast to the Banach space theory, T I does not have the LP
+for any infinite index set I.
+   It is known from [11] that the operator spaces T I have some nice local
+property. Indeed, given any index set I, T I is an T space, i.e., for every
+finite dimensional subspace E of T I and =>0, there exists a finite dimen-
+sional subspace F of T I containing E such that the completely bounded
+BanachMazur distance d cb (F, T n )<1+= for some T n . Due to this nice
+local property, we can show that T I has the operator space version of the
+local lifting property (see Lemma 3.1). Using this result, we prove in
+Theorem 3.2 that for some *1, an operator space has the *-local lifting
+property (*-LLP) if and only if it is an L1 1, * space introduced in Junge
+[18]. Moreover, we show that every OL1, * + space has the *-LLP, and
+every operator space with the *-LLP must be *-finitely representable in
+[T n ] n # N , *-completely isomorphic to an operator subspace of the operator
+predual of a von Neumann algebra, and *-locally reflexive.
+   The *-LLP is closely related to the *-injectivity. In Section 4 we study
+some equivalent conditions of *-injectivity for dual operator spaces and
+show in Section 5 that an operator space V has the *-LLP if and only
+if its operator dual V* is *-injective. In Section 6, we show that the only
+C*-algebra having the LLP is the one-dimensional C*-algebra. We also
+show that if an operator space V has the *-weak expectation property and
+is locally reflexive, then V* has the *-LLP. Therefore, the operator dual of
+a separable nuclear operator space has the LLP.
+
+
+                  2. SOME PRELIMINARY NOTIONS
+
+   For the convenience of the readers, we recall some of basic notations and
+terminologies in operator spaces. the details can be found in [1, 2, 710,
+23, 26]. Given a Hilbert space H, we let B(H) denote the space of all
+bounded linear operators on H. For each natural number n # N, there is
+a canonical norm & } & n on the n_n matrix space M n (B(H)) given by iden-
+tifying M n (B(H)) with B(H n ). We call this family of norms [& } & n ] an
+operator space matrix norm on B(H). An operator space V is a norm closed
+subspace of some B(H) equipped with the distinguished operator space
+matrix norm inherited from B(H). An abstract matrix norm characterization
+358                              KYE AND RUAN
+
+
+of operator spaces was given in [25] (see [9] for a simple proof). The
+morphisms in the category of operator spaces are the completely bounded
+linear maps. Given operators spaces V and W, a linear map .: V Ä W is
+completely bounded if the corresponding linear mappings . n : M n (V) Ä
+M n (W) defined by . n ([x ij ])=[.(x ij )] are uniformly bounded, i.e.
+
+                        &.& cb =sup[&. n &: n # N]<.
+
+A map . is completely contractive (respectively, completely isometric, a
+complete quotient) if &.& cb 1 (respectively, for each n # N, . n is an
+isometry, a quotient map), and we say that . is a completely bounded
+isomorphism if it is a completely bounded linear isomorphism with a com-
+pletely bounded inverse. We denote by CB(V, W) the space of all com-
+pletely bounded maps from V into W. It is known that CB(V, W) is an
+operator space with the operator space matrix norm given by identifying
+M n (CB(V, W))=CB(V, M n (W)). In particular, if V is an operator space,
+then its dual space V* is an operator space with operator space matrix
+norm given by the identification M n (V*)=CB(V, M n ) (see [2, 8]).
+   Given operator spaces V and W, and a completely bounded map .:
+V Ä W, the corresponding dual map .*: W* Ä V* is completely bounded
+with &.*& cb =&.& cb . Furthermore, .: V Ä W is a completely isometric
+injection if and only if .* is a complete quotient map. On the other hand,
+if .: V Ä W is a surjection, then . is a compete quotient map if and only
+if .* is a completely isometric injection. These facts may be proved by
+imitating the Banach space proofs, using the matrix parings
+
+        M n (V)_M n (V*) Ä M n_n : (v, f ) [ (( v, f )) =[ f k, l (v i, j )],
+
+and the relations
+
+                & f &=sup[&((v, f ))& : &v&1, v # M n (V*)]
+
+(which coincides with the usual definition of the operator norm on V*)
+and
+
+                &v&=sup[&(( v, f ))& : & f &1, f # M n (V*)]
+
+(see [9]).
+   We use the notations V 8 W and V  W for the injective and projective
+operator space tensor products (see [2, 8]). The operator space tensor
+products share many of the properties of the Banach space analogues. For
+example, we have the natural complete isometries
+
+          CB(V, W*)=(V  W)*,               CB(W, V*)=(V 
+                                                           W)*,
+                 LIFTING PROPERTY FOR OPERATOR SPACES                          359
+
+and the completely isometric injection
+
+                            V* 8 W /Ä CB(V, W).
+
+  The tensor product 8 is injective in the sense that if .: W Ä Y is a
+completely isometric injection, then so is
+
+                          id V . : V 8 W Ä V 
+                                               8 Y.
+
+On the other hand, the tensor product  is projective in the sense that if
+.: W Ä Y is a completely quotient map, then so is
+
+                          id V . : V  W Ä V 
+                                                Y.
+
+However, the tensor product  is not injective. In general, given operator
+spaces WY with the inclusion map @ : W /Ä Y, we get a complete
+contraction
+
+                          id V @ : V  W Ä V 
+                                                Y.                          (2.1)
+
+   Local reflexivity for operator spaces has been studied in [4, 5, 7, 10, 12,
+17]. An operator space V is called *-locally reflexive (for some *1) if for
+every finite dimensional operator space E and every complete contraction
+.: E Ä V**, there exists a net of completely bounded maps . : : E Ä V such
+that &. : & cb * and . : Ä . in the point-weak* topology. An operator
+space is locally reflexive if it is 1-locally reflexive. It is known that for every
+finite dimensional operator space E, there is a canonical completely
+contractive linear isomorphism
+
+                           8: E  V* Ä (E* 8 V)*                           (2.2)
+
+given by 8(x  f )(g y)= g(x) f( y). Taking the adjoint, we have the
+complete contraction
+
+                        8*: (E* 8 V)** Ä E* 
+                                             8 V**.
+
+Since E* 8 V=CB(E, V) and E* 8 V**=CB(E, V**), we conclude that
+V is *-locally reflexive if and only if
+
+                     &8 &1&=&(8 &1 )*&=&(8*) &1&*.
+
+It has been shown in [5] that operator predual of an injective von
+Neumann algebra is locally reflexive. Therefore, T I and its operator
+subspaces are locally reflexive.
+360                                     KYE AND RUAN
+
+
+   Pisier [23] introduced the operator space analogue of the Banach
+Mazur distance. Given operator spaces V and W, if V is completely
+isomorphic to W then we define
+
+                             d cb (V, W)=inf[&t& cb &t &1& cb ],
+
+where the infimum is taken over all completely bounded isomorphisms
+t: V Ä W, and we define d cb (V, W)= if V is not completely isomorphic
+to W.
+   An operator space V is called *-finitely representable in [T n ] n # N if for
+every finite dimensional subspace E of V and =>0, there exists a subspace
+F of some T n such that d cb (E, F )<*+=, and V is called finitely represent-
+able in [T n ] n # N if it is 1-finitely representable in [T n ] n # N (cf. [5]). An
+operator space V is called an OL1, * space in [13] if for every finite dimen-
+sional subspace E of V, there exists a finite dimensional subspace F of V
+containing E such that d cb (F, l1 (I, T n(i) ))<*, where I is a finite index set
+and l1 (I, T n(i) ) is the operator dual of the finite dimensional C*-algebra
+l (I, M n(i) ). We say that V is an OL1, * + space if it is an OL1, *+= space for
+every =>0. It is clear that if V is an OL1, *+ space then V is *-finitely
+representable in [T n ] n # N . We will show in the next section that
+
+               OL1, *+ space O *-local lifting property
+                                 O *-finitely representability in [T n ] n # N .
+
+
+                        3. *-LOCAL LIFTING PROPERTY
+
+   We say that an operator space V has the *-local lifting property (*-LLP)
+for some *1 if given any operator spaces WY and a complete contrac-
+tion .: V Ä YW, for every finite dimensional subspace E of V and =>0,
+there exists a completely bounded linear map .~: E Ä Y such that &.~& cb <
+*+= and q b .~ =. |E , i.e., we have the commutative diagram
+
+
+
+
+where q: Y Ä YW denotes the complete quotient map from Y onto YW.
+We say that an operator space V has the local lifting property (LLP) if V
+has the 1-local lifting property. It is clear that the LP implies the LLP. The
+
+
+
+
+File: 580J 347506 . By:XX . Date:21:10:99 . Time:07:29 LOP8M. V8.B. Page 01:01
+Codes: 2695 Signs: 1790 . Length: 45 pic 0 pts, 190 mm
+                     LIFTING PROPERTY FOR OPERATOR SPACES                        361
+
+following lemma shows that the LLP does not imply the LP since T I does
+not have the LP for infinite index set I (see discussion in Section 1).
+
+   Lemma 3.1.        For any index set I, T I has the LLP.
+
+   Proof. Since T I is a T space, for every finite dimensional subspace E of
+T I and =>0, there exists a finite dimensional subspace F of T I such that
+EFT I and d cb (F, T n )<1+= for some T n , i.e., there exists a completely
+bounded isomorphism t: F Ä T n with &t& cb &t &1& cb <1+=. Without loss of
+generality, we may assume that &t& cb 1 and &t &1& cb <1+=.
+   Given any operator spaces WY and a complete contraction .: T I Ä
+YW, the map . b t &1: T n Ä YW is completely bounded with
+&. b t &1& cb <1+=. Since T n has the LP, there exists a completely bounded
+linear map : T n Ä Y such that && cb <1+= and . b t &1 =q b . It follows
+that  b t |E : E Ä Y is a completely bounded linear map such that
+
+                              & b t |E & cb && cb &t& cb <1+=
+
+and . |E =. b t &1 b t |E =q b  b t |E , that is, we have the commutative diagram
+
+
+
+
+This shows that T I has the LLP. K
+
+  It is known (see [1, Corollary 3.2]) that every operator space V is a
+complete quotient space of some T I space. Let q V : T I Ä V denote the
+complete quotient map from T I onto V and W=ker q V . Then we have the
+complete isometry V=T I W.
+
+
+   Theorem 3.2. Let V be an operator space with V=T I W. Then the
+following are equivalent:
+
+       (i)    V has the *-LLP.
+      (ii) For every finite dimensional operator space E, every complete con-
+traction .: E Ä V and =>0, there exists a completely bounded linear map
+.~: E Ä T I such that &.~& cb <*+= and the diagram
+
+
+
+
+File: 580J 347507 . By:XX . Date:21:10:99 . Time:07:29 LOP8M. V8.B. Page 01:01
+Codes: 2343 Signs: 1513 . Length: 45 pic 0 pts, 190 mm
+362                                     KYE AND RUAN
+
+
+
+
+commutes.
+      (iii) For every finite dimensional subspace E of V and =>0, there
+exists completely bounded linear maps s: E Ä T n and t: T n Ä V such that
+&s& cb &t& cb <*+= and the diagram
+
+
+
+                                                                                 (3.1)
+
+
+
+commutes, where @: E Ä V denotes the inclusion map.
+  Proof. (i) O (ii). This is obvious by applying the definition of *-LLP
+to the finite dimensional subspace .(E) of V.
+     (ii) O (iii). For any finite dimensional subspace E of V=T I W and
+0<=<1, it follows from (ii) that there exists a completely bounded linear
+map .: E Ä T I such that &.& cb <*+=3 and the diagram
+
+
+
+
+commutes. Since T I is a T space, there exists a finite dimensional subspace
+F of T I containing .(E) such that d cb (F, T n )<1+=(3*) for some T n . Let
+: F Ä T n be a completely bounded isomorphism such that && cb & &1& cb
+<1+=(3*). We get the commutative diagram
+
+
+
+
+File: 580J 347508 . By:XX . Date:21:10:99 . Time:07:30 LOP8M. V8.B. Page 01:01
+Codes: 1675 Signs: 789 . Length: 45 pic 0 pts, 190 mm
+                     LIFTING PROPERTY FOR OPERATOR SPACES                        363
+
+Then s= b .: E Ä T n and t=q V b  &1: T n Ä V are completely bounded
+maps such that t b s=@ and
+
+                       &s& cb &t& cb &.& cb && cb & &1& cb
+                                     <&.& cb (1+=(3*))
+                                     <(*+=3)(1+=(3*))<*+=.
+
+     (iii) O (i). For every finite dimensional operator space E of V and
+0<=<1, there exists a commutative diagram (3.1) of completely bounded
+maps such that &s& cb &t& cb <*+=3. Given operator spaces WY, we let
+q: Y Ä YW denote the complete quotient map from Y onto YW. If
+.: V Ä YW is a complete contraction, then . b t: T n Ä YW has a com-
+pletely bounded lifting : T n Ä Y such that
+
+                                 && cb &t& cb (1+=(3*)).
+
+Therefore, we have the commutative diagram
+
+
+
+
+Then .~ = b s : E Ä Y is a completely bounded map such that . |E =q b .~
+and
+
+                        &.~& cb && cb &s& cb
+                               &s& cb &t& cb (1+=(3*))
+                               <(*+=3)(1+=(3*))<*+=.                     K
+
+  We note that an operator space V satisfying the condition (iii) in
+Theorem 3.2 is called an L1 1, * space by Junge [18], where he showed that
+the operator predual R of a von Neumann algebra R is an L1 1, * space
+                         *
+for some *1 if and only if R is an injective von Neumann algebra. We
+will show in Section 5 that the corresponding result is true for operator
+spaces, that is, an operator space V has the *-LLP for some *1 if and
+only if V* is *-injective.
+
+   Corollary 3.3.           If V is an OL1, *+ space, then V has the *-LLP.
+
+
+
+
+File: 580J 347509 . By:XX . Date:21:10:99 . Time:07:30 LOP8M. V8.B. Page 01:01
+Codes: 2345 Signs: 1253 . Length: 45 pic 0 pts, 190 mm
+364                              KYE AND RUAN
+
+
+  Proof. If V is an OL1, * + space, then for every finite dimensional sub-
+space E of V and =>0, there exists a finite dimensional subspace F of V
+containing E such that d cb (F, l1 (I, T n(i) ))<*+= for some l1 (I, T n(i) ) space
+with a finite index set I. If we put n= i # I n i , then it is clear that
+l (I, M n(i) ) is a block-diagonal C*-subalgebra of M n , and the block-
+diagonal projection from M n onto l (I, M n(i) ) is completely contractive.
+Taking the adjoint, we can identify l1 (I, T n(i) ) with a block-diagonal
+operator subspace of T n , which is completely contractively complemented
+in T n . Therefore, we can conclude that V satisfies the condition (iii) in
+Theorem 3.2, and thus has the *-LLP. K
+
+   It is worth to note that one can study a generalized notion of OL1, *
+spaces by considering rectangular l1 (I, T m(i), n(i) ) spaces, which are the
+operator duals of rectangular block-diagonal operator spaces l (I, M m(i), n(i) )
+(cf. [13]). One can prove that every such generalized OL1, * + space also
+has the *-LLP. The proof is the same as that in Corollary 3.3. Therefore,
+we may get many examples of operator spaces having the LLP. Some typi-
+cal examples are: The operator preduals of injective von Neumann
+algebras, the column (respectively, row) Hilbert spaces, the operator space
+inductive limits of l1 (I, T m(i), n(i) ) spaces.
+
+   Corollary 3.4.      If V has the *-LLP, then V is *-finitely representable
+in [T n ] n # N .
+
+  Proof. It follow from Theorem 3.2(iii) that for every finite dimensional
+subspace E of V and =>0, there exists a commutative diagram (3.1) such
+that &s& cb &t& cb <*+=. Then F=s(E) is a subspace of T n and s: E Ä F is a
+completely bounded isomorphism such that s &1=t |F and &s&cb &s &1& cb<*+=.
+Therefore, V is *-finitely representable in [T n ] n # N . K
+
+   It was shown in [5, Proposition 7.4] that if an operator space V is
+finitely representable in [T n ] n # N , then there exists an (infinite) index set 1,
+a free ultrafilter U on 1 and a family of T n(:) spaces (: # 1) such that V is
+completely isometric to an operator subspace of > U T n(:) . Using a similar
+argument as that given in [5], we can prove this for general *1 case. It
+is also known that > U T n(:) is completely isometric to the operator
+predual of a von Neumann algebra (see [5, 14, 24]). Therefore, we can
+conclude that if V is *-finitely representable in [T n ] n # N then V is *-locally
+reflexive. We state this in the following proposition.
+
+
+  Proposition 3.5. Let V be *-finitely representable in [T n ] n # N . Then
+there exist an index set 1, a free ultrafilter U on 1 and a family of T n(:)
+spaces (: # 1) such that V is completely isomorphic to an operator subspace
+                     LIFTING PROPERTY FOR OPERATOR SPACES                         365
+
+V of > U T n(:) with d cb (V, V )*. Therefore, we conclude that V is *-locally
+reflexive.
+   If V has the *-LLP, we can obtain the following slightly stronger result.
+
+   Proposition 3.6. If V has the *-LLP, then there exist an index set 1, a
+free ultrafilter U on 1 and a family of T n(:) spaces (: # 1 ) such that we have
+the commutative diagram of completely bounded maps
+
+
+
+                                                                                 (3.2)
+
+
+
+with &.& cb && cb *.
+  Proof. Let 1 be the collection of all pairs (E, =) of finite dimensional
+subspaces E of V and =>0. There is a canonical partial order on 1 given
+by (E, =) P (E$, =$) if and only if EE$ and =$=. For our convenience, we
+denote :=(E : , = : ) # 1. For each : # 1, put 1 : =[:$ # 1 : : P :$], and let
+FP denote the filter on 1 given by
+
+                        FP =[41 : 1 : 4 for some : # 1].
+
+It is clear that  : # I 1 : =<. Then there is a free ultrafilter U on 1 contain-
+ing FP .
+    Since V has the *-LLP, it follows from Theorem 3.2 that for each :=
+(E : , = : ) # 1, there exist completely bounded linear maps s : : E : Ä T n(:) and
+t: : T n(:) Ä V such that &s : & cb &t : & cb <*+= : and the diagram
+
+
+
+
+commutes, where @ : : E : Ä V denotes the inclusion map. Without loss of
+generality, we may assume that s : is a complete contraction and &t : & cb <
+*+= : .
+  We may define the map
+
+                          .: V Ä ` T n(:) ; v [ .(v)=[(w : )],
+                                     U
+
+
+
+
+File: 580J 347511 . By:XX . Date:21:10:99 . Time:07:31 LOP8M. V8.B. Page 01:01
+Codes: 2240 Signs: 1217 . Length: 45 pic 0 pts, 190 mm
+366                           KYE AND RUAN
+
+
+where w : =s : (v) if v # E : and w : =0 if v Â E : , and the map :
+> U T n(:) Ä V** by letting
+
+                   ([(w : )])=weak* lim t : (w : ) # V**
+                                        U
+
+
+for every [(w : )] # > U T n(:) . It is easy to verify that . and  are well
+defined completely bounded linear maps with &.& cb 1 and && cb * such
+that the diagram (3.2) commutes. K
+ In general, the *-LLP does not pass to operator subspaces. However, we
+may have the following result for completely complemented subspaces.
+
+  Propositon 3.7. Suppose that V has the *-LLP and Z is an operator
+subspace of V. If there is a completely bounded projection P: V Ä Z with
+&P& cb +, then Z also has the *+-LLP.
+  Proof. Given operator spaces WY and a complete contraction .:
+Z Ä YW, the map . b P : V Ä YW is completely bounded with
+&. b P& cb &P& cb +. Let E be a finite dimensional subspace of Z and =>0
+given. Since V has the *-LLP and E is a finite dimensional subspace of V,
+there exists a completely bounded map : E Ä Y such that && cb <*++=
+and q b (x)=. b P(x)=.(x) for all x # E, where q denotes the complete
+quotient from Y onto YW. This shows that Z has the *+-LLP. K
+
+
+                           4. *-INJECTIVITY
+
+  Given operator spaces V and WY, we may define an operator space
+matrix norm on V  W obtained by identifying V W with an operator
+subspace of V  Y, and let V  Y W denote the norm closure of V W in
+V  Y. It is known from (2.1) that the map id V  @ on V W determines
+a complete contraction
+
+                          S: V  W Ä V  Y W,                        (4.1)
+
+where @: W Ä Y is the inclusion map. If S is a bounded isomorphism from
+V  W onto V  Y W we define
+
+                         proj(V, WY)=&S &1&,
+
+and we put proj(V, WY)= otherwise. We can also consider the
+completely bounded case by letting
+
+                       proj cb (V, WY)=&S &1& cb
+                LIFTING PROPERTY FOR OPERATOR SPACES                    367
+
+if S is a completely bounded isomorphism, and proj cb (V, WY)=
+otherwise. It is clear that
+
+               1proj(V, WY)proj cb (V, WY).
+
+In this paper, we only need to consider proj(V, WY).
+
+  Proposition 4.1.    Given operator spaces V and WY, the following are
+equivalent:
+     (i)   proj(V, WY)*.
+    (ii) For every complete contraction .: W Ä V*, there is a completely
+bounded linear map .~: Y Ä V* such that .~ |W =. and &.~& cb *.
+  Proof. (i) O (ii). Given any complete contraction .: W Ä V*, since
+we have the isometry CB(W, V*)=(V         W)*, we may identify . with a
+contractive linear functional F . on V  W given by
+
+                         ( F . , v  w) =(.(w), v)
+
+for all v # V and w # W. Since proj(V, WY)=&S &1&*, we see that
+F. b S &1 is a bounded linear functional on V  Y W with &F . b S &1&*. It
+follows from the HahnBanach theorem that F . b S &1 has a bounded
+linear extension F: V  Y Ä C such that &F&*. Then F corresponds to a
+completely bounded linear map .~: Y Ä V* such that .~ |W =. and
+&.~& cb =&F&*.
+  (ii) O (i). The statement (ii) tells us that the closed unit ball of
+(V  W)*=CB(W, V*) is contained in the image of the restriction map of
+the closed *-ball of (V  Y)*=CB(Y, V*). For every u # V  WV  Y,
+we have
+
+            &u& V  W =sup[ |( f, u) |: f # (V  W)* & f &1]
+                     sup[ |( f, u) |: f # (V  Y)* & f &*]
+                     =sup[ |*( f*, u) |: f # (V  Y)* & f &*]
+                     =* &u& V  Y =* &u& V  Y W .
+
+This shows that the identity map on W  V can be extended to a bounded
+linear isomorphism from V  W onto V  Y W with &S &1&*. Therefore,
+we have proj(V, WY)*. K
+ An operator space Z is called *-injective if given any operator spaces
+WY, every completely bounded map .: W Ä Z has an extension
+368                             KYE AND RUAN
+
+
+.~: Y Ä Z such that &.~& cb * &.& cb . An operator space is said to be injec-
+tive if it is 1-injective. It was shown in [8] that a dual operator space V*
+is injective if and only if for any completely isometric inclusion @: W /Ä Y,
+
+                                     W /Ä V 
+                        id V @ : V          YW
+
+is a (completely) isometric isomorphism, i.e.,
+
+                              proj(V, WY)=1.
+
+Generalizing this to *-injectivity case, we have the following corollary,
+which is an immediate consequence of Proposition 4.1.
+
+  Corollary 4.2. Let V be an operator space. Then V* is *-injective if
+and only if proj(V, WY)* for all operator spaces WY.
+   We note that if E is a finite dimensional operator space with dim E=n,
+then E* must be n-injective. To see this, we take an Auerbach basis
+[ f 1 , ..., f n ] of E* with & f i &=1. Given operator spaces WY, every com-
+pletely contractive linear map .: W Ä E* can be written as
+
+                         .=. 1  f 1 + } } } +. n  f n
+
+with . i # W* and &. i &1. It follows from the HahnBanach theorem that
+each . i has a contractive extension .~ i # Y*. Then
+
+                    .~ =.~ 1  f 1 + } } } +.~ n  f n : Y Ä E*
+
+is a completely bounded extension of . such that &.~& cb  ni=1 &.~ i & cb n.
+Therefore, E* must be n-injective. This also shows that if E is an n-dimen-
+sional operator space then proj(E, WY)n for any operator spaces
+WY.
+
+   Proposition 4.3. Given an operator space V, we have proj(V, WY)
+* for all operator spaces WY if and only if proj(V, EF)* for all finite
+dimensional operator spaces EF.
+  Proof. The direction (O) is obvious,
+  (o) Given operator spaces WY and an element u # V W, we can
+write u=v 1  w 1 + } } } +v n w n for some v i # V and w i # W(i=1, ..., n).
+We let E=span[w 1 , ..., w n ] be the finite dimensional subspace of W
+spanned by w 1 , ..., w n . Then we have u # V  E.
+  Assume (without loss of generality) that &u& V  Y W <1. Then there exist
+contractive elements : # M 1, pq , v=[v ij ] # M p (V), y=[ y kl ] # M q (Y) and
+; # M pq, 1 such that u=:(v  y) ;. Let F be the linear subspace of Y
+                 LIFTING PROPERTY FOR OPERATOR SPACES                         369
+
+spanned by [ y kl , w i : 1k, lq, 1in]. Then F is a finite dimensional
+subspace of Y containing E and we have &u& V  F E =&u& V  F <1. Since
+proj(V, EF )*, we have
+
+                    &u& V  W &u& V  E * &u& V  F E <*.
+
+Therefore, we have proj(V, WY)*. K
+   An operator space V is said to be *-finitely injective if for any finite
+dimensional operator spaces EF and a complete contraction .: E Ä V
+there is a completely bounded extension .~: F Ä V such that &.~& cb *. It
+follows from Proposition 4.1 that a dual operator space V* is *-finitely
+injective if and only if proj(V, EF)* for any finite dimensional
+operator spaces EF. Therefore, we can get the following corollary, which
+is an operator space analogue of the corresponding result of Effros and
+Choi [3] for dual operator systems.
+
+   Corollary 4.4. Given an operator space V, the dual space V* is
+*-injective if an only if it is *-finitely injective.
+  On the other hand, we may fix operator spaces WY in proj(V, WY)
+and consider different operator spaces V.
+
+  Proposition 4.5. Let V and WY be operator spaces. If proj(E, WY)*
+for every finite dimensional subspace E of V, we have proj(V, WY)*.
+   Proof. Let u be an element in V  W. If &u& V  Y W <1, then there exists
+a representation u=:(v  y) ;, where : # M 1, pq , v=[v i, j ] # M p (V), y=
+[ y k, l ] # M q (Y) and ; # M pq, 1 with norm less than 1. Let E=span[v i, j ] be
+the finite dimensional subspace of V spanned by [v ij : i, j=1, ..., p]. Then
+we can regard u as an element in E Y with &u& E  Y <1. It is easy to see
+(by choosing a basis for E) that u is in fact contained in E W. It follows
+from the hypothesis that
+
+                    &u& V  W &u& E  W * &u& E  Y W <*.
+
+                      W Ä V  Y W is a bounded linear isomorphism
+This shows that S: V 
+with &S &1& cb *. K
+  Assume that W is a *-completely complemented subspace of Y and
+P: Y Ä W is a completely bounded projection with &P& cb *. Then for any
+operator space V the map S: V  W Ä V  Y W in (4.1) is a completely
+bounded isomorphism with S &1 =(id V P) |V  Y W and
+
+                    proj(V, WY)=&S &1&&P& cb *.
+370                                KYE AND RUAN
+
+
+In particular, if W is *-injective then W is *-completely complemented in
+every operator space Y containing it as an operator subspace. In this case,
+we have proj(V, WY)* for all V and Y containing W.
+   Considering a slightly weaker condition, we may assume that W is
+*-relatively weakly injective in Y. Given operator spaces WY, we say that
+W is *-relatively weakly injective in Y for some *1 if there is a complete
+bounded linear map ?: Y Ä W**=W weak* Y** such that &?& cb * and
+?(w)=w for all w # W. This definition is a natural operator space analogue
+of Kirchberg's definition of relatively weak injectivity for C*-algebras
+introduced in [19].
+
+   Theorem 4.6. Let W be a subspace of an operator space Y. Then the
+following are equivalent:
+       (i)    W is *-relatively weakly injective in Y.
+      (ii)    proj(V, WY)* for every operator space V.
+      (iii)   proj(E, WY)* for every finite dimensional operator space E.
+       (iv) For every operator space V and a complete contraction ,: W Ä
+V*, there is a completely bounded map ,: Y Ä V* such that &.~& cb * and
+, | W =,.
+   Proof. (i) O (ii). Le ?: Y Ä W** be a completely bounded map such
+that &?& cb * and ?(w)=w for all w # W. Given u # V W, u=(id V ?)(u)
+can be regarded as an element in V  W**. Since proj(V, WW**)=1
+(see [7, p. 184, 5, Lemma 3.1]), we have
+
+                 &u& V  W =&(id V  ?)(u)& V  W** * &u& V  Y W .
+
+This shows that proj(V, WY)=&S &1&*.
+  The equivalences (ii)  (iii) and (ii)  (iv) follow from Proposition 4.5
+and Proposition 4.1, respectively.
+
+   (vi) O (i). If we let V=W*, then V*=W** and the identity mapping
+id W # CB(W, W)CB(W, V*) has a completely bounded extension ? #
+CB(Y, W**)=CB(Y, V*) with &?& cb *. It is clear that ?(w)=w for all
+w # W. Therefore, W is *-relatively weakly injective in Y. K
+
+  If WB(H), it follows from the ArvesonWittstock HahnBanach com-
+pletely bounded extension theorem that W is *-relatively weakly injective
+in B(H) if and only if W is *-relatively weakly injective in every operator
+space Y containing W as an operator subspace. In this case, we say that W
+has the operator space *-weak expectation property (or simply *-WEP). If
+W=A is a C*-algebra, then A has the operator space 1-WEP if and only
+                 LIFTING PROPERTY FOR OPERATOR SPACES                        371
+
+if A has the Lance's WEP defined for C*-algebras in [21]. A proof of this
+equivalence can be found in [19, p. 495].
+   It is clear that if an operator space V is *-injective (respectively, V** is
+*-injective), then V has the *-WEP. It is worth to note that for dual
+operator spaces, the *-WEP implies the *-injectivity. Even though this is
+probably well known to the experts, we provide a proof for the con-
+venience of the readers.
+
+   Proposition 4.7. Let W=Z* be a dual operator space. If WY is
+*-relatively weakly injective in Y, then W is *-completely complemented in Y.
+Therefore, a dual operator space W has the *-WEP if and only if W is
+*-injective.
+   Proof. Assume that W is *-relatively weakly injective in Y. Then there
+is a completely bounded map ?: Y Ä W** such that ?(w)=w for every
+w # W and &?& cb *. We let @ Z : Z /ÄZ**=W* denote the canonical
+inclusion of Z into its second dual. Then the adjoint map (@ Z )*: W** Ä W
+is a complete contraction from W** onto W, and thus P=(@ Z )* b ? is a
+completely bounded projection from Y onto W since
+
+        ( P(w), f ) =( ((@ Z )* b ?)(w), f ) =( ?(w), @ Z ( f )) =( w, f )
+
+for every w # W and f # Z. This shows that W is *-completely comple-
+mented in Y. K
+
+
+           5. DUALITY BETWEEN LLP AND INJECTIVITY
+
+   It was shown in [18] that the operator predual R of a von Neumann
+                                                       *
+algebra R is an L1 1, * space (i.e., has the *-LLP by Theorem 3.2) if and
+only if R is injective. The main purpose of this section is to show that this
+is also true for general operator spaces. Let us first prove the easy part,
+which was given in [18]. We are indebted to M. Junge to allow us to
+include the proof here.
+
+  Proposition 5.1.     If V has the *-LLP, then V* is *-injective.
+  Proof. We only need to show that proj(V, WY)* for any operator
+spaces WY, that is,
+
+                            &u& V  W * &u& V  Y W
+
+for u # V  W. Let us assume that &u& V  Y <1. Then there exist contractive
+elements : # M 1, kl , v=[v ij ] # M l (V), y # M k (Y) and ; # M kl, 1 such that
+u=:(v  y) ;. Let E=span[v ij ] be the finite dimensional subspace of V
+372                             KYE AND RUAN
+
+
+spanned by [v ij : i, j=1, ..., l ], and let @: E /Ä V denote the inclusion map.
+Then we have u # E W. Since V has the *-LLP, we have from
+Theorem 3.2 that for every =>0, there exist n # N and completely bounded
+maps s: E Ä T n and t: T n Ä V such that t b s=@ and &t& cb &s& sb <*+=. It
+follows that
+
+                   &u& V  W &(t b s id W )(u)& E  W
+                             &t& cb &(s  id W )(u)& Tn  W
+                             =&t& cb &(s  id Y )(u)& Tn  Y
+                             &t& cb &s& cb &u& V  Y <*+=,
+
+where the equality in the third place follows from Corollary 4.2 and the
+injectivity of (T n )*=M n . Letting = Ä 0, we get &u& V  W *, and this com-
+pletes the proof. K
+   Proposition 5.1 shows that the converse of Corollary 3.4 is not true.
+Indeed, while B(l 2 )* is finitely representable in [T n ] n # N (see [5]), it does
+not have the *-LLP since its operator dual B(l 2 )** is not *-injective for
+any *1. However, the following proposition shows that if, in addition, V
+is injective then *-finite representability in [T n ] n # N implies the *-LLP.
+
+  Proposition 5.2. If an injective operator space V is *-finitely represen-
+table in [T n ] n # N , then V has the *-LLP.
+    Proof. Since V is *-finitely representable in [T n ] n # N , for every finite
+dimensional subspace E of V and =>0, there is an operator subspace F of
+some T n and a completely bounded isomorphism s: E Ä F such that
+&s& cb &s &1& cb <*+=. Without loss of generality, we let &s& cb 1 and
+&s &1& cb <*+=. Since V is injective, the map s &1: F Ä E /Ä V has a com-
+pletely bounded extension t=T n Ä V with &t& cb <*+=. It is clear that
+t b s=@, and thus V has the *-LLP by Theorem 3.2. K
+   The converse of Proposition 5.1 is easy to prove for the operator predual
+R of a von Neumann algebra R. Indeed, if R is an injective von Neumann
+  *
+algebra, it is semidiscrete and thus there exist completely contractive maps
+. : : R Ä T n(:) and  : : T n(:) Ä R such that  : b . : Ä id R in the point-
+       *                             *                          *
+norm topology. This implies that R satisfies the condition (iii) in
+                                          *
+Theorem 3.2. However, this technique is not available for general operator
+spaces. We have to prove the converse of Proposition 5.1 in a different way.
+   Let W be an operator subspace of Y and let q: Y Ä YW denote the com-
+plete quotient map. For any finite dimensional operator space F, the short
+sequence of operator spaces
+
+                    0 Ä F 8 W Ä F 8 Y Ä F 8 YW Ä 0                       (5.1)
+                 LIFTING PROPERTY FOR OPERATOR SPACES                    373
+
+is exact (in the algebraic sense), and id F  q induces a completely contrac-
+tive linear isomorphism
+
+                                   8 W Ä F 8 YW.
+                       T: F 8 YF                                     (5.2)
+
+In general, the inverse map T &1 need not be a contraction. Using a similar
+notion introduces in Pisier [23], we use
+
+                           ex(F, WY)=&T &1&
+
+to denote the degree of exactness of the short sequence (5.1).
+   It is known from (i)  (ii) of Theorem 3.2 that an operator space V=
+T I W has the *-LLP if and only if for every finite dimensional operator
+space E, every complete contraction .: E Ä V=T I W and =>0, there
+exists a completely bounded linear map .~: E Ä T I such that q V b .~ =. and
+&.~& cb <*+=. Letting F=E*, this is equivalent to saying that the map
+
+             T &1: F 8 T I W=CB(E, T I W) Ä F 8 T I F 
+                                                           8 W
+                              =CB(E, T I )CB(E, W)
+
+is bounded by *. Therefore, we get the following proposition.
+
+   Proposition 5.3. Let us assume that V=T I W. Then V has the *-LLP
+if and only if we have ex(F, WT I )* for every finite dimensional operator
+space F.
+   In particular, V has the LLP if and only if ex(F, WT I )=1 for every
+finite dimensional operator space F.
+  Using the notion of ex(F, WY), we may characterize in the following
+proposition the pair WY of operator spaces for which W = is *-relatively
+weakly injective in Y*, under the suitable assumption of local reflexivity.
+We recall from Theorem 4.6 and Proposition 4.7 that W = is *-relatively
+weakly injective in Y* if and only if W = is *-completely complemented in
+Y* if and only if
+
+                           proj(F *, W = Y*)*
+
+for any finite dimensional operator space F.
+
+  Proposition 5.4. Assume that Y is a locally reflexive operator space and
+W is an operator subspace of Y. If W = is *-completely complemented in Y*,
+then we have the following:
+     (i)   YW is *-locally reflexive.
+    (ii)   ex(F, WY)* for every finite dimensional operators space F.
+374                                     KYE AND RUAN
+
+
+ Conversely, if YW is locally reflexive then the condition (ii) implies that
+W = is *-completely complemented in Y*.
+   Proof. Let F be a finite dimensional operator space. We consider the
+following two maps
+
+  S: F*  W = Ä F *  Y* W =                and         T: F 8 YF 8 W Ä F 8 YW
+
+arising from (4.1) and (5.2), respectively. If we denote the quotient maps by
+
+              q: Y Ä YW,            and         Q: F 8 Y Ä F 8 YF 8 W,
+
+respectively, then we have id F  q=T b Q. We show that the following
+diagram
+
+
+
+
+                                                                                  (5.3)
+
+
+
+
+commutes. Here, 8 and 8 1 are the completely contractive linear
+isomorphisms arising from (2.2), and 8 2 is the restriction of 8 to
+F*  Y* W =. For each x # F*, g # W = /Y*, f # F and y # Y, we have
+q*(g)= g and
+
+            ( (id F q)* b 8 1 (x  g), f y) =( 8 1 (x g), f q( y))
+                                                      =( x, f )( g, q( y))
+                                                      =( x, f )( g, y)
+                                                      =( 8(x  g), f y)
+                                                      =( 8 b S(x  g), f  y).
+
+Therefore, we see that the big rectangle in (5.3) commutes. Note that Q*
+is nothing but the inclusion map, and T* is the same map as (id F q)*
+with different ranges. Furthermore, it is easy to see that the image of 8 2 is
+just (F 8 W) = by the linear isomorphism F * W = $(F 8 W) =. Hence,
+we see that the diagram (5.3) commutes. From the assumption that Y is
+locally reflexive, it follows that 8 and 8 2 are complete isometries.
+
+
+
+
+File: 580J 347520 . By:XX . Date:21:10:99 . Time:07:31 LOP8M. V8.B. Page 01:01
+Codes: 2186 Signs: 1148 . Length: 45 pic 0 pts, 190 mm
+                LIFTING PROPERTY FOR OPERATOR SPACES                       375
+
+  If W = is *-completely complemented in Y*, then
+                      &S &1&=proj(F*, W = Y*)*
+and thus
+                  &8 &1
+                     1 &=&S
+                            &1
+                               b 8 &1
+                                   2  b T*&&S &1&*.
+Hence, YW is *-locally reflexive. Furthermore, we have
+               ex(F, WY)=&T &1&=&(T *) &1&
+                             =&8 1 b S &1 b 8 &1
+                                              2 &&S
+                                                     &1
+                                                        &*.
+  Conversely, if YW is locally reflexive and ex(F, WY)* then 8 1 is a
+complete isometry and &T &1&*. Therefore, we have
+            proj(F*, W = Y*)=&S &1&=&8 &1
+                                        1  b (T*) &1 b 8 2 &
+                                 =&(T *) &1&=&T &1&*.
+This shows that W = is *-completely complemented in Y* by Theorem 4.6
+and Proposition 4.7. K
+   Note that local reflexivity does not pass to the complete quotients, since
+every operator space is the complete quotient of some T I , which is locally
+reflexive. It is known in [10] that the complete quotient of a locally
+reflexive operator space by a complete M-ideal is again locally reflexive.
+Proposition 5.4(i) extends this result.
+   Now, we combine Proposition 5.3 and Proposition 5.4 to get the follow-
+ing theorem.
+
+  Theorem 5.5. Let V be an operator space. Then V* is *-injective if and
+only if V has the *-LPP.
+   Proof. Assume that V* is *-injective. If W is an operator subspace of
+T I such that V=T I W then W = =V* is *-completely complemented in
+T I*=B(l 2 ). Since T I is locally reflexive, we have from Proposition 5.4 that
+ex(F, WT I )* for all finite dimensional operator space F. Then V has
+the *-LLP by Proposition 5.3. The other direction was proved in Proposi-
+tion 5.1. K
+    We say that an operator space V has the *-finitely lifting property
+(*-FLP) if for any finite dimensional operator spaces EF, any complete
+contraction .: V Ä FE and =>0, there exists a complete bounded map
+.~: V Ä F such that &.~& cb *+= and q b .~ =., where q: F Ä FE denotes
+the complete quotient map. We also say that an operator space V has the
+*-weak* lifting property (*-weak* LP) if for any operator spaces WY
+and any complete contraction .: V Ä Y*W =, there exists a completely
+bounded map .~: V Ä Y* such that q~ b .~ =. and &.~& cb *, where
+q~: Y* Ä Y*W = denotes the complete quotient map from Y* onto Y*W =.
+376                              KYE AND RUAN
+
+
+  Proposition 5.6.      Let V be an operator space. Then the following are
+equivalent:
+       (i)    V has the *-LLP.
+      (ii)    V is *-weak* LP.
+      (iii)   V has the *-FLP.
+  Proof. (i) O (ii). Let us first recall from Corollary 4.1 and
+Theorem 5.5 that V has the *-LLP if and only if proj(V, WY)*
+for all operator spaces WY. Given operator spaces WY, if
+proj(V, WY)*, then the map
+
+                                    Y W Ä V  W
+                           S &1 =V 
+
+and thus its adjoint map
+
+                       (S &1 )*: (V  W)* Ä (V 
+                                                 Y W)*
+
+are bounded linear isomorphisms with &(S &1 )*&=&S &1&*. Given
+any completely contractive map . # CB(V, Y*W = )=CB(V, W*)=
+(V  W)*, we can identity . with a contractive linear functional F . on
+V  W, and thus F . b S &1 is a bounded linear functional on V  Y W with
+&F . b S &1&&S &1&*. Since V  Y W is an operator subspace of V  Y,
+the functional F . b S &1 has a norm preserving extension F on V  Y. Then
+F corresponds to a completely bounded map .~ # CB(V, Y*) such that
+&.~& cb =&F&* and q~ b .~ =., where q~: Y* Ä Y*W = denotes the complete
+quotient map. This shows (i) O (ii). Reserving the above calculation, we
+can get the direction (ii) O (i).
+   The proof for (i) O (iii) is similar. In this case, we only need to use the
+fact that proj(V, WY)* for all operator spaces WY if and only if
+proj(V, EF )* for all finite dimensional operator spaces EF (see
+Proposition 4.3). K
+   In the case of Banach spaces, it was shown in [15] that a Banach space
+X has the Banach space version of 1-weak* LP if and only if X* is a
+1-injective Banach space. Moreover, a Banach space satisfies these conditions
+if and only if it is isometrically isomorphic to L 1 (+) for a measure +.
+
+
+                     6. SOME RELATED PROPERTIES
+
+  It was shown in [1] that the only C*-algebra with the LP is the trivial
+one dimensional C*-algebra. It is also known from Section 3 that
+
+                  LP O LLP O finite representability in[T n ].
+                   LIFTING PROPERTY FOR OPERATOR SPACES                          377
+
+The following proposition shows that these are all equivalent for
+C*-algebras, and in fact, the one dimensional C*-algebra is the only
+C*-algebra which satisfies these conditions. This indicates that our notion
+of local lifting property is very different from the local lifting property
+studied in C*-algebra theory (see [19]), which is described in terms of
+local lifting of completely positive maps with respect to the quotient maps
+onto C*-quotients by norm-closed two-sided ideals.
+
+  Proposition 6.1.        For a C*-algebra A, the following are equivalent:
+      (i)    A has the LP.
+     (ii)    A has the LLP.
+     (iii)   A is finitely representable in [T n ] n # N .
+     (iv)    A is the one-dimensional trivial C*-algebra.
+   Proof. It is clear that (iv) O (i) O (ii) O (iii). In order to show that (iii)
+implies (iv). Assume that A is a C*-algebra with dim A2. Then the maxi-
+mal abelian V-subalgebra B of A must have dim B2. Using the argument
+in Haagerup [16], Lemma 2.7, it is easy to see that there is a subspace V
+of B, which is completely isometric to l      2 . If A is finitely representable in
+[T n ] n # N , then V is also finitely representable in [T n ] n # N . Since V$l 
+                                                                                 2 is
+an injective operator space, we see that V has the LLP by Proposition 5.2.
+This implies that l    2 has the LLP and thus the LP, which gives a con-
+tradiction.
+
+   Proposition 6.2. If V has the *-WEP and is locally reflexive, then V**
+is *-injective, and thus V* has the *-LLP.
+   Proof. The argument here is similar to the proof given in [4, Proposi-
+tion 5.4]. In order to show that V** is *-finitely injective, let EF be
+finite dimensional operator spaces and .: E Ä V** a complete contraction.
+Since V is locally reflexive, there exists a net of complete contractions
+. : : E Ä V such that . : Ä . in the point-weak* topology. Let V be an
+operator subspace of B(H) for some Hilbert space H and let @: V /ÄB(H)
+denote the completely isometric inclusion map. For each :, the complete
+contraction @ b . : : E Ä B(H) has a completely contractive extension
+ : : F Ä B(H). Since V has the *-WEP, there exists a completely bounded
+map ?: B(H) Ä V** such that &?& cb * and ?(v)=v for all v # V. Then we
+get a net of completely bounded maps ? b  : : F Ä V** with &? b  : & cb *.
+Since the closed *-ball of CB(F, V**)=(F  V*)* is weak*-compact,
+[? b  : ] has a cluster point  # CB(F, V**) with && cb *. It is easy to see
+that  is a completely bounded extension of .. This shows that V** if
+*-finitely injective, and thus *-injective. K
+378                                   KYE AND RUAN
+
+
+  We recall that an operator space V is *-nuclear if there exist completely
+bounded linear maps . : : V Ä M n(:) and  : : M n(:) Ä V such that
+& : & cb &. : & cb * and  : b . : Ä id V in the point-norm topology. An
+operator space is said to be nuclear if it is 1-nuclear.
+  It is known from Kirchberg [20] that if V is a separable nuclear
+operator space, then there exist a left ideal L and a right ideal R of the
+CAR algebra B=M 2  M 2 ... such that V is completely isometric to
+B(L+R). If we let l and r be the supporting projections of L and R, then
+p=1&r and q=1&l are closed projections in B** such that V** is com-
+pletely isometrically and weak *-continuously isomorphic to pB**q. Since
+B** is an injective von Neumann algebra, V** is also injective and thus
+V* has the LLP. One can conclude that V is, in fact, locally reflexive since
+B is nuclear and V is completely isometrically isomorphic to pBq. On the
+other hand, it would be interesting to know that if the local reflexivity of
+V and the LLP of V* would imply the nuclearity of V. This is equivalent
+(by Proposition 6.2) to ask if locally reflexivity and WEP would imply
+nuclearity for general operator spaces. This is true for C*-algebras (see [4,
+Proposition 5.4]).
+   Note added in proof (June, 1999). After we submitted this paper, Effros, Ozawa, and the
+second author [6] proved recently that the above question is true for general operator spaces,
+i.e., an operator space V is nuclear if and only if it is locally reflexive and has the WEP. They
+also proved in [6] that an operator space V has the LLP if and only if it can be identified
+with an off-diagonal corner of the operator predual of an injective von Neumann algebra, i.e.,
+there is a complete isometry
+
+                                        V=(1&e) R e,
+                                                 *
+where R is an injective von Neumann algebra and e is a projection in R. It follows that an
+operator space V has the LLP if and only if there exist complete contractions s : =V Ä T n(:)
+and t : =T n(:) Ä V such that t : b s : Ä id V in the point-norm topology.
+
+
+
+                                      REFERENCES
+
+ 1. D. P. Blecher, The standard dual of an operator space, Pacific J. Math. 153 (1992), 1530.
+ 2. D. P. Blecher and V. I. Paulsen, Tensor products of operator spaces, J. Funct. Anal. 99
+    (1991), 262292.
+ 3. M.-D. Choi and E. G. Effros, Injectivity and operator spaces, J. Funct. Anal. 24 (1977),
+    156209.
+ 4. E. G. Effros and U. Haagerup, Lifting problems and local reflexivity for C*-algebras,
+    Duke Math. J. 52 (1985), 103128.
+ 5. E. G. Effros, M. Junge, and Z.-J. Ruan, Integral mappings and the principle of local
+    reflexivity for non-commutative L 1 spaces, Ann. of Math., in press.
+ 6. E. G. Effros, N. Ozawa, and Z.-J. Ruan, On injectivity and nuclearity for operator spaces,
+    preprint.
+ 7. E. G. Effros and Z.-J. Ruan, On approximation properties for operator spaces, Internat.
+    J. Math. 1 (1990), 163187.
+                    LIFTING PROPERTY FOR OPERATOR SPACES                                    379
+
+ 8. E. G. Effros and Z.-J. Ruan, A new approach to operator spaces, Canad. Math. Bull. 34
+    (1991), 329337.
+ 9. E. G. Effros and Z.-J. Ruan, On the abstract characterization of operator spaces, Proc.
+    Amer. Math. Soc. 119 (1993), 579584.
+10. E. G. Effros and Z.-J. Ruan, Mapping spaces and liftings for operator spaces, Proc.
+    London Math. Soc. 69 (1994), 171197.
+11. E. G. Effros and Z.-J. Ruan, The GrothendieckPietsch and DvoretzkyRogers theorem
+    for operator spaces, J. Funct. Anal. 122 (1994), 428450.
+12. E. G. Effros and Z.-J. Ruan, On the analogues of integral mappings and local reflexivity
+    for operator spaces, Indiana Univ. Math. J. 46 (1997), 12891310.
+13. E. G. Effros and Z.-J. Ruan, OLp spaces, Contemp. Math. 228 (1998), 5177.
+14. U. Groh, Uniform ergodic theorems for identity preserving Schwartz maps on
+    W*-algebras, J. Operator Theory 11 (1984), 395404.
+15. A. Grothendieck, Une caracterisation vectorielle-metrique des espaces L 1, Canad. J. Math.
+    7 (1955), 552561.
+16. U. Haagerup, Injectivity and decomposition of completely bounded maps, in ``Operator
+    Algebras and Their Connections with Topology and Ergodic Theory (Bus teni, 1983),''
+    Lecture Notes in Math., Vol. 1132, pp. 170222, Springer-Verlag, New YorkBerlin, 1985.
+17. M. Junge, ``Factorization Theory for Spaces of Operators,'' Habilitationsschift, Universitat
+    Kiel, 1996.
+18. M. Junge, L1 1, * spaces, written communication.
+19. E. Kirchberg, On non-semisplit extensions, tensor products, and exactness of group
+    C*-algebras, Invent. Math. 112 (1993), 449489.
+20. E. Kirchberg, On subalgebras of the CAR-algebra, J. Funct. Anal. 129 (1995), 3563.
+21. C. Lance, On nuclear C*-algebras, J. Funct. Anal. 12 (1973), 157176.
+22. J. Lindenstrauss and A. Pelczynski, Absolutely summing operators in Lp -spaces and their
+    applications, Studia Math. 29 (1968), 275326.
+23. G. Pisier, Exact operator spaces, Asterisque 232 (1995), 159186.
+24. Y. Roynaud, On ultraproduct of non-commutative L 1 -spaces, preprint.
+25. Z.-J. Ruan, Subspaces of C*-algebras, J. Funct. Anal. 76 (1988), 217230.
+26. Z.-J. Ruan, Injectivity of operator spaces, Trans. Amer. Math. Soc. 315 (1989), 89104.
+

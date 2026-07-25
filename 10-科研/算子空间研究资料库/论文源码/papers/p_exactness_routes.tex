@@ -1,0 +1,517 @@
+\section{Approximate $p$-exactness via dual local reflexivity}
+\label{sec:approx-p-exactness}
+
+The classical proof that
+\[
+\text{$V$ locally reflexive} \;+\; \text{$V^{**}$ approximately weak* exact}
+\;\Longrightarrow\;
+\text{$V$ exact}
+\]
+uses, at its final step, a cb-perturbation/extension mechanism that ultimately
+rests on Arveson-type extension in the injective envelope $B(H)$. For
+$p$-operator spaces on $L_p$ spaces the corresponding mechanism is not
+available in general. In this section we isolate the part of the classical
+argument that \emph{does} survive in the $p$-operator setting, and formulate it
+as an approximate $p$-exactness statement (Route~A). In
+Section~\ref{sec:exact-p-exactness} we then identify an additional
+finite-dimensional extension hypothesis under which the last perturbation step
+can be recovered and genuine $p$-exactness follows (Route~B/C).
+
+\subsection*{Definitions}
+
+\begin{definition}\label{def:approx-p-exact}
+A $p$-operator space $V$ on an $L_p$ space is \emph{approximately $p$-exact}
+if for every finite-dimensional subspace $E\subseteq V$ and every
+$\varepsilon>0$ there exist an integer $n$, a subspace $S\subseteq M_n^p$, and
+$p$-completely bounded maps
+\[
+\varphi:E\longrightarrow S,
+\qquad
+\psi:S\longrightarrow V,
+\]
+such that
+\[
+\bigl\|\psi\circ\varphi-\iota_E\bigr\|_{p\text{-}cb}<\varepsilon,
+\qquad
+\|\varphi\|_{p\text{-}cb}\cdot\|\psi\|_{p\text{-}cb}\le 1+\varepsilon,
+\]
+where $\iota_E:E\hookrightarrow V$ is the inclusion.
+\end{definition}
+
+\begin{definition}\label{def:weak-star-approx-p-exact}
+Let $V$ be a $p$-operator space on an $L_p$ space. We say that $V^{**}$ is
+\emph{approximately weak* $p$-exact} if for every finite-dimensional subspace
+$E\subseteq V$, every finite-dimensional subspace $G\subseteq V^*$, and every
+$\varepsilon>0$ there exist an integer $n$, a subspace $S\subseteq M_n^p$, and
+$p$-completely bounded maps
+\[
+\varphi:E\longrightarrow S,
+\qquad
+\Psi:S\longrightarrow V^{**},
+\]
+such that
+\[
+\|\varphi\|_{p\text{-}cb}\cdot\|\Psi\|_{p\text{-}cb}\le 1+\varepsilon,
+\]
+and
+\[
+\bigl|\bigl\langle\Psi\circ\varphi(x)-x,\,\xi\bigr\rangle\bigr|
+<\varepsilon\|x\|\,\|\xi\|
+\]
+for every $x\in E$ and every $\xi\in G$.
+\end{definition}
+
+\begin{definition}\label{def:p-locally-reflexive}
+A $p$-operator space $V$ on an $L_p$ space is \emph{$p$-locally reflexive} if
+for every finite-dimensional $p$-operator space $E$ on an $L_p$ space, every
+$p$-complete contraction
+\[
+\phi:E\longrightarrow V^{**}
+\]
+is the point-weak* limit of a net of linear mappings
+\[
+\phi_\alpha:E\longrightarrow V
+\]
+such that
+\[
+\|\phi_\alpha\|_{p\text{-}cb}\le 1
+\qquad (\forall \alpha).
+\]
+\end{definition}
+
+\subsection*{Main theorem (Route A)}
+
+\begin{theorem}\label{thm:approx-p-exact-main}
+Let $V$ be a $p$-operator space on an $L_p$ space. Assume:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $V$ is $p$-locally reflexive;
+\item $V^{**}$ is approximately weak* $p$-exact.
+\end{enumerate}
+Then $V$ is approximately $p$-exact.
+\end{theorem}
+
+\begin{proof}
+Fix a finite-dimensional subspace \(E\subseteq V\) and \(\varepsilon>0\). We
+shall construct a factorization of \(\iota_E\) through a subspace of some
+matrix space \(M_n^p\) satisfying Definition~\ref{def:approx-p-exact}. If
+\(E=\{0\}\), there is nothing to prove; otherwise, choose a finite set
+\(F_0\subseteq (V^*)_1\) such that
+\[
+\max_{\xi\in F_0}|\langle x,\xi\rangle|\ge \tfrac12\|x\|
+\qquad (x\in E),
+\]
+and pick \(0<\eta<\min\{\varepsilon,\tfrac12\}\).
+
+\medskip
+\emph{Step 1 (weak* finite-dimensional factorizations).}
+Let
+\[
+\Lambda:=\bigl\{(G,\delta):\, F_0\subseteq G\subseteq V^* \text{
+finite-dimensional, } 0<\delta<\eta\bigr\},
+\]
+ordered by
+\[
+(G_1,\delta_1)\preceq(G_2,\delta_2)
+\quad\Longleftrightarrow\quad
+G_1\subseteq G_2
+\ \text{and}\ 
+\delta_2\le \delta_1.
+\]
+For every \(\lambda=(G,\delta)\in\Lambda\),
+Definition~\ref{def:weak-star-approx-p-exact} provides an integer
+\(n_\lambda\), a subspace \(S_\lambda\subseteq M_{n_\lambda}^p\), and
+\(p\)-completely bounded maps
+\[
+\varphi_\lambda:E\to S_\lambda,
+\qquad
+\Psi_\lambda:S_\lambda\to V^{**}
+\]
+such that
+\[
+\|\varphi_\lambda\|_{p\text{-}cb}\cdot\|\Psi_\lambda\|_{p\text{-}cb}
+\le 1+\delta\le 1+\eta,
+\]
+and
+\[
+\bigl|\langle \Psi_\lambda\circ\varphi_\lambda(x)-x,\xi\rangle\bigr|
+<\delta\|x\|\,\|\xi\|
+\]
+for every \(x\in E\) and every \(\xi\in G\).
+
+Since \(F_0\subseteq G\) and \(\delta<\frac12\), the map \(\Psi_\lambda\) cannot
+vanish. Indeed, otherwise \(\Psi_\lambda\circ\varphi_\lambda=0\), and for each
+non-zero \(x\in E\) we could choose \(\xi\in F_0\) with
+\(|\langle x,\xi\rangle|\ge \frac12\|x\|\), contradicting the inequality above.
+Hence \(t_\lambda:=\|\Psi_\lambda\|_{p\text{-}cb}>0\). Define
+\[
+\widetilde\varphi_\lambda:=t_\lambda\,\varphi_\lambda,
+\qquad
+\widetilde\Psi_\lambda:=t_\lambda^{-1}\Psi_\lambda.
+\]
+Then
+\[
+\widetilde\Psi_\lambda\circ\widetilde\varphi_\lambda
+=\Psi_\lambda\circ\varphi_\lambda,
+\qquad
+\|\widetilde\Psi_\lambda\|_{p\text{-}cb}=1,
+\qquad
+\|\widetilde\varphi_\lambda\|_{p\text{-}cb}\le 1+\delta\le 1+\eta.
+\]
+
+\medskip
+\emph{Step 2 (pull-back via local reflexivity).}
+For each \(\lambda\in\Lambda\), the space \(S_\lambda\subseteq M_{n_\lambda}^p\)
+is a finite-dimensional \(p\)-operator space on an \(L_p\) space, and
+\(\widetilde\Psi_\lambda:S_\lambda\to V^{**}\) is a \(p\)-complete contraction.
+By Definition~\ref{def:p-locally-reflexive}, there exists a net of linear maps
+\[
+T_{\alpha,\lambda}:S_\lambda\to V
+\]
+such that
+\[
+\|T_{\alpha,\lambda}\|_{p\text{-}cb}\le 1
+\]
+for all \(\alpha\), and \(T_{\alpha,\lambda}\to\widetilde\Psi_\lambda\) in the
+point-weak* topology.
+
+Let
+\[
+\Gamma:=\bigl\{(\alpha,\lambda):\lambda\in\Lambda,\
+\alpha\in A_\lambda\bigr\},
+\]
+where \(A_\lambda\) is the index set of the local-reflexivity net
+corresponding to \(\widetilde\Psi_\lambda\). For
+\(\gamma=(\alpha,\lambda)\in\Gamma\), write
+\[
+\theta_\gamma:=T_{\alpha,\lambda}\circ\widetilde\varphi_\lambda:E\to V.
+\]
+Then
+\[
+\|\theta_\gamma\|_{p\text{-}cb}
+\le \|T_{\alpha,\lambda}\|_{p\text{-}cb}\,
+\|\widetilde\varphi_\lambda\|_{p\text{-}cb}
+\le 1\cdot(1+\eta)=1+\eta.
+\]
+Moreover, for every \(x\in E\) and every \(\xi\in V^*\),
+\[
+\langle\theta_\gamma(x)-x,\xi\rangle
+=\langle T_{\alpha,\lambda}(\widetilde\varphi_\lambda(x))
+-\widetilde\Psi_\lambda(\widetilde\varphi_\lambda(x)),\xi\rangle
++\langle \Psi_\lambda\circ\varphi_\lambda(x)-x,\xi\rangle.
+\]
+We claim that \(\iota_E\) lies in the point-weak closure of the family
+\(\{\theta_\gamma:\gamma\in\Gamma\}\) in \(\mathrm{CB}_p(E,V)\): indeed, given
+a finite set \(F\subseteq V^*\), a finite set \(X\subseteq E\), and
+\(\varepsilon'>0\), choose
+\[
+G:=F_0+\operatorname{span} F,\qquad
+\delta:=\min\Bigl\{\tfrac{\eta}{2},\
+\tfrac{\varepsilon'}{2(1+\|X\|)(1+\|F\|)}\Bigr\},
+\]
+where \(\|X\|:=\max_{x\in X}\|x\|\) and similarly \(\|F\|\). Set
+\(\lambda:=(G,\delta)\in\Lambda\). Then for every \(x\in X\) and \(\xi\in F\),
+the second term above is bounded by \(\delta\|x\|\|\xi\|<\varepsilon'/2\),
+while by the point-weak* convergence
+\(T_{\alpha,\lambda}\to\widetilde\Psi_\lambda\) one can choose \(\alpha\) so
+that the first term is also \(<\varepsilon'/2\). Thus
+\(|\langle\theta_\gamma(x)-x,\xi\rangle|<\varepsilon'\) for \(x\in X\),
+\(\xi\in F\), as required.
+
+\medskip
+\emph{Step 3 (Mazur's theorem and one factorization).}
+Let
+\[
+\mathcal C:=\mathrm{conv}\{\theta_\gamma:\gamma\in\Gamma\}
+\subseteq \mathrm{CB}_p(E,V).
+\]
+By Step~2, \(\iota_E\) lies in the point-weak closure of \(\mathcal C\). Since
+\(E\) is finite-dimensional, Mazur's theorem implies that \(\iota_E\) also lies
+in the \(p\)-cb-norm closure of \(\mathcal C\). Hence there exist
+\(\gamma_1,\dots,\gamma_m\in\Gamma\) and non-negative scalars
+\(\mu_1,\dots,\mu_m\) with \(\sum_{j=1}^m\mu_j=1\) such that
+\[
+\Bigl\|\sum_{j=1}^m\mu_j\,\theta_{\gamma_j}-\iota_E\Bigr\|_{p\text{-}cb}
+<\varepsilon.
+\]
+
+For each \(j\), write \(\gamma_j=(\alpha_j,\lambda^{(j)})\) and set
+\(S_j:=S_{\lambda^{(j)}}\subseteq M_{n_j}^p\), where
+\(n_j:=n_{\lambda^{(j)}}\). Let \(n:=n_1+\cdots+n_m\) and let
+\(S\subseteq M_n^p\) be the block-diagonal subspace consisting of all matrices
+of the form \(\mathrm{diag}(s_1,\dots,s_m)\) with \(s_j\in S_j\). Under the
+isometric identification \(\ell_p^n=\ell_p^{n_1}\oplus_p\cdots\oplus_p
+\ell_p^{n_m}\), the map \((s_1,\dots,s_m)\mapsto\mathrm{diag}(s_1,\dots,s_m)\)
+gives a \(p\)-complete isometry
+\(S_1\oplus_\infty\cdots\oplus_\infty S_m\to S\). Define
+\[
+\varphi:E\to S,
+\qquad
+\varphi(x):=\mathrm{diag}\bigl(\widetilde\varphi_{\lambda^{(1)}}(x),\dots,
+\widetilde\varphi_{\lambda^{(m)}}(x)\bigr),
+\]
+and
+\[
+\psi:S\to V,
+\qquad
+\psi\bigl(\mathrm{diag}(s_1,\dots,s_m)\bigr)
+:=\sum_{j=1}^m\mu_j\,T_{\alpha_j,\lambda^{(j)}}(s_j).
+\]
+Then \(\psi\circ\varphi=\sum_{j=1}^m\mu_j\,\theta_{\gamma_j}\), so
+\[
+\|\psi\circ\varphi-\iota_E\|_{p\text{-}cb}<\varepsilon.
+\]
+Since \(S\simeq\bigoplus_{\infty,j}S_j\) \(p\)-completely isometrically,
+\[
+\|\varphi\|_{p\text{-}cb}
+=\max_{1\le j\le m}\|\widetilde\varphi_{\lambda^{(j)}}\|_{p\text{-}cb}
+\le 1+\eta,
+\]
+while, using \(\|T_{\alpha_j,\lambda^{(j)}}\|_{p\text{-}cb}\le 1\) from Step~2,
+\[
+\|\psi\|_{p\text{-}cb}
+\le\sum_{j=1}^m\mu_j\,\|T_{\alpha_j,\lambda^{(j)}}\|_{p\text{-}cb}\le 1.
+\]
+Therefore
+\[
+\|\varphi\|_{p\text{-}cb}\cdot\|\psi\|_{p\text{-}cb}\le 1+\eta<1+\varepsilon.
+\]
+Thus \((\varphi,\psi)\) witnesses the approximate \(p\)-exactness of \(V\).
+\end{proof}
+
+\begin{remark}\label{rmk:no-step-4}
+The classical proof of the implication
+``local reflexivity $+$ approximate weak* exactness of $V^{**}$
+$\Rightarrow$ exactness of $V$'' naturally splits into four steps:
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item weak* finite-dimensional factorization of \(\iota_E:E\hookrightarrow V^{**}\)
+through matrix spaces;
+\item pull-back from \(V^{**}\) to \(V\) by local reflexivity;
+\item passage from point-weak convergence to norm approximation by Mazur's
+theorem;
+\item correction of the resulting approximate factorization to an exact
+factorization.
+\end{enumerate}
+The proof of Theorem~\ref{thm:approx-p-exact-main} shows that Steps~\rm(1)--\rm(3)
+remain valid for \(p\)-operator spaces on \(L_p\) spaces and already yield
+approximate \(p\)-exactness. The obstruction occurs only at Step~\rm(4). In the
+classical \(p=2\) setting, that final perturbation step is implemented through a
+global completely bounded automorphism obtained from Arveson--Wittstock type
+extension; for general \(p\neq 2\), no corresponding extension principle is
+available in \(B(L_p)\). Consequently the above argument does not by itself
+upgrade approximate \(p\)-exactness to genuine \(p\)-exactness.
+\end{remark}
+
+\begin{remark}\label{rmk:scope-of-route-A}
+Theorem~\ref{thm:approx-p-exact-main} uses only:
+\begin{itemize}
+\item the finite-dimensional test-space formulation of approximate weak*
+$p$-exactness for \(V^{**}\);
+\item the definition of $p$-local reflexivity of $V$;
+\item Mazur's theorem on the finite-dimensional domain \(E\);
+\item the fact that a finite \(p\)-direct sum of subspaces of matrix spaces is
+again realized as a block-diagonal subspace of a matrix space.
+\end{itemize}
+In particular, no $p$-injective envelope of $V$ and no global extension
+principle is invoked. This is the reason why Route~A transfers to
+$p$-operator spaces on $L_p$ spaces without additional structural assumptions,
+while the passage to genuine $p$-exactness in
+Section~\ref{sec:exact-p-exactness} requires an extra hypothesis.
+\end{remark}
+
+\section{From approximate $p$-exactness to $p$-exactness}
+\label{sec:exact-p-exactness}
+
+Under Route~A we obtained approximate factorizations \(\psi\circ\varphi\) with
+\(\|\psi\circ\varphi-\iota_E\|_{p\text{-}cb}<\varepsilon\) on every
+finite-dimensional \(E\subseteq V\). To upgrade the ``\(<\varepsilon\)'' to an
+exact equality \(\psi\circ\varphi=\iota_E\), with controlled \(p\)-cb
+constants, we impose a finite-dimensional perturbation-extension property. This
+is the \(p\)-cb replacement for the consequence of Arveson-type extension used
+in the classical proof.
+
+\subsection*{The extension hypothesis}
+
+\begin{definition}\label{def:FDPEP}
+Let $V$ be a $p$-operator space on an $L_p$ space, and let \(\lambda\ge 1\) be
+a constant. We say that \(V\) has the \emph{finite-dimensional
+\(p\)-cb perturbation-extension property} with constant \(\lambda\),
+abbreviated \(\mathrm{FDPEP}_p(\lambda)\), if there exists a threshold
+\(\delta_0\in(0,1)\) such that for every finite-dimensional subspace
+\(E\subseteq V\) and every \(p\)-completely bounded map \(R:E\to V\)
+satisfying
+\[
+\|R-\iota_E\|_{p\text{-}cb}<\delta_0,
+\]
+there exists a \(p\)-completely bounded map
+\[
+T:V\longrightarrow V
+\qquad\text{with}\qquad
+T|_E=R
+\]
+and
+\[
+\|T-\mathrm{id}_V\|_{p\text{-}cb}\le
+\lambda\,\|R-\iota_E\|_{p\text{-}cb}.
+\]
+\end{definition}
+
+\begin{remark}\label{rmk:FDPEP-sources}
+The property \(\mathrm{FDPEP}_p(\lambda)\) is automatic in the classical
+\(p=2\) theory with \(\lambda=1\), as a consequence of Arveson's extension
+theorem applied in the injective envelope of \(V\) (see Effros--Ruan,
+Lemma~15.3.3). For \(p\neq 2\) it is a genuine additional hypothesis. Two
+natural sources are:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(V\) admits a \(p\)-cb embedding into a \(p\)-injective ambient
+\(p\)-operator space \(\mathcal A\) with compatible finite-dimensional
+extension constants;
+\item \(V\) lies in a subclass of \(p\)-operator spaces (for instance certain
+\(SQ_p\)-spaces or \(p\)-column/row structures) for which a finite-dimensional
+Hahn--Banach-type theorem is known in the \(p\)-cb category.
+\end{enumerate}
+Both of \rm(a) and \rm(b) imply \(\mathrm{FDPEP}_p(\lambda)\) for some
+\(\lambda=\lambda(\mathcal A)\) or \(\lambda=\lambda(\text{class})\), and no
+global \(p\)-injectivity of \(V\) itself is required.
+\end{remark}
+
+\begin{definition}\label{def:p-exact}
+A $p$-operator space $V$ on an $L_p$ space is \emph{$p$-exact} if for every
+finite-dimensional subspace \(E\subseteq V\) and every \(\varepsilon>0\) there
+exist an integer \(n\), a subspace \(S\subseteq M_n^p\), and
+\(p\)-completely bounded maps
+\[
+\varphi:E\longrightarrow S,
+\qquad
+\psi:S\longrightarrow V,
+\]
+such that
+\[
+\psi\circ\varphi=\iota_E,
+\qquad
+\|\varphi\|_{p\text{-}cb}\cdot\|\psi\|_{p\text{-}cb}\le 1+\varepsilon.
+\]
+\end{definition}
+
+\subsection*{Strengthened theorem (Route~B/C)}
+
+\begin{theorem}\label{thm:p-exact-under-FDPEP}
+Let $V$ be a $p$-operator space on an $L_p$ space. Assume:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $V$ is $p$-locally reflexive;
+\item $V^{**}$ is approximately weak* $p$-exact;
+\item $V$ has the finite-dimensional $p$-cb perturbation-extension property
+\(\mathrm{FDPEP}_p(\lambda)\) for some constant \(\lambda\ge 1\).
+\end{enumerate}
+Then $V$ is $p$-exact.
+\end{theorem}
+
+\begin{proof}
+Fix a finite-dimensional subspace \(E\subseteq V\) and a target precision
+\(\varepsilon>0\). Let \(\delta_0\in(0,1)\) be the threshold from
+Definition~\ref{def:FDPEP}. Choose \(\eta>0\) so small that
+\begin{equation}\label{eq:eta-choice}
+\eta<\min\Bigl\{\delta_0,\;\frac{1}{2\lambda}\Bigr\},
+\qquad\text{and}\qquad
+\frac{1+\eta}{1-\lambda\eta}\le 1+\varepsilon.
+\end{equation}
+
+\medskip
+\emph{Step A (apply Route~A).}
+By hypotheses \rm(i) and \rm(ii) and Theorem~\ref{thm:approx-p-exact-main},
+applied to \(E\) with precision \(\eta\), there exist an integer \(n\), a
+subspace \(U\subseteq M_n^p\), and \(p\)-completely bounded maps
+\[
+\varphi:E\to U,
+\qquad
+\psi':U\to V,
+\]
+such that, writing \(R:=\psi'\circ\varphi:E\to V\),
+\begin{equation}\label{eq:approx-factor}
+\|R-\iota_E\|_{p\text{-}cb}<\eta,
+\qquad
+\|\varphi\|_{p\text{-}cb}\cdot\|\psi'\|_{p\text{-}cb}\le 1+\eta.
+\end{equation}
+
+\medskip
+\emph{Step B (global perturbation via \(\mathrm{FDPEP}_p\)).}
+Since \(\|R-\iota_E\|_{p\text{-}cb}<\eta<\delta_0\), hypothesis~\rm(iii)
+provides a \(p\)-completely bounded map \(T:V\to V\) with
+\[
+T|_E=R
+\qquad\text{and}\qquad
+\|T-\mathrm{id}_V\|_{p\text{-}cb}
+\le\lambda\|R-\iota_E\|_{p\text{-}cb}<\lambda\eta.
+\]
+
+\medskip
+\emph{Step C (inversion of \(T\)).}
+By~\eqref{eq:eta-choice}, \(\|T-\mathrm{id}_V\|_{p\text{-}cb}<\lambda\eta<1/2\),
+so the Neumann series
+\[
+T^{-1}=\mathrm{id}_V+\sum_{k=1}^\infty(\mathrm{id}_V-T)^k
+\]
+converges absolutely in the \(p\)-cb norm of \(\mathrm{CB}_p(V,V)\), and yields
+a \(p\)-completely bounded inverse \(T^{-1}:V\to V\) with
+\[
+\|T^{-1}\|_{p\text{-}cb}
+\le\frac{1}{1-\|T-\mathrm{id}_V\|_{p\text{-}cb}}
+\le\frac{1}{1-\lambda\eta}.
+\]
+
+\medskip
+\emph{Step D (exact factorization).}
+Define
+\[
+\psi:=T^{-1}\circ\psi':U\longrightarrow V.
+\]
+For every \(x\in E\), using \(T|_E=R=\psi'\circ\varphi\), we have
+\[
+\psi\circ\varphi(x)
+=T^{-1}\bigl(\psi'\circ\varphi(x)\bigr)
+=T^{-1}\bigl(T(x)\bigr)=x.
+\]
+Thus \(\psi\circ\varphi=\iota_E\) exactly.
+
+\medskip
+\emph{Step E (norm control).}
+Finally, using Step~C and~\eqref{eq:approx-factor},
+\[
+\|\varphi\|_{p\text{-}cb}\cdot\|\psi\|_{p\text{-}cb}
+\le
+\|\varphi\|_{p\text{-}cb}\cdot\|T^{-1}\|_{p\text{-}cb}\cdot\|\psi'\|_{p\text{-}cb}
+\le\frac{1+\eta}{1-\lambda\eta}
+\le 1+\varepsilon
+\]
+by~\eqref{eq:eta-choice}. Hence \((\varphi,\psi)\) witnesses the \(p\)-exactness
+of \(V\) for the given \(E\) and \(\varepsilon\).
+\end{proof}
+
+\begin{corollary}\label{cor:p-injective-ambient}
+Let \(V\) be a \(p\)-operator space on an \(L_p\) space admitting a \(p\)-cb
+embedding into a \(p\)-injective \(p\)-operator space \(\mathcal A\) with
+finite-dimensional \(p\)-cb extension constant at most \(\lambda\). If \(V\) is
+\(p\)-locally reflexive and \(V^{**}\) is approximately weak* \(p\)-exact, then
+\(V\) is \(p\)-exact.
+\end{corollary}
+
+\begin{proof}
+By Remark~\ref{rmk:FDPEP-sources}\rm(a), \(V\) has
+\(\mathrm{FDPEP}_p(\lambda)\). Apply Theorem~\ref{thm:p-exact-under-FDPEP}.
+\end{proof}
+
+\begin{remark}\label{rmk:route-A-vs-B}
+Comparing Route~A and Route~B/C:
+\begin{itemize}
+\item Theorem~\ref{thm:approx-p-exact-main} (Route~A) is hypothesis-minimal and
+gives approximate \(p\)-exactness.
+\item Theorem~\ref{thm:p-exact-under-FDPEP} (Route~B/C) adds the single
+finite-dimensional extension hypothesis \(\mathrm{FDPEP}_p(\lambda)\), and
+upgrades the conclusion to genuine \(p\)-exactness with constant
+\(1+\varepsilon\).
+\end{itemize}
+The extension hypothesis in Route~B/C is strictly weaker than requiring \(V\)
+itself to be \(p\)-injective: only a finite-dimensional perturbation-regime
+version of extension is needed, and only for the specific maps \(R\) arising in
+Step~A. Thus the obstruction to full \(p\)-exactness is isolated precisely in
+the last perturbation step.
+\end{remark}

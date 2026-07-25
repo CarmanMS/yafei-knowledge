@@ -1,0 +1,152 @@
+\documentclass{article}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Local Reflexivity in Completely Nuclear Mapping Spaces}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In this note, we investigate the local reflexivity of operator spaces within the framework of completely nuclear mapping spaces $\mathcal{N}(V,W)$. By analyzing the fundamental definition of the completely integral norm, we demonstrate that for finite-dimensional domains, the completely nuclear norm and the completely integral norm coincide isometrically. Consequently, an operator space is locally reflexive in the $\mathcal{N}$-system if and only if it is locally reflexive in the $\mathcal{I}$-system, which is equivalent to its dual being classically locally reflexive. This reveals that $\mathcal{N}$-local reflexivity is a broad property, enjoyed by all $C^*$-algebras, contrasting with the severe rigidity of $\mathcal{N}$-nuclearity and $\mathcal{N}$-exactness.
+\end{abstract}
+
+\section{Introduction}
+The study of local properties of operator spaces often relies on various completely bounded mapping ideals. Among them, the completely integral mappings $\mathcal{I}(V,W)$ and completely nuclear mappings $\mathcal{N}(V,W)$ play pivotal roles. An operator space $V$ is defined to be locally reflexive in the $\mathcal{N}$-system if
+\[ \mathcal{N}(L, V^{**}) = \mathcal{N}(L, V)^{**} \]
+holds isometrically for all finite-dimensional operator spaces $L$. 
+
+In this paper, we show that the local reflexivity in the $\mathcal{N}$-system is identical to that in the $\mathcal{I}$-system. This equivalence stems from a natural isometric collapse of the completely integral norm to the completely nuclear norm when the domain space is finite-dimensional.
+
+\section{Injectivity in Completely Nuclear and Integral Systems}
+
+\begin{lemma}\label{lem:N-restriction} 
+An operator space $V$ is injective in the system $(\mathcal{N}(\cdot,\cdot),\nu(\cdot))$ if and only if for any inclusion of operator spaces $W_0 \subseteq W$, the restriction 
+\[ 
+\rho\colon \mathcal{N}(W,V)\longrightarrow \mathcal{N}(W_0,V) 
+\] 
+is an exact completely quotient mapping. 
+\end{lemma}
+
+\begin{proposition}\label{prop:N-to-I-injective} 
+If an operator space $V$ is injective in the system $(\mathcal{N}(\cdot,\cdot),\nu(\cdot))$, then $V$ is injective in the system $(\mathcal{I}(\cdot,\cdot),\iota(\cdot))$. 
+\end{proposition} 
+\begin{proof} 
+Let $W_0 \subseteq W$ be an inclusion of operator spaces. We must show that the restriction mapping $\rho_{\mathcal{I}}\colon \mathcal{I}(W,V)\to\mathcal{I}(W_0,V)$ is an exact completely quotient mapping. To this end, it suffices to prove that for any matrix level $n$ and any $\Phi_0 \in M_n(\mathcal{I}(W_0,V)) = \mathcal{I}(W_0, M_n(V))$, there exists an extension $\Phi \in \mathcal{I}(W, M_n(V))$ such that $\Phi|_{W_0} = \Phi_0$ and $\iota(\Phi) = \iota(\Phi_0)$.
+
+Fix $\Phi_0 \in \mathcal{I}(W_0, M_n(V))$. By the definition of the completely integral norm, 
+\[ \iota(\Phi_0) = \sup\{\nu(\Phi_0|_E) : E \subseteq W_0, \dim E < \infty \}. \]
+
+Consider the directed set $\Lambda = \{E : E \subseteq W_0, \dim E < \infty\}$ ordered by inclusion. For each $E \in \Lambda$, Theorem~\ref{thm:isometric_collapse} ensures that $\mathcal{N}(E, M_n(V)) = \mathcal{I}(E, M_n(V))$ isometrically. Thus, $\Phi_0|_E \in \mathcal{N}(E, M_n(V))$ and 
+\[ \nu(\Phi_0|_E) = \iota(\Phi_0|_E) \le \iota(\Phi_0). \]
+
+Since $V$ is $(\mathcal{N},\nu)$-injective, $M_n(V)$ is also $(\mathcal{N},\nu)$-injective at the appropriate matrix level. Thus, the restriction $\rho_{\mathcal{N}}\colon \mathcal{N}(W, M_n(V)) \to \mathcal{N}(E, M_n(V))$ is an exact quotient mapping. This guarantees the existence of an extension $\Psi_E \in \mathcal{N}(W, M_n(V))$ such that $\Psi_E|_E = \Phi_0|_E$ and 
+\[ \nu(\Psi_E) = \nu(\Phi_0|_E) \le \iota(\Phi_0). \]
+
+Since $\mathcal{N}(W, M_n(V)) \subseteq \mathcal{I}(W, M_n(V))$ and $\iota(\cdot) \le \nu(\cdot)$, we view the net $(\Psi_E)_{E \in \Lambda}$ as lying in the closed ball of radius $\iota(\Phi_0)$ within $\mathcal{I}(W, M_n(V))$.
+
+To "glue" these local extensions into a global one, we utilize the dual space realization of completely integral mappings. By \cite[Corollary 12.3.5]{ER00}, there is a completely isometric identification 
+\[ \mathcal{I}(W, M_n(V)) \cong (W \otimes_{\min} M_n(V)^*)^*. \]
+By the Banach-Alaoglu Theorem, the closed ball of radius $\iota(\Phi_0)$ in $\mathcal{I}(W, M_n(V))$ is compact in the weak* topology induced by this duality. Therefore, the net $(\Psi_E)_{E \in \Lambda}$ has a subnet converging in the weak* topology to some mapping $\Phi \in \mathcal{I}(W, M_n(V))$ with $\iota(\Phi) \le \iota(\Phi_0)$.
+
+For any fixed $w \in W_0$ and any functional $f \in M_n(V)^*$, the point-weak* convergence implies that 
+\[ \langle \Phi(w), f \rangle = \lim \langle \Psi_E(w), f \rangle. \]
+Since $\Psi_E|_E = \Phi_0|_E$, for all $E$ sufficiently large (specifically, containing $w$), we have $\Psi_E(w) = \Phi_0(w)$. Thus, $\Phi(w) = \Phi_0(w)$ for all $w \in W_0$. 
+
+This shows $\Phi|_{W_0} = \Phi_0$ and $\iota(\Phi) = \iota(\Phi_0)$. Since this holds for all matrix levels $n$, $\rho_{\mathcal{I}}$ is an exact completely quotient mapping, proving that $V$ is $(\mathcal{I},\iota)$-injective.
+\end{proof}
+
+\begin{lemma}\label{lem:matrix-locally-reflexive} 
+If $Y$ is locally reflexive, then $M_n(Y)$ is locally reflexive for every $n \in \mathbb{N}$. 
+\end{lemma} 
+\begin{proof} 
+Fix $n \in \mathbb{N}$. By the characterization of local reflexivity in \cite[Theorem 14.3.1]{ER00}, it suffices to show that for every finite-dimensional operator space $L$, 
+\[ \mathcal{N}(L, M_n(Y)^{**}) = \mathcal{N}(L, M_n(Y))^{**} \]
+isometrically. 
+
+Since $Y$ is locally reflexive, we know that for any finite-dimensional operator space $E$,
+\[ \mathcal{N}(E, Y^{**}) = \mathcal{N}(E, Y)^{**} \]
+isometrically.
+
+For any finite-dimensional operator space $L$, we utilize the standard matrix identification for completely nuclear mapping spaces. Recall that $\mathcal{N}(V, M_n(W)) \cong M_n(\mathcal{N}(V, W))$ holds completely isometrically for any operator spaces $V$ and $W$. Applying this to the domain $L$ and the target spaces $Y$ and $Y^{**}$, we have:
+\[ \mathcal{N}(L, M_n(Y)^{**}) \cong \mathcal{N}(L, M_n(Y^{**})) \cong M_n(\mathcal{N}(L, Y^{**})) \]
+and
+\[ \mathcal{N}(L, M_n(Y))^{**} \cong M_n(\mathcal{N}(L, Y))^{**} \cong M_n(\mathcal{N}(L, Y)^{**}). \]
+
+Since $Y$ is locally reflexive, $\mathcal{N}(L, Y^{**}) = \mathcal{N}(L, Y)^{**}$ isometrically. Therefore, the matrix amplifications are also isometric:
+\[ M_n(\mathcal{N}(L, Y^{**})) = M_n(\mathcal{N}(L, Y)^{**}). \]
+
+Stringing these isometric identifications together, we conclude that
+\[ \mathcal{N}(L, M_n(Y)^{**}) = \mathcal{N}(L, M_n(Y))^{**} \]
+isometrically. By \cite[Theorem 14.3.1]{ER00} again, this proves that $M_n(Y)$ is locally reflexive.
+\end{proof}
+
+\section{Main Results}
+
+Recall that for a linear mapping $\varphi: V \to W$ between operator spaces, the completely integral norm $\iota(\varphi)$ is defined via the localizations to finite-dimensional subspaces:
+\[ \iota(\varphi) = \sup \{ \nu(\varphi|_E) : E \subseteq V, \dim E < \infty \}, \]
+where $\nu$ denotes the completely nuclear norm.
+
+\begin{theorem}\label{thm:isometric_collapse}
+Let $L$ be a finite-dimensional operator space and $W$ be any operator space. Then 
+\[ \mathcal{N}(L, W) = \mathcal{I}(L, W) \]
+isometrically.
+\end{theorem}
+\begin{proof}
+Let $\varphi: L \to W$ be a linear map. 
+
+First, assume $\varphi \in \mathcal{I}(L, W)$. By definition,
+\[ \iota(\varphi) = \sup \{ \nu(\varphi|_E) : E \subseteq L, \dim E < \infty \} < \infty. \]
+Since $L$ itself is a finite-dimensional operator space, $L$ is a valid subspace in the supremum. Therefore, taking $E = L$, we obtain
+\[ \nu(\varphi) = \nu(\varphi|_L) \le \iota(\varphi) < \infty. \]
+Thus $\varphi \in \mathcal{N}(L, W)$.
+
+Conversely, assume $\varphi \in \mathcal{N}(L, W)$. For any finite-dimensional subspace $E \subseteq L$, the restriction map is completely contractive. By the ideal property of the completely nuclear norm, we have
+\[ \nu(\varphi|_E) \le \nu(\varphi). \]
+Taking the supremum over all such finite-dimensional subspaces $E \subseteq L$, we get
+\[ \iota(\varphi) = \sup_{E \subseteq L, \dim E < \infty} \nu(\varphi|_E) \le \nu(\varphi). \]
+On the other hand, since $E=L$ is one of the subspaces, we trivially have $\iota(\varphi) \ge \nu(\varphi)$. 
+Therefore, $\iota(\varphi) = \nu(\varphi)$, which establishes the isometric equality $\mathcal{N}(L, W) = \mathcal{I}(L, W)$.
+\end{proof}
+
+This isometric identification on finite-dimensional domains leads directly to the equivalence of local reflexivity in the two systems.
+
+\begin{theorem}\label{thm:main_equivalence}
+For any operator space $V$, the following are equivalent:
+\begin{enumerate}
+    \item $V$ is locally reflexive in the $\mathcal{N}$-system, i.e., $\mathcal{N}(L, V^{**}) = \mathcal{N}(L, V)^{**}$ for all finite-dimensional $L$.
+    \item $V$ is locally reflexive in the $\mathcal{I}$-system, i.e., $\mathcal{I}(L, V^{**}) = \mathcal{I}(L, V)^{**}$ for all finite-dimensional $L$.
+    \item $V^*$ is classically locally reflexive.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+By Theorem \ref{thm:isometric_collapse}, for any finite-dimensional operator space $L$, we have $\mathcal{N}(L, V) = \mathcal{I}(L, V)$ and $\mathcal{N}(L, V^{**}) = \mathcal{I}(L, V^{**})$. Therefore, the isometric identity $\mathcal{N}(L, V^{**}) = \mathcal{N}(L, V)^{**}$ holds if and only if $\mathcal{I}(L, V^{**}) = \mathcal{I}(L, V)^{**}$ holds. The equivalence with the classical local reflexivity of $V^*$ is a well-known result by Effros, Junge, and Ruan for the $\mathcal{I}$-system.
+\end{proof}
+
+As a consequence, we obtain the following results for $C^*$-algebras.
+
+\begin{corollary}
+Every $C^*$-algebra $\mathscr{A}$ is locally reflexive in the $\mathcal{N}$-system.
+\end{corollary}
+\begin{proof}
+For any $C^*$-algebra $\mathscr{A}$, its dual $\mathscr{A}^*$ is classically locally reflexive. By Theorem \ref{thm:main_equivalence}, $\mathscr{A}$ is $\mathcal{N}$-locally reflexive.
+\end{proof}
+
+\begin{corollary}
+The algebra of bounded operators on a Hilbert space, $B(H)$, is locally reflexive in the $\mathcal{N}$-system.
+\end{corollary}
+
+\begin{remark}
+It is crucial to distinguish between local reflexivity and properties like nuclearity or exactness in the $\mathcal{N}$-system. While $\mathcal{N}$-nuclearity and $\mathcal{N}$-exactness may be highly rigid (potentially forcing the space to be trivial or strictly nuclear), $\mathcal{N}$-local reflexivity is a broad property. The ubiquitous nature of $\mathcal{N}$-local reflexivity for $C^*$-algebras does not contradict the rigidity of the $\mathcal{N}$-system in other aspects.
+\end{remark}
+
+\end{document}

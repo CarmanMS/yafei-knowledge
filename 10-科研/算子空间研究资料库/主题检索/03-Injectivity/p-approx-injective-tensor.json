@@ -1,0 +1,87 @@
+{
+  "search_id": "search_10a787d47e1f408d9335c1c5e07f1f2c",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022123610001461",
+      "title": "On p-approximation properties for p-operator spaces - ScienceDirect",
+      "publish_date": null,
+      "excerpts": [
+        "\u221e. We first introduce the p-operator space injective tensor product and study various properties related to this tensor product, including the p-operator space approximation property, for p-operator spaces on"
+      ]
+    },
+    {
+      "url": "https://mathoverflow.net/questions/421816/projective-tensor-product-of-injective-operators",
+      "title": "fa.functional analysis - Projective tensor product of injective operators - MathOverflow",
+      "publish_date": null,
+      "excerpts": [
+        "$\\require{AMScd}\\newcommand{\\id}{\\operatorname{id}}$I use a common characterisation of the approximation property as found in e.g. Ryan&#x27;s book Zbl 1090.46001. A Banach space $X$ has the approximation property if and only if for each Banach space $Y$ (it is enough to take $Y=X^*$) the natural map $$ X \\widehat\\otimes Y \\rightarrow X \\check\\otimes Y $$ is injective. Here I write $\\widehat\\otimes$ and $\\check\\otimes$ for the completed projective, respectively, injective tensor products."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.03696",
+      "title": "arXiv:2302.03696v1 [math.OA] 7 Feb 2023 OPERATOR SPACE TENSOR NORMS",
+      "publish_date": null,
+      "excerpts": [
+        "<strong>Completely projective and completely injective o.s.</strong>"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2410.05014",
+      "title": "The \ud835\udc5d-Operator Approximation Property",
+      "publish_date": null,
+      "excerpts": [
+        "over^ start_ARG \u2297 end_ARG indicates the completion of the tensor product under consideration. The canonical completely isometric embedding into the bidual is denoted by ... italic_\u03b9 start_POSTSUBSCRIPT italic_V end_POSTSUBSCRIPT : italic_V \u2192 italic_V start_POSTSUPERSCRIPT \u2032 \u2032 end_POSTSUPERSCRIPT. ... italic_Q : italic_V \u2192 italic_W between operator spaces is called a complete 1-quotient if it is onto and the associated map from"
+      ]
+    },
+    {
+      "url": "https://mathoverflow.net/questions/443305/duality-of-projective-and-injective-tensor-product",
+      "title": "fa.functional analysis - Duality of projective and injective tensor product - MathOverflow",
+      "publish_date": null,
+      "excerpts": [
+        "If you combine Proposition 3.14 (and the comments after) with Proposition 3.22 (see the comments after it) we get $(X\\otimes_\\epsilon Y)^* = I(X,Y^*) = I(Y,X^*)$ the space of integral operators. Now look at Theorem 5.33 which shows that when $X^*$ has the Radon-Nikodym Property and the approximation property (which is true when $X$ is finite-dimensional) then $I(Y,X^*) = X^* \\hat\\otimes_\\pi Y^*$. See also the proof of Proposition 5.52."
+      ]
+    },
+    {
+      "url": "https://mathoverflow.net/questions/74007/projective-and-injective-tensor-product",
+      "title": "banach spaces - Projective and injective tensor product - MathOverflow",
+      "publish_date": null,
+      "excerpts": [
+        "It is well known that for arbitrary Banach spaces $X$ and $Y$ we have that the dual space $(X \\hat{\\otimes}_{\\pi} Y)^* = \\mathcal{L}(X, Y^*)$. If we take $\\ell^p$ and $\\ell^q$ such that $p &lt; q^{\\prime}&lt;\\infty$ we have that $$(\\ell^p \\hat{\\otimes}_{\\pi} \\ell^q)^*= \\mathcal{L}(\\ell^p, \\ell^{q^{\\prime}})= \\mathcal{K}(\\ell^p, \\ell^{q^{\\prime}})$$ by virtue of Pitt&#x27;s theorem. Since all $\\ell^p$ for $p \\in [1, \\infty)$ have approximation property then $$\\mathcal{K}(\\ell^p, \\ell^{q^{\\prime}})= \\ell^{p^{\\prime}} \\hat {\\otimes}_{\\varepsilon} \\ell^{q^{\\prime}}$$ and thus for $p&lt; q^{\\prime}$"
+      ]
+    },
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/math-2020-0116/html?lang=en",
+      "title": "Approximation properties of tensor norms and operator ideals for Banach spaces",
+      "publish_date": null,
+      "excerpts": [
+        "For basic definitions and general background of the theory of tensor norms, we refer to [2,3]. For a finitely generated tensor norm ... is injective (cf. [2, Section 21.7]). It is well known that if a Banach space X has the AP, then it has the ... q -AP in terms of certain approximation properties of operator ideals."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2009.09581",
+      "title": "arXiv:2009.09581v1 [math.FA] 21 Sep 2020",
+      "publish_date": null,
+      "excerpts": [
+        "We follow the notations from [DU], to de\ufb01ne the injective (projective) tensor \u00b7 product of two Banach spaces X, Y , which will be denoted by <strong>X \u2297\u2228</strong> ... It is well-known that (see [RR1, Pg. 114]) if one of the spaces X\u2217, Y \u2217has the \u00b7 RNP and one of them has Approximation property then"
+      ]
+    },
+    {
+      "url": "https://math.ou.edu/~jachavezd/promotion_materials/pdfs/book.pdf",
+      "title": "Operator space tensor norms Javier Alejandro Ch\u00b4avez-Dom\u00b4\u0131nguez1",
+      "publish_date": null,
+      "excerpts": [
+        "Basic properties of operator space tensor norms . . . . . . . . . . . ... Examples of operator space tensor norms . . . . . . . . . . . . . . . . . . . ... The symmetrized Haagerup tensor norms . . . . . . . . . . . . . . . ... The Chevet-Saphar tensor products . . . . . . . . . . . . . . . . . . ... De\ufb01nitions and examples . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... The Approximation Lemma ."
+      ]
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00209-008-0301-1",
+      "title": "Operator space tensor products of C*-algebras | Mathematische Zeitschrift | Springer Nature Link",
+      "publish_date": null,
+      "excerpts": [
+        "For C*-algebras A and B, the identity map from \\(A \\widehat{\\otimes} B \\) into A \\(\\otimes\\) \u03bb B is shown to be injective. Next, we deduce that the center of the completion of the tensor product A\u2297B of two C*-algebras A and B with centers Z(A) and Z(B) under operator space projective norm is equal to \\(Z(A)\\widehat{\\otimes}Z(B)\\) ."
+      ]
+    }
+  ],
+  "warnings": []
+}

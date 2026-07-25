@@ -1,0 +1,208 @@
+% =============================================================================
+% Direction A: LHAP -- 发表级筛选版
+% 原则: 只留"审稿人看了觉得论文因此更有价值"的内容
+% 砍掉: 改名包装、trivial重述、speculative open problems
+% =============================================================================
+
+\section*{Direction A (发表级): The Local Haagerup Approximation Property}
+
+\vspace{0.5em}
+{\small \textbf{筛选标准}: 每条结论必须满足以下至少一条:
+(1) 含有论文中尚未出现的新数学信息;
+(2) 给 $\eta_h$ 一个命名的概念角色，显著提升可读性;
+(3) 提出有明确路径、有定理潜力的 open problem。}
+
+\subsection*{1. LHAP 定义 --- 必须有}
+
+\begin{definition}[Local Haagerup Approximation Property]
+An operator space $V$ has the \emph{local Haagerup approximation property}
+(\textbf{LHAP}) if
+\[
+\eta_h(V)=\iota_h(\id_V)<\infty.
+\]
+We call $\kappa_{\mathrm{LHAP}}(V)=\eta_h(V)$ the \emph{LHAP constant} of $V$.
+\end{definition}
+
+\textbf{为什么需要}: 没有 "LHAP" 这个名字，$\eta_h(V)$ 只是一个公式。
+有了它，审稿人立刻理解：这是一个逼近性质，介于 OAP 和 "无性质" 之间。
+这是概念层面的增值，不是数学重述。
+
+\subsection*{2. 层次定理 + R($\ell_2$) 分离反例 --- 必须有（核心卖点）}
+
+\begin{theorem}[Approximation hierarchy]\label{thm:hierarchy}
+For every operator space $V$:
+\[
+\nu(\id_V)<\infty
+\;\Longrightarrow\;
+\iota(\id_V)<\infty
+\;\Longrightarrow\;
+\eta_h(V)<\infty,
+\]
+i.e., OAP $\Rightarrow$ LAP $\Rightarrow$ LHAP.
+Both inclusions are \emph{strict}:
+\begin{enumerate}
+\item[(a)] $R(\ell_2)$ has LHAP with $\kappa=1$ but fails LAP
+($\iota(\id_{R(\ell_2)})=\infty$).
+
+\item[(b)] Classical examples give LAP $\not\Rightarrow$ OAP
+(e.g.\ certain Banach spaces with AP but not BAP, under minimal quantization).
+\end{enumerate}
+\end{theorem}
+
+\textbf{为什么需要}:
+\begin{itemize}
+\item 这是全文最有力的叙事之一：你构造了一个严格弱于经典 LAP 的逼近性质。
+\item 反例 (a) 用的是你自己的计算 ($\eta_h(R)=1$, $\iota(id_R)=\infty$)，零外部依赖。
+\item 审稿人会问 "$\eta_h$ 和已有的 ι 有什么区别？"——这个定理直接回答。
+\end{itemize}
+
+\subsection*{3. $\lambda_c$ 桥推论 --- 一句话，必须要有}
+
+\begin{corollary}[$\lambda_c$-bridge]
+If $\lambda_c(V)<\infty$, then LHAP and LAP coincide for $V$:
+\[
+\eta_h(V)<\infty\;\Longleftrightarrow\;\iota(\id_V)<\infty,
+\]
+with $\eta_h(V)\le\iota(\id_V)\le\lambda_c(V)\,\eta_h(V)$.
+\end{corollary}
+
+\textbf{为什么需要}: 连接 §4 (局部理论) 和 §5 (例子)。告诉读者：
+gap 只出现在 "远离列空间" 的空间上。一行话，但它是 §4→§5 的逻辑粘合剂。
+
+\subsection*{4. OH($\ell_2$) 失败于 LHAP --- 必须有（意外结果）}
+
+\begin{proposition}[Infinite-dimensional failure]
+\begin{enumerate}
+\item[(i)] $R(\ell_2)$ has optimal infinite-dimensional LHAP: $\kappa_{\mathrm{LHAP}}=1$.
+
+\item[(ii)] $OH(\ell_2)$ does \emph{not} have LHAP:
+$\eta_h(OH(\ell_2))=\infty$.
+
+\item[(iii)] Consequently, if an infinite-dimensional operator space contains
+subspaces cb-isomorphic to $OH_n$ for arbitrarily large $n$, then it fails LHAP.
+\end{enumerate}
+\end{proposition}
+
+\textbf{为什么需要}:
+\begin{itemize}
+\item 意外性：有限维 $OH_n$ 全部有 LHAP ($\sqrt{n}<\infty$)，但无穷维直接爆炸。
+\item 分类意义：除行空间外，所有自然无穷维候选都失败。这暗示行空间可能是
+唯一的最优无穷维 LHAP 类（为 open problem 埋伏笔）。
+\item 证明只有 3 行（cb 不变量 + 已算值），但结论非平凡。
+\end{itemize}
+
+\subsection*{5. 分类表 --- 必须要有（视觉冲击）}
+
+\medskip
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lccc}
+\hline
+Space & $\eta_h$ & $\iota(\id)$ & LHAP? \\
+\hline
+$R(\ell_2)$     & $1$       & $\infty$   & \textbf{YES} ($\kappa=1$)\\
+$OH_n$          & $\sqrt{n}$& $n$        & YES (intermediate)\\
+$C_n$           & $n$       & $n$        & YES (column)\\
+$M_{n,m}$       & $n$       & ---        & YES\\
+$C(\ell_2)$     & $\infty$  & $\infty$   & NO\\
+$OH(\ell_2)$    & $\infty$  & ---        & \textbf{NO}\\
+\hline
+\end{tabular}
+\end{center}
+
+\textbf{为什么需要}: 一张表把整篇 §5 的计算结果组织起来。三角序
+$1<\sqrt{n}<n$ 在表中一目了然。
+
+\subsection*{6. Open Problems --- 只留 3 个（每个都有明确的数学方向）}
+
+\begin{problem}[Infinite-dimensional LHAP classification]
+\begin{enumerate}
+\item Is every infinite-dimensional operator space with LHAP cb-isomorphic
+to a row Hilbert space $R(H)$?  Equivalently: does $\eta_h(V)<\infty$
+for infinite-dimensional $V$ force $\eta_h(V)=1$?
+
+\item Does there exist an infinite-dimensional $V$ with
+$1<\eta_h(V)<\infty$?
+\end{enumerate}
+\emph{Direction}: If the answer to (1) is yes, combine with
+Proposition~4(ii) above to get a complete classification.
+If no, construct or characterize the intermediate class.
+\end{problem}
+
+\begin{problem}[Tensor multiplicativity of $\eta_h$]
+Is it true that
+\[
+\eta_h(V\otimes_h W)\le\eta_h(V)\cdot\eta_h(W)
+\]
+for all operator spaces $V,W$?  In particular, since
+$\overline{OH}_n\otimes_h OH_n\cong S_2^n$ (Hilbert--Schmidt),
+does $\eta_h(S_2^n)=n=\eta_h(OH_n)^2$ hold?
+\end{problem}
+
+\begin{problem}[Relation to factorization constants]
+How does $\eta_h(V)$ relate to Pisier's Hilbertian factorization norm
+$\gamma_2(V)$?  For the self-dual space $OH_n$ we have
+$\eta_h(OH_n)=\sqrt{n}$; what is $\gamma_2(OH_n)$?
+A positive equivalence $\eta_h(V)\asymp\gamma_2(V)$ on Hilbertian spaces would
+connect Haagerup-nuclear theory to the local reflexivity literature.
+\end{problem}
+
+\textbf{筛选理由}:
+\begin{itemize}
+\item Problem 1 是方向 A 的中心问题，正面回答 = 定理。
+\item Problem 2 有具体计算路径（HS 范数乘性），不是空谈。
+\item Problem 3 如果能建立联系，显著扩大读者群到 Banach 空间几何领域。
+\item \sout{min/max 问题}：合并入 Problem 1 的子问题，不值得单独列为 problem。
+\sout{CBAP 关系}：没有干净的不等式，太 speculative。
+\end{itemize}
+
+\subsection*{--- 以下内容从初版中删去，及删去的理由 ---}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{p{6cm}p{8cm}}
+\hline
+\textbf{删去的条目} & \textbf{理由}\\
+\hline
+Prop.\ A5.1 (retract 稳定性) &
+就是 \texttt{prop:eta-retract} 改名换记号。审稿人看到会想
+"这不就是前面的 Proposition X 吗？"\\
+Prop.\ A5.2 (cb 同构不变性) &
+就是 \texttt{cor:eta-basic}(ii) 原文照搬。\\
+Prop.\ A5.3 (几何刻画: 行分解) &
+就是 \texttt{rem:local-row-factorization} 的定义重写。\\
+Prop.\ A5.4 (有限维 $\equiv$ 平凡) &
+太显然了：有限维空间上所有范数都有限，
+不需要单独命题。\\
+\S A6 (CBAP 关系) &
+没有证明任何不等式，只是猜测性的讨论。
+如果以后能证出 "LHAP ⇒ CBAP ≤ C·η_h" 再加。\\
+Problem:\ min/max $\ell_2^n$ &
+是 Problem 1 的特例，单独列为 problem 显得琐碎。
+在 remark 里提一句即可。\\
+\hline
+\end{tabular}
+\end{center}
+
+\subsection*{7. 论文中的具体插入位置与篇幅估算}
+
+建议在 §5 的 \texttt{cor:orientation} 之后、
+\texttt{prop:matrix-eta} 之前，插入一个新的 subsection:
+
+\begin{quote}
+\textbf{5.3 The Local Haagerup Approximation Property}\quad
+[estimated: 35--45 lines of LaTeX source]
+\end{quote}
+
+结构:
+\begin{enumerate}
+\item Definition (LHAP) --- 5 lines
+\item Theorem (hierarchy + strictness) --- 12 lines (proof 引用已有结果)
+\item Corollary ($\lambda_c$-bridge) --- 3 lines (no proof needed)
+\item Proposition (OH($\ell_2$) failure) --- 8 lines (proof 3 lines)
+\item Classification table --- 8 lines
+\item Remark (open problems) --- 10 lines
+\end{enumerate}
+
+\textbf{净效果}: 零新 machinery，纯重新组织和命名已有结果，
+但给 η_h 一个概念角色 + 一个严格的 AP 层次定位 + 三个有方向的 open problems。

@@ -1,0 +1,1469 @@
+\documentclass[12pt]{article}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amsmath}
+\textheight=21.4cm
+\textwidth=15cm
+\topmargin=-0.2in
+\oddsidemargin=0cm
+\evensidemargin=-0.2cm
+\parindent=24pt
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\CB}{\mathcal{CB}}
+\newcommand{\N}{\mathcal{N}}
+\newcommand{\Nh}{\mathcal{N}_{h}}
+\newcommand{\I}{\mathcal{I}}
+\newcommand{\otmin}{\mathbin{\check{\otimes}}}
+\newcommand{\oth}{\mathbin{\otimes_{h}}}
+\newcommand{\otproj}{\mathbin{\widehat{\otimes}}}
+
+\title{Haagerup-Nuclear Mappings, Column Geometry, and Complete Integrality}
+\author{Yafei Zhao and Zhe Dong\thanks{Corresponding author.}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For operator spaces \(V\) and \(W\), we study the image of the canonical
+mapping \(V^{*}\oth W\to \CB(V,W)\), equipped with its quotient
+operator-space structure.  We denote this space by \(\Nh(V,W)\) and
+view it as a Haagerup analogue of the completely nuclear mappings.
+We prove that \(\Nh\) is an operator mapping ideal, that it is exactly
+the ideal of mappings which factor through row Hilbert operator spaces,
+and that the canonical tensor contractions yield
+\[
+\mathcal N(V,W)\hookrightarrow \Nh(V,W)\hookrightarrow \CB(V,W).
+\]
+Its quotient norm \(\nu^h\) is the corresponding row-factorization norm,
+and as a consequence \(\Nh\) is stable under Haagerup tensor products.
+Every \(\Nh\)-mapping is a cb-norm limit of finite-rank mappings and is
+therefore compact.  On model Hilbertian domains we obtain the exact
+collapse
+\[
+\Nh(C(H),W)=\N(C(H),W),
+\]
+whereas \(\Nh(R(H),W)\) is the cb-norm closure of the finite-rank
+mappings.  Motivated by this dichotomy, we introduce the local
+Haagerup-nuclear gauge
+\[
+\iota_h(T)=\sup\{\nu^{h}(T|_E):E\subseteq V,\ \dim E<\infty\}
+\]
+and the associated identity invariant
+\[
+\eta_h(V)=\iota_h(id_V).
+\]
+We prove that \(\iota_h=\iota\) on column domains, where
+\(\iota_h\) admits the same point-norm and point-weak approximation
+characterization as the completely integral norm.  We also give a dual
+formula for \(\iota_h\) through the Haagerup tensor product:
+\(\eta_h(V)\) is exactly the norm of the canonical trace functional
+\(\operatorname{tr}_V(v\otimes f)=f(v)\) on \(V\oth V^{*}\).
+We show that
+\[
+\eta_h(R(H))=1,\qquad
+\eta_h(C_n)=n,\qquad
+\eta_h(M_{n,m})=n,
+\]
+that \(\eta_h(C(H))=\infty\) for infinite-dimensional \(H\), and that if
+an \(n\)-dimensional Hilbert space is equipped with the OH matrix norm
+\(\|\cdot\|_{o}\), then its Haagerup identity invariant equals \(\sqrt{n}\).
+The value \(\eta_h(M_{n,m})=n\) equals
+the row-height of the matrix space; consequently
+\(\eta_h(M_{n,m})\neq\eta_h(M_{m,n})\) whenever \(n\neq m\), even though
+\(M_{n,m}\) and \(M_{m,n}\) are isometric as Banach spaces.  More generally, if the
+finite-dimensional subspaces of \(V\) are uniformly completely
+isomorphic to finite-dimensional column spaces, then \(\iota_h\) and
+\(\iota\) are equivalent.
+\end{abstract}
+
+\noindent\textbf{Keywords:} operator space, Haagerup tensor product,
+completely nuclear mapping, completely integral mapping, row space,
+column space.
+
+\medskip
+\noindent\textbf{2020 Mathematics Subject Classification:}
+Primary 46L07; Secondary 47L25, 46B28.
+
+\section{Introduction}
+
+The theory of operator spaces is deeply intertwined with the structure of operator space tensor products. The standard completely bounded mapping ideals are classically constructed using the operator-space projective tensor product $\widehat{\otimes}$ and the injective tensor product $\check{\otimes}$ \cite{BlecherPaulsen, EffrosRuan}. Specifically, the completely nuclear mappings $\N(V,W)$ are the image of $V^*\widehat{\otimes}W \to \CB(V,W)$, while the injective tensor product $V^*\check{\otimes}W$ recovers the completely bounded norm closure of the finite-rank mappings. The resulting local structure---such as the completely integral mappings $\I(V,W)$ and the identity invariant $\iota(id_V)$---provides the foundation for operator-space approximation properties \cite{EffrosRuanOAP}.
+
+However, a fundamental feature of the projective and injective tensor products is that they are commutative: $X\widehat{\otimes}Y \cong Y\widehat{\otimes}X$ completely isometrically. This symmetric nature forces the classical mapping ideals to be ``blind'' to row-column asymmetry, which is one of the most distinctive features of noncommutative Banach space geometry. For instance, the completely integral norm gives $\iota(id_{R_n}) = \iota(id_{C_n}) = n$ for both row and column Hilbert spaces.
+
+The Haagerup tensor product $\otimes_h$, by contrast, is highly asymmetric and noncommutative \cite[Section 9.3]{EffrosRuan}. While its factorization properties are well known and widely applied in the study of operator algebras and completely bounded maps \cite{BlecherPaulsen, ChristensenSinclair}, a systematic study of its induced mapping ideal $\Nh(V,W)$ as a source of geometric invariants has been lacking. The purpose of this paper is to fill this gap. We demonstrate that the local gauge $\iota_h$ and the identity invariant $\eta_h(V) = \iota_h(id_V)$ derived from the Haagerup tensor product provide powerful, one-sided geometric tools capable of detecting row-column directionality.
+
+The main contributions and structure of this paper are as follows:
+
+\begin{enumerate}
+\item In Section~2, we define the Haagerup-nuclear mappings $\Nh(V,W)$ and prove a row-factorization theorem. We show that $\Nh(V,W)$ is exactly the class of mappings that factor through a row Hilbert operator space $R(H)$, and that the quotient norm $\nu^h$ is the optimal row-factorization cost. As a consequence, $\Nh$ is an operator mapping ideal stable under Haagerup tensor products.
+
+\item In Section~3, we establish the core extreme behaviors of $\Nh$: on column domains it coincides isometrically with completely nuclear mappings, while on row domains it collapses to the cb-norm closure of finite-rank mappings. This formalizes the idea that the Haagerup tensor product acts projectively on column domains and injectively on row domains.
+
+\item In Section~4, we introduce the local Haagerup-nuclear gauge $\iota_h$. We prove that $\iota_h$ is exactly the completely integral norm $\iota$ on column domains, and we establish a quantitative comparison $\iota_h \leq \iota \leq \lambda_c(V)\,\iota_h$ controlled by the finite-dimensional column-geometry constant $\lambda_c(V)$. We also provide a dual representation theorem for $\iota_h$ parallel to the classical theory.
+
+\item In Section~5, we isolate the Haagerup identity invariant $\eta_h(V) = \iota_h(id_V)$. We show that $\eta_h(V)$ is exactly the norm of the canonical trace functional on $V\stackrel{h}{\otimes}V^*$. Through exact calculations on fundamental spaces, we demonstrate its row-column directionality and intermediate behavior: if $\mathbb C^n$ is equipped with the OH matrix norm $\|\cdot\|_o$, then $1=\eta_h(R_n) < \eta_h(\mathbb C^n)=\sqrt{n} < \eta_h(C_n)=n$. Furthermore, we compute $\eta_h(M_{n,m})=n$, showing that $\eta_h$ successfully distinguishes the Banach-isometric spaces $M_{n,m}$ and $M_{m,n}$ as operator spaces.
+\end{enumerate}
+
+We follow the notation of \cite{EffrosRuan,Pisier}.  For operator spaces
+\(V\) and \(W\), the identity on \(V\otimes W\) extends to complete
+contractions
+\begin{equation}
+V\widehat{\otimes}W\longrightarrow V\stackrel{h}{\otimes}W
+\longrightarrow V\check{\otimes}W,
+\label{eq:tensor-chain}
+\end{equation}
+equivalently,
+\begin{equation}
+\|u\|_{\vee}\leq \|u\|_{h}\leq \|u\|_{\wedge}
+\qquad
+(u\in M_{n}(V\otimes W)).
+\label{eq:norm-chain}
+\end{equation}
+
+For \(u=\sum_{k}f_{k}\otimes w_{k}\in V^{*}\otimes W\), let
+\[
+\Phi(u)(v)=\sum_{k}f_{k}(v)w_{k}\qquad (v\in V).
+\]
+The injective tensor product satisfies
+\[
+V^{*}\check{\otimes}W\subseteq \CB(V,W)
+\]
+completely isometrically.  Its image is the cb-norm closure of the
+finite-rank mappings from \(V\) into \(W\).  Guided by classical theory,
+we define the completely nuclear mappings \(\N(V,W)\) to be the image of
+the mapping
+\[
+\Phi:V^{*}\widehat{\otimes}W\longrightarrow
+V^{*}\check{\otimes}W\subseteq \CB(V,W)
+\]
+with the quotient operator-space structure determined by the
+identification
+\[
+\N(V,W)\cong
+\frac{V^{*}\widehat{\otimes}W}{\ker\Phi}.
+\]
+We let \(\nu_{n}\) be the corresponding matrix norm on
+\(M_{n}(\N(V,W))\); see \cite{EffrosRuan}.  The completely integral
+norm is given by
+\begin{equation}
+\iota_{n}(\varphi)=
+\sup\left\{\nu_{n}(\varphi|_{E}):E\subseteq V
+\text{ finite-dimensional}\right\}.
+\label{eq:integral}
+\end{equation}
+Thus \(\I(V,W)\) consists of the mappings for which
+\(\iota(\varphi)<\infty\).
+
+\section{Definition of \(\Nh\), ideal property, and row factorization}
+
+\begin{definition}\label{def:Nh}
+Guided by the definition of completely nuclear mappings, we define the
+\emph{Haagerup-nuclear mappings} \(\Nh(V,W)\) to be the image of the
+mapping
+\[
+\Phi_{h}:V^{*}\stackrel{h}{\otimes}W\longrightarrow
+V^{*}\check{\otimes}W\subseteq \CB(V,W)
+\]
+with the quotient operator-space structure determined by the
+identification
+\begin{equation}
+\Nh(V,W)\cong
+\frac{V^{*}\stackrel{h}{\otimes}W}{\ker\Phi_{h}}.
+\label{eq:Nh-quotient}
+\end{equation}
+We let \(\nu^{h}_{n}\) be the corresponding matrix norm on
+\(M_{n}(\Nh(V,W))\).
+\end{definition}
+
+\begin{theorem}\label{thm:ideal}
+The assignment \((V,W)\mapsto \Nh(V,W)\) is an operator mapping ideal.
+More precisely, if \(\varphi\in M_{n}(\Nh(V,W))\) and
+\(r:U\to V\), \(s:W\to X\) are completely bounded, then
+\begin{equation}
+\nu^{h}_{n}(s_{n}\circ\varphi\circ r)
+\leq \|s\|_{cb}\,\nu^{h}_{n}(\varphi)\,\|r\|_{cb}.
+\label{eq:ideal}
+\end{equation}
+Equipped with the matrix norms \(\nu^{h}_{n}\), the space \(\Nh(V,W)\) is
+an operator space.
+\end{theorem}
+
+\begin{proof}
+Let \(\varphi\in M_{n}(\Nh(V,W))\), and let \(\varepsilon>0\).  Choose
+\(u\in M_{n}(V^{*}\stackrel{h}{\otimes}W)\) such that
+\[
+(\Phi_{h})_{n}(u)=\varphi,
+\qquad
+\|u\|<\nu^{h}_{n}(\varphi)+\varepsilon.
+\]
+Functoriality of the Haagerup tensor product gives
+\[
+(r^{*}\otimes s)_{n}(u)\in M_{n}(U^{*}\stackrel{h}{\otimes}X)
+\]
+and
+\[
+\|(r^{*}\otimes s)_{n}(u)\|
+\leq \|r\|_{cb}\,\|u\|\,\|s\|_{cb}.
+\]
+Since \(\Phi_{h}\) agrees with \(\Phi\) on the algebraic tensor
+product, continuity yields
+\[
+(\Phi_{h})_{n}\bigl((r^{*}\otimes s)_{n}(u)\bigr)
+=s_{n}\circ\varphi\circ r.
+\]
+Taking quotient norms and letting \(\varepsilon\to 0\), we obtain
+\eqref{eq:ideal}.
+
+By definition, \(\Nh(V,W)\) carries the quotient operator-space structure
+of \(\frac{V^{*}\stackrel{h}{\otimes}W}{\ker\Phi_{h}}\).
+In particular, each \(M_{n}(\Nh(V,W))\) is a Banach space, and the
+matrix norms \(\nu^{h}_{n}\) are the corresponding quotient norms.
+\end{proof}
+
+\begin{theorem}\label{thm:inclusions}
+For every pair of operator spaces \(V\) and \(W\), the canonical tensor
+contractions induce complete contractions
+\begin{equation}
+\N(V,W)\longrightarrow \Nh(V,W)\longrightarrow \CB(V,W).
+\label{eq:global-chain}
+\end{equation}
+More precisely, the second arrow factors through the canonical complete
+isometry \(V^{*}\check{\otimes}W\subseteq \CB(V,W)\).  Consequently,
+\begin{equation}
+\|T\|_{cb}\leq \nu^{h}(T)\leq \nu(T)
+\label{eq:scalar-norms}
+\end{equation}
+for every \(T\in \N(V,W)\), and every element of \(\Nh(V,W)\) is a
+cb-norm limit of finite-rank mappings.
+\end{theorem}
+
+\begin{proof}
+The two tensor contractions in \eqref{eq:tensor-chain} commute with the
+canonical map \(\Phi\) on the algebraic tensor product.  Passing to
+the completed tensor products and then to the quotient image spaces
+gives the induced complete contractions
+\[
+\N(V,W)\longrightarrow \Nh(V,W)
+\]
+and
+\[
+\Nh(V,W)\longrightarrow V^{*}\check{\otimes}W\subseteq \CB(V,W).
+\]
+This proves \eqref{eq:global-chain}.  The scalar inequality
+\eqref{eq:scalar-norms} follows immediately.
+
+If \(u\in V^{*}\stackrel{h}{\otimes}W\), choose a sequence
+\((u_{k})\subseteq V^{*}\otimes W\) such that \(u_{k}\to u\) in
+Haagerup norm.  Then
+\[
+\|\Phi_{h}(u_{k})-\Phi_{h}(u)\|_{cb}\leq \|u_{k}-u\|_{h}\to 0.
+\]
+Each \(\Phi_{h}(u_{k})\) has finite rank, so \(\Phi_{h}(u)\) is a
+cb-norm limit of finite-rank mappings.
+\end{proof}
+
+\begin{corollary}
+Every mapping in \(\Nh(V,W)\) is compact as a Banach-space operator.
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:inclusions}, every element of \(\Nh(V,W)\) is a
+cb-norm limit of finite-rank mappings.  Hence it is a norm limit of
+finite-rank Banach-space operators and therefore compact.
+\end{proof}
+
+\begin{theorem}\label{thm:row-factorization}
+Let \(V\) and \(W\) be operator spaces.
+\begin{enumerate}
+\item[(i)] A finite-rank mapping \(S:V\to W\) belongs to \(\Nh(V,W)\) if and
+only if it factors through a finite-dimensional row Hilbert space.
+More precisely,
+\begin{equation}
+\nu^{h}(S)=
+\inf
+\left\{
+\|r\|_{cb}\,\|t\|_{cb}
+:S=t\circ r,\ r:V\to R_n,\ t:R_n\to W,\ n\in\mathbb N
+\right\}.
+\label{eq:finite-rank-row-factorization}
+\end{equation}
+\item[(ii)] A mapping \(T\in \CB(V,W)\) belongs to \(\Nh(V,W)\) if and only if
+it factors through a row Hilbert space.  More precisely,
+\begin{equation}
+\nu^{h}(T)=
+\inf
+\left\{
+\|r\|_{cb}\,\|t\|_{cb}
+:T=t\circ r,\ r:V\to R(H),\ t:R(H)\to W
+\right\},
+\label{eq:global-row-factorization}
+\end{equation}
+where the infimum runs over all Hilbert spaces \(H\).
+\item[(iii)] If \(T\in \Nh(V,W)\), then for every \(\varepsilon>0\) there is a
+finite-rank mapping \(S\in \Nh(V,W)\) such that
+\begin{equation}
+\|T-S\|_{cb}<\varepsilon
+\qquad\text{and}\qquad
+\nu^{h}(S)<\nu^{h}(T)+\varepsilon.
+\label{eq:finite-rank-approx}
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For (i), suppose first that
+\[
+S(v)=\sum_{k=1}^{r}f_{k}(v)w_{k}\qquad (v\in V).
+\]
+Define
+\[
+r(v)=\bigl[f_{1}(v)\ \cdots\ f_{r}(v)\bigr]\in R_r
+\]
+and
+\[
+t(\lambda_1,\ldots,\lambda_r)=\sum_{k=1}^{r}\lambda_k w_k.
+\]
+Then \(S=t\circ r\), and the standard identifications
+\[
+\CB(V,R_r)=M_{1,r}(V^{*}),
+\qquad
+\CB(R_r,W)=M_{r,1}(W)
+\]
+give
+\[
+\|r\|_{cb}=
+\bigl\|[f_{1}\ \cdots\ f_{r}]\bigr\|,
+\qquad
+\|t\|_{cb}=
+\bigl\|[w_{1}\ \cdots\ w_{r}]^{t}\bigr\|.
+\]
+Hence
+\[
+\nu^{h}(S)\leq \|r\|_{cb}\,\|t\|_{cb}.
+\]
+Taking the infimum over all representations of \(S\) gives one direction
+of \eqref{eq:finite-rank-row-factorization}.  Conversely, if
+\(S=t\circ r\) with \(r:V\to R_n\) and \(t:R_n\to W\), choose the standard
+row basis \(e_1,\ldots,e_n\) of \(R_n\) and let
+\[
+f_k=e_k^{*}\circ r\in V^{*},
+\qquad
+w_k=t(e_k)\in W.
+\]
+Then
+\[
+S(v)=\sum_{k=1}^{n}f_k(v)w_k,
+\]
+and the same norm identities show that
+\[
+\bigl\|[f_{1}\ \cdots\ f_{n}]\bigr\|
+\bigl\|[w_{1}\ \cdots\ w_{n}]^{t}\bigr\|
+=\|r\|_{cb}\,\|t\|_{cb}.
+\]
+The finite-rank formula for the Haagerup norm now yields
+\eqref{eq:finite-rank-row-factorization}.
+
+For (ii), if \(T\in \Nh(V,W)\), choose \(u\in V^{*}\stackrel{h}{\otimes}W\) such that
+\[
+\Phi_{h}(u)=T
+\qquad\text{and}\qquad
+\|u\|_{h}<\nu^{h}(T)+\varepsilon.
+\]
+Using the standard countable-matrix realization of the Haagerup tensor
+product, write
+\[
+\quad
+u=\sum_{k=1}^{\infty}f_k\otimes w_k
+\]
+\[
+\text{with}\qquad
+\bigl\|[f_1\ f_2\ \cdots]\bigr\|
+\bigl\|[w_1\ w_2\ \cdots]^{t}\bigr\|
+<\nu^{h}(T)+\varepsilon.
+\]
+Define
+\[
+r(v)=\bigl[f_1(v)\ f_2(v)\ \cdots\bigr]\in R(\ell_2)
+\]
+and
+\[
+t((\lambda_k)_k)=\sum_{k=1}^{\infty}\lambda_k w_k.
+\]
+Then \(T=t\circ r\), and
+\[
+\|r\|_{cb}=
+\bigl\|[f_1\ f_2\ \cdots]\bigr\|,
+\qquad
+\|t\|_{cb}=
+\bigl\|[w_1\ w_2\ \cdots]^{t}\bigr\|.
+\]
+Hence
+\[
+\|r\|_{cb}\,\|t\|_{cb}<\nu^{h}(T)+\varepsilon.
+\]
+Taking the infimum over all such factorizations proves one inequality in
+\eqref{eq:global-row-factorization}.  Conversely, if \(T=t\circ r\) with
+\(r:V\to R(H)\) and \(t:R(H)\to W\), then after identifying \(H\) with a
+Hilbert subspace of \(\ell_2\), the same coefficient construction as in
+part (i) yields a tensor \(u\in V^{*}\stackrel{h}{\otimes}W\) with
+\(\Phi_{h}(u)=T\) and
+\[
+\|u\|_h\leq \|r\|_{cb}\,\|t\|_{cb}.
+\]
+Hence \(T\in \Nh(V,W)\) and
+\[
+\nu^{h}(T)\leq \|r\|_{cb}\,\|t\|_{cb}.
+\]
+Taking the infimum proves \eqref{eq:global-row-factorization}.
+
+For (iii), choose \(u\in V^{*}\stackrel{h}{\otimes}W\) such that
+\[
+\Phi_{h}(u)=T
+\qquad\text{and}\qquad
+\|u\|_{h}<\nu^{h}(T)+\frac{\varepsilon}{2}.
+\]
+Pick \(u_{0}\in V^{*}\otimes W\) with
+\[
+\|u-u_{0}\|_{h}<\min\left\{\varepsilon,\frac{\varepsilon}{2}\right\},
+\]
+and put \(S=\Phi(u_{0})\).  Then \(S\) has finite rank and
+\[
+\|T-S\|_{cb}\leq \|u-u_{0}\|_{h}<\varepsilon.
+\]
+Moreover,
+\[
+\nu^{h}(S)\leq \|u_{0}\|_{h}
+\leq \|u\|_{h}+\|u-u_{0}\|_{h}
+<\nu^{h}(T)+\varepsilon.
+\]
+This proves \eqref{eq:finite-rank-approx}.
+\end{proof}
+
+\begin{corollary}\label{cor:tensor-ideal}
+Let \(V_i\), \(W_i\) be operator spaces and let \(T_i\in \Nh(V_i,W_i)\)
+\((i=1,2)\).  Then
+\[
+T_1\stackrel{h}{\otimes}T_2
+\in
+\Nh(V_1\stackrel{h}{\otimes}V_2,\,
+W_1\stackrel{h}{\otimes}W_2)
+\]
+and
+\begin{equation}
+\nu^{h}(T_1\stackrel{h}{\otimes}T_2)
+\leq
+\nu^{h}(T_1)\,\nu^{h}(T_2).
+\label{eq:tensor-submultiplicative}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Fix \(\varepsilon>0\).  By Theorem~\ref{thm:row-factorization}(ii), choose
+factorizations
+\[
+T_i=t_i\circ r_i,
+\qquad
+r_i:V_i\to R(H_i),
+\qquad
+t_i:R(H_i)\to W_i
+\]
+such that
+\[
+\|r_i\|_{cb}\,\|t_i\|_{cb}<\nu^{h}(T_i)+\varepsilon
+\qquad (i=1,2).
+\]
+Then
+\[
+T_1\stackrel{h}{\otimes}T_2
+=
+(t_1\stackrel{h}{\otimes}t_2)
+\circ
+(r_1\stackrel{h}{\otimes}r_2).
+\]
+Since row Hilbert spaces satisfy the standard identity
+\[
+R(H_1)\stackrel{h}{\otimes}R(H_2)\cong R(H_1\otimes_2 H_2)
+\]
+completely isometrically, this is a factorization of
+\(T_1\stackrel{h}{\otimes}T_2\) through a row Hilbert space.  Hence
+Theorem~\ref{thm:row-factorization}(ii) gives
+\[
+\nu^{h}(T_1\stackrel{h}{\otimes}T_2)
+\leq
+\|r_1\|_{cb}\,\|r_2\|_{cb}\,\|t_1\|_{cb}\,\|t_2\|_{cb}.
+\]
+Letting \(\varepsilon\to 0\) proves
+\eqref{eq:tensor-submultiplicative}.
+\end{proof}
+
+\section{Column and row domains}
+
+Let \(H\) be a Hilbert space.  We write \(C(H)=H_{c}\) and
+\(R(H)=H_{r}\) for the column and row Hilbert operator spaces of
+\cite{EffrosRuan}.  Then
+\[
+C(H)^{*}=R(\overline{H}),
+\qquad
+R(H)^{*}=C(\overline{H})
+\]
+completely isometrically.  Moreover, the Haagerup tensor product
+satisfies the standard orientation identities
+\begin{equation}
+H_{c}\stackrel{h}{\otimes}W\cong H_{c}\check{\otimes}W,
+\qquad
+H_{r}\stackrel{h}{\otimes}W\cong H_{r}\widehat{\otimes}W
+\label{eq:orientation-left}
+\end{equation}
+and
+\begin{equation}
+W\stackrel{h}{\otimes}H_{r}\cong W\check{\otimes}H_{r},
+\qquad
+W\stackrel{h}{\otimes}H_{c}\cong W\widehat{\otimes}H_{c}
+\label{eq:orientation-right}
+\end{equation}
+completely isometrically.
+
+\begin{theorem}\label{thm:row-column}
+For every Hilbert space \(H\) and every operator space \(W\), we have
+natural complete isometries
+\begin{equation}
+\Nh(C(H),W)=\N(C(H),W)
+\label{eq:column-case}
+\end{equation}
+and
+\begin{equation}
+\Nh(R(H),W)=
+\overline{\{T\in \CB(R(H),W):\operatorname{rank}T<\infty\}}^{\|\cdot\|_{cb}}.
+\label{eq:row-case}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Since \(C(H)^{*}=R(\overline{H})\), the second identity in
+\eqref{eq:orientation-left} gives
+\[
+C(H)^{*}\stackrel{h}{\otimes}W
+=R(\overline{H})\stackrel{h}{\otimes}W
+\cong R(\overline{H})\widehat{\otimes}W
+=C(H)^{*}\widehat{\otimes}W
+\]
+completely isometrically.  Under this identification the canonical maps
+into
+\[
+\CB(C(H),W)
+\]
+agree on the algebraic tensor product and hence on the completed tensor
+products.  Passing to the quotient image spaces proves
+\eqref{eq:column-case}.
+
+Similarly, \(R(H)^{*}=C(\overline{H})\), and the first identity in
+\eqref{eq:orientation-left} gives
+\[
+R(H)^{*}\stackrel{h}{\otimes}W
+=C(\overline{H})\stackrel{h}{\otimes}W
+\cong C(\overline{H})\check{\otimes}W
+=R(H)^{*}\check{\otimes}W
+\]
+completely isometrically.  The canonical map
+\(R(H)^{*}\check{\otimes}W\to \CB(R(H),W)\) is a complete isometry and
+its image is the cb-norm closure of the finite-rank mappings.  Hence
+\eqref{eq:row-case} follows.
+\end{proof}
+
+\begin{corollary}\label{cor:strict}
+If \(V=C(\ell_{2})\) and \(W=C(\ell_{2})\), then
+\[
+\Nh(V,W)\subsetneq
+\overline{\{T\in \CB(V,W):\operatorname{rank}T<\infty\}}^{\|\cdot\|_{cb}}.
+\]
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:row-column},
+\(\Nh(C(\ell_{2}),C(\ell_{2}))=\N(C(\ell_{2}),C(\ell_{2}))\).  Under the
+standard identification \(\CB(C(\ell_{2}),C(\ell_{2}))\cong B(\ell_{2})\),
+the completely nuclear mappings correspond to the trace-class operators,
+whereas the injective tensor product image corresponds to the compact
+operators.  The diagonal operator
+\[
+De_{n}=\frac{1}{n}e_{n}\qquad (n\in \mathbb N)
+\]
+is compact, since its finite diagonal truncations converge to \(D\) in
+operator norm, but it is not trace class because \(\sum_{n=1}^{\infty}
+n^{-1}=\infty\).  Hence \(D\) belongs to the cb-norm closure of the
+finite-rank mappings, but not to \(\Nh(V,W)\).
+\end{proof}
+
+\begin{remark}\label{rem:no-matrix-stability}
+A remarkable consequence of the asymmetric behavior in
+Theorem~\ref{thm:row-column} is that \(\Nh\) fails to be \(M_n\)-stable.
+Indeed, let \(m,n\geq 2\). On column domains, the theorem gives
+\[
+\Nh(C_m,M_n)=\N(C_m,M_n),
+\]
+so the associated norm is the completely nuclear norm. On the other hand,
+\[
+M_n(\Nh(C_m,\mathbb C))\cong M_n(R_m)\cong \CB(C_m,M_n),
+\]
+which carries only the completely bounded norm. Since the completely
+nuclear and completely bounded norms disagree on \(\CB(C_m,M_n)\) for
+\(m,n\geq 2\), we have
+\[
+M_n(\Nh(C_m,\mathbb C))\neq \Nh(C_m,M_n).
+\]
+By contrast, the completely nuclear ideal admits the trace-class
+amplification \(\N(V,T_n(W))\cong T_n\widehat{\otimes}\N(V,W)\) rather than
+an \(M_n\)-amplification; see \cite{EffrosRuan}.
+\end{remark}
+
+\section{The local Haagerup-nuclear gauge \(\iota_h\)}
+
+By Theorem~\ref{thm:row-factorization}(ii), the global Haagerup-nuclear norm
+\(\nu^h\) is the optimal cost of factoring a map through a row Hilbert
+space.  The local gauge introduced below is therefore the supremum of
+these row-factorization costs over finite-dimensional pieces of the
+domain.  In particular, \(\eta_h(V)\) records how expensively the local
+identity inclusions \(E\hookrightarrow V\) factor through row Hilbert
+spaces.
+
+\begin{definition}
+Let \(V\) and \(W\) be operator spaces.  For \(T\in \CB(V,W)\), define
+the \emph{local Haagerup-nuclear gauge} by
+\begin{equation}
+\iota_h(T)=
+\sup\left\{\nu^{h}(T|_E):E\subseteq V\text{ finite-dimensional}\right\}.
+\label{eq:iota-h}
+\end{equation}
+\end{definition}
+
+By construction, the local gauges sit naturally between the completely bounded
+norm and the global ideal norms.  Specifically, if \(T\) belongs to the
+respective ideals, taking the supremum over finite-dimensional restrictions
+yields
+\begin{equation}
+\|T\|_{cb}\leq \iota_h(T)\leq \nu^{h}(T)
+\qquad\text{and}\qquad
+\|T\|_{cb}\leq \iota(T)\leq \nu(T).
+\end{equation}
+Moreover, \eqref{eq:scalar-norms} ensures that \(\nu^{h}(S)\leq \nu(S)\)
+for every finite-rank map \(S\). Restricting to finite-dimensional
+subspaces thus gives the general comparison
+\begin{equation}
+\iota_h(T)\leq \iota(T).
+\end{equation}
+
+\begin{remark}\label{rem:local-row-factorization}
+For \(T\in \CB(V,W)\), Theorem~\ref{thm:row-factorization}(ii) gives
+\[
+\iota_h(T)
+=
+\sup_{E\subseteq V,\ \dim E<\infty}
+\inf
+\left\{
+\|r\|_{cb}\,\|t\|_{cb}
+:T|_E=t\circ r,\ r:E\to R(H),\ t:R(H)\to W
+\right\}.
+\]
+Consequently,
+\[
+\eta_h(V)
+=
+\sup_{E\subseteq V,\ \dim E<\infty}
+\inf
+\left\{
+\|r\|_{cb}\,\|t\|_{cb}
+:j_E=t\circ r,\ r:E\to R(H),\ t:R(H)\to V
+\right\},
+\]
+where \(j_E:E\hookrightarrow V\) denotes the inclusion.  Thus
+\(\eta_h(V)\) is the local row-factorization cost of the identity
+structure of \(V\).
+\end{remark}
+
+\begin{proposition}\label{prop:dual-iotah}
+Let \(V\) and \(W\) be operator spaces, and let \(T\in \CB(V,W)\).  Define
+a linear functional \(S_{h}(T)\) on the algebraic tensor product
+\(V\otimes W^{*}\) by
+\[
+S_{h}(T)(v\otimes g)=\langle T(v),g\rangle
+\qquad
+(v\in V,\ g\in W^{*}).
+\]
+Then \(S_{h}(T)\) extends uniquely to a continuous linear functional on
+\(V\stackrel{h}{\otimes}W^{*}\), and
+\begin{equation}
+\iota_h(T)=\|S_{h}(T)\|_{(V\stackrel{h}{\otimes}W^{*})^{*}}.
+\label{eq:dual-iotah}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Let \(E\subseteq V\) be finite-dimensional and set \(\varphi=T|_E\).  Since
+the Haagerup tensor product is injective, the embedding
+\[
+E^{*}\stackrel{h}{\otimes}W\longrightarrow
+E^{*}\stackrel{h}{\otimes}W^{**}
+\]
+is a complete isometry.  Combined with the self-duality of the Haagerup
+tensor product, one obtains a complete isometry
+\[
+\Psi:
+E^{*}\stackrel{h}{\otimes}W
+\longrightarrow
+(E\stackrel{h}{\otimes}W^{*})^{*},
+\]
+determined on elementary tensors by
+\[
+\Psi(f\otimes w)(e\otimes g)=f(e)\,g(w).
+\]
+If \(u\in E^{*}\stackrel{h}{\otimes}W\) satisfies \(\Phi_{h}(u)=\varphi\),
+then \(\Psi(u)=S_{h}(\varphi)\).  Conversely, every finite-rank mapping
+from \(E\) into \(W\) arises in this way.  Since \(\Psi\) is a complete
+isometry, the quotient description of \(\nu^{h}\) yields
+\[
+\nu^{h}(\varphi)=\|S_{h}(\varphi)\|_{(E\stackrel{h}{\otimes}W^{*})^{*}}.
+\]
+Applying this identity to every finite-dimensional subspace
+\(E\subseteq V\), we obtain
+\[
+\iota_h(T)
+=
+\sup_{E}\|S_{h}(T)|_{E\stackrel{h}{\otimes}W^{*}}\|.
+\]
+Finally, every elementary tensor in \(V\otimes W^{*}\) is supported on a
+finite-dimensional subspace of \(V\), and the Haagerup norm is injective.
+Hence the supremum on the right-hand side coincides with the dual norm of
+\(S_{h}(T)\) on \(V\stackrel{h}{\otimes}W^{*}\), which proves
+\eqref{eq:dual-iotah}.
+\end{proof}
+
+\begin{theorem}\label{thm:local-column}
+Let \(H\) be a Hilbert space and let \(W\) be an operator space.  Then
+for every \(T\in \CB(C(H),W)\),
+\begin{equation}
+\iota(T)=\iota_h(T).
+\label{eq:local-column}
+\end{equation}
+Consequently,
+\[
+T\in \I(C(H),W)
+\quad\Longleftrightarrow\quad
+\iota_h(T)<\infty.
+\]
+\end{theorem}
+
+\begin{proof}
+Every finite-dimensional subspace \(E\subseteq C(H)\) is completely
+isometric to a column space \(C(H_{0})\) for a finite-dimensional
+Hilbert space \(H_{0}\).  Hence Theorem~\ref{thm:row-column} gives
+\[
+\Nh(E,W)=\N(E,W)
+\]
+completely isometrically.  Therefore,
+\[
+\nu^{h}(T|_{E})=\nu(T|_{E})
+\]
+for every such \(E\).  Taking the supremum over all finite-dimensional
+subspaces \(E\subseteq C(H)\), and using the definition
+\eqref{eq:integral} of the completely integral norm, we obtain
+\eqref{eq:local-column}.
+\end{proof}
+
+\begin{corollary}\label{cor:column-approx}
+Let \(H\) be a Hilbert space, let \(W\) be an operator space, and let
+\(T:C(H)\to W\) be linear.  Given \(c>0\), the following are equivalent:
+\begin{enumerate}
+\item[(i)] \(\iota_h(T)\leq c\);
+\item[(ii)] there is a net \((T_{\alpha})\subseteq \Nh(C(H),W)\) such that
+\[
+\nu^{h}(T_{\alpha})\leq c
+\qquad (\alpha)
+\]
+and \(T_{\alpha}\to T\) in the point-norm topology;
+\item[(iii)] there is a net \((T_{\alpha})\subseteq \Nh(C(H),W)\) such that
+\[
+\nu^{h}(T_{\alpha})\leq c
+\qquad (\alpha)
+\]
+and \(T_{\alpha}\to T\) in the point-weak topology.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:local-column},
+\[
+\iota_h(T)=\iota(T).
+\]
+By Theorem~\ref{thm:row-column},
+\[
+\Nh(C(H),W)=\N(C(H),W)
+\]
+completely isometrically, so \(\nu^{h}=\nu\) on this space.  The desired
+equivalence is therefore exactly the approximation theorem for the
+completely integral norm; see \cite[Lemma 11.2a]{EffrosRuan}.
+\end{proof}
+
+\begin{corollary}\label{cor:row-local}
+Let \(H\) be a Hilbert space and let \(W\) be an operator space.  Then
+for every \(T\in \CB(R(H),W)\),
+\[
+\iota_h(T)=\|T\|_{cb}.
+\]
+\end{corollary}
+
+\begin{proof}
+If \(E\subseteq R(H)\) is finite-dimensional, then \(E\) is completely
+isometric to a finite-dimensional row space.  By Theorem~\ref{thm:row-column},
+\(\Nh(E,W)\) is the cb-norm closure of the finite-rank mappings
+\(E\to W\).  Since \(E\) is finite-dimensional, every map \(E\to W\) has
+finite rank.  Hence
+\[
+\nu^{h}(T|_{E})=\|T|_{E}\|_{cb}.
+\]
+Now take the supremum over all finite-dimensional \(E\subseteq R(H)\).
+This recovers \(\|T\|_{cb}\).
+\end{proof}
+
+
+\begin{definition}
+Let \(V\) be an operator space.  We define its
+\emph{finite-dimensional column geometry constant} by
+\begin{equation}
+\lambda_c(V)=
+\sup_{E\subseteq V,\ \dim E<\infty}
+\inf\left\{\|u\|_{cb}\|u^{-1}\|_{cb}:
+u:E\to C(H_E)\text{ is a cb-isomorphism}\right\},
+\label{eq:lambda-c}
+\end{equation}
+where \(H_E\) ranges over the finite-dimensional Hilbert spaces.
+\end{definition}
+
+\begin{theorem}\label{thm:column-geometry}
+Let \(V\) and \(W\) be operator spaces.  If \(\lambda_c(V)<\infty\),
+then every \(T\in \CB(V,W)\) satisfies
+\begin{equation}
+\iota_h(T)\leq \iota(T)\leq \lambda_c(V)\,\iota_h(T).
+\label{eq:column-geometry}
+\end{equation}
+In particular,
+\[
+T\in \I(V,W)
+\quad\Longleftrightarrow\quad
+\iota_h(T)<\infty.
+\]
+\end{theorem}
+
+\begin{proof}
+Let \(E\subseteq V\) be finite-dimensional.  Since
+\(\nu^{h}(T|_E)\leq \nu(T|_E)\leq \iota(T)\), taking the supremum over
+\(E\) gives the left inequality in \eqref{eq:column-geometry}.
+
+For the reverse inequality, fix \(\varepsilon>0\).  By the definition of
+\(\lambda_c(V)\), for each finite-dimensional \(E\subseteq V\) there
+exist a finite-dimensional Hilbert space \(H_E\) and a cb-isomorphism
+\(u:E\to C(H_E)\) such that
+\[
+\|u\|_{cb}\|u^{-1}\|_{cb}<\lambda_c(V)+\varepsilon.
+\]
+Put
+\[
+S_E=T|_E\circ u^{-1}:C(H_E)\to W.
+\]
+Because \(C(H_E)\) is a column space, Theorem~\ref{thm:local-column}
+gives
+\[
+\iota(S_E)=\iota_h(S_E).
+\]
+Since \(H_E\) is finite-dimensional, the whole space \(C(H_E)\) is
+admissible in the supremum that defines \(\iota_h(S_E)\), while every
+restriction \(S_E|_F\) satisfies
+\[
+\nu^{h}(S_E|_F)\leq \nu^{h}(S_E)
+\]
+by the ideal property of \(\Nh\).  Hence
+\[
+\iota_h(S_E)=\nu^{h}(S_E).
+\]
+Using the ideal properties of \(\nu\) and \(\nu^{h}\), we obtain
+\[
+\begin{aligned}
+\nu(T|_E)
+&=\nu(S_E\circ u) \\
+&\leq \nu(S_E)\|u\|_{cb} \\
+&= \iota(S_E)\|u\|_{cb} \\
+&= \nu^{h}(S_E)\|u\|_{cb} \\
+&\leq \nu^{h}(T|_E)\|u^{-1}\|_{cb}\|u\|_{cb}.
+\end{aligned}
+\]
+Therefore
+\[
+\nu(T|_E)\leq (\lambda_c(V)+\varepsilon)\,\iota_h(T).
+\]
+Taking the supremum over all finite-dimensional \(E\subseteq V\), and
+using the definition of \(\iota(T)\), gives
+\[
+\iota(T)\leq (\lambda_c(V)+\varepsilon)\,\iota_h(T).
+\]
+Letting \(\varepsilon\to 0\) proves the right inequality in
+\eqref{eq:column-geometry}.
+\end{proof}
+
+\begin{corollary}\label{cor:column-geometry-approx}
+Let \(V\) and \(W\) be operator spaces, and suppose that
+\(\lambda_c(V)<\infty\).  If \(T\in \CB(V,W)\) satisfies
+\(\iota_h(T)<\infty\), then for every \(\varepsilon>0\) there is a net
+\((T_{\alpha})\subseteq \N(V,W)\) such that
+\[
+\nu(T_{\alpha})\leq \lambda_c(V)\,\iota_h(T)+\varepsilon
+\qquad (\alpha)
+\]
+and \(T_{\alpha}\to T\) in the point-norm topology.  Conversely, if
+\((T_{\alpha})\subseteq \N(V,W)\) converges to \(T\) in the point-weak
+topology and
+\[
+\sup_{\alpha}\nu(T_{\alpha})\leq c,
+\]
+then \(\iota_h(T)\leq c\).
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:column-geometry},
+\[
+\iota(T)\leq \lambda_c(V)\,\iota_h(T).
+\]
+Hence the approximation theorem for the completely integral norm,
+\cite[Lemma 11.2a]{EffrosRuan}, gives a net
+\((T_{\alpha})\subseteq \N(V,W)\) with
+\[
+\nu(T_{\alpha})\leq \lambda_c(V)\,\iota_h(T)+\varepsilon
+\]
+for all \(\alpha\), converging to \(T\) in the point-norm topology.
+
+Conversely, fix a finite-dimensional subspace \(E\subseteq V\), and
+consider the restricted net
+\[
+((T_{\alpha})|_E)\subseteq \N(E,W).
+\]
+It satisfies
+\[
+\nu((T_{\alpha})|_E)\leq c
+\qquad (\alpha)
+\]
+and converges to \(T|_E\) in the point-weak topology.  By
+\cite[Lemma 11.2a]{EffrosRuan}, this implies \(\iota(T|_E)\leq c\).  Since
+\(E\) is finite-dimensional, \(\iota(T|_E)=\nu(T|_E)\).  Taking the
+supremum over all finite-dimensional \(E\subseteq V\), we obtain
+\(\iota(T)\leq c\).  The left inequality in \eqref{eq:column-geometry}
+now yields \(\iota_h(T)\leq c\).
+\end{proof}
+
+\section{The invariant \(\eta_h\) and geometric examples}
+
+\subsection{Basic properties of \(\eta_h\)}
+
+\begin{definition}
+For an operator space \(V\), we define the
+\emph{Haagerup identity invariant} by
+\begin{equation}
+\eta_h(V)=\iota_h(id_V).
+\label{eq:eta-h}
+\end{equation}
+\end{definition}
+
+\begin{corollary}\label{cor:trace-etah}
+For an operator space \(V\), let
+\[
+\operatorname{tr}_V(v\otimes f)=f(v)
+\qquad
+(v\in V,\ f\in V^{*})
+\]
+denote the canonical trace functional on \(V\otimes V^{*}\).  Then
+\(\operatorname{tr}_V\) extends continuously to
+\(V\stackrel{h}{\otimes}V^{*}\), and
+\begin{equation}
+\eta_h(V)=
+\|\operatorname{tr}_V\|_{(V\stackrel{h}{\otimes}V^{*})^{*}}.
+\label{eq:trace-etah}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Apply Proposition~\ref{prop:dual-iotah} to \(T=id_V\).  The associated
+functional \(S_h(id_V)\) is exactly \(\operatorname{tr}_V\), and
+\(\iota_h(id_V)=\eta_h(V)\) by definition.
+\end{proof}
+
+\begin{corollary}\label{cor:eta-basic}
+Let \(V\) and \(W\) be operator spaces.
+\begin{enumerate}
+\item[(i)] For every operator space \(V\),
+\[
+1=\|id_V\|_{cb}\leq \eta_h(V)\leq \iota(id_V).
+\]
+\item[(ii)] If \(u:V\to W\) is a cb-isomorphism, then
+\[
+\eta_h(W)\leq \|u\|_{cb}\,\|u^{-1}\|_{cb}\,\eta_h(V).
+\]
+In particular, finiteness of \(\eta_h\) is a cb-isomorphism invariant.
+\item[(iii)] If \(\lambda_c(V)<\infty\), then
+\[
+\eta_h(V)\leq \iota(id_V)\leq \lambda_c(V)\,\eta_h(V).
+\]
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Part (i) is immediate from the inequalities
+\(\|T\|_{cb}\leq \iota_h(T)\leq \iota(T)\).  For (ii), write
+\[
+id_W=u\circ id_V\circ u^{-1}
+\]
+and apply the ideal property of \(\iota_h\).  Part (iii) is the special
+case \(T=id_V\) of Theorem~\ref{thm:column-geometry}.
+\end{proof}
+
+\begin{proposition}\label{prop:eta-retract}
+Let \(E\subseteq V\) be operator spaces, and suppose that
+\(P:V\to E\) is a cb-projection with \(P|_E=id_E\).  Then
+\[
+\eta_h(E)\leq \|P\|_{cb}\,\eta_h(V).
+\]
+In particular, if \(P\) is a complete contraction, then
+\[
+\eta_h(E)\leq \eta_h(V).
+\]
+\end{proposition}
+
+\begin{proof}
+Let \(F\subseteq E\) be finite-dimensional, and write
+\[
+j_F^E:F\hookrightarrow E,
+\qquad
+j_F^V:F\hookrightarrow V
+\]
+for the inclusion maps.  Since \(j_F^E=P\circ j_F^V\), the ideal
+property of \(\nu^h\) gives
+\[
+\nu^h(j_F^E)\leq \|P\|_{cb}\,\nu^h(j_F^V)\leq \|P\|_{cb}\,\eta_h(V).
+\]
+Taking the supremum over all finite-dimensional \(F\subseteq E\) proves
+the result.
+\end{proof}
+
+\begin{remark}
+The inequality
+\[
+\eta_h(V)\leq \iota(id_V)\leq \lambda_c(V)\,\eta_h(V)
+\]
+shows that the column geometry constant controls the gap between the
+commutative projective theory and its Haagerup deformation.  In this
+sense, the ratio \(\iota(id_V)/\eta_h(V)\) measures how far the local
+geometry of \(V\) is from the column case.
+\end{remark}
+
+\subsection{Examples and applications}
+
+\begin{corollary}\label{cor:row-linear}
+For every \(n\geq 1\),
+\[
+\iota_h(id_{R_{n}})=1
+\qquad\text{and}\qquad
+\iota(id_{R_{n}})=n.
+\]
+In particular, on row spaces the completely integral norm may grow
+linearly with dimension, while the local Haagerup-nuclear gauge remains
+equal to the completely bounded norm.
+\end{corollary}
+
+\begin{proof}
+The identity \(\iota_h(id_{R_{n}})=1\) is immediate from
+Corollary~\ref{cor:row-local}.  For the integral norm, the standard
+complete isometry \(C_{n}\widehat{\otimes}R_{n}\cong S_{1}^{n}\) identifies
+\(id_{R_{n}}\) with the identity matrix \(I_{n}\), so
+\[
+\iota(id_{R_{n}})=\nu(id_{R_{n}})=\|I_{n}\|_{S_{1}^{n}}=n.
+\]
+\end{proof}
+
+\begin{corollary}\label{cor:eta-values}
+Let \(H\) be a Hilbert space.
+\begin{enumerate}
+\item[(i)] \(\eta_h(R(H))=1\).
+\item[(ii)] If \(\dim H=n<\infty\), then \(\eta_h(C(H))=n\).
+\item[(iii)] If \(H\) is infinite-dimensional, then \(\eta_h(C(H))=\infty\).
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Part (i) is Corollary~\ref{cor:row-local} applied to \(id_{R(H)}\).  For
+(ii), write \(H=\mathbb C^{n}\), so that \(C(H)=C_n\).  Since \(C_n\) is
+finite-dimensional, Theorem~\ref{thm:local-column} gives
+\[
+\eta_h(C_n)=\iota_h(id_{C_n})=\iota(id_{C_n})=\nu(id_{C_n}).
+\]
+Under the standard complete isometry
+\[
+R_n\widehat{\otimes}C_n\cong S_1^n,
+\]
+the identity map on \(C_n\) corresponds to the identity matrix \(I_n\).
+Hence
+\[
+\eta_h(C_n)=\|I_n\|_{S_1^n}=n.
+\]
+For (iii), every \(n\)-dimensional subspace \(E\subseteq C(H)\) is a
+column space \(C_n\), and therefore
+\[
+\eta_h(C(H))\geq \iota_h(id_E)=\eta_h(C_n)=n
+\]
+for every \(n\in\mathbb N\).  Taking the supremum proves that
+\(\eta_h(C(H))=\infty\).
+\end{proof}
+
+\begin{proposition}\label{prop:Ho}
+Let \(H\) be a Hilbert space of dimension \(n<\infty\), equipped with the
+OH matrix norm \(\|\cdot\|_{o}\) of \cite{EffrosRuan}.  Then
+\[
+\eta_h(H)=\sqrt{n}.
+\]
+\end{proposition}
+
+\begin{proof}
+Since \(H\) is finite-dimensional, Corollary~\ref{cor:trace-etah} gives
+\[
+\eta_h(H)=\|\operatorname{tr}_{H}\|_{(H\stackrel{h}{\otimes}H^{*})^{*}}.
+\]
+By the self-duality of the OH matrix norm,
+\(H^{*}\cong \overline{H}\) completely isometrically
+\cite{EffrosRuan}, and by the finite-dimensional self-duality of the
+Haagerup tensor product, we have complete isometries
+\[
+(H\stackrel{h}{\otimes}H^{*})^{*}
+\cong H^{*}\stackrel{h}{\otimes}H
+\cong \overline{H}\stackrel{h}{\otimes}H.
+\]
+Under this identification, the canonical trace functional corresponds to the
+identity tensor
+\[
+I=\sum_{i=1}^{n}\bar e_i\otimes e_i
+\in \overline{H}\stackrel{h}{\otimes}H,
+\]
+where \((e_i)\) is an orthonormal basis for \(H\) and \((\bar e_i)\) is
+the corresponding basis for the conjugate space \(\overline{H}\).
+By a fundamental complete isometry for the self-dual Hilbert operator space
+\cite[Chapter 7]{Pisier}, one has
+\[
+\overline{H}\stackrel{h}{\otimes}H\cong S_2^n
+\]
+completely isometrically, where \(S_2^n\) is the space of \(n\times n\)
+matrices equipped with the Hilbert--Schmidt norm. Under this canonical map,
+the tensor \(I\) corresponds exactly to the \(n\times n\) identity matrix
+\(I_n\). Since the Hilbert--Schmidt norm of \(I_n\) is \(\sqrt{n}\), we
+obtain
+\[
+\eta_h(H)=\|I_n\|_{S_2^n}=\sqrt{n}.
+\]
+\end{proof}
+
+\begin{corollary}\label{cor:orientation}
+For every \(n>1\), if \(\mathbb C^{n}\) is equipped with the OH matrix
+norm \(\|\cdot\|_{o}\), then the three fundamental Hilbertian
+quantizations of \(\ell_2^n\) satisfy the strict inequalities
+\[
+1=\eta_h(R_n)<\eta_h(\mathbb C^{n})=\sqrt{n}<\eta_h(C_n)=n,
+\]
+whereas the completely integral invariant is blind to these geometric
+distinctions, satisfying
+\[
+\iota(id_{R_n})=\iota(id_{\mathbb C^{n}})=\iota(id_{C_n})=n.
+\]
+In particular, \(\eta_h\) sharply detects the row-column orientation,
+distinguishing the self-dual geometry as an intermediate structure.
+\end{corollary}
+
+\begin{proof}
+Throughout this proof, \(\mathbb C^{n}\) carries the OH matrix norm
+\(\|\cdot\|_{o}\).
+The identities \(\eta_h(R_n)=1\) and \(\iota(id_{R_n})=n\) are given by
+Corollary~\ref{cor:row-linear}.  The identity \(\eta_h(C_n)=n\) is
+Corollary~\ref{cor:eta-values}(ii). The identity
+\(\eta_h(\mathbb C^{n})=\sqrt{n}\)
+is Proposition~\ref{prop:Ho}.
+Since \(C_n\) and \(\mathbb C^{n}\) are finite-dimensional,
+\[
+\iota(id_{C_n})=\nu(id_{C_n}),
+\qquad
+\iota(id_{\mathbb C^{n}})=\nu(id_{\mathbb C^{n}}).
+\]
+The identity \(\iota(id_{C_n})=n\) was proved above.  For
+\(\mathbb C^{n}\), choose
+an orthonormal basis \((e_i)_{i=1}^{n}\) and let \((e_i^{*})_{i=1}^{n}\) be
+the corresponding dual basis in \((\mathbb C^{n})^{*}\).  Then
+\[
+id_{\mathbb C^{n}}=\sum_{i=1}^{n} e_i^{*}\otimes e_i
+\]
+in \((\mathbb C^{n})^{*}\otimes \mathbb C^{n}\).  Since \(\|e_i\|=1\) and
+\(\|e_i^{*}\|_{cb}=\|e_i^{*}\|=1\), it follows from the definition of the
+completely nuclear norm that
+\[
+\nu(id_{\mathbb C^{n}})\leq \sum_{i=1}^{n}\|e_i^{*}\|_{cb}\|e_i\|=n.
+\]
+On the other hand, the operator-space projective norm dominates the Banach
+space projective norm, so
+\[
+\nu(id_{\mathbb C^{n}})\geq \nu^{B}(id_{\ell_2^n})=n,
+\]
+where \(\nu^{B}\) denotes the classical nuclear norm on Banach spaces.
+Hence \(\iota(id_{\mathbb C^{n}})=\nu(id_{\mathbb C^{n}})=n\).
+\end{proof}
+
+\begin{proposition}\label{prop:matrix-eta}
+For every \(1\leq n,m<\infty\), one has
+\[
+\eta_h(M_{n,m})=n,
+\]
+where \(M_{n,m}\) is equipped with its standard operator-space
+structure.
+\end{proposition}
+
+\begin{proof}
+Using the standard complete isometry
+\[
+M_{n,m}\cong C_n\stackrel{h}{\otimes}R_m,
+\]
+and the finite-dimensionality of \(M_{n,m}\), we have
+\[
+\eta_h(M_{n,m})=\nu^h(id_{M_{n,m}}).
+\]
+Under the above identification,
+\[
+id_{M_{n,m}}=id_{C_n}\stackrel{h}{\otimes}id_{R_m}.
+\]
+Hence Corollary~\ref{cor:tensor-ideal},
+Corollary~\ref{cor:eta-values}(ii), and
+Corollary~\ref{cor:eta-values}(i) give
+\[
+\eta_h(M_{n,m})
+\leq
+\nu^h(id_{C_n})\,\nu^h(id_{R_m})
+=
+\eta_h(C_n)\eta_h(R_m)
+=n.
+\]
+
+For the reverse inequality, let \(e_1\in R_m\) be the first row basis
+vector and let \(\rho_1\in R_m^{*}=C_m\) be the corresponding
+coordinate functional.  Define
+\[
+j:C_n\to C_n\stackrel{h}{\otimes}R_m,
+\qquad
+j(x)=x\otimes e_1,
+\]
+and
+\[
+Q=id_{C_n}\stackrel{h}{\otimes}\rho_1:
+C_n\stackrel{h}{\otimes}R_m\to C_n.
+\]
+Both maps are complete contractions, and
+\[
+Q\circ j=id_{C_n}.
+\]
+If we identify \(C_n\) with the range \(j(C_n)\subseteq
+C_n\stackrel{h}{\otimes}R_m\), then \(Q\) is a complete contraction
+projection onto that subspace.  Thus Proposition~\ref{prop:eta-retract} gives
+\[
+\eta_h(C_n)\leq \eta_h(M_{n,m}).
+\]
+Since \(\eta_h(C_n)=n\), we conclude that
+\[
+n\leq \eta_h(M_{n,m})\leq n,
+\]
+which proves the result.
+\end{proof}
+
+\begin{corollary}\label{cor:matrix-orientation}
+For \(1\leq n,m<\infty\),
+\[
+\eta_h(M_{n,m})=n,
+\qquad
+\eta_h(M_{m,n})=m.
+\]
+Consequently, every cb-isomorphism \(u:M_{n,m}\to M_{m,n}\) satisfies
+\[
+\|u\|_{cb}\,\|u^{-1}\|_{cb}\geq
+\max\left\{\frac{n}{m},\frac{m}{n}\right\}.
+\]
+In particular, if \(n\neq m\), then \(M_{n,m}\) and \(M_{m,n}\) are
+Banach-space isometric but not completely isometric.
+\end{corollary}
+
+\begin{proof}
+The identities follow from Proposition~\ref{prop:matrix-eta}.  If
+\(u:M_{n,m}\to M_{m,n}\) is a cb-isomorphism, then
+Corollary~\ref{cor:eta-basic}(ii) gives
+\[
+m=\eta_h(M_{m,n})
+\leq \|u\|_{cb}\,\|u^{-1}\|_{cb}\,\eta_h(M_{n,m})
+=\|u\|_{cb}\,\|u^{-1}\|_{cb}\,n.
+\]
+Applying the same argument to \(u^{-1}\) yields the stated lower bound.
+Finally, the transpose map is an isometry between the underlying Banach
+spaces \(M_{n,m}\) and \(M_{m,n}\), whereas the displayed inequality
+shows that no complete isometry can exist when \(n\neq m\).
+\end{proof}
+
+\begin{corollary}\label{cor:no-global-hap}
+For an operator space \(V\),
+\[
+id_V\in \Nh(V,V)
+\quad\Longleftrightarrow\quad
+\dim V<\infty.
+\]
+In particular, the global membership condition \(id_V\in \Nh(V,V)\) does
+not define a useful infinite-dimensional approximation property.
+\end{corollary}
+
+\begin{proof}
+If \(id_V\in \Nh(V,V)\), then \(id_V\) is compact by the compactness
+corollary following Theorem~\ref{thm:inclusions}.  Hence \(V\) is
+finite-dimensional.  Conversely, if \(V\) is finite-dimensional, then
+\(id_V\) has finite rank and belongs to \(\Nh(V,V)\) by
+Theorem~\ref{thm:row-factorization}.
+\end{proof}
+
+\begin{proposition}\label{prop:direct-sum}
+For each \(n\geq 2\), let
+\[
+V_n=C_n\oplus_\infty R_n
+\]
+be the operator-space \(\ell_\infty\)-sum, and let
+\[
+P_n:V_n\to R_n,
+\qquad
+P_n(x,y)=y.
+\]
+Then
+\[
+\|P_n\|_{cb}=\iota_h(P_n)=1
+\qquad\text{and}\qquad
+\iota(P_n)=n.
+\]
+In particular,
+\[
+\|P_n\|_{cb}=\iota_h(P_n)<\iota(P_n).
+\]
+\end{proposition}
+
+\begin{proof}
+Let
+\[
+j_n:R_n\to V_n,
+\qquad
+j_n(y)=(0,y).
+\]
+By the definition of the operator-space \(\ell_\infty\)-sum, both \(P_n\)
+and \(j_n\) are complete contractions, and \(\|P_n\|_{cb}=1\).  Since
+\(V_n\) is finite-dimensional,
+\[
+\iota_h(P_n)=\nu^{h}(P_n)
+\qquad\text{and}\qquad
+\iota(P_n)=\nu(P_n).
+\]
+
+Now \(P_n=id_{R_n}\circ P_n\).  Since \(R_n\) is finite-dimensional,
+Corollary~\ref{cor:row-local} gives
+\[
+\nu^{h}(id_{R_n})=\iota_h(id_{R_n})=\|id_{R_n}\|_{cb}=1.
+\]
+Hence Theorem~\ref{thm:ideal} implies
+\[
+\nu^{h}(P_n)\leq \nu^{h}(id_{R_n})\|P_n\|_{cb}=1.
+\]
+Together with \(\|P_n\|_{cb}\leq \nu^{h}(P_n)\), this yields
+\[
+\iota_h(P_n)=\nu^{h}(P_n)=1.
+\]
+
+Under the standard complete isometry
+\[
+C_n\widehat{\otimes}R_n\cong S_1^n,
+\]
+the identity map on \(R_n\) corresponds to the identity matrix \(I_n\).
+Therefore
+\[
+\nu(id_{R_n})=\|I_n\|_{S_1^n}=n.
+\]
+Since \(id_{R_n}=P_n\circ j_n\), the ideal property of \(\nu\) gives
+\[
+n=\nu(id_{R_n})\leq \nu(P_n).
+\]
+On the other hand, if \(e_1,\ldots,e_n\) denotes the standard row basis
+of \(R_n\) and \(\rho_1,\ldots,\rho_n\in R_n^*=C_n\) are the coordinate
+functionals, then
+\[
+P_n=\sum_{k=1}^{n}(\rho_k\circ P_n)\otimes e_k.
+\]
+Since \(\|\rho_k\circ P_n\|_{cb}\leq 1\) and \(\|e_k\|=1\), it follows that
+\[
+\nu(P_n)\leq \sum_{k=1}^{n}\|\rho_k\circ P_n\|_{cb}\|e_k\|\leq n.
+\]
+Thus \(\nu(P_n)=n\), as required.
+\end{proof}
+
+\begin{remark}
+Theorem~\ref{thm:local-column} shows that the local \(\Nh\)-hull
+recovers the completely integral norm exactly on column domains.
+Theorem~\ref{thm:column-geometry} extends this to spaces with uniformly
+column-like finite-dimensional geometry.  Corollary~\ref{cor:row-local}
+and Corollary~\ref{cor:row-linear} show that on row domains the local
+gauge collapses to the completely bounded norm, while the integral norm
+may grow linearly with dimension.  Thus the column geometry hypothesis
+is structurally necessary.  Proposition~\ref{prop:dual-iotah} places the
+same gauge in the Haagerup dual picture, parallel to the projective dual
+characterization of the completely integral norm.  The identity invariant
+\(\eta_h(V)=\iota_h(id_V)\) packages these phenomena in a particularly
+transparent way: it is equal to \(1\) on all row Hilbert spaces, equals
+\(\sqrt{n}\) on an \(n\)-dimensional Hilbert space with the OH matrix
+norm \(\|\cdot\|_{o}\), equals \(n\) on \(C_n\), and is infinite on
+\(C(\ell_2)\).
+\end{remark}
+
+\begin{thebibliography}{99}
+
+\bibitem{BlecherPaulsen}
+D. P. Blecher and V. I. Paulsen,
+\emph{Tensor products of operator spaces},
+J. Funct. Anal. \textbf{99} (1991), 262--292.
+
+\bibitem{ChristensenSinclair}
+E. Christensen and A. M. Sinclair,
+\emph{Representations of completely bounded multilinear operators},
+J. Funct. Anal. \textbf{72} (1987), 151--181.
+
+\bibitem{EffrosRuanOAP}
+E. G. Effros and Z.-J. Ruan,
+\emph{On approximation properties for operator spaces},
+Internat. J. Math. \textbf{3} (1992), 163--187.
+
+\bibitem{EffrosRuan}
+E. G. Effros and Z.-J. Ruan,
+\emph{Operator Spaces},
+London Mathematical Society Monographs, New Series, 23,
+Oxford University Press, New York, 2000.
+
+\bibitem{Pisier}
+G. Pisier,
+\emph{Introduction to Operator Space Theory},
+London Mathematical Society Lecture Note Series, 294,
+Cambridge University Press, Cambridge, 2003.
+
+\end{thebibliography}
+
+\end{document}

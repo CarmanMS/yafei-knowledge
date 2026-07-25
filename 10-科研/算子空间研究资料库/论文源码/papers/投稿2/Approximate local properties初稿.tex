@@ -1,0 +1,903 @@
+\documentclass[12pt]{article}
+\usepackage{amsfonts}
+\usepackage{amsmath, amssymb, amsthm}
+\textheight=21.4 cm \textwidth=15cm  \topmargin=-0.2 in
+\oddsidemargin 0cm \evensidemargin -0.2cm
+\parindent 24pt
+\baselineskip 4pt
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Approximate local properties of operator spaces}
+\author{Yafei Zhao and Zhe Dong\thanks{Corresponding author.}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\begin{minipage}{11.5cm}
+{\bf Abstract:}
+\par
+{\bf Keywords:} local reflexivity, Exactness, nuclearity, Approximate local properties, dual operator space
+\par
+{\bf 2020 MR Subject Classification:} Primary 46L07
+\end{minipage}
+\end{center}
+
+
+\section{Introduction}
+
+\section{The classical case}
+\subsection{Local reflexivity}\label{sec:local-reflexivity}
+
+We define local reflexivity following Lemma~14.3.3 in~\cite{ER00}.
+
+\begin{definition}[Local reflexivity]\label{def:local-reflexivity}
+An operator space $V$ is \emph{locally reflexive} if for every
+finite-dimensional subspace $E\subseteq V^{**}$, every finite-dimensional
+subspace $F\subseteq V^*$, and every $\varepsilon>0$, there exists a
+completely bounded map $\phi:E\to V$ such that $\Vert\phi\Vert_{cb}<1+\varepsilon$
+and
+\[
+\langle \phi(x),f\rangle=\langle x,f\rangle,\qquad x\in E,\ f\in F.
+\]
+\end{definition}
+
+\begin{definition}[Approximately locally reflexive]\label{def:approx-local-reflexivity}
+An operator space $V$ is \emph{approximately locally reflexive} if for
+every finite-dimensional subspace $E\subseteq V^{**}$, every
+finite-dimensional subspace $F\subseteq V^*$, and every $\varepsilon>0$,
+there is a completely bounded map $\phi:E\to V$ such that
+$\Vert \phi\Vert_{cb}<1+\varepsilon$ and
+\[
+|\langle \phi(x)-x,f\rangle|
+\le \varepsilon\Vert x\Vert\,\Vert f\Vert,
+\qquad x\in E,\ f\in F.
+\]
+\end{definition}
+
+\begin{theorem}\label{thm:approx-local-reflexivity}
+An operator space $V$ is locally reflexive if and only if $V$ is
+approximately locally reflexive.
+\end{theorem}
+
+\begin{proof}
+Local reflexivity clearly implies approximate local reflexivity.
+
+Conversely, assume that $V$ is approximately locally reflexive. Let
+$E\subseteq V^{**}$ and $F\subseteq V^*$ be finite-dimensional subspaces,
+and let $\varepsilon>0$. We construct $\phi:E\to V$ as in
+Definition~\ref{def:local-reflexivity}.
+
+If $F=\{0\}$, the conclusion follows directly from approximate local
+reflexivity. Suppose $F\ne\{0\}$. Let $P:V\to F^*$ be the
+restriction map $P(v)(f)=\langle v,f\rangle$ for $v\in V$, $f\in F$.
+Then $\dim F<\infty$ implies that $P$ is onto $F^*$, so there exists a linear
+map $L:F^*\to V$ with $P\circ L=\mathrm{id}_{F^*}$. The map $L$ is completely
+bounded because $F^*$ is finite-dimensional. We define $c=\Vert L\Vert_{cb}$.
+
+The space $\mathcal{CB}(E,F^*)$ is finite-dimensional. For
+$u\in\mathcal{CB}(E,F^*)$, we define
+\[
+\Vert u\Vert=\sup\{|\langle u(x),\omega\rangle|:\ x\in E,\ \Vert x\Vert\le 1,\ \omega\in F,\ \Vert\omega\Vert\le 1\},
+\]
+and let $\Vert u\Vert_{cb}$ be the completely bounded norm. By
+\cite[Corollary 2.2.4]{ER00}, there is a constant $k>0$ such that
+\[
+\Vert u\Vert_{cb}\le k\Vert u\Vert
+\]
+for all $u\in\mathcal{CB}(E,F^*)$.
+We choose $\delta>0$ such that
+\[
+\delta<\frac{\varepsilon}{2ck}.
+\]
+By Definition~\ref{def:approx-local-reflexivity} with
+$\eta=\min\{\varepsilon/2,\delta\}$, there exists a completely bounded map
+$\phi_0:E\to V$ such that
+\[
+\Vert \phi_0\Vert_{cb}<1+\frac{\varepsilon}{2}
+\]
+and
+\[
+|\langle \phi_0(x)-x,f\rangle|
+\le \delta\Vert x\Vert\,\Vert f\Vert,
+\qquad x\in E,\ f\in F.
+\]
+Let $Q:E\to F^*$ be the restriction map
+\[
+Q(x)(f)=\langle x,f\rangle,\qquad x\in E,\ f\in F,
+\]
+and define
+\[
+D=Q-P\circ \phi_0:E\to F^*.
+\]
+For every $x\in E$ and $f\in F$,
+\[
+D(x)(f)=(Q-P\circ \phi_0)(x)(f)
+=\langle x,f\rangle-\langle \phi_0(x),f\rangle
+=\langle x-\phi_0(x),f\rangle,
+\]
+The preceding inequality gives $\Vert D\Vert\le\delta$, and hence
+\[
+\Vert D\Vert_{cb}\le k\delta<\frac{\varepsilon}{2c}.
+\]
+
+Set
+\[
+\phi=\phi_0+L\circ D:E\to V.
+\]
+Then
+\[
+\Vert \phi\Vert_{cb}
+\le \Vert \phi_0\Vert_{cb}+\Vert L\Vert_{cb}\Vert D\Vert_{cb}
+<1+\frac{\varepsilon}{2}+\frac{\varepsilon}{2}
+=1+\varepsilon.
+\]
+Finally, for $x\in E$ and $f\in F$,
+\[
+\begin{aligned}
+\langle \phi(x),f\rangle
+&=P(\phi(x))(f)\\
+&=P(\phi_0(x))(f)+P(LD(x))(f)\\
+&=P(\phi_0(x))(f)+D(x)(f)\\
+&=Q(x)(f)
+=\langle x,f\rangle .
+\end{aligned}
+\]
+Thus $\phi$ satisfies Definition~\ref{def:local-reflexivity}, and $V$ is locally reflexive.
+\end{proof}
+
+\subsection{Exactness}\label{sec:classical}
+
+For finite-dimensional operator spaces $L$ and $S$ of the same dimension,
+the \emph{completely bounded Banach--Mazur distance} is
+\begin{equation}\label{eq:dcb}
+d_{cb}(L,S)=\inf\bigl\{\Vert\varphi\Vert_{cb}\Vert\varphi^{-1}\Vert_{cb}
+:\ L\stackrel{\varphi}{\cong} S\bigr\}.
+\end{equation}
+
+\begin{definition}[Exactness]\label{def:exact}
+Let $\lambda\ge 1$. An operator space $V$ is \emph{$\lambda$-exact} if
+for every finite-dimensional subspace $L\subseteq V$ and every
+$\varepsilon>0$, there exist an integer $n\in\mathbb{N}$ and a subspace
+$S\subseteq M_n$ such that
+\begin{equation}\label{eq:exact-dcb}
+d_{cb}(L,S)<\lambda+\varepsilon.
+\end{equation}
+We say that $V$ is \emph{exact} if it is $1$-exact.
+\end{definition}
+
+\begin{remark}\label{rem:ER-exact}
+This is the standard definition from \cite[\S 14.4]{ER00}. The exact
+approximation constant $d_{ex}(L)$ of a finite-dimensional operator
+space $L$ is the infimum of all $\lambda$ such that $L$ is
+$\lambda$-exact. An arbitrary operator space $V$ is then $\lambda$-exact
+if and only if $d_{ex}(L)\le\lambda$ for every finite-dimensional
+$L\subseteq V$.
+\end{remark}
+
+\begin{definition}\label{def:approx-exact}
+We say that $V$ is \emph{approximately exact} if for every
+finite-dimensional subspace $E\subseteq V$ and every $\varepsilon>0$
+there exist a subspace $S\subseteq M_n$ and completely bounded
+mappings $\varphi:E\to S$, $\psi:S\to V$ such that
+\[
+\Vert\psi\circ\varphi-\iota_E\Vert_{cb}<\varepsilon,
+\qquad
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\varepsilon.
+\]
+\end{definition}
+
+\begin{lemma}\label{lem:exact-equiv}
+An operator space $V$ is $\lambda$-exact if and only if for
+every finite-dimensional $E\subseteq V$ with inclusion $\iota_E:E\hookrightarrow V$ and every $\varepsilon>0$, there exist $n\in\mathbb{N}$, a subspace
+$S\subseteq M_n$, and completely bounded mappings $\varphi:E\to S$, $\psi:S\to V$ such that $\psi\circ\varphi=\iota_E$ and $\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<\lambda+\varepsilon$.
+\end{lemma}
+
+\begin{proof}
+If $V$ is $\lambda$-exact, there exists $S\subseteq M_n$ such that $d_{cb}(E,S)<\lambda+\varepsilon$. Choose an isomorphism
+$\varphi:E\to S$ with
+$\Vert\varphi\Vert_{cb}\Vert\varphi^{-1}\Vert_{cb}<\lambda+\varepsilon$.
+We define $\psi:S\to V$ by $\psi=\iota_E\circ\varphi^{-1}$. Then
+$\psi\circ\varphi=\iota_E$ and
+$\Vert\psi\Vert_{cb}\le\Vert\varphi^{-1}\Vert_{cb}$, hence
+$\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<\lambda+\varepsilon$.
+
+Conversely, assume the factorization property holds. Fix $\varepsilon>0$ and choose
+$\varphi:E\to S$, $\psi:S\to V$ with $\psi\circ\varphi=\iota_E$ and
+$\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<\lambda+\varepsilon$. Let
+$S_0=\varphi(E)\subseteq S$. Then $\varphi:E\to S_0$ is a linear isomorphism, and
+$\psi|_{S_0}=\iota_E\circ\varphi^{-1}$, whence
+$\Vert\varphi^{-1}\Vert_{cb}=\Vert\psi|_{S_0}\Vert_{cb}
+\le\Vert\psi\Vert_{cb}$. Therefore
+$d_{cb}(E,S_0)\le\Vert\varphi\Vert_{cb}\Vert\varphi^{-1}\Vert_{cb}
+\le\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<\lambda+\varepsilon$, and $S_0$
+is a subspace of $M_n$.
+\end{proof}
+
+\begin{theorem}\label{thm:approx-exact}
+An operator space $V$ is exact if and only if $V$ is approximately
+exact.
+\end{theorem}
+
+\begin{proof}
+If $V$ is exact, Lemma~\ref{lem:exact-equiv} yields approximate exactness.
+
+Now assume that $V$ is approximately exact. Let $E\subseteq V$ be a
+finite-dimensional subspace and let $\varepsilon>0$. Choose
+$\alpha\in(0,1)$ such that
+\[
+\frac{1+\alpha}{1-\alpha}<1+\varepsilon.
+\]
+By Definition~\ref{def:approx-exact} applied with this $\alpha$, there are a subspace
+$S\subseteq M_n$ and completely bounded mappings
+$\varphi:E\to S$, $\psi:S\to V$ such that
+\[
+\Vert\psi\circ\varphi-\iota_E\Vert_{cb}<\alpha,
+\qquad
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\alpha.
+\]
+For each $m\in\mathbb{N}$ and each $x\in M_m(E)$ we
+have
+\[
+\Vert x\Vert\le\Vert(\psi\circ\varphi)_m(x)\Vert
++\Vert(\psi\circ\varphi-\iota_E)_m(x)\Vert
+\le\Vert\psi\Vert_{cb}\Vert\varphi_m(x)\Vert+\alpha\Vert x\Vert,
+\]
+and so
+\[
+(1-\alpha)\Vert x\Vert\le\Vert\psi\Vert_{cb}\Vert\varphi_m(x)\Vert.
+\]
+Let $S_0=\varphi(E)$. Then $\varphi:E\to S_0$ is a complete linear
+isomorphism. So $\varphi^{-1}:S_0\to E$ satisfies
+\[
+\Vert\varphi^{-1}\Vert_{cb}
+\le\frac{\Vert\psi\Vert_{cb}}{1-\alpha}.
+\]
+Let $\theta:S_0\to V$ be the composition of $\varphi^{-1}:S_0\to E$ with
+the inclusion $E\hookrightarrow V$. Then $\theta\circ\varphi=\iota_E$, and
+\[
+\Vert\varphi\Vert_{cb}\Vert\theta\Vert_{cb}
+\le\frac{\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}}{1-\alpha}
+<\frac{1+\alpha}{1-\alpha}<1+\varepsilon.
+\]
+Since $S_0$ is a subspace of $M_n$, we conclude that $V$ is exact.
+\end{proof}
+
+\subsection{Nuclearity}\label{sec:nuclearity}
+
+\begin{definition}[Nuclearity]\label{def:nuclear}
+An operator space $V$ is \emph{nuclear} if
+there exists a diagram of complete contractions
+\[
+\begin{array}{ccc}
+& M_{n(\alpha)} & \\
+\varphi_\alpha \nearrow & & \searrow \psi_\alpha \\
+V & \xrightarrow{\mathrm{id}_V} & V
+\end{array}
+\]
+which approximately commutes in the point-norm topology.
+\end{definition}
+
+\begin{lemma}\label{lem:finite-factor}
+Let $E$ be a finite-dimensional operator space. Then a constant
+$k>0$ exists such that, for every operator space $W$ and every completely
+bounded map $R:E\to W$, there exist $n\in\mathbb N$ and completely bounded maps
+$s:E\to M_n$, $t:M_n\to W$ with $R=t\circ s$ and
+\[
+\Vert s\Vert_{cb}\Vert t\Vert_{cb}\le k\Vert R\Vert_{cb}.
+\]
+\end{lemma}
+
+\begin{proof}
+Since $E$ is finite-dimensional, $d_{ex}(E)<\infty$ by
+\cite[\S 14.4]{ER00}. Thus, $E$ is completely isomorphic to a subspace
+$S\subseteq M_n$ for some $n\in\mathbb N$. Let $j:E\to S$ be a complete linear
+isomorphism, and fix a linear projection $p:M_n\to S$.
+Since $\dim M_n<\infty$, $p$ is completely bounded.
+For a given $R:E\to W$, let $\iota:S\hookrightarrow M_n$ be the inclusion map, and define
+\[
+s=\iota\circ j:E\to M_n,\qquad t=R\circ j^{-1}\circ p:M_n\to W.
+\]
+Since $p\circ\iota=\mathrm{id}_S$, we have $t\circ s=R\circ j^{-1}\circ p\circ\iota\circ j=R$.
+Moreover, $\Vert s\Vert_{cb}=\Vert\iota\circ j\Vert_{cb}=\Vert j\Vert_{cb}$, so
+\[
+\Vert s\Vert_{cb}\Vert t\Vert_{cb}
+\le \Vert j\Vert_{cb}\Vert j^{-1}\Vert_{cb}\Vert p\Vert_{cb}
+   \Vert R\Vert_{cb}.
+\]
+This completes the proof, with $k=\Vert j\Vert_{cb}\Vert j^{-1}\Vert_{cb}\Vert p\Vert_{cb}$.
+\end{proof}
+
+\begin{lemma}\label{lem:nuclear-exact-local}
+An operator space $V$ is nuclear if and only if for every
+finite-dimensional subspace $E\subseteq V$ and every $\varepsilon>0$,
+there exist $n\in\mathbb N$ and completely bounded maps
+$\varphi:E\to M_n$ and $\psi:M_n\to V$ such that
+\[
+\psi\circ\varphi=\iota_E,\qquad
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\varepsilon.
+\]
+\end{lemma}
+
+\begin{proof}
+Suppose $V$ is nuclear. Let $E\subseteq V$ be finite-dimensional
+and let $\varepsilon>0$. Let $k$ be the constant from Lemma~\ref{lem:finite-factor}. We choose
+$\alpha>0$ such that $(1+\alpha)+k\alpha<1+\varepsilon$.
+By Definition~\ref{def:nuclear}, there are complete contractions
+$\varphi_\beta:V\to M_{n(\beta)}$ and $\psi_\beta:M_{n(\beta)}\to V$ such that
+$\psi_\beta\circ\varphi_\beta\to\mathrm{id}_V$ in the point-norm topology.
+Hence the restrictions $\psi_\beta\circ\varphi_\beta|_E$ converge to
+$\iota_E$ in operator norm. Since $E$ is finite-dimensional, this convergence also holds in completely bounded norm by \cite[Corollary 2.2.4]{ER00}.
+Thus for some $\beta$ we have
+\[
+\Vert\psi_\beta\circ\varphi_\beta|_E-\iota_E\Vert_{cb}<\alpha.
+\]
+Let $\varphi_0=\varphi_\beta|_E$ and $\psi_0=\psi_\beta$. Then
+$\Vert\varphi_0\Vert_{cb}\Vert\psi_0\Vert_{cb}\le 1<1+\alpha$.
+We define $R=\iota_E-\psi_0\circ\varphi_0:E\to V$.
+Then $\Vert R\Vert_{cb}<\alpha$.
+
+We apply Lemma~\ref{lem:finite-factor} to $R$. Hence there exist $m\in\mathbb N$ and completely bounded maps
+$s:E\to M_m$, $t:M_m\to V$ such that $R=t\circ s$ and
+\[
+\Vert s\Vert_{cb}\Vert t\Vert_{cb}<k\alpha.
+\]
+We define completely bounded maps $\varphi:E\to M_{n(\beta)+m}$ and $\psi:M_{n(\beta)+m}\to V$ by
+\[
+\varphi(x) = \begin{bmatrix} \varphi_0(x) & 0 \\ 0 & s(x) \end{bmatrix},
+\qquad
+\psi\left( \begin{bmatrix} y_{11} & y_{12} \\ y_{21} & y_{22} \end{bmatrix} \right)
+= \psi_0(y_{11}) + t(y_{22}).
+\]
+Then $\psi\circ\varphi = \psi_0\circ\varphi_0 + t\circ s = \iota_E$, and
+\[
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}
+\le \Vert\varphi_0\Vert_{cb}\Vert\psi_0\Vert_{cb} + \Vert s\Vert_{cb}\Vert t\Vert_{cb}
+<(1+\alpha)+k\alpha<1+\varepsilon.
+\]
+
+Conversely, let $E\subseteq V$ be finite-dimensional and let $\varepsilon>0$. We choose $\gamma>0$ such
+that $2\gamma/(1-\gamma)<\varepsilon$. Then there exist $n\in\mathbb N$ and
+completely bounded maps $\varphi:E\to M_n$, $\psi:M_n\to V$ such that
+$\psi\circ\varphi=\iota_E$ and
+$\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\gamma$.
+The case $E=\{0\}$ is trivial, so we may assume $E\ne\{0\}$. Let $a=\Vert\varphi\Vert_{cb}$ and $b=\Vert\psi\Vert_{cb}$, and define $\sigma=ab$, so $1\le \sigma<1+\gamma$. We put
+\[
+\widetilde\varphi=a^{-1}\varphi:E\to M_n,\qquad
+\widetilde\psi=b^{-1}\psi:M_n\to V.
+\]
+Then $\widetilde\varphi$ and $\widetilde\psi$ are complete contractions. By the completely bounded extension theorem, $\widetilde\varphi$ extends
+to a complete contraction $\Phi:V\to M_n$. Since $\Phi\circ\iota_E=\widetilde\varphi$, we have $\widetilde\psi\circ\Phi\circ\iota_E=\sigma^{-1}\iota_E$. It follows that
+\[
+\Vert \widetilde\psi\circ\Phi\circ\iota_E-\iota_E\Vert_{cb}
+= 1-\sigma^{-1}
+=\frac{\sigma-1}{\sigma}
+<\frac{\gamma}{\sigma}
+\le\gamma<\frac{\varepsilon}{2}<\varepsilon,
+\]
+Let $\mathcal{D}$ be the set of pairs $(E,\varepsilon)$ with $E\subseteq V$ finite-dimensional and $\varepsilon>0$, ordered by $(E_1,\varepsilon_1)\le(E_2,\varepsilon_2)$ if $E_1\subseteq E_2$ and $\varepsilon_2\le\varepsilon_1$.
+For each $\alpha=(E,\varepsilon)\in\mathcal{D}$, we apply the preceding construction to obtain the complete contractions $\Phi_\alpha: V \to M_{n(\alpha)}$ and $\widetilde\psi_\alpha: M_{n(\alpha)} \to V$.
+For any $x\in V$ and any $\alpha=(E,\varepsilon)$ with $x\in E$, let $\iota_E:E\hookrightarrow V$ be the inclusion. Then $\Vert \widetilde\psi_\alpha\circ\Phi_\alpha\circ\iota_E-\iota_E\Vert_{cb}<\varepsilon$, so
+\[
+\Vert \widetilde\psi_\alpha\circ\Phi_\alpha(x)-x\Vert\le\Vert \widetilde\psi_\alpha\circ\Phi_\alpha\circ\iota_E-\iota_E\Vert_{cb}\Vert x\Vert\le\varepsilon\Vert x\Vert.
+\]
+Since $\varepsilon\to 0$, we obtain $\Vert \widetilde\psi_\alpha\circ\Phi_\alpha(x)-x\Vert\to 0$.
+Hence $(\widetilde\psi_\alpha\circ\Phi_\alpha)_{\alpha\in\mathcal{D}}\to\mathrm{id}_V$ in the point-norm topology, and $V$ is nuclear.
+\end{proof}
+
+\begin{definition}[Approximately nuclear]\label{def:approx-nuclear}
+An operator space $V$ is \emph{approximately nuclear} if for every
+finite-dimensional subspace $E\subseteq V$ and every $\varepsilon>0$,
+there exist $n\in\mathbb N$ and completely bounded maps
+$\varphi:E\to M_n$, $\psi:M_n\to V$ such that
+\[
+\Vert\psi\circ\varphi-\iota_E\Vert_{cb}<\varepsilon,\qquad
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\varepsilon.
+\]
+\end{definition}
+
+\begin{theorem}\label{lem:nuclear-local-approx}
+An operator space $V$ is nuclear if and only if $V$ is approximately
+nuclear.
+\end{theorem}
+
+\begin{proof}
+If $V$ is nuclear, we obtain approximate nuclearity immediately by Lemma~\ref{lem:nuclear-exact-local}.
+
+Conversely, we assume that $V$ is approximately nuclear.
+Let $E\subseteq V$ be finite-dimensional and let $\varepsilon>0$. Let
+$k$ be the constant from Lemma~\ref{lem:finite-factor}. We choose
+$\alpha>0$ such that
+\[
+\bigl(1+\alpha\bigr)+k\alpha<1+\varepsilon.
+\]
+By Definition~\ref{def:approx-nuclear}, there are $n\in\mathbb N$ and
+completely bounded maps $\varphi_0:E\to M_n$, $\psi_0:M_n\to V$ such that
+\[
+\Vert\psi_0\circ\varphi_0-\iota_E\Vert_{cb}<\alpha,\qquad
+\Vert\varphi_0\Vert_{cb}\Vert\psi_0\Vert_{cb}<1+\alpha.
+\]
+We define
+\[
+R=\iota_E-\psi_0\circ\varphi_0:E\to V.
+\]
+Then $\Vert R\Vert_{cb}<\alpha$.
+
+We apply Lemma~\ref{lem:finite-factor} to $R$. Hence there exist $m\in\mathbb N$ and completely bounded maps
+$s:E\to M_m$, $t:M_m\to V$ such that $R=t\circ s$ and
+\[
+\Vert s\Vert_{cb}\Vert t\Vert_{cb}<k\alpha.
+\]
+We define completely bounded maps $\varphi:E\to M_{n+m}$ and $\psi:M_{n+m}\to V$ by
+\[
+\varphi(x) = \begin{bmatrix} \varphi_0(x) & 0 \\ 0 & s(x) \end{bmatrix},
+\qquad
+\psi\left( \begin{bmatrix} y_{11} & y_{12} \\ y_{21} & y_{22} \end{bmatrix} \right)
+= \psi_0(y_{11}) + t(y_{22}).
+\]
+Then $\psi\circ\varphi = \psi_0\circ\varphi_0 + t\circ s = \iota_E$, and
+\[
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}
+\le \Vert\varphi_0\Vert_{cb}\Vert\psi_0\Vert_{cb} + \Vert s\Vert_{cb}\Vert t\Vert_{cb}
+<(1+\alpha)+k\alpha<1+\varepsilon.
+\]
+Thus $V$ is nuclear by Lemma~\ref{lem:nuclear-exact-local}.
+\end{proof}
+
+\section{The dual case}\label{sec:dual}
+
+\subsection{Weak$^{*}$ locally reflexive}
+
+\begin{definition}[Weak$^{*}$ locally reflexive]\label{def:weak-star-local-reflexivity}
+Let $V=(V_*)^*$ be a dual operator space. We say that $V$ is
+\emph{weak$^{*}$ locally reflexive} if for every finite-dimensional
+subspace $E\subseteq V^{**}$, every finite-dimensional subspace
+$F\subseteq V_*$, and every $\varepsilon>0$, there is a completely
+boun\-ded map $T:E\to V$ such that $\Vert T\Vert_{cb}<1+\varepsilon$
+and
+\[
+\langle T(x),\omega\rangle=\langle x,\omega\rangle,
+\qquad x\in E,\ \omega\in F.
+\]
+\end{definition}
+
+\begin{definition}[Approximately weak$^{*}$ locally reflexive]\label{def:approx-weak-star-local-reflexivity}
+Let $V=(V_*)^*$ be a dual operator space. We say that $V$ is
+\emph{approximately weak$^{*}$ locally reflexive} if for every
+finite-dimensional subspace $E\subseteq V^{**}$, every
+finite-dimensional subspace $F\subseteq V_*$, and every
+$\varepsilon>0$, there is a completely bounded map $T:E\to V$ such that
+$\Vert T\Vert_{cb}<1+\varepsilon$ and
+\[
+|\langle T(x)-x,\omega\rangle|
+\le\varepsilon\Vert x\Vert\,\Vert\omega\Vert,
+\qquad x\in E,\ \omega\in F.
+\]
+\end{definition}
+
+\begin{theorem}\label{thm:approx-weak-star-local-reflexivity}
+Let $V=(V_*)^*$ be a dual operator space. Then $V$ is weak$^{*}$
+locally reflexive if and only if $V$ is approximately weak$^{*}$
+locally reflexive.
+\end{theorem}
+
+\begin{proof}
+Weak$^{*}$ local reflexivity clearly implies approximate weak$^{*}$ local reflexivity.
+
+Conversely, suppose that $V$ is
+approximately weak$^{*}$ locally reflexive. Let $E\subseteq V^{**}$ and
+$F\subseteq V_*$ be finite-dimensional, and let $\varepsilon>0$. If
+$F=\{0\}$, the result follows directly from the approximate condition.
+
+Assume $F\ne\{0\}$. Let $P:V\to F^*$ be $P(v)(\omega)=\langle v,\omega\rangle$
+for $v\in V$, $\omega\in F$. Since $\dim F<\infty$, $P$ maps onto $F^*$, so
+there exists a linear map $L:F^*\to V$ with $P\circ L=\mathrm{id}_{F^*}$.
+We define $c=\Vert L\Vert_{cb}$.
+
+The space $\mathcal{CB}(E,F^*)$ is finite-dimensional. For
+$u\in\mathcal{CB}(E,F^*)$, we define
+\[
+\Vert u\Vert=\sup\{|\langle u(x),\omega\rangle|:\ x\in E,\ \Vert x\Vert\le 1,\ \omega\in F,\ \Vert\omega\Vert\le 1\},
+\]
+and let $\Vert u\Vert_{cb}$ be the completely bounded norm. By
+\cite[Corollary 2.2.4]{ER00}, there is a constant $k>0$ such that
+\[
+\Vert u\Vert_{cb}\le k\Vert u\Vert
+\]
+for all $u\in\mathcal{CB}(E,F^*)$.
+Choose
+\[
+\delta<\frac{\varepsilon}{2ck}.
+\]
+By Definition~\ref{def:approx-weak-star-local-reflexivity} with
+$\eta=\min\{\varepsilon/2,\delta\}$, there exists a completely bounded map
+$T_0:E\to V$ such that
+\[
+\Vert T_0\Vert_{cb}<1+\frac{\varepsilon}{2}
+\]
+and
+\[
+|\langle T_0(x)-x,\omega\rangle|
+\le\delta\Vert x\Vert\,\Vert\omega\Vert,
+\qquad x\in E,\ \omega\in F.
+\]
+Let $Q:E\to F^*$ be given by
+\[
+Q(x)(\omega)=\langle x,\omega\rangle,\qquad x\in E,\ \omega\in F,
+\]
+and define $D=Q-P\circ T_0$.
+For every $x\in E$ and $\omega\in F$,
+\[
+D(x)(\omega)=(Q-P\circ T_0)(x)(\omega)
+=\langle x,\omega\rangle-\langle T_0(x),\omega\rangle
+=\langle x-T_0(x),\omega\rangle,
+\]
+The preceding inequality gives $\Vert D\Vert\le\delta$, and hence
+\[
+\Vert D\Vert_{cb}\le k\delta.
+\]
+Define
+\[
+T=T_0+L\circ D:E\to V.
+\]
+Then
+\[
+\Vert T\Vert_{cb}
+\le\Vert T_0\Vert_{cb}+\Vert L\Vert_{cb}\Vert D\Vert_{cb}
+<1+\frac{\varepsilon}{2}+ck\delta<1+\varepsilon,
+\]
+and for $x\in E$, $\omega\in F$,
+\[
+\langle T(x),\omega\rangle
+=P(T(x))(\omega)
+=Q(x)(\omega)
+=\langle x,\omega\rangle .
+\]
+Thus $T$ satisfies Definition~\ref{def:weak-star-local-reflexivity}.
+\end{proof}
+
+\subsection{Weak$^{*}$ exactness}
+
+\begin{definition}[Weak$^{*}$ exactness]\label{def:weak-star}
+Let $V=(V_*)^*$ be a dual operator space. We say that $V$ is
+\emph{weak$^{*}$ exact} if for any finite-dimensional subspaces
+$E\subseteq V$, $F\subseteq V_*$, and any $\varepsilon>0$, there exist
+a subspace $S\subseteq M_n$ and completely bounded mappings
+$\varphi:E\to S$, $\psi:S\to V$ such that
+$\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\varepsilon$ and
+\[
+\langle\psi\circ\varphi(x),\,\omega\rangle=\langle x,\,\omega\rangle,
+\qquad x\in E,\ \omega\in F.
+\]
+\end{definition}
+
+\begin{definition}[Approximately weak$^{*}$ exact]\label{def:approx-weak-star}
+Let $V=(V_*)^*$ be a dual operator space. We say that $V$ is
+\emph{approximately weak$^{*}$ exact} if for any finite-dimensional
+subspaces $E\subseteq V$, $F\subseteq V_*$, and any $\varepsilon>0$,
+there exist a subspace $S\subseteq M_n$ and completely bounded
+mappings $\varphi:E\to S$, $\psi:S\to V$ such that
+$\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\varepsilon$ and
+\[
+|\langle\psi\circ\varphi(x)-x,\,\omega\rangle|
+\le\varepsilon\Vert x\Vert\,\Vert\omega\Vert,
+\qquad x\in E,\ \omega\in F.
+\]
+\end{definition}
+
+\begin{lemma}\label{lem:sum-ex}
+Let $E$ be a finite-dimensional operator space and let $T_1,T_2:E\to V$
+be linear maps. Suppose that for each $i\in\{1,2\}$ there
+exist a subspace $S_i\subseteq M_{n_i}$ and completely bounded mappings
+$\varphi_i:E\to S_i$, $\psi_i:S_i\to V$ such that
+$T_i=\psi_i\circ\varphi_i$ and
+$\Vert\varphi_i\Vert_{cb}\Vert\psi_i\Vert_{cb}<\lambda_i$. Then there
+exist a subspace $S\subseteq M_{n_1+n_2}$ and completely bounded
+mappings $\varphi:E\to S$, $\psi:S\to V$ such that
+$T_1+T_2=\psi\circ\varphi$ and
+$\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<\lambda_1+\lambda_2$.
+\end{lemma}
+
+\begin{proof}
+If $\Vert\varphi_i\Vert_{cb}>0$, we replace $\varphi_i$ and $\psi_i$ by
+suitable multiples so that $\Vert\varphi_i\Vert_{cb}=1$ and
+$\Vert\psi_i\Vert_{cb}<\lambda_i$. If $\Vert\varphi_i\Vert_{cb}=0$, then
+$T_i=0$. We identify $S_1\oplus_\infty S_2$ with a
+subspace of $M_{n_1+n_2}$ and define
+\[
+\varphi(x)=(\varphi_1(x),\varphi_2(x)),
+\qquad
+\psi(s_1,s_2)=\psi_1(s_1)+\psi_2(s_2).
+\]
+Then we have $T_1+T_2=\psi\circ\varphi$. Moreover,
+$\Vert\varphi\Vert_{cb}\le 1$ and
+$\Vert\psi\Vert_{cb}\le\Vert\psi_1\Vert_{cb}+\Vert\psi_2\Vert_{cb}$, so
+\[
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}
+<\lambda_1+\lambda_2.
+\]
+\end{proof}
+
+\begin{theorem}\label{thm:weak-star}
+Let $V=(V_*)^*$ be a dual operator space. Then $V$ is weak$^{*}$ exact
+if and only if $V$ is approximately weak$^{*}$ exact.
+\end{theorem}
+
+\begin{proof}
+Weak$^{*}$ exactness implies approximate weak$^{*}$ exactness.
+
+Conversely, suppose that $V$ is approximately weak$^{*}$
+exact, and let $E\subseteq V$, $F\subseteq V_*$ be finite-dimensional
+subspaces and $\varepsilon>0$. We build a subspace
+$S\subseteq M_m$ for some $m$ and completely bounded mappings
+$\varphi:E\to S$ and $\psi:S\to V$ such that
+\[
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\varepsilon,
+\qquad
+\langle\psi\circ\varphi(x),\omega\rangle=\langle x,\omega\rangle,
+\quad x\in E,\ \omega\in F.
+\]
+
+Let $P:V\to F^*$ be the restriction $P(v)(\omega)=\langle v,\omega\rangle$.
+Since the inclusion $F\hookrightarrow V_*$ is a complete isometry, its
+adjoint $P$ is a complete quotient mapping. Since $F^*$ is finite-dimensional, there is a completely bounded map
+$L:F^*\to V$ such that $P\circ L=\mathrm{id}_{F^*}$, and let $c=\Vert L\Vert_{cb}$.
+
+The space $\mathcal{CB}(E,F^*)$ is finite-dimensional. For
+$T\in\mathcal{CB}(E,F^*)$,
+\[
+\Vert T\Vert=\sup\{|\langle T(x),\omega\rangle|:
+\Vert x\Vert\le 1,\ \omega\in F,\ \Vert\omega\Vert\le 1\}.
+\]
+By \cite[Corollary 2.2.4]{ER00},
+there is a constant $k>0$, depending only on $\dim E$ and $\dim F$,
+such that $\Vert T\Vert_{cb}\le k\Vert T\Vert$ for all
+$T\in\mathcal{CB}(E,F^*)$.
+
+Since $F^*$ is finite-dimensional, $d_{ex}(F^*)<\infty$ by
+\cite[\S 14.4]{ER00}. Fix
+$\lambda>d_{ex}(F^*)$ and a complete linear isomorphism $j:F^*\to S_1$
+with $S_1\subseteq M_n$ and
+$\Vert j\Vert_{cb}\Vert j^{-1}\Vert_{cb}<\lambda$. For any
+$T\in\mathcal{CB}(E,F^*)$, the map $L\circ T$ factors through $S_1$ as
+\[
+E\xrightarrow{j\circ T}S_1\xrightarrow{L\circ j^{-1}}V,
+\]
+We define $\varphi_T=j\circ T:E\to S_1$ and $\psi_T=L\circ j^{-1}:S_1\to V$.
+Then $L\circ T=\psi_T\circ\varphi_T$, and
+\begin{equation}\label{eq:exLcomp}
+\Vert\varphi_T\Vert_{cb}\Vert\psi_T\Vert_{cb}
+\le\Vert L\Vert_{cb}\Vert j\Vert_{cb}\Vert j^{-1}\Vert_{cb}\Vert T\Vert_{cb}
+\le c\lambda\Vert T\Vert_{cb}.
+\end{equation}
+
+We define $\delta=\varepsilon/(2c\lambda k)$. Here $k>0$ as above,
+$\lambda>0$, and $c=\Vert L\Vert_{cb}>0$ whenever $\dim F^*\ge 1$, because
+$\Vert\mathrm{id}_{F^*}\Vert_{cb}=1\le c\,\Vert P\Vert_{cb}$.
+(If $F=\{0\}$, this case is immediate.) Now apply approximate
+weak$^{*}$ exactness with $\varepsilon$ replaced by $\min\{\varepsilon/2,\delta\}$:
+there exist a subspace $S_0\subseteq M_m$ and completely bounded
+mappings $\varphi_0:E\to S_0$, $\psi_0:S_0\to V$ with
+\[
+\Vert\varphi_0\Vert_{cb}\Vert\psi_0\Vert_{cb}<1+\frac{\varepsilon}{2}
+\]
+and
+\[
+|\langle\psi_0\circ\varphi_0(x)-x,\omega\rangle|
+\le\delta\Vert x\Vert\Vert\omega\Vert,
+\qquad x\in E,\ \omega\in F.
+\]
+The displayed inequality says
+$\Vert P\circ\psi_0\circ\varphi_0-P\circ\iota_E\Vert\le\delta$, and so
+\[
+\Vert P\circ\psi_0\circ\varphi_0-P\circ\iota_E\Vert_{cb}\le k\delta
+=\frac{\varepsilon}{2c\lambda}.
+\]
+We define $D=P\circ\iota_E-P\circ\psi_0\circ\varphi_0$ and $\widetilde D=L\circ D:E\to V$.
+Then $P\circ\widetilde D=D$. Taking $T=D$ in the factorization $L\circ T=\psi_T\circ\varphi_T$ above, we obtain
+$\varphi_D=j\circ D$, $\psi_D=L\circ j^{-1}$, and $\widetilde D=\psi_D\circ\varphi_D$.
+By \eqref{eq:exLcomp},
+\[
+\Vert\varphi_D\Vert_{cb}\Vert\psi_D\Vert_{cb}\le c\lambda\Vert D\Vert_{cb}\le\frac{\varepsilon}{2}.
+\]
+Let $\Phi=\psi_0\circ\varphi_0+\widetilde D$. For each $x\in E$,
+\[
+P\circ\Phi(x)=P\circ\psi_0\circ\varphi_0(x)+D(x)=P\circ\iota_E(x),
+\]
+Hence $\langle\Phi(x),\omega\rangle=\langle x,\omega\rangle$ for all $\omega\in F$.
+By Lemma~\ref{lem:sum-ex}, there exist $S\subseteq M_{m+n}$ and
+completely bounded $\varphi:E\to S$, $\psi:S\to V$ such that
+$\psi\circ\varphi=\psi_0\circ\varphi_0+\widetilde D$ and
+\[
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}
+<\Big(1+\frac{\varepsilon}{2}\Big)+\frac{\varepsilon}{2}=1+\varepsilon.
+\]
+Since $\Phi=\psi_0\circ\varphi_0+\widetilde D=\psi\circ\varphi$, we have verified
+Definition~\ref{def:weak-star}. Hence $V$ is weak$^{*}$ exact.
+\end{proof}
+
+\subsection{Weak$^{*}$ nuclear}
+
+\begin{definition}[Weak$^{*}$ nuclear]\label{def:weak-star-nuclear}
+Let $V=(V_*)^*$ be a dual operator space. We say that $V$ is
+\emph{weak$^{*}$ nuclear} if for every finite-dimensional subspace
+$E\subseteq V$, every finite-dimensional subspace $F\subseteq V_*$,
+and every $\varepsilon>0$, there exist $n\in\mathbb N$ and completely
+bounded maps $\varphi:E\to M_n$, $\psi:M_n\to V$ such that
+\[
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\varepsilon
+\]
+and
+\[
+\langle\psi\circ\varphi(x),\omega\rangle
+=\langle x,\omega\rangle,\qquad x\in E,\ \omega\in F.
+\]
+\end{definition}
+
+\begin{definition}[Approximately weak$^{*}$ nuclear]\label{def:approx-weak-star-nuclear}
+Let $V=(V_*)^*$ be a dual operator space. We say that $V$ is
+\emph{approximately weak$^{*}$ nuclear} if for every finite-dimensional
+subspace $E\subseteq V$, every finite-dimensional subspace
+$F\subseteq V_*$, and every $\varepsilon>0$, there exist
+$n\in\mathbb N$ and completely bounded maps $\varphi:E\to M_n$,
+$\psi:M_n\to V$ such that
+\[
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb}<1+\varepsilon
+\]
+and
+\[
+|\langle\psi\circ\varphi(x)-x,\omega\rangle|
+\le\varepsilon\Vert x\Vert\,\Vert\omega\Vert,
+\qquad x\in E,\ \omega\in F.
+\]
+\end{definition}
+
+\begin{theorem}\label{thm:approx-weak-star-nuclear}
+Let $V=(V_*)^*$ be a dual operator space. Then $V$ is weak$^{*}$
+nuclear if and only if $V$ is approximately weak$^{*}$ nuclear.
+\end{theorem}
+
+\begin{proof}
+Weak$^{*}$ nuclearity clearly implies approximate weak$^{*}$
+nuclearity.
+
+Conversely, assume that $V$ is approximately weak$^{*}$ nuclear. Let
+$E\subseteq V$ and $F\subseteq V_*$ be finite-dimensional, and let
+$\varepsilon>0$. If $F=\{0\}$, the conclusion follows directly. Assume
+$F\ne\{0\}$.
+
+Let $k$ be the constant from Lemma~\ref{lem:finite-factor}. Let
+$P:V\to F^*$ be given by $P(v)(\omega)=\langle v,\omega\rangle$.
+Choose $L:F^*\to V$ with $P\circ L=\mathrm{id}_{F^*}$ and put
+$h=\Vert L\Vert_{cb}$. Since $\mathcal{CB}(E,F^*)$ is finite-dimensional,
+for $u\in\mathcal{CB}(E,F^*)$, we write $\Vert u\Vert$ for the operator norm of
+$u:E\to F^*$ and $\Vert u\Vert_{cb}$ for the completely bounded norm. By
+\cite[Corollary 2.2.4]{ER00} there is $\ell>0$ such that
+\[
+\Vert u\Vert_{cb}\le \ell\Vert u\Vert
+\]
+for all $u\in\mathcal{CB}(E,F^*)$.
+We choose $\delta>0$ such that
+\[
+kh\ell\delta<\frac{\varepsilon}{2}.
+\]
+We apply Definition~\ref{def:approx-weak-star-nuclear} with
+$\eta=\min\{\varepsilon/2,\delta\}$. Hence there exist $n\in\mathbb N$ and
+completely bounded maps $\varphi_0:E\to M_n$, $\psi_0:M_n\to V$ such
+that
+\[
+\Vert\varphi_0\Vert_{cb}\Vert\psi_0\Vert_{cb}<1+\frac{\varepsilon}{2}
+\]
+and
+\[
+|\langle\psi_0\circ\varphi_0(x)-x,\omega\rangle|
+\le\delta\Vert x\Vert\,\Vert\omega\Vert,
+\qquad x\in E,\ \omega\in F.
+\]
+Let $Q:E\to F^*$ be the restriction map
+$Q(x)(\omega)=\langle x,\omega\rangle$, and define
+\[
+D=Q-P\circ\psi_0\circ\varphi_0:E\to F^*.
+\]
+For $x\in E$ and $\omega\in F$ we compute
+\[
+D(x)(\omega)=\langle x,\omega\rangle-\langle\psi_0\circ\varphi_0(x),\omega\rangle
+=\langle x-\psi_0\circ\varphi_0(x),\omega\rangle,
+\]
+so $|D(x)(\omega)|\le \delta\Vert x\Vert\,\Vert\omega\Vert$ by the preceding inequality. Hence $\Vert D\Vert\le \delta$, and therefore $\Vert D\Vert_{cb}\le \ell\delta$.
+We put $R=L\circ D:E\to V$. By Lemma~\ref{lem:finite-factor}, there exist $m\in\mathbb N$ and completely bounded maps $s:E\to M_m$, $t:M_m\to V$ such that $R=t\circ s$ and
+\[
+\Vert s\Vert_{cb}\Vert t\Vert_{cb}
+\le k\Vert R\Vert_{cb}
+\le kh\ell\delta<\frac{\varepsilon}{2}.
+\]
+We define completely bounded maps $\varphi:E\to M_{n+m}$ and $\psi:M_{n+m}\to V$ by
+\[
+\varphi(x) = \begin{bmatrix} \varphi_0(x) & 0 \\ 0 & s(x) \end{bmatrix},
+\qquad
+\psi\left( \begin{bmatrix} y_{11} & y_{12} \\ y_{21} & y_{22} \end{bmatrix} \right)
+= \psi_0(y_{11}) + t(y_{22}).
+\]
+\[
+\psi\circ\varphi = \psi_0\circ\varphi_0 + t\circ s = \psi_0\circ\varphi_0+R.
+\]
+Then
+\[
+\Vert\varphi\Vert_{cb}\Vert\psi\Vert_{cb} 
+\le \Vert\varphi_0\Vert_{cb}\Vert\psi_0\Vert_{cb} + \Vert s\Vert_{cb}\Vert t\Vert_{cb}
+< 1+\varepsilon.
+\]
+Finally,
+\[
+P(\psi\circ\varphi(x))
+=P(\psi_0\circ\varphi_0(x))+D(x)
+=Q(x),
+\]
+and hence
+\[
+\langle\psi\circ\varphi(x),\omega\rangle
+=\langle x,\omega\rangle,\qquad x\in E,\ \omega\in F.
+\]
+Thus $V$ is weak$^{*}$ nuclear.
+\end{proof}
+
+\begin{thebibliography}{10}
+
+\bibitem{BP}
+D. Blecher and V. Paulsen, Tensor products of operator spaces. \emph{J. Funct. Anal.}, \textbf{99} (1991), 262--292.
+
+\bibitem{CE76}
+M.-D. Choi and E.\,G. Effros, Separable nuclear $C^*$-algebras and injectivity. \emph{Duke Math. J.}, \textbf{43} (1976), 309--322.
+
+\bibitem{DR}
+Z. Dong and Z.-J. Ruan, Weak$^{*}$ exactness for dual operator spaces. \emph{J. Funct. Anal.}, \textbf{253} (2007), 373--397.
+
+\bibitem{EOR}
+E.\,G. Effros, N. Ozawa, and Z.-J. Ruan, On injectivity and nuclearity for operator spaces. \emph{Duke Math. J.}, \textbf{110} (2001), 489--521.
+
+\bibitem{ER00}
+E.\,G. Effros and Z.-J. Ruan, \emph{Operator Spaces}, London Math. Soc. Monographs (N.\,S.), vol.~23, Oxford Univ. Press, New York, 2000.
+
+\bibitem{Gr55}
+A. Grothendieck, \emph{Produits tensoriels topologiques et espaces nucl\'eaires}. Mem. Amer. Math. Soc. No. 16, American Mathematical Society, Providence, RI, 1955.
+
+\bibitem{Ki93}
+E. Kirchberg, On non-semisplit extensions, tensor products and exactness of group $C^*$-algebras. \emph{Invent. Math.}, \textbf{112} (1993), 449--489.
+
+\bibitem{Pi92}
+G. Pisier, Exact operator spaces. Recent advances in operator algebras, \emph{Ast\'erisque}, \textbf{232} (1995), 159--186.
+
+\bibitem{Pi03}
+G. Pisier, \emph{Introduction to Operator Space Theory}, London Math. Soc. Lecture Note Series, 294, Cambridge University Press, Cambridge, 2003.
+
+\bibitem{Ru88}
+Z.-J. Ruan, Subspaces of $C^*$-algebras. \emph{J. Funct. Anal.}, \textbf{76} (1988), 217--230.
+
+\end{thebibliography}
+
+\noindent
+\begin{minipage}{\textwidth}
+\noindent\textbf{Yafei Zhao}\\
+Department of Mathematics\\
+Zhejiang International Studies University\\
+Hangzhou 310023, China\\
+E-mail address: \texttt{yfzhao@zisu.edu.cn}
+
+\medskip
+\noindent\textbf{Zhe Dong}\\
+School of Mathematical Sciences\\
+Zhejiang University\\
+Hangzhou 310058, China\\
+E-mail address: \texttt{dongzhe@zju.edu.cn}
+\end{minipage}
+
+\end{document}

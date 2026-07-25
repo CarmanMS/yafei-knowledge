@@ -1,0 +1,74 @@
+arxiv_id: 1812.09726v3
+generalization_potential: medium
+hidden_assumptions:
+- '发现隐含假设信号: ''it is easy to see'''
+- '发现隐含假设信号: ''trivially'''
+- '发现隐含假设信号: ''it follows from'''
+main_theorems:
+- content: 'Theorem 1.1 (Operator space GT). Let A,B be C∗-algebras and let Φ : A×B
+    →C be a bilinear form. Then, ∥Φ∥jcb ≤∥Φ∥sym ≤2∥Φ∥jcb. 1.2 Trilinear operator space
+    GT'
+  number: '1.1'
+  type: Theorem
+- content: 'Theorem 1.1 (Operator space GT). Let A,B be C∗-algebras and let Φ : A×B
+    →C be a bilinear form. Then, ∥Φ∥jcb ≤∥Φ∥sym ≤2∥Φ∥jcb. 1.2 Trilinear operator space
+    GT'
+  number: '1.1'
+  type: Theorem
+- content: 'A natural question is whether Theorem 1.1 generalizes to trilinear forms.
+    In particular, Pisier [21, Problem 21.3] asked the following: Let A1, A2, A3 be
+    C∗-algebras and let S3 denote the permutation '
+  number: '1.1'
+  type: Theorem
+- content: 'A natural question is whether Theorem 1.1 generalizes to trilinear forms.
+    In particular, Pisier [21, Problem 21.3] asked the following: Let A1, A2, A3 be
+    C∗-algebras and let S3 denote the permutation '
+  number: '1.1'
+  type: Theorem
+- content: 'Theorem 1.2. There exist absolute constants C > 0 and c > 0 such that
+    the following holds. For every n ∈N, there exists a trilinear form Φ : ℓn ∞×ℓn
+    ∞×ℓn ∞→C such that ∥Φ∥sym ≥Cnc∥Φ∥jcb. Other triline'
+  number: '1.2'
+  type: Theorem
+proof_issues:
+- description: 证明可能不完整（缺少结束标记）
+  location: Corollary 2.9
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Corollary 2.9
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.10
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.10
+  type: incomplete_proof
+- context: "N ∥eΦd∥, where eΦd : Md(A)×Md(B) →Md2 is given by \x10 ∑ i ai ⊗Xi,∑ j\
+    \ bj ⊗Yj \x11 7→∑ i,j Φ(ai,bj)Xi ⊗Yj. It is easy to see that ∥Φ∥jcb ≤∥Φ∥cb (consider\
+    \ the"
+  description: '发现隐含假设信号: ''it is easy to see'''
+  signal: it is easy to see
+  type: hidden_assumption_signal
+- context: f0(x)Id⊗Id⊗Id A1(x) = X(x)⊗Id⊗Id A2(x) = Id⊗Y(x)⊗Id A3(x) = Id⊗Id⊗Z(x).
+    Then, the statement follows trivially from Lemma 2.5 and noting that the facto
+  description: '发现隐含假设信号: ''trivially'''
+  signal: trivially
+  type: hidden_assumption_signal
+- context: ' It is easy to see that ∥Φ∥jcb ≤∥Φ∥cb (consider the operators Xi⊗Id and
+    Id⊗Yj when computing ∥Φd∥). It follows from Grothendieck’s theorem that if A,B'
+  description: '发现隐含假设信号: ''it follows from'''
+  signal: it follows from
+  type: hidden_assumption_signal
+- description: 定理可能引用自身
+  location: Theorem 1.1
+  type: potential_circular
+- description: 定理可能引用自身
+  location: Theorem 1.1
+  type: potential_circular
+- description: 定理可能引用自身
+  location: Theorem 1.1
+  type: potential_circular
+recommendation: 发现多个潜在问题，建议仔细审查证明 | 存在隐含假设信号，需验证假设必要性
+relation_to_existing: []
+summary: 共 90 个定理, 97 个潜在问题, 可推广性 medium
+title: Failure of the trilinear operator space Grothendieck theorem

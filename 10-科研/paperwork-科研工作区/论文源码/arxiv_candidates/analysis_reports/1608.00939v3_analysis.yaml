@@ -1,0 +1,66 @@
+arxiv_id: 1608.00939v3
+generalization_potential: low
+hidden_assumptions:
+- '发现隐含假设信号: ''we may assume'''
+- '发现隐含假设信号: ''it is clear that'''
+- '发现隐含假设信号: ''trivially'''
+- '发现隐含假设信号: ''similar to'''
+main_theorems:
+- content: of Ruan’s Theorem (Theorem 1.4 below), which characterizes them up to complete
+    isometry. Operator systems (unital self-adjoint operator spaces), on the other
+  number: '1.4'
+  type: Theorem
+- content: of Ruan’s Theorem (Theorem 1.4 below), which characterizes them up to complete
+    isometry. Operator systems (unital self-adjoint operator spaces), on the other
+  number: '1.4'
+  type: Theorem
+- content: hand, have been studied in the context of the Choi-Eﬀros Theorem (Theorem
+    1.2 below) which characterizes them up to unital complete order isomorphism. Since
+    the norm structure of an operator system is
+  number: '1.2'
+  type: Theorem
+- content: hand, have been studied in the context of the Choi-Eﬀros Theorem (Theorem
+    1.2 below) which characterizes them up to unital complete order isomorphism. Since
+    the norm structure of an operator system is
+  number: '1.2'
+  type: Theorem
+- content: spaces in terms of matrix gauges (Theorem 4.8). Concretely, we deﬁne the
+    gauge of an operator T ∈B(H) to be ν(T ) = ∥Re(T )+∥, where Re(T )+ is the positive
+    part
+  number: '4.8'
+  type: Theorem
+proof_issues:
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.3
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.3
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.6
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.6
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Proposition 3.3
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Proposition 3.3
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.8
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.8
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.3
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 2.3
+  type: incomplete_proof
+recommendation: 发现多个潜在问题，建议仔细审查证明 | 存在隐含假设信号，需验证假设必要性
+relation_to_existing: []
+summary: 共 170 个定理, 186 个潜在问题, 可推广性 low
+title: Characterizations of ordered operator spaces

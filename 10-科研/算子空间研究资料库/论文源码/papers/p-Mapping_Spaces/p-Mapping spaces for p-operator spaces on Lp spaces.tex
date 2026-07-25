@@ -1,0 +1,1324 @@
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  tex file for Illinois Journal of Mathematics
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% File p-Mapping spaces for p-operator spaces on $L_{p}$ spaces
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Topmatter
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[draft]{amsart}
+
+
+\setlength{\textheight}{43pc} \setlength{\textwidth}{28pc}
+
+%% packages
+
+\usepackage{url}
+\usepackage{amscd}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath,kuvio}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Theorem declarations
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\def\h{{\cal H}}
+\def\r{{\cal R}}
+\def\k{{\cal K}}
+\def\a{{\cal A}}
+\def\b{{\cal B}}
+\def\i{{\cal I}}
+\def\n{{\cal N}}
+\def\m{{\cal M}}
+\def\bh{{\cal B(H)}}
+\def\th{{\cal T(H)}}
+
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\ck{\check{\otimes}}
+\def\ha{\hat{\otimes}}
+\def\hh{\stackrel{h}{\otimes}}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+
+
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+
+
+
+
+
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newtheorem{example}{Example}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%  Topmatter
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\title{p-Mapping spaces for p-operator spaces on $L_{p}$ spaces}
+
+\author{Y.F. ZHAO}
+
+\address{Department of Mathematics\\
+Zhejiang University\\
+Hangzhou
+\hbox{\rm 310027}\\
+P.R.China}
+
+\email{zhaoyafei\_{}zju@163.com}
+\author{Z. DONG}
+
+\address{Department of Mathematics\\
+Zhejiang University\\
+Hangzhou
+\hbox{\rm 310027}\\
+P.R.China}
+
+\email{dongzhe@zju.edu.cn}
+
+\thanks{Partially supported
+by the National Natural Science Foundation of China (No.11271321)
+and the Fundamental Research Funds for the Central Universities}
+
+\subjclass[2000]{46L06, 46L07}
+
+
+
+
+
+\begin{abstract}
+In this paper, we introduce p-mapping spaces for p-operator spaces
+on $L_{p}$ spaces, which can be regarded as p-generalization of
+mapping spaces for operator spaces. We then apply p-mapping spaces
+to study the p-local reflexivity for p-operator spaces on $L_{p}$
+spaces.
+\end{abstract}
+
+\maketitle
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Macros
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand\sfrac[2]{{#1/#2}}
+
+\newcommand\cont{\operatorname{cont}}
+\newcommand\diff{\operatorname{diff}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+\section{Introduction}
+\hskip\parindent
+Throughout this writing, we always assume
+$1<p<\infty$ unless stated otherwise. Given $p$, its conjugate
+exponent is denoted by $p'$ so that $1/p + 1/p'=1$. Some fundamental
+results (p-completely bounded maps, p-Haagerup and p-projective
+tensor products) for p-operator spaces have been studied by Pisier
+\cite{Pi}, Le Merdy \cite{LeM}, and Daws \cite{Da}. In \cite{An},
+the p-injective tensor product was introduced for p-operator spaces,
+and various properties related to this tensor product were studied,
+including the p-approximation property for p-operator spaces on
+$L_{p}$ spaces. The p-operator space tensor products are crucial in
+this paper.
+
+
+In Section 2, we recall some basic notations and properties of
+p-operator spaces developed by Le Merdy \cite{LeM} and Daws
+\cite{Da}. Obviously, certain operator space properties may fail for
+general p-operator spaces. For instance, there is non-existence of
+the corresponding Arveson-Wittstock-Hahn-Banach theorem for
+p-completely bounded maps (see Lee \cite{Le3}). The p-Haagerup
+tensor product for p-operator spaces is not injective anymore (see
+Le Merdy \cite{LeM}).
+
+
+ The theory of mapping spaces for operator spaces arose from \cite{ER1}, \cite{ER2},
+\cite{ER3}, \cite{EJR} and \cite{ER4}. The most successful
+application of mapping spaces in operator spaces is to show that the
+dual of every C$^{*}$-algebra is locally reflexive in \cite{EJR}. We
+first in Theorem~\ref{Theorem 3.4} introduce a natural isometry
+$T_{n}(V)\cong T_{n}\stackrel{\wedge_{p}}{\otimes}V$. The analysis
+of p-completely 1-summing mappings rests upon a careful study of
+$T_{_{n}}(V)$. Here we respectively explore the p-completely nuclear
+mappings in Section 3, the p-completely integral mappings in Section
+4 and the p-completely 1-summing and $\infty$-summing mappings in
+Section 5, for p-operator spaces on $L_{p}$ spaces. In Section 6, we
+then apply these p-mapping spaces to the study of the p-local
+reflexivity for p-operator spaces on $L_{p}$ spaces. We prove in
+Theorem~\ref{Theorem 6.2} the equivalence with the isometric
+conditions. However, due to the lack of the corresponding
+Arveson-Wittstock-Hahn-Banach theorem for p-completely bounded maps,
+it is not clear whether this is true for the p-completely isometric
+conditions. Finally, we end the Section by an observation on
+p-completely 1-summing and $\infty$-summing mappings in the
+condition of the p-local reflexivity.
+
+
+%%%%%%%%%%%%%%%
+
+
+
+
+\section{p-Operator spaces}
+Let $1<p<\infty$. A p-operator space is a Banach
+space $V$ together with a matrix norm, i.e. a norm $\pa
+\cdot\pa_{n}$ on each matrix space $M_{n}(V)$, which satisfies the
+following two conditions
+
+
+ $\mathcal {D}_{\infty}$:$\pa x\oplus y\pa_{n+m}= max\{\pa x\pa_{n},\pa y\pa_{m}\}$
+  for $x\in M_{n}(V)$ and $y\in M_{m}(V)$,
+
+
+ $\mathcal {M}_{p}:$
+ $\pa \alpha x\beta\pa_{n}\leq\pa \alpha\pa \pa x\pa_{n}\pa \beta\pa$  for $x\in M_{n}(V)$
+ and $\alpha, \beta\in M_{n}= B(l^{n}_{p})$.
+
+
+When $V$ is a p-operator subspace of some $B(L_{p}(\mu))$, then we
+say that $V$ is a p-operator space on $L_{p}$ space. Unlike operator
+spaces, there exists a p-operator space $V$ such that the inclusion
+$\kappa_{V}:V\rightarrow V^{**}$ is not p-completely isometric (see
+Daws \cite{Da}). By Proposition 4.9 in \cite{Da}, however,
+$\kappa_{V}$ is a p-complete isometry if and only if $V$ is a
+p-operator space on $L_{p}$ space.
+
+
+In \cite{Da}, Daws defined and studied the p-projective tensor
+product. The p-projective tensor product preserves most of
+properties of operator space projective tensor product. For
+instance, the tensor product of p-complete contractions
+(respectively, p-complete quotients) is again a p-complete
+contraction(respectively, a p-complete quotient). The p-projective
+tensor product is associative, i.e.
+$(V\stackrel{\wedge_{p}}{\otimes}
+W)\stackrel{\wedge_{p}}{\otimes}Z&=&V\stackrel{\wedge_{p}}{\otimes}(W\stackrel{\wedge_{p}}{\otimes}Z)$,
+and commutative, i.e. $V\stackrel{\wedge_{p}}{\otimes}
+W&=&W\stackrel{\wedge_{p}}{\otimes}V$. We also have the p-completely
+isometric identifications
+$$CB_{p}(X\stackrel{\wedge_{p}}{\otimes}Y,Z)&=&CB_{p}(X\times
+Y,Z)&=&CB_{p}(X,CB_{p}(Y,Z)).$$ In
+particular,$$(X\stackrel{\wedge_{p}}{\otimes}
+Y)^{*}=&CB_{p}(X,Y^{*}).$$
+
+
+In \cite{An}, the authors introduced the p-injective tensor product.
+The tensor product of p-complete contractions under the p-injective
+tensor product is again a p-complete contraction. In particular, if
+$V$ and $W$ are p-operator spaces, the bilinear mapping $$V\times
+W\rightarrow V\otimes_{\vee_{p}}W:(v,w)\mapsto v\otimes w$$ is
+p-completely contractive, and thus determines a p-complete
+contraction
+$$\Phi:V\stackrel{\wedge_{p}}{\otimes}W\rightarrow
+V\stackrel{\vee_{p}}{\otimes}W.$$ Let $V,W$ be p-operator spaces on
+$L_{p}$ spaces. It was known from \cite{An} that for each $u \in
+M_{n}(V\otimes W)$, the p-injective tensor norm $\pa
+u\pa_{\vee_{p}}$ can be expressed by
+$$\pa u\pa_{\vee_{p}}=\sup \{\pa(\varphi \otimes
+\psi)_{n}(u)\pa:\varphi\in M_{m}(V^{*})_{1},\psi \in
+M_{k}(W^{*})_{1}, m,k\in \mathbb{N}\}.$$
+ If $V\subseteq
+B(L_{p}(\mu))$, then we have a p-completely isometric isomorphism
+$$M_{n}(V)=M_{n}\stackrel{\vee_{p}}{\otimes}V.$$ Let $V,W$ be
+p-operator spaces on $L_{p}$ spaces, then the canonical inclusion
+$$V^{*}\stackrel{\vee_{p}}{\otimes}W\hookrightarrow CB_{p}(V,W)$$ is a
+p-completely isometric injection. We do not know whether the
+p-injective tensor product is injective. But if all p-operator
+spaces under consideration are on $L_{p}$ spaces, then the
+p-injective tensor product is injective (see \cite{Le2}).
+
+\begin{theorem}\label{Theorem 2.1}
+Suppose that $V,W,$ and $X$ are p-operator spaces. Then the natural
+mappings $$V\otimes_{\wedge_{p}}(W\otimes_{\vee_{p}}X)\rightarrow
+(V\otimes_{\wedge_{p}}W)\otimes_{\vee_{p}}X$$ are p-completely
+contractive.\end{theorem}
+\begin{proof} we let $Z=W\otimes_{\vee_{p}}X$. Given $u\in M_{n}(V\otimes Z)$
+and $\varepsilon >0$, we may assume that $$u = \alpha(v\otimes
+z)\beta=[ \sum  \limits_{i,j,k,l}\alpha_{g,(i,k)}(v_{ij}\otimes
+z_{kl})\beta_{(j,l),h}],$$ where $v\in M_{r}(Z)$, $z\in M_{q}(Z)$,
+$\alpha\in M_{n,r\times q}$, and $\beta \in M_{r\times q,n}$ satisfy
+$$\pa \alpha\pa \pa v\pa \pa z\pa_{\vee_{p}}\pa \beta\pa<\pa
+u\pa_{\wedge_{p}}+\varepsilon.$$ We let $z=[z_{kl}]$, where
+$$z_{kl}=\sum  \limits_{t} w^{(t)}_{kl}\otimes x^{(t)}_{kl},$$ with
+$w^{(t)}_{kl}\in W$ and $x^{(t)}_{kl}\in X$. Then we have$$u=[ \sum
+\limits_{i,j,k,l,t}\alpha_{g,(i,k)}((v_{ij}\otimes
+w^{(t)}_{kl})\otimes x^{(t)}_{kl})\beta_{(j,l),h}].$$
+
+If $\pa v\pa=$0, it is easy see that $$\pa
+u\pa_{V\otimes_{\wedge_{p}}(W\otimes_{\vee_{p}}X)}=\pa
+u\pa_{(V\otimes_{\wedge_{p}}W)\otimes_{\vee_{p}}X}.$$ So here, we
+can assume $\pa v\pa>$0.
+\par
+From Definition 2.5 (see \cite{Le2}),
+\begin{align}
+&\pa u\pa_{(V\otimes\wedge_{p}W)\otimes
+_{\vee_{p}}X}\notag\\&=\sup\{\pa [\sum
+\limits_{i,j,k,l,t}\alpha_{g,(i,k)}e_{st}(v_{ij}\otimes
+w^{(t)}_{kl}) x^{(t)}_{kl}\beta_{(j,l),h}]\pa_{M_{mn}(X)}:\notag
+\\& m\in \mathbb{N},e=[e_{st}]\in
+M_{m}((V\otimes_{\wedge_{p}}W)^{*})_{1}\}\notag
+\end{align}
+\\where $M_{m}((V\otimes_{\wedge_{p}}W)^{*})_{1}$ denotes the closed unit ball
+of
+ $$M_{m}((V\otimes_{\wedge_{p}}W)^{*})=CB_{p}((V\otimes_{\wedge_{p}}W),M_{m}).$$
+If we fix such element $e$, $e$ determines a p-complete contraction
+$$E\in CB_{p}(V,CB_{p}(W,M_{m})),$$ where
+$$E(v_{0})(w_{0})=e(v_{0
+}\otimes w_{0})$$ for any $v_{0}\in V$ and $w_{0}\in W$. Thus, if
+$f_{ij}=E(v_{ij})/\pa v\pa$,then $$f =[f_{ij}]\in
+M_{r}(CB_{p}(W,M_{m}))=CB_{p}(W,M_{r\times m})$$ satisfies $$\pa
+f\pa_{pcb}\leq 1.$$ So we have
+\begin{align}
+ &\pa [\sum
+\limits_{i,j,k,l,t}\alpha_{g,(i,k)}e_{st}(v_{ij}\otimes
+w^{(t)}_{kl})
+x^{(t)}_{kl}\beta_{(j,l),h}]\pa_{M_{mn}(X)}\notag\\&=\pa [\sum
+\limits_{i,j,k,l,t}\alpha_{g,(i,k)}E(v_{ij} )(w^{(t)}_{kl})
+x^{(t)}_{kl}\beta_{(j,l),h}]\pa\notag\\&=\pa [\sum
+\limits_{i,j,k,l}\alpha_{g,(i,k)}(\sum \limits_{t}f_{ij}
+(w^{(t)}_{kl}) x^{(t)}_{kl}\beta_{(j,l),h}]\pa\pa v\pa\notag\\&\leq
+\pa \alpha\pa \pa z\pa_{\vee_{p}}\pa \beta\pa\pa v\pa\notag\\& < \pa
+u\pa_{\wedge_{p}}+\varepsilon.\notag \end{align}
+
+It follows that $$\pa
+u\pa_{(V\otimes_{\wedge_{p}}W)\otimes_{\vee_{p}}X}\leq\pa
+u\pa_{V\otimes_{\wedge_{p}}(W\otimes_{\vee_{p}}X)}.$$ Thus we obtain
+the desired inequality.
+\end{proof}
+
+
+\begin{theorem}\label{Theorem 2.2}
+Let $V,W$, and $X$ be p-operator spaces on $L_{p}$ spaces. Then we
+have the p-completely isometric isomorphisms
+$$V\stackrel{\vee_{p}}{\otimes}W\cong W\stackrel{\vee_{p}}{\otimes}V$$ and
+$$(V\stackrel{\vee_{p}}{\otimes}W)\stackrel{\vee_{p}}{\otimes}X\cong
+V\stackrel{\vee_{p}}{\otimes}(W\stackrel{\vee_{p}}{\otimes}X).$$
+\end{theorem}
+\begin{proof} Given any index set  $I,J$, and $K$, we have the
+natural isometries
+$$(l_{p}(I)\otimes_{p} l_{p}(J))\otimes_{p} l_{p}(K) \cong l_{p}(I)\otimes_{p} (l_{p}(J)\otimes_{p} l_{p}(K))
+$$ and $$l_{p}(I)\otimes_{p} l_{p}(J)\cong l_{p}(J)\otimes_{p} l_{p}(I).$$
+Thus , the results follow from  Proposition 3.3 in \cite{An}.
+\end{proof}
+
+
+\begin{theorem}\label{Theorem 2.3}
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces with $V$ or $W$
+finite-dimensional. Then we have the p-complete isometry
+$$V^{*}\stackrel{\vee_{p}}{\otimes}W\cong CB_{p}(V,W).$$
+\end{theorem}
+\begin{proof} We have the p-completely isometric inclusion
+$$ V^{*}\stackrel{\vee_{p}}{\otimes}W\hookrightarrow CB_{p}(V,W).$$ Hence to prove the
+identification, it suffices to show
+$$\varphi:V^{*}\stackrel{\vee_{p}}{\otimes}W\hookrightarrow
+CB_{p}(V,W)$$ is surjective.
+ Since $V$ or $W$ is finite-dimensional, we have the identification
+ $V^{*}\otimes}W\cong FCB_{p}(V,W)$.
+ Thus, we obtain that $\varphi$ is surjective.
+\end{proof}
+
+
+
+\section{p-Completely nuclear mappings}
+\begin{definition}\label{Definition 3.1}%
+Let $V,W,U,X$ be p-operator spaces on $L_{p}$ spaces. A p-operator
+space mapping ideal $\mathcal {O}$ is an assignment to each pair of
+p-operator spaces $V,W$ of a linear space $\mathcal {O}$ of
+p-completely bounded mappings $\varphi :V\rightarrow W$, together
+with a p-operator space matrix norm $\pa \cdot\pa_{\mathcal {O}}$,
+such that for each $\varphi\in M_{n}(\mathcal {O})$,
+\par
+(a) $\pa \varphi\pa_{pcb}\leq\pa \varphi\pa_{\mathcal {O}}$ and
+\par
+(b) for any linear mappings $ r:U\rightarrow V$ and $s:W\rightarrow
+X$, $$\pa s_{n}\circ \varphi\circ r\pa_{\mathcal {O}}\leq\pa
+s\pa_{pcb}\pa \varphi\pa_{\mathcal {O}}\pa r\pa_{pcb}.$$ We say the
+p-operator space mapping ideal $\mathcal {O}$ is local if for each
+linear mapping $\varphi :V\rightarrow W$, $$\|\varphi\|_{\mathcal
+{O}}=sup\{\|\varphi|_{L}\|_{\mathcal
+{O}}:~for~any~\mbox{finite-dimensional}~subspace~L\subseteq V\}.$$
+ \end{definition}
+
+
+\begin{definition}\label{Definition 3.2}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. Guided by operator
+spaces, we define the p-completely nuclear mappings $\mathcal
+{N}_{p}(V,W)$ to be the image of the mapping $$\Phi
+:V^{*}\stackrel{\wedge_{p}}{\otimes}W\rightarrow
+V^{*}\stackrel{\vee_{p}}{\otimes}W\subseteq CB_{p}(V,W)$$ with the
+quotient p-operator space structure determined by the identification
+$$\mathcal {N}_{p}(V,W)\cong
+\frac{V^{*}\stackrel{\wedge_{p}}{\otimes}W}{ker\Phi}.$$ Let
+$\nu^{p}_{n}$ be the matrix norm on $M_{n}(\mathcal {N}_{p}(V,W))$.
+\end{definition}
+
+
+For exploring the identifications in the p-completely nuclear
+mappings, we define the following spaces with a norm similar to $\pa
+\cdot\pa_{1}$ in operator space theory, which has been introduced by
+Lee \cite{Le1}.
+\par
+\begin{definition}\label{Definition 3.3}%
+For a p-operator space $V$, let $T_{n}(V)$ denote a Banach space
+$$(M_{n}(V),\pa\cdot\pa_{1,n}),$$ where $\pa \cdot\pa_{1,n}$ is
+defined by
+$$\begin{array}{rcl}
+\pa v\pa_{1,n}$ =&\inf\{\pa \alpha\pa_{p'}\pa w\pa\pa
+\beta\pa_{p}:r\in \mathbb{N}, v=\alpha w\beta,\\&\alpha \in
+M_{n,r},\beta \in M_{r,n},w\in M_{r}(V)\}.\end{array}$$
+\end{definition}
+
+
+For a p-operator space $V$, $T_{n}(V)^{*}\cong M_{n}(V^{*})\cong
+CB_{p}(V,M_{n})$  are isometric (\cite{Le2}, Lemma 3.4). Also, these
+identifications are
+ p-completely isometric. Let nuclear operators $\mathcal {N}(l^{n}_{p})$ to be the image of the mapping
+ $$\Phi:(l^{n}_{p})^{*}\stackrel{\wedge_{p}}{\otimes}l^{n}_{p}\rightarrow
+(l^{n}_{p})^{*}\stackrel{\vee_{p}}{\otimes}l^{n}_{p}\subseteq
+B(l^{n}_{p})$$ with the quotient norm coming from $\mathcal
+{N}(l^{n}_{p})\cong\frac{(l^{n}_{p})^{*}\stackrel{\wedge_{p}}{\otimes}l^{n}_{p}}{ker
+\Phi}$. If we use $$T_{n}\cong\mathcal
+{N}(l^{n}_{p}),M_{n}(\mathbb{C})\cong B(l^{n}_{p}),$$ then by
+Proposition 2.2 in \cite{An} we have
+$$T_{n}\cong M^{*}_{n},M_{n}\cong T^{*}_{n},$$
+and $$T_{\infty}\cong M^{*}_{\infty},M_{\infty}\cong
+T^{*}_{\infty}.$$ Let $V$ be a p-operator space on $L_{p}$ space. By
+Theorem 3.6 in \cite{An} we have the isometric isomorphism
+$$(M_{n}\stackrel{\vee_{p}}{\otimes}V)^{*}\cong
+T_{n}\stackrel{\wedge_{p}}{\otimes}V^{*}.$$
+\par
+We may use the following corollary to define a p-operator space
+matrix norm on $T_{n}(V)$.
+
+\begin{theorem}\label{Theorem 3.4}%
+Let $V$ be a p-operator space. We have a natural isometry
+$T_{n}(V)\cong T_{n}\stackrel{\wedge_{p}}{\otimes}V$.
+\end{theorem}
+\begin{proof} We have the p-complete isometries
+$$(T_{n}\stackrel{\wedge_{p}}{\otimes}V)^{*}\cong CB_{p}(V,M_{n})\cong
+M_{n}(V^{*})\cong(T_{n}(V))^{*}.$$ Then, we obtain $T_{n}(V)\cong
+T_{n}\stackrel{\wedge_{p}}{\otimes}V$.
+\end{proof}
+
+
+\begin{lemma}\label{Lemma 3.5}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. Given linear
+mappings $\varphi_{n}:M_{n}(V)\rightarrow M_{n}(W)$ and
+$T_{n}(\varphi):T_{n}(V)\rightarrow T_{n}(W)$ for a fixed integer
+$n$. If $T_{n}(\varphi)$ is an isometric injection, then so is
+$\varphi_{n}$.
+\end{lemma}
+\begin{proof} We may prove that if $\varphi_{n}$ is a quotient mapping, then
+so is $T_{n}(\varphi)$. Let us suppose that $\varphi_{n}$ is a
+quotient mapping. For any $w\in T_{n}(W)$ with $\pa w\pa_{1,n}<1$,
+$w=\alpha \widetilde{w}\beta$, where $\widetilde{w}\in M_{n}(W)$,
+and $\alpha,\beta\in M_{n}$ satisfy $\pa\widetilde{w}\pa,\pa
+\alpha\pa_{p'},\pa \beta\pa_{p}<1$. By  hypothesis, we may choose an
+element $\widetilde{v}\in M_{n}(V)$ with $\pa \widetilde{v}\pa<1$,
+for which $\varphi_{n}(\widetilde{v})=\widetilde{w}$. If we let
+$v=\alpha \widetilde{v}\beta$, then it follows that $\pa
+v\pa_{1,n}<1$ and $T_{n}(\varphi)(v)=w$. So $T_{n}(\varphi)$ is a
+quotient mapping.
+
+ We have the isometric isomorphisms
+$$M_{n}(V)^{*}\cong(M_{n}\stackrel{\vee_{p}}{\otimes}V)^{*}\cong T_{n}\stackrel{\wedge_{p}}{\otimes}V^{*}\cong T_{n}(V^{*}).$$
+We can note that $T_{n}(\varphi)^{*}=(\varphi^{*})_{n}$ and
+$(\varphi_{n})^{*}=T_{n}(\varphi^{*})$. Thus, $T_{n}(\varphi)$ is an
+isometric injection $\Rightarrow (\varphi^{*})_{n}$ is a quotient
+mapping $\Rightarrow T_{n}(\varphi^{*})$ is a quotient mapping
+$\Rightarrow \varphi_{n}$ is an isometric injection.
+\end{proof}
+
+
+\begin{theorem}\label{Theorem 3.6}%
+Let $V$ be a p-operator space on $L_{p}$ space. We have the
+following p-completely isometric identifications
+$$M_{n}(V)^{**}\cong M_{n}(V^{**})$$ and $$M_{n}(V)^{*}\cong
+T_{n}(V^{*}).$$
+\end{theorem 3.6}
+\begin{proof} We have the isometric isomorphism
+$$M_{n}(V)^{*}\cong(M_{n}\stackrel{\vee_{p}}{\otimes}V)^{*}\cong
+T_{n}\stackrel{\wedge_{p}}{\otimes}V^{*}\cong T_{n}(V^{*}).$$ It is
+easy to see that $M_{n}(V)^{**}\cong M_{n}(V^{**})$ is p-completely
+isometric. Then we just need to show that
+$$M_{r}(T_{n}(V^{*}))\rightarrow M_{r}(M_{n}(V)^{*})$$ is isometric for each $r\in\mathbb{N}$. To see this, it
+suffices to show that the correspond mapping
+$$T_{r}\stackrel{\wedge_{p}}{\otimes}T_{n}\stackrel{\wedge_{p}}{\otimes}V^{*}\rightarrow
+T_{r}\stackrel{\wedge_{p}}{\otimes}M_{n}(V)^{*}$$ is isometric. This
+is apparent from the commutative diagram
+\[
+\begin{CD}
+T_{r}\stackrel{\wedge_{p}}{\otimes}T_{n}\stackrel{\wedge_{p}}{\otimes}V^{*} @>>> T_{r}\stackrel{\wedge_{p}}{\otimes} M_{n}(V)^{*} \\
+@VVV @VVV \\
+T_{r\times n}\stackrel{\wedge_{p}}{\otimes}V^{*} @>>> (M_{r\times
+n}(V))^{*}
+\end{CD}
+\]
+ since we can obtain that the bottom and
+vertical mappings are isometric, we have $M_{n}(V)^{*}\cong
+T_{n}(V^{*})$ is p-completely isometric.
+\end{proof}
+
+
+We can obtain the p-completely isometric identifications
+$$T_{n}(\mathcal {N}_{p}(V,W))\cong \mathcal {N}_{p}(V,T_{n}(W))\cong \mathcal {N}_{p}(M_{n}(V),W)$$
+which is evident from the diagram
+
+\[
+\begin{CD}
+T_{n}\stackrel{\wedge_{p}}{\otimes}(V^{*}\stackrel{\wedge_{p}}{\otimes}W) @= V^{*}\stackrel{\wedge_{p}}{\otimes}T_{n}(W) @= M_{n}(V)^{*}\stackrel{\wedge_{p}}{\otimes}W\\
+@VVV @VVV @VVV\\
+T_{n}\stackrel{\wedge_{p}}{\otimes}\mathcal {N}_{p}(V,W) @. \mathcal
+{N}_{p}(V,T_{n}(W)) @. \mathcal {N}_{p}(M_{n}(V),W)
+\end{CD}
+\]
+in which the column mappings are p-complete quotient mappings, and
+their null spaces are the same.
+
+
+\begin{theorem}\label{Theorem 3.7}%
+$\mathcal {N}_{p}$ is a p-operator space mapping ideal.
+\end{theorem}
+\begin{proof} Let us suppose that we are given $\varphi\in M_{n}(\mathcal
+{N}_{p}(V,W))$ and linear mappings $r:U\rightarrow V$ and
+$s:W\rightarrow X$. Since $\Phi
+:V^{*}\stackrel{\wedge_{p}}{\otimes}W\rightarrow
+V^{*}\stackrel{\vee_{p}}{\otimes}W$ is p-completely contractive, we
+have $\|\varphi\|_{pcb}\leq \nu^{p}(\varphi)$. If we choose $$u\in
+M_{n}(V^{*}\stackrel{\wedge_{p}}{\otimes}W)$$ with
+$\varphi=\Phi_{n}(u)$, it follows that $$s_{n}\circ\varphi\circ
+r=\Phi_{n}(u'),$$ where
+$$u'=(r^{*}\otimes s)_{n}(u)\in
+M_{n}(U^{*}\stackrel{\wedge_{p}}{\otimes}X),$$ and thus
+$$\nu_{n}^{p}(s_{n}\circ\varphi\circ
+r)\leq\|u'\|_{\wedge_{p}}\leq\|s\|_{pcb}\|u\|_{\wedge_{p}}\|r\|_{pcb}.$$
+Taking the infimum over all $u$ with $\varphi=\Phi_{n}(u)$, we have
+that $$\nu_{n}^{p}(s_{n}\circ\varphi\circ
+r)\leq\|s\|_{pcb}\nu_{n}^{p}(\varphi)\|r\|_{pcb}.$$ So we conclude
+that $\mathcal {N}_{p}$ is a p-operator space mapping ideal.
+\end{proof}
+
+
+\begin{lemma}\label{Lemma 3.8}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. If
+$\varphi^{*}:W^{*}\rightarrow V^{*}$ is a p-complete quotient
+mapping, then $\varphi:V\rightarrow W$ is a p-complete
+isometry.
+\end{lemma}
+\begin{proof}
+ By Lemma 4.6 in \cite{Da}, the mapping $\varphi^{**}:V^{**}\rightarrow W^{**}$ is
+ p-completely isometric.
+We have a commutative diagram
+\[
+\begin{CD}
+V @>>> W \\
+@VVV @VVV \\
+V^{**} @>>> W^{**}
+\end{CD}
+\] where the columns are p-completely isometric inclusions, and the
+bottom row is p-completely isometric. It follows that
+$\varphi:V\rightarrow W$ is p-completely isometric.
+\end{proof}
+
+
+
+
+\begin{lemma}\label{Lemma 3.9}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. Then the usual
+inclusion mapping $\iota:V\hookrightarrow V^{**}$ induces the
+p-completely isometric injection
+$V\stackrel{\wedge_{p}}{\otimes}W\hookrightarrow
+V^{**}\stackrel{\wedge_{p}}{\otimes}W$.
+\end{lemma}
+\begin{proof} By Lemma 4.5
+in \cite{Da}, the mapping $\iota^{*}:V^{***}\rightarrow
+V^{*}$ is p-completely contractive.\\
+For any $n\in\mathbb{N}$, the mapping $\varphi\rightarrow
+(\iota^{*})_{n}\circ\varphi$ provides us with a quotient mapping in
+the top row of the diagram
+\[
+\begin{CD}
+CB_{p}(W,M_{n}(V^{***})) @>>> CB_{p}(W,M_{n}(V^{*})) \\
+@| @| \\
+M_{n}((V^{**}\stackrel{\wedge_{p}}{\otimes}W)^{*}) @>>>
+M_{n}((V\stackrel{\wedge_{p}}{\otimes}W)^{*})
+\end{CD},
+\] since we are given a p-complete contraction $\psi\in
+CB_{p}(W,M_{n}(V^{*}))$, then $(\iota_{V^{*}})_{n}\circ \psi$ is the
+p-completely contractive preimage. Thus the bottom row is also a
+quotient mapping. It follows that
+$(V^{**}\stackrel{\wedge_{p}}{\otimes}W)^{*}\rightarrow (V\stackrel{\wedge_{p}}{\otimes}W)^{*}$ is a p-completely quotient mapping.\\
+Owing to Lemma~\ref{Lemma 3.8}, we have that
+$V\stackrel{\wedge_{p}}{\otimes}W\hookrightarrow
+V^{**}\stackrel{\wedge_{p}}{\otimes}W$ is p-completely isometric.
+\end{proof}
+
+
+
+
+\begin{proposition}\label{Proposition 3.10}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces and
+$\varphi:V\rightarrow W$ is a p-completely bounded mapping, then
+$\varphi^{*}:W^{*}\rightarrow V^{*}$ satisfies
+$$\nu^{p}(\varphi^{*})\leq\nu^{p}(\varphi).$$ If $V$ or $W$ is
+finite-dimensional, then $\nu^{p}(\varphi^{*})=\nu^{p}(\varphi).$
+\end{proposition}
+\begin{proof} The result follows from Lemma~\ref{Lemma 3.9} and a commutative diagram
+\[
+\begin{CD}
+V^{*}\stackrel{\wedge_{p}}{\otimes}W @>>> V^{*}\stackrel{\wedge_{p}}{\otimes}W^{**} \\
+@VVV @VVV \\
+\mathcal {N}_{p}(V,W) @>>> \mathcal {N}_{p}(W^{*},V^{*})
+\end{CD}.
+\]
+\end{proof}
+
+
+\begin{proposition}\label{Proposition 3.11}%
+Suppose that $L$ is a finite-dimensional p-operator space on $L_{p}$
+space. Then for any p-operator space $W$ on $L_{p}$ space, the
+natural injection $$\mathcal {N}_{p}(L,W)\rightarrow \mathcal
+{N}_{p}(L,W^{**})$$ is p-completely isometric.
+\end{proposition}
+\begin{proof}
+ The result follows from Lemma~\ref{Lemma 3.9} and a commutative diagram
+\[
+\begin{CD}
+L^{*}\stackrel{\wedge_{p}}{\otimes}W @>>> L^{*}\stackrel{\wedge_{p}}{\otimes}W^{**} \\
+@VVV @VVV \\
+\mathcal {N}_{p}(L,W) @>>> \mathcal {N}_{p}(L,W^{**})
+\end{CD}.
+\]
+\end{proof}
+
+
+\section{p-Completely integral mappings}
+\begin{definition}\label{Definition 4.1}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. We define the
+mapping $\varphi:V\rightarrow W$ with a p-operator space matrix norm
+$\iota^{p}(\cdot)$ to be p-completely integral, which
+$$\iota^{p}(\varphi)=\sup\{\nu^{p}(\varphi_{\mid L}):~for~any~\mbox{finite-dimensional}~subspace~L\subseteq V \}<\infty.$$ And let $\mathcal
+{I}_{p}(V,W)$ denote the p-completely integral mapping
+spaces.
+\end{definition}
+
+
+Given $\varphi\in M_{n}(\mathcal {I}_{p}(V,W))$, we define
+$$\iota_{n}^{p}(\varphi)=\sup\{\nu_{n}^{p}(\varphi_{\mid L}):~for~any~\mbox{finite-dimensional}~subspace~L\subseteq V \}<\infty.$$
+ Given a linear mapping $\varphi:V\rightarrow W$ and a
+ finite-dimensional subspace $L$ of $V$ we have
+ $\varphi|_{L}=\varphi\circ r$, where $r:L\rightarrow V$ is the
+ inclusion mapping, and thus
+ $$\|\varphi|_{L}\|_{pcb}\leq\nu^{p}(\varphi|_{L})\leq\nu^{p}(\varphi)\|r\|_{pcb}=\nu^{p}(\varphi).$$
+ From this we infer that
+ $$\|\varphi\|_{pcb}\leq\iota^{p}(\varphi)\leq\nu^{p}(\varphi).$$
+ If $V$ is finite-dimensional, then from the definition
+ $\nu^{p}(\varphi)\leq\iota^{p}(\varphi)$. So we have an isometric
+ identification $\mathcal {I}_{p}(V,W)\cong\mathcal {N}_{p}(V,W)$.
+
+
+\begin{theorem}\label{Theorem 4.2}%
+$\mathcal {I}_{p}$ is a local p-operator space mapping ideal.
+\end{theorem}
+\begin{proof} To see this let us suppose that we are given $\varphi\in
+M_{n}(\mathcal {I}_{p}(V,W))$ and linear mappings $r:U\rightarrow V$
+and $s:W\rightarrow X$. If $K$ is a finite-dimensional subspace of
+$U$ and we let $L=r(K)$, then
+$$\nu_{n}^{p}(s_{n}\circ\varphi\circ
+r|_{K})\leq\|s\|_{pcb}\nu_{n}^{p}(\varphi|_{L})\|r\|_{pcb}\leq\|s\|_{pcb}\iota_{n}^{p}(\varphi)\|r\|_{pcb},$$
+and thus $$\iota_{n}^{p}(s_{n}\circ\varphi\circ
+r)\leq\|s\|_{pcb}\iota_{n}^{p}(\varphi)\|r\|_{pcb}.$$ Since
+$\|\varphi\|_{pcb}\leq\iota^{p}(\varphi)$, we have that $\mathcal
+{I}_{p}$ is a p-operator space mapping ideal. Then from
+Definition~\ref{Definition 4.1}, we have that this p-mapping ideal
+is local.
+\end{proof}
+
+
+\begin{theorem}\label{Theorem 4.3}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. The natural
+mapping $\mathcal {I}_{p}(V,W)\rightarrow \mathcal
+{I}_{p}(V,W^{**})$ is p-completely isometric.
+\end{theorem}
+\begin{proof} Since $\mathcal {I}_{_{p}}$ is a
+p-mapping ideal, this mapping is a p-complete contraction. On the
+other hand, letting $\lambda:W\rightarrow W^{**}$ be the canonical
+injection, let us suppose that
+$\iota_{_{n}}^{p}(\lambda_{n}\circ\varphi)\leq 1$. Given a
+finite-dimensional subspace $L\subseteq V$, it follows from
+Proposition~\ref{Proposition 3.11} that
+$$\nu_{n}^{p}(\varphi|_{L})=\nu_{n}^{p}(\lambda_{n}\circ\varphi|_{L})\leq
+1,$$ and thus $\iota_{_{n}}^{p}(\varphi)\leq 1$.
+\end{proof}
+
+
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. We have a natural
+diagram of p-complete contractions
+$$\begin{array}{ccccc}
+\mathcal {N}_{p}(V,W^{*})&\subseteq \mathcal {I}_{p}(V,W^{*})\subseteq &CB_{p}(V,W^{*})\\
+\scriptstyle{\widehat{\Phi}}{\uparrow}&&\downarrow\scriptstyle{S}\\
+V^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}&\stackrel{\theta}{\rightarrow}
+(V\stackrel{\vee_{p}}{\otimes}W)^{*}&\stackrel{\Phi^{*}}{\rightarrow}(V\stackrel{\wedge_{p}}{\otimes}W)^{*}
+\end{array}$$where $S:CB_{p}(V,W^{*})\cong
+(V\stackrel{\wedge_{p}}{\otimes}W)^{*}$ is a p-completely isometry
+determined by $$S(\varphi):V\otimes W\rightarrow \mathbb{C}:v\otimes
+w\mapsto \varphi(v)(w),$$
+$\Phi:V\stackrel{\wedge_{p}}{\otimes}W\rightarrow
+V\stackrel{\vee_{p}}{\otimes}W$ and
+$\widehat{\Phi}:V^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}\rightarrow
+\mathcal {N}_{p}(V,W^{*})$ are the canonical mappings. The map
+$\theta$ is determined by the fact that the bilinear mapping
+$$V^{*}\times W^{*}\rightarrow
+(V\stackrel{\wedge_{p}}{\otimes}W)^{*}$$ is p-completely contractive
+in the sense that $$\|f\otimes g\|\leq\|f\|\|g\|$$ for $f\in
+M_{r}(V^{*})$ and $g\in M_{s}(W^{*})$. The diagram commutes since it
+is immediate that $S(\widehat{\Phi}(F))=\Phi^{*}(\theta(F))$ for
+$F=f\otimes g$ ($f\in V^{*}$, $g\in W^{*}$), and extending linearly
+and using continuity, we find that this relation holds for all $F\in
+V^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}$.
+
+
+
+\begin{lemma}\label{Lemma 4.4}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. There is a
+p-completely contractive mapping
+$$S_{int}:\mathcal {I}_{p}(V,W^{*})\rightarrow(V\stackrel{\vee_{p}}{\otimes}W)^{*}$$
+for which the following diagram commutes
+$$\begin{array}{ccccc}
+\mathcal {N}_{p}(V,W^{*})&\subseteq &\mathcal {I}_{p}(V,W^{*})&\subseteq &CB_{p}(V,W^{*})\\
+\scriptstyle{\widehat{\Phi}}{\uparrow}&&\downarrow\scriptstyle{S_{int}}&&\downarrow\scriptstyle{S}\\
+V^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}&\stackrel{\theta}{\rightarrow}&
+(V\stackrel{\vee_{p}}{\otimes}W)^{*}&\stackrel{\Phi^{*}}{\rightarrow}&(V\stackrel{\wedge_{p}}{\otimes}W)^{*}
+\end{array}.$$
+\end{lemma}
+\begin{proof} Our task is to show that for any $\phi\in M_{n}(\mathcal
+{I}_{p}(V,W^{*}))$, $$S_{p}(\phi):V\otimes_{\vee_{p}}W\rightarrow
+M_{n}$$ satisfies $\|S_{n}(\phi)\|_{pcb}\leq \iota^{p}_{n}(\phi)$.
+From this it will follow that the restriction $S_{int}$ of $S$ is
+p-completely contractive.
+
+Given $\phi\in M_{n}(CB_{p}(V,W^{*}))$ with $\iota^{p}_{n}(\phi)\leq
+1$, there is by definition a net $\psi_{\alpha}(v)\in M_{n}(W^{*})$
+converges to $\phi(v)$ in norm for all $v\in V$. It follows that the
+net of scalar matrices $(S_{n}(\psi_{\alpha}))_{m}(u)$ converges to
+$(S_{n}(\phi))_{m}(u)$ for any $u\in M_{m}(V\otimes W)$. Letting
+$\psi_{\alpha}=\widehat{\Phi}_{n}(F_{\alpha})$ with
+$\|F_{\alpha}\|_{\wedge_{p}}\leq 1$ we have
+$$\|(S_{n}(\psi_{\alpha}))_{m}(u)\|=\|(\theta_{n}(F_{\alpha}))_{m}(u)\|\leq
+\|F_{\alpha}\|_{\wedge_{p}}\|u\|_{\vee_{p}}<\|u\|_{\vee_{p}}.$$
+Taking the limit, we see that $\|S_{n}(\phi)(u)\|_{pcb}\leq
+\|u\|_{\vee_{p}}$, and thus $$\|S_{n}(\phi)\|_{pcb}\leq 1.$$
+\end{proof}
+
+
+
+
+\begin{lemma}\label{Lemma 4.5}%
+Let $V,W$ be p-operator spaces on $L_{p}$ spaces. Then the
+composition
+$$S_{0}:\mathcal {I}_{p}(V,W)\hookrightarrow \mathcal {I}_{p}(V,W^{**})\rightarrow
+(V\stackrel{\vee_{p}}{\otimes}W^{*})^{*}$$ is isometric.
+\end{lemma}
+\begin{proof} By Theorem~\ref{Theorem 4.3} and Lemma~\ref{Lemma 4.4}, we have the composition is contractive.
+Let us suppose that $\varphi\in\mathcal {I}_{p}(V,W)$ satisfies
+$\|S_{0}(\varphi)\|\leq1$.
+
+Since $$W^{*}\stackrel{\vee_{p}}{\otimes}V\cong
+V\stackrel{\vee_{p}}{\otimes}W^{*}\hookrightarrow
+CB_{p}(W,V^{**})\cong(V^{*}\stackrel{\wedge{p}}{\otimes}W)^{*}$$ are
+p-completely isometric, we may identify
+$W^{*}\stackrel{\vee_{p}}{\otimes}V$ with a p-operator subspace of
+$(V^{*}\stackrel{\wedge{p}}{\otimes}W)^{*}$. It follows from the
+Hahn-Banach theorem that $S_{0}(\varphi)$ has a contractive
+extension $$F_{\varphi}\in
+(V^{*}\stackrel{\wedge{p}}{\otimes}W)^{**}.$$ From the bipolar
+theorem, we may choose a net of elements
+$$u_{\lambda}\in V^{*}\stackrel{\wedge{p}}{\otimes}W$$ such that
+$$\|u_{\lambda}\|_{V^{*}\stackrel{\wedge{p}}{\otimes}W}<1$$ and
+$u_{\lambda}$ converges to $F_{\varphi}$ in the point-norm topology
+on $(V^{*}\stackrel{\wedge{p}}{\otimes}W)^{**}$. It follows that
+$$\varphi_{\lambda}=\Phi(u_{\lambda})\in \mathcal {N}_{p}(V,W)$$ is
+a net with $\nu^{p}(\varphi_{\lambda})<1$, and for each $v\in V$ and
+$g\in W^{*}$, $$\varphi_{\lambda}(v)(g)=u_{\lambda}(v\otimes
+g)=S_{0}(\varphi)(v\otimes g)=\varphi(v)(g).$$ Therefore,
+$\varphi_{\lambda}$ converges to $\varphi$ in the point-weak
+topology, and thus $\iota^{p}(\varphi)\leq 1$. We conclude that the
+composition is isometric.
+\end{proof}
+
+
+\begin{theorem}\label{Theorem 4.6}%
+If $L$ is a finite-dimensional p-operator space on $L_{p}$ space,
+then for any p-operator spaces on $L_{p}$ space $V$ we have the
+isometry $$S_{int}:\mathcal {I}_{p}(V,L^{*})\cong
+(V\stackrel{\vee_{p}}{\otimes}L)^{*}.$$
+\end{theorem}
+\begin{proof} It is immediate from Lemma~\ref{Lemma 4.5}.
+\end{proof}
+
+
+Given p-operator spaces $V$ and $W$, Lee defined
+$V^{**}:\stackrel{\vee_{p}}{\otimes}:W^{**}$,
+$V\stackrel{\vee_{p}}{\otimes}:W^{**}$ and
+$V^{**}:\stackrel{\vee_{p}}{\otimes}W$, which were called the
+p-augmented, p-right augmented and p-left augmented injective tensor
+products respectively (see \cite{Le2}).
+
+
+\begin{theorem}\label{Theorem 4.7}%
+For any p-operator spaces $V$ and $W$  on $L_{p}$ spaces, the
+mapping
+$$S_{int}:\mathcal {I}_{p}(V,W^{*})\rightarrow (V\stackrel{\vee_{p}}{\otimes}W)^{*}$$
+is an isometric surjection if and only if we have the natural
+isometric isomorphism
+$$V\stackrel{\vee_{p}}{\otimes}:W^{**}\cong
+V\stackrel{\vee_{p}}{\otimes}W^{**}.$$
+\end{theorem}
+\begin{proof} Let us suppose that we have
+$V\stackrel{\vee_{p}}{\otimes}:W^{**}\cong
+V\stackrel{\vee_{p}}{\otimes}W^{**}$. For any $$\varphi\in\mathcal
+{I}_{p}(V,W^{*}),$$ $F_{\varphi}=S_{int}(\varphi)=S(\varphi)$ is
+determined by $\langle F_{\varphi},v\otimes w\rangle=\varphi(v)(w)$
+(see Lemma~\ref{Lemma 4.4}). From Lemma~\ref{Lemma 4.5}, we have the
+natural isometry
+$$S_{0}:\mathcal {I}_{p}(V,W^{*})\hookrightarrow
+(V\stackrel{\vee_{p}}{\otimes}W^{**})^{*}.$$ It follows that
+$$\begin{array}{rcl}
+\iota^{p}(\varphi)&=&sup\{|\langle F_{\varphi},u\rangle|:u\in
+V\otimes
+W^{**},\|u\|_{V\stackrel{\vee_{p}}{\otimes}W^{**}}\leq 1\}\\
+&=&sup\{|\langle F_{\varphi},u\rangle|:u\in V\otimes
+W^{**},\|u\|_{V\stackrel{\vee_{p}}{\otimes}:W^{**}}\leq 1\}
+\end{array}$$
+Since the closed unit ball of $V\otimes_{\vee_{p}}W$ is weak$^{*}$
+dense in the closed unit ball of
+$(V\stackrel{\vee_{p}}{\otimes}W)^{**}$, $$\iota^{p}(\varphi)
+=sup\{|\langle F_{\varphi},u\rangle|:u\in V\otimes
+W,\|u\|_{V\stackrel{\vee_{p}}{\otimes}W}\leq 1\}=\|F_{\varphi}\|.$$
+To prove that $S_{int}$ is a surjection, let us suppose that
+$f\in(V\stackrel{\vee_{p}}{\otimes}W)^{*}$. Then since the mapping
+$S:CB_{p}(V,W^{*})\cong(V\stackrel{\wedge_{p}}{\otimes}W)^{*}$ is a
+p-completely isometric surjection and
+$\Phi:V\stackrel{\wedge_{p}}{\otimes}W\rightarrow
+V\stackrel{\vee_{p}}{\otimes}W$ is contractive, there is a
+p-complete contraction $\varphi:V\rightarrow W^{*}$ such that
+$S(\varphi)=\Phi^{*}(f)$. Restricting to the algebraic tensor
+product $V\otimes W$, we have $F_{\varphi}=f$, and thus from the
+above calculations we obtain $\iota^{p}(\varphi)=\|f\|<\infty$. We
+conclude that $\varphi\in\mathcal {I}_{p}(V,W^{*})$ and
+$S_{int}(\varphi)=f$.
+
+
+Conversely, let us suppose that $$S_{int}:\mathcal
+{I}_{p}(V,W^{*})\rightarrow (V\stackrel{\vee_{p}}{\otimes}W)^{*}$$
+is an isometric surjection. Then we have the commutative diagram
+
+
+\[
+\begin{CD}
+\mathcal
+ {I}_{p}(V,W^{*}) @>{\rm S_{int}}>> (V\stackrel{\vee_{p}}{\otimes}W)^{*} @>{\rm \Phi^{*}}>> (V\stackrel{\wedge_{p}}{\otimes}W)^{*}\cong CB_{p}(V,W^{*})\\
+@V{\widetilde{J}}VV    @.        @VVV\\
+\mathcal {I}_{p}(V,W^{***}) @>{\rm \widetilde{S}_{_{int}}}>>
+(V\stackrel{\vee_{p}}{\otimes}W^{**})^{*} @>>>
+(V\stackrel{\wedge_{p}}{\otimes}W^{**})^{*}\cong CB_{p}(V,W^{***})
+\end{CD}
+\]
+where $\widetilde{J}$ is the isometry described in Theorem
+~\ref{Theorem 4.3}, and the right column is the obvious isometric
+inclusion. Thus, if we let
+$$\eta=\widetilde{S}_{int}\circ \widetilde{J}\circ S_{int}^{-1},$$
+then we obtain a diagram of contractions
+
+\[
+\begin{CD}
+(V\stackrel{\vee_{p}}{\otimes}W)^{*} @>{\rm \Phi^{*}}>> (V\stackrel{\wedge_{p}}{\otimes}W)^{*}\cong CB_{p}(V,W^{*})\\
+@V{\eta}VV            @VVV\\
+(V\stackrel{\vee_{p}}{\otimes}W^{**})^{*} @>>>
+(V\stackrel{\wedge_{p}}{\otimes}W^{**})^{*}\cong CB_{p}(V,W^{***})
+\end{CD}
+\]
+
+If we take  the adjoints of the mappings in this diagram, then we
+obtain the commutative diagram
+
+$$\begin{array}{ccccc}
+V\otimes W^{**}&\rightarrow&(V\stackrel{\wedge_{p}}{\otimes}W^{**})^{**}&\rightarrow&(V\stackrel{\vee_{p}}{\otimes}W^{**})^{**}\\
+&\searrow&\downarrow&&\downarrow\\
+&&(V\stackrel{\wedge_{p}}{\otimes}W)^{**}&\rightarrow&
+(V\stackrel{\vee_{p}}{\otimes}W)^{**}
+\end{array}$$
+
+
+The bottom composition has range $V\otimes:_{\vee_{p}}W^{**}$. On
+the other hand, $V\otimes W^{**}$ in
+$(V\otimes:_{\vee_{p}}W^{**})^{**}$, and thus the algebraic
+identification
+$V\otimes_{\vee_{p}}W^{**}=V\otimes:_{\vee_{p}}W^{**}$ is isometric.
+\end{proof}
+
+The conditions $C_{p}$, $C_{p}'$ and $C_{p}''$ of p-operator spaces
+on $L_{p}$ spaces have been studied by Lee (see \cite{Le2}). Let $V$
+be a p-operator space on $L_{p}$ space. We say $V$ satisfies
+condition $C_{p}$ if we have the isometry
+$V^{**}:\stackrel{\vee_{p}}{\otimes}:W^{**}\cong
+V^{**}\stackrel{\vee_{p}}{\otimes}W^{**}$ for all p-operator spaces
+$W$ on $L_{p}$ spaces. It is equivalent to suppose that the isometry
+is a p-complete isometry, since Theorem~\ref{Theorem 3.6} and the
+isometry imply that
+$$M_{n}(V^{**}:\stackrel{\vee_{p}}{\otimes}:W^{**})\cong
+V^{**}:\stackrel{\vee_{p}}{\otimes}:M_{n}(W)^{**}\cong
+M_{n}(V^{**}\stackrel{\vee_{p}}{\otimes}W^{**}).$$ Similarly, we say
+$V$ satisfies condition $C_{p}^{'}$ if we have the isometry
+$V\stackrel{\vee_{p}}{\otimes}:W^{**}\cong
+V\stackrel{\vee_{p}}{\otimes}W^{**}$ for all p-operator spaces $W$
+on $L_{p}$ spaces. We say $V$ satisfies condition $C_{p}^{''}$ if we
+have the isometry $V^{**}:\stackrel{\vee_{p}}{\otimes}W\cong
+V^{**}\stackrel{\vee_{p}}{\otimes}W$ for all p-operator spaces $W$
+on $L_{p}$ spaces. Once again, these conditions are stable in the
+sense that if they hold, then these identifications are p-completely
+isometric.
+
+\begin{corollary}\label{Corollary
+4.8}%
+Let $V$ be a p-operator space on $L_{p}$ space.
+
+ (1) $V$ satisfies condition $C_{p}'$ if and only $\mathcal {I}_{p}(V,W^{*})\cong
+(V\stackrel{\vee_{p}}{\otimes}W)^{*}$ is an isometry for all
+p-operator spaces $W$ on $L_{p}$ spaces;
+
+ (2) $V$ satisfies condition $C_{p}''$ if and only if $\mathcal {I}_{p}(W,V^{*})\cong
+(V\stackrel{\vee_{p}}{\otimes}W)^{*}$ is an isometry for all
+p-operator spaces $W$ on $L_{p}$ spaces.
+\end{corollary}
+\begin{proof} This is an immediate consequence of Theorem
+~\ref{Theorem 4.7} and the definitions of the conditions $C_{p}'$
+and $C_{p}''$.
+\end{proof}
+
+
+
+
+
+\section{p-completely 1-summing and $\infty$-summing mappings}
+Completely 1-summing mappings have been studied by Effros and Ruan
+\cite{ER2} and completely $\infty$-summing mappings have been
+considered by Dong \cite{Do}. In this section, we will define and
+study p-completely 1-summing and $\infty$-summing mappings.
+\begin{definition}\label{Definition 5.1}%
+If $\varphi:V\rightarrow W$ is a linear mapping of p-operator spaces
+on $L_{p}$ spaces, then we define $\pi_{1}^{p}(\varphi)$ in
+$[0,\infty]$ by
+$$\begin{array}{rcl}
+\pi_{1}^{p}(\varphi)&=&\|id_{T_{\infty}}\otimes
+\varphi:T_{\infty}\stackrel{\vee_{p}}{\otimes}V\rightarrow
+T_{\infty}\stackrel{\wedge{p}}{\otimes}W\|\\
+&=&sup\{\|id_{T_{r}}\otimes
+\varphi:T_{r}\stackrel{\vee_{p}}{\otimes}V\rightarrow
+T_{r}\stackrel{\wedge{p}}{\otimes}W\|:r\in\mathbb{N}\}.
+\end{array}$$
+\end{definition}
+ If $\pi_{1}^{p}(\varphi)<\infty$,
+we say that $\varphi$ is p-completely 1-summing norm of $\varphi$
+and we refer to $\pi_{1}^{p}(\varphi)$ as the p-completely 1-summing
+norm of $\varphi$. We let $\Pi_{1}^{p}(V,W)$ denote the space of all
+p-completely 1-summing mappings from $V$ into $W$.
+
+
+
+\begin{theorem}\label{Theorem 5.2}%
+For any p-operator spaces on $L_{p}$ spaces $V$ and $W$, a linear
+mapping $\varphi:V\rightarrow W$ satisfies $\pi_{1}^{p}(\varphi)<1$
+if and only if for each $n\in\mathbb{N}$ and p-complete contraction
+$\theta:M_{n}\rightarrow V$, $\nu^{p}(\varphi\circ \theta)\leq 1$.
+\end{theorem}
+\begin{proof} This is apparent from the commutative diagram
+\[
+\begin{CD}
+T_{n}\stackrel{\vee_{p}}{\otimes}V @>id\otimes \varphi>> T_{n}\stackrel{\wedge{p}}{\otimes}W \\
+@VVV @VVV \\
+CB_{p}(M_{n},V) @>>> \mathcal {N}_{p}(M_{n},W)
+\end{CD}.
+\]
+\end{proof}
+
+\begin{corollary}\label{Corollary 5.3 }%
+Let $V$ and $W$ be p-operator spaces on $L_{p}$ spaces. The
+bifunctor $\Pi_{1}^{p}:(V,W)\mapsto (\Pi_{1}^{p}(V,W),\Pi_{1}^{p})$
+is a local p-operator space mapping ideal, and for any linear
+mapping $\varphi:V\rightarrow W$, $\pi_{1}^{p}(\varphi)\leq
+\iota^{p}(\varphi)$.
+\end{corollary}
+\begin{proof} If $r=1$, we have
+$\|id_{T_{r}}:T_{r}\stackrel{\vee_{p}}{\otimes}V\rightarrow
+T_{r}\stackrel{\wedge{p}}{\otimes}W\|$. Then we have
+$\|\varphi\|\leq \pi_{1}^{p}(\varphi)$. Suppose linear mappings
+$r:U\rightarrow V$ and $s:W\rightarrow X$. Then it is apparent from
+the diagram
+$$T_{\infty}\stackrel{\vee_{p}}{\otimes}U\stackrel{id\otimes
+r}{\rightarrow}T_{\infty}\stackrel{\vee_{p}}{\otimes}V\stackrel{id\otimes
+\varphi}{\rightarrow}T_{\infty}\stackrel{\wedge{p}}{\otimes}W\stackrel{id\otimes
+s}{\rightarrow}T_{\infty}\stackrel{\wedge{p}}{\otimes}X$$ that
+$$\pi_{1}^{p}(s\circ\varphi\circ r)\leq
+\|s\|\pi_{1}^{p}(\varphi)\|r\|.$$ Therefore $\Pi_{1}^{p}$ is a
+p-mapping ideal. Since $\Pi_{1}^{p}$ has the p-ideal property, it is
+clear that for every finite-dimensional p-operator subspace
+$L\subseteq V$,
+$$\pi_{1}^{p}(\varphi|_{L})\leq\pi_{1}^{p}(\varphi).$$
+On the other hand, suppose that for any finite-dimensional
+p-operator subspace $L\subseteq V$, $\pi_{1}^{p}(\varphi|_{L})\leq
+1$. For any $n\in\mathbb{N}$ and p-complete contraction
+$\psi:M_{n}\rightarrow V$, we set $L=\psi(M_{n})$. Since
+$\pi_{1}^{p}(\varphi|_{L})\leq 1$, it follows from Theorem
+~\ref{Theorem 5.2} that
+$$\nu^{p}(\varphi\circ \psi)=\nu^{p}(\varphi|_{L}\circ \psi)\leq
+1.$$ Theorem~\ref{Theorem 5.2} shows that $\pi_{1}^{p}(\varphi)\leq
+1$ and therefore $\Pi_{1}^{p}$ is local.
+
+If $\nu^{p}(\varphi)\leq 1$, then for any $n\in\mathbb{N}$ and each
+p-complete contraction $\psi:M_{n}\rightarrow V$
+$$\nu^{p}(\varphi\circ \psi)\leq \nu^{p}(\varphi)\cdot
+\|\psi\|_{pcb}\leq 1$$ and from Theorem~\ref{Theorem 5.2},
+$$\pi_{1}^{p}(\varphi)\leq \nu^{p}(\varphi).$$
+Since $\Pi_{1}^{p}$ and $\mathcal {I}_{p}$ are local,
+$$\begin{array}{rcl}
+\pi_{1}^{p}(\varphi)&=&sup\{\pi_{1}^{p}(\varphi|_{L}): ~for~any~\mbox{finite-dimensional}~subspace~L\subseteq V\}\\
+&\leq& sup \{\nu^{p}(\varphi|_{L}): ~for~any~\mbox{finite-dimensional}~subspace~L\subseteq V\}\\
+&=&\iota^{p}(\varphi).
+\end{array}$$
+\end{proof}
+
+
+\begin{definition}\label{Definition 5.4}%
+If $\varphi:V\rightarrow W$ is a linear mapping of p-operator spaces
+on $L_{p}$ spaces, then we define $\pi_{\infty}^{p}(\varphi)$ in
+$[0,\infty]$ by
+$$\begin{array}{rcl}
+\pi_{\infty}^{p}(\varphi)&=&\|id_{M_{\infty}}\otimes
+\varphi:M_{\infty}\stackrel{\vee_{p}}{\otimes}V\rightarrow
+M_{\infty}\stackrel{\wedge{p}}{\otimes}W\|\\
+&=&sup\{\|id_{M_{r}}\otimes
+\varphi:M_{r}\stackrel{\vee_{p}}{\otimes}V\rightarrow
+M_{r}\stackrel{\wedge{p}}{\otimes}W\|:r\in\mathbb{N}\}.
+\end{array}$$
+\end{definition}
+
+
+This definition is `stable' in the sense that we may replace the
+bounded norms with p-completely bounded norms. To see this, let us
+suppose that $\pi_{\infty}^{p}(\varphi)\leq 1$. Let us fix $r$. We
+have
+\begin{align}
+\|id_{M_{_{r}}}\otimes\varphi\|_{pcb}=&sup\{\|id_{M_{n}}\otimes
+id_{M_{r}}\otimes
+\varphi:\notag\\&M_{n}\stackrel{\vee_{p}}{\otimes}(M_{r}\stackrel{\vee_{p}}{\otimes}V)\rightarrow
+M_{n}\stackrel{\vee_{p}}{\otimes}(M_{r}\stackrel{\wedge{p}}{\otimes}W)\|:n\in\mathbb{N}\}.\notag
+\end{align}
+
+From Theorem~\ref{Theorem 2.1} and the definition of
+$\pi_{\infty}^{p}$, the two mappings in the diagram
+$$\begin{array}{rcl}
+M_{n}\stackrel{\vee_{p}}{\otimes}(M_{r}\stackrel{\vee_{p}}{\otimes}V)=M_{nr}\stackrel{\vee_{p}}{\otimes}V
+&\rightarrow&M_{nr}\stackrel{\wedge{p}}{\otimes}W=(M_{n}\stackrel{\vee_{p}}{\otimes}M_{r})\stackrel{\wedge{p}}{\otimes}W\\
+&\rightarrow&M_{n}\stackrel{\vee_{p}}{\otimes}(M_{r}\stackrel{\wedge{p}}{\otimes}W)
+\end{array}$$
+are contractions, and thus
+$\|id_{M_{_{r}}}\otimes\varphi\|_{pcb}\leq 1$. If we let $r=1$, then
+$\|\varphi\|_{pcb}\leq1$, and thus $\|\varphi\|_{pcb}\leq
+\pi_{\infty}^{p}(\varphi)$. If $\pi_{\infty}^{p}(\varphi)<\infty$,
+we say that $\varphi$ is p-completely $\infty$-summing norm of
+$\varphi$ and we refer to $\pi_{\infty}^{p}(\varphi)$ as the
+p-completely $\infty$-summing norm of $\varphi$. We let
+$\Pi_{\infty}^{p}(V,W)$ denote the space of all p-completely
+$\infty$-summing mappings from $V$ into $W$.
+
+
+
+\begin{theorem}\label{Theorem
+5.5} For any p-operator spaces $V$ and $W$ on $L_{p}$ spaces, a
+linear mapping $\varphi:V\rightarrow W$ satisfies
+$\pi_{\infty}^{p}(\varphi)<1$ if and only if for each
+$n\in\mathbb{N}$ and p-complete contraction $\theta:T_{n}\rightarrow
+V$, $\nu^{p}(\varphi\circ \theta)\leq1$.
+\end{theorem}
+\begin{proof} This is apparent from the commutative diagram
+\[
+\begin{CD}
+M_{n}\stackrel{\vee_{p}}{\otimes}V @>id\otimes \varphi>> M_{n}\stackrel{\wedge{p}}{\otimes}W \\
+@VVV @VVV \\
+CB_{p}(T_{n},V) @>>> \mathcal {N}_{p}(T_{n},W)
+\end{CD}.
+\]
+\end{proof}
+
+
+\begin{corollary}\label{Corollary 5.6}
+Let $V$ and $W$ be p-operator spaces on $L_{p}$ spaces. The
+bifunctor $\Pi_{\infty}^{p}:(V,W)\mapsto
+(\Pi_{\infty}^{p}(V,W),\Pi_{\infty}^{p})$ is a local p-operator
+space mapping ideal, and for any linear mapping
+$\varphi:V\rightarrow W$, $\pi_{\infty}^{p}(\varphi)\leq
+\iota^{p}(\varphi)$.
+\end{corollary}
+\begin{proof} We may use the argument for the p-completely 1-summing norm.
+\end{proof}
+
+\begin{theorem}\label{Theorem 5.7}
+Given p-operator spaces on $L_{p}$ spaces $V,W$ and a linear mapping
+$\varphi:V\rightarrow W$, we have
+$\pi_{1}^{p}(\varphi)\leq\pi_{\infty}^{p}(\varphi^{*})$. Moreover,
+we have $\pi_{1}^{p}(\varphi)=\pi_{\infty}^{p}(\varphi^{*})$ for any
+p-operator space $W$ and linear mapping $\varphi:V\rightarrow W$ if
+and only if $\mathcal {I}_{p}(V,M_{n})=\mathcal {N}_{p}(V,M_{n})$
+for any $n\in \mathbb{N}$.
+\end{theorem}
+\begin{proof} Since
+$M_{n}\stackrel{\wedge{p}}{\otimes}V^{*}\rightarrow(T_{n}\stackrel{\vee_{p}}{\otimes}V)^{*}$
+is norm-decreasing, we conclude that
+$$\begin{array}{rcl}
+\pi_{1}^{p}(\varphi)&=&sup\{\|id_{T_{n}}\otimes
+\varphi:T_{n}\stackrel{\vee_{p}}{\otimes}V\rightarrow
+T_{n}\stackrel{\wedge{p}}{\otimes}W\|:n\in\mathbb{N}\}\\
+&=&sup\{\|(id_{T_{n}}\otimes
+\varphi)^{*}:(T_{n}\stackrel{\wedge{p}}{\otimes}W)^{*}\rightarrow(T_{n}\stackrel{\vee_{p}}{\otimes}V)^{*}\|:n\in\mathbb{N}\}\\
+&\leq&sup\{\|id_{M_{n}}\otimes
+\varphi^{*}:M_{n}\stackrel{\vee_{p}}{\otimes}W^{*}\rightarrow
+M_{n}\stackrel{\wedge{p}}{\otimes}V^{*}\|:n\in\mathbb{N}\}\\
+&=&\pi_{\infty}^{p}(\varphi^{*}).
+\end{array}$$
+If $\mathcal {I}_{p}(V,M_{n})=\mathcal {N}_{p}(V,M_{n})$, then
+$M_{n}\stackrel{\wedge{p}}{\otimes}V^{*}\rightarrow(T_{n}\stackrel{\vee_{p}}{\otimes}V)^{*}$
+is isometric, and the above calculation implies that
+$\pi_{1}^{p}(\varphi)=\pi_{\infty}^{p}(\varphi^{*})$.
+
+Conversely, we first prove $\Pi_{\infty}^{p}(T_{n},V^{*})=\mathcal
+{N}_{p}(T_{n},V^{*})$. In fact, it follows from Corollary
+~\ref{Corollary 5.6} that $\pi_{\infty}^{p}(\psi)\leq
+\iota^{p}(\psi)\leq \nu^{p}(\psi)$ for any $\psi:T_{n}\rightarrow
+V^{*}$. Suppose that $\pi_{\infty}^{p}(\psi)\leq1$ for any
+$\psi:T_{n}\rightarrow V^{*}$. Theorem~\ref{Theorem 5.5} shows that
+for $id_{T_{n}}:T_{n}\rightarrow T_{n}$,
+$$\nu^{p}(\psi)=\nu^{p}(\psi\circ id_{T_{n}})\leq 1.$$
+Therefore, $\nu^{p}(\psi)=\pi_{\infty}^{p}(\psi)$ and
+$\Pi_{\infty}^{p}(T_{n},V^{*})=\mathcal {N}_{p}(T_{n},V^{*})$.
+
+Thus we have the isometries
+$$\Pi_{1}^{p}(V,M_{n})=\Pi_{\infty}^{p}(T_{n},V^{*})=\mathcal
+{N}_{p}(T_{n},V^{*})=\mathcal {N}_{p}(V,M_{n}),$$ where the first
+equation follows from the hypothesis and the third from Proposition
+~\ref{Proposition 3.10}. Then, it follows from
+Corollary~\ref{Corollary 5.6} we easily have
+$$\Pi_{1}^{p}(V,M_{n})=\mathcal {I}_{p}(V,M_{n})=\mathcal
+{N}_{p}(V,M_{n}).$$
+\end{proof}
+
+
+\section{p-local reflexivity}
+\begin{definition}\label{Definition 6.1}%
+We say that a p-operator space $W$ on $L_{p}$ space is p-locally
+reflexive if for any finite-dimensional p-operator space $L$ on
+$L_{p}$ space, every p-complete contraction $\varphi:L\rightarrow
+W^{**}$ is the point-weak$^{*}$ limit of a net of linear mappings
+$\varphi_{\alpha}:L\rightarrow W$ with
+$\|\varphi_{\alpha}\|_{pcb}\leq 1$.
+\end{definition}
+
+\begin{theorem}\label{Theorem 6.2}%
+Suppose that $W$ is a p-operator space on $L_{p}$ space. Then the
+following are equivalent:
+
+(1) $W$ is p-locally reflexive;
+
+(2) For any finite-dimensional p-operator space $L$ on $L_{p}$
+space, we have the isometry
+$$L^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}\cong(L\stackrel{\vee_{p}}{\otimes}W)^{*};$$
+
+(2)$'$ For any finite-dimensional p-operator space $L$ on $L_{p}$
+space, we have the isometry $$\mathcal {I}_{p}(W,L^{*})\cong\mathcal
+{N}_{p}(W,L^{*});$$
+
+(3) For any p-operator space $V$ on $L_{p}$ space, we have the
+isometry
+$$\mathcal {I}_{p}(V,W^{*})\cong(V\stackrel{\vee_{p}}{\otimes}W)^{*};$$
+
+(4) $W$ satisfies condition $C_{p}''$.
+\end{theorem}
+\begin{proof}  We have already proved $(3)\Leftrightarrow(4)$ (see
+Corollary ~\ref{Corollary 4.8}).
+
+ $(2)\Leftrightarrow(2)'$ It is immediate from Theorem~\ref{Theorem 4.6}.
+
+ $(1)\Leftrightarrow(2)$ Since for any finite-dimensional p-operator space $L$ on $L_{p}$
+space,
+$$(L^{*}\stackrel{\wedge_{p}}{\otimes}W^{*})^{*}\cong CB_{p}(L^{*},W^{**})\cong
+L\stackrel{\vee_{p}}{\otimes}W^{**},$$ (2)holds if and only if we
+have the natural isometric isomorphism
+$$L\stackrel{\vee_{p}}{\otimes}W^{**}\cong
+(L\stackrel{\vee_{p}}{\otimes}W)^{**}.$$ The corresponding is
+explicitly given by the norm-increasing linear isomorphism
+$$\tau:L\stackrel{\vee_{p}}{\otimes}W^{**}\rightarrow
+(L\stackrel{\vee_{p}}{\otimes}W)^{**}.$$ Thus, the relation is
+isometric if and only if
+$$\varphi\in(L\stackrel{\vee_{p}}{\otimes}W^{**})_{\|\cdot\|\leq1}\cong
+CB_{p}(L^{*},W^{**})_{\|\cdot\|_{pcb}\leq1}.$$ implies that
+$$\varphi\in (L\stackrel{\vee_{p}}{\otimes}W)_{\|\cdot\|\leq1}^{**}.$$
+From the bipolar theorem, the latter is the case if and only if
+$\varphi$ is a weak$^{*}$ limit of elements in
+$$(L\stackrel{\vee_{p}}{\otimes}W)_{\|\cdot\|\leq1}\cong
+CB_{p}(L^{*},W)_{\|\cdot\|_{pcb}\leq1}.$$ Since it is evident that
+$$\tau:CB_{p}(L^{*},W^{**})\rightarrow
+(L\stackrel{\vee_{p}}{\otimes}W)^{**}$$ is a homeomorphism in the
+point-weak$^{*}$ and weak$^{*}$ topologies, we are done.
+
+$(3)\Rightarrow(2)$ For any finite-dimensional p-operator space $L$
+on $L_{p}$ space, we have the isometries
+$$L^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}\cong \mathcal
+{N}_{p}(L,W^{*})\cong\mathcal {I}_{p}(L^{*},W^{*})\cong
+(L\stackrel{\vee_{p}}{\otimes}W)^{*}.$$
+
+$(2)\Rightarrow(3)$ From Lemma~\ref{Lemma 4.4}£¬ we have seen that
+$$S_{int}:\mathcal {I}_{p}(V,W^{*})\rightarrow(V\stackrel{\vee_{p}}{\otimes}W)^{*}$$
+is a contractive injection. Let us suppose that the mapping in (2)
+is isometric. If we have a contractive functional
+$F\in(V\stackrel{\vee_{p}}{\otimes}W)^{*}$, then $F=S(\varphi)$ for
+some $\varphi:V\rightarrow W^{*}$(see Lemma~\ref{Lemma 4.4}). For
+any finite-dimensional subspace $L\subseteq V$ and p-complete
+contraction $\psi:L\rightarrow V$, we have
+$$F\circ(\psi\otimes
+id_{W})\in(V\stackrel{\vee_{p}}{\otimes}W)^{*}~and~\varphi\circ\psi:L\rightarrow
+W^{*}.$$ Since for any $x\in L,y\in W$
+$$(F\circ(\psi\otimes
+id_{W}))(x\otimes y)=F(\psi(x)\otimes y)=\varphi(\psi(x))(y),$$ we
+have $F\circ(\psi\otimes id_{W})=S(\varphi\circ\psi)$. Thus from (2)
+and $L^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}\cong\mathcal
+{N}_{p}(L,W^{*})$,
+$$\nu^{p}(\varphi\circ\psi)=\|F\circ(\psi\otimes
+id_{W})\|\leq\|F\|.$$ From the definition of $\iota^{p}(\varphi)$,
+we have $\iota^{p}(\varphi)\leq\|F\|$. Therefore
+$\iota^{p}(\varphi)=\|F\|$ for $\varphi\in\mathcal {I}_{p}(V,W^{*})$
+and thus $\mathcal
+{I}_{p}(V,W^{*})\cong(V\stackrel{\vee_{p}}{\otimes}W)^{*}$.
+\end{proof}
+
+
+\begin{corollary}\label{corollary 6.3}%
+Suppose that $W$ is a p-operator space on $L_{p}$ space. If $W$ is
+p-locally reflexive, then any subspace $X\subseteq W$ is p-locally
+reflexive.
+\end{corollary}
+\begin{proof} For any finite-dimensional
+p-operator space $L$ on $L_{p}$ space, from Theorem~\ref{Theorem
+6.2}, we have the isometry
+$$L^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}\cong(L\stackrel{\vee_{p}}{\otimes}W)^{*}.$$
+Since $$(L^{*}\stackrel{\wedge_{p}}{\otimes}W^{*})^{*}\cong
+CB_{p}(L^{*},W^{**})\cong L\stackrel{\vee_{p}}{\otimes}W^{**},$$
+$L^{*}\stackrel{\wedge_{p}}{\otimes}W^{*}\cong(L\stackrel{\vee_{p}}{\otimes}W)^{*}$
+holds if and only if we have the natural isometric isomorphism
+$$L\stackrel{\vee_{p}}{\otimes}W^{**}\cong
+(L\stackrel{\vee_{p}}{\otimes}W)^{**}.$$ Then $X$ is p-locally
+reflexive from Theorem~\ref{Theorem 6.2} and the commutative diagram
+\[
+\begin{CD}
+L\stackrel{\vee_{p}}{\otimes}X^{**} @>>> (L\stackrel{\vee_{p}}{\otimes}X)^{**} \\
+@VVV @VVV \\
+L\stackrel{\vee_{p}}{\otimes}W^{**} @>>>
+(L\stackrel{\vee_{p}}{\otimes}W)^{**}
+\end{CD}.
+\]
+in which the columns are isometric.
+\end{proof}
+
+
+\begin{corollary}\label{corollary 6.4}%
+Suppose that $W$ is a p-operator space on $L_{p}$ space. If $W$ is
+p-locally reflexive, then $\Pi_{1}^{p}(W,V)\cong
+\Pi_{\infty}^{p}(V^{*},W^{*})$ for any p-operator space $V$ on
+$L_{p}$ space and linear mapping $\varphi:W\rightarrow V$.
+\end{corollary}
+\begin{proof} It follows from Theorem~\ref{Theorem 5.7} and
+Theorem~\ref{Theorem 6.2} immediately.
+\end{proof}
+
+
+
+
+
+
+
+
+
+
+\begin{thebibliography}{9999999}
+
+\bibitem{An}  G. An, J.-J. Lee and Z.-J. Ruan, \emph{On p-approximation properties for p-operator spaces}, J.
+Funct. Anal. \textbf{259} (2010), 933--974.
+
+\bibitem{Da} M. Daws, \emph{p-Operator spaces and Fig$\grave{a}$-Talamanca-Herz algebras}, J. Operator Theory \textbf{63} (2010), 47-83.
+
+\bibitem{Do} Z. Dong, \emph{The OLLP and $\tau$-local reflexivity of
+operator spaces}, Illinois Journal of Mathematics \textbf{51}
+(2007), 1103--1122.
+
+
+\bibitem{EJR} E. G. Effros, M. Junge and Z.-J. Ruan, \emph{Intergral mappings and the
+principle of local reflexivity for non-commutative $L^{1}$ space},
+Ann. of Math. \textbf{151} (2000), 59--92.
+
+
+\bibitem{ER1} E. G. Effros and Z.-J. Ruan, \emph{Mapping spaces and liftings
+for operator spaces}, Proc. London Math. Soc. \textbf{69} (1994a),
+171--197.
+
+\bibitem{ER2} \bysame, \emph{The Grothendieck-Pietsh and
+Dvoretzky-Rogers Theorems for operator spaces}, J. Funct. Anal.
+\textbf{69} (1994b), 171--197.
+
+\bibitem{ER3} \bysame, \emph{On the analogues of integral
+mappings and local reflexivity for operator spaces}, Indiana Univ.
+Math. J. \textbf{46} (1997), 1289--1310.
+
+
+\bibitem{ER4} \bysame, \emph{Operator Spaces},
+London Mathematical Society Monographs. New Series, vol.~23, Oxford
+University Press, New York, 2000.
+
+\bibitem{Gr} A. Grothendieck, \emph{Products tensoriels topologiques et espaces nucl$\acute{a}$aires}, Mem. Amer. Math. Soc.,
+vol.~16, 1955.
+
+\bibitem{LeM} C. Le Merdy, \emph{Factorization of p-completely bounded multilinear maps}, Pacific J. Math. \textbf{172} (1996), 187-213.
+
+\bibitem{Le1} J.-J. Lee, \emph{On p-Operator Spaces and their Applications}, PhD Thesis, University of Illinois
+(Urbana-Champaign), 2010.
+
+\bibitem{Le2} \bysame, \emph{Conditions $C_{p}$, $C^{'}_{p}$, and $C^{''}_{p}$ for p-operator spaces}, arXiv preprint arXiv:1209.1864, 2012.
+
+\bibitem{Le3} \bysame, \emph{Hahn-Banach type extension theorems on p-operator spaces}, arXiv preprint arXiv:1303.3513, 2013.
+
+\bibitem{Pi} G. Pisier, \emph{Completely bounded maps between sets of Banach space operators}, Indiana Univ. Math. J.
+\textbf{39} (1990), 249-277.
+
+\end{thebibliography}
+
+
+\end{document}

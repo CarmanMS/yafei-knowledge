@@ -1,0 +1,87 @@
+{
+  "search_id": "search_74fa514ca48d41a2810c31261fda9be3",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://arxiv.org/abs/2303.17054",
+      "title": "[2303.17054] Real structure in operator spaces, injective envelopes and $G$-spaces",
+      "publish_date": null,
+      "excerpts": [
+        "We present some more foundations for a theory of real structure in operator spaces and algebras, in particular concerning the real case of the theory of injectivity, and the injective, ternary, and $C^*$-envelope. We consider the interaction between these topics and the complexification."
+      ]
+    },
+    {
+      "url": "https://msp.org/pjm/2001/200-1/pjm-v200-n1-p01-p.pdf",
+      "title": "Paci\ufb01c Journal of Mathematics MULTIPLIERS OF OPERATOR SPACES, AND THE",
+      "publish_date": null,
+      "excerpts": [
+        "David P. Blecher and Vern I. Paulsen \u00b7 We study the injective envelope I(X) of an operator space"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/0022123677900520",
+      "title": "Injectivity and operator spaces - ScienceDirect",
+      "publish_date": null,
+      "excerpts": [
+        "C, each map A \u2192 R extends to B. Then each injective operator system is isomorphic to a conditionally complete C\u2217-algebra. Injective von Neumann algebras R are characterized by any one of the following: (1) a relative interpolation property, (2) a finite \u201cprojectivity\u201d property, (3) letting Mm = B(Cm), each map R \u2192 N \u2286 Mm has approximate factorizations R \u2192 Mn \u2192 N, (4) letting K be the orthogonal complement of an operator system N \u2286 Mm, each map"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022123610001461",
+      "title": "On p-approximation properties for p-operator spaces - ScienceDirect",
+      "publish_date": null,
+      "excerpts": [
+        "\u221e. We first introduce the p-operator space injective tensor product and study various properties related to this tensor product, including the p-operator space approximation property, for p-operator spaces on"
+      ]
+    },
+    {
+      "url": "https://www.math.purdue.edu/~tsincla/injective-note-1.pdf",
+      "title": "a very short proof of the existence of the injective envelope of ...",
+      "publish_date": null,
+      "excerpts": [
+        "Theorem 1.2 (Hamana, Ruan). <strong>Any operator space has an injective envelope</strong>. Proof. Let E \u2282B(H) be an operator space."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.17293",
+      "title": "[2305.17293] A categorical approach to injective envelopes",
+      "publish_date": null,
+      "excerpts": [
+        "Abstract:We explore functors between operator space categories, some properties of these functors, and establish relations between objects in these categories and their images under these functors, in particular regarding injectivity and injective envelopes. We also compare the purely categorical definition of injectivity with the `standard&#x27; operator theoretical definition."
+      ]
+    },
+    {
+      "url": "https://math.vanderbilt.edu/rolenl/LinearAlgebraNotes18.pdf",
+      "title": "LECTURE 18: INJECTIVE AND SURJECTIVE FUNCTIONS AND TRANSFORMATIONS",
+      "publish_date": null,
+      "excerpts": [
+        "By the rank-nullity theorem, the dimension of the kernel plus the dimension of \u00b7 the image is the common dimension of V and W, say n. By the last result, T is injective \u00b7 <strong>if and only if the kernel is {0}, that is, if and only if it the nullity is zero</strong>. By the \u00b7 rank-nullity theorem, this"
+      ]
+    },
+    {
+      "url": "https://experts.illinois.edu/en/publications/injectivity-of-operator-spaces/",
+      "title": "Injectivity of operator spaces - Illinois Experts",
+      "publish_date": null,
+      "excerpts": [
+        "We give an easy example of an injective operator space which is not completely isometric to any C-algebra. This answers a question of Wittstock [23]. Furthermore, we show that an operator space E is injective if and only if there exists an injective C-algebra A and two projections p and q in"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2105.04280",
+      "title": "arXiv:2105.04280v4 [math.FA] 3 May 2023",
+      "publish_date": null,
+      "excerpts": [
+        "<strong>p is injective for any n \u22650)</strong>, and the condition (2) in \u00b7 Theorem 1.1 holds for any holomorphic maps on Ia. There are several works regarding composition operators on such RKHSs [7, 9, 18, 24, 17]. Remark 3.12. The function space treated in [24, 17] is isomorphic to the above RKHS with respect to"
+      ]
+    },
+    {
+      "url": "https://www.ams.org/journals/tran/1989-315-01/S0002-9947-1989-0929239-3/S0002-9947-1989-0929239-3.pdf",
+      "title": "injectivity of operator spaces",
+      "publish_date": null,
+      "excerpts": [
+        "that <strong>an operator space E is injective if and only if there exists an injective</strong> \u00b7 C*-algebra A and two projections p and q in A such that E is completely ... An m.n. space (matricially normed space) is a vector space E together with ... An m.n. space is Lp (1 &lt; p &lt; 00) if it satisfies"
+      ]
+    }
+  ],
+  "warnings": []
+}

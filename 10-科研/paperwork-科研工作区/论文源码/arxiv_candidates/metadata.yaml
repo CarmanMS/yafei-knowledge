@@ -1,0 +1,1046 @@
+papers:
+  0706.0550v1:
+    title: Operator space Lp embedding theory I
+    authors:
+    - Marius Junge
+    - Javier Parcet
+    arxiv_id: 0706.0550v1
+    published: '2007-06-04'
+    categories:
+    - math.OA
+    - math.PR
+    pdf_url: https://arxiv.org/pdf/0706.0550v1
+    abstract: Given any $1 < q \le 2$, we use new free probability techniques to construct
+      a completely isomorphic embedding of $\ell_q$ (equipped with its natural operator
+      space structure) into the predual of a sufficiently large QWEP von Neumann algebra.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/0706.0550v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  2305.05558v2:
+    title: Operator space complexification transfigured
+    authors:
+    - David P. Blecher
+    - Mehrdad Kalantar
+    arxiv_id: 2305.05558v2
+    published: '2023-05-09'
+    categories:
+    - math.OA
+    - math-ph
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/2305.05558v2
+    abstract: Given a finite group G, a central subgroup H of G, and an operator space
+      X equipped with an action of H by complete isometries, we construct an operator
+      space $X_G$ equipped with an action of G which is unique under a `reasonable'
+      condition. This generalizes the operator space complexification $X_c$ of $X$.
+      As a linear space $X_G$ is the space obtained from inducing the representation
+      of H to G (in the sense of Frobenius).
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/2305.05558v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  1002.1520v1:
+    title: Matrix regular operator space and operator system
+    authors:
+    - Kyung Hoon Han
+    arxiv_id: 1002.1520v1
+    published: '2010-02-08'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1002.1520v1
+    abstract: We establish a relationship between Schreiner's matrix regular operator
+      space and Werner's (nonunital) operator system. For a matrix ordered operator
+      space $V$ with complete norm, we show that $V$ is completely isomorphic and
+      complete order isomorphic to a matrix regular operator space if and only if
+      both $V$ and its dual space $V^*$ are (nonunital) operator systems.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1002.1520v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  2104.02714v2:
+    title: Lipschitz geometry of operator spaces and Lipschitz-free operator spaces
+    authors:
+    - Bruno de Mendonça Braga
+    - Javier Alejandro Chávez-Domínguez
+    - Thomas Sinclair
+    arxiv_id: 2104.02714v2
+    published: '2021-04-06'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/2104.02714v2
+    abstract: We show that there is an operator space notion of Lipschitz embeddability
+      between operator spaces which is strictly weaker than its linear counterpart
+      but which is still strong enough to impose linear restrictions on operator space
+      structures. This shows that there is a nontrivial theory of nonlinear geometry
+      for operator spaces and it answers a question in [BCD21]. For that, we introduce
+      the operator space version of Lipschitz-free Banach spaces and prove several
+      properties of it. In particular...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/2104.02714v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  1411.5079v1:
+    title: Minimal and Maximal Operator Space Structures on Banach Spaces
+    authors:
+    - Vinod Kumar P.
+    - M. S. Balasubramani
+    arxiv_id: 1411.5079v1
+    published: '2014-11-19'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1411.5079v1
+    abstract: Given a Banach space $X$, there are many operator space structures possible
+      on $X$, which all have $X$ as their first matrix level. Blecher and Paulsen
+      identified two extreme operator space structures on $X$, namely $Min(X)$ and
+      $Max(X)$ which represents respectively, the smallest and the largest operator
+      space structures admissible on $X$. In this note, we consider the subspace and
+      the quotient space structure of minimal and maximal operator spaces.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1411.5079v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  0404153v1:
+    title: Numerical Radius Norms on Operator Spaces
+    authors:
+    - Takashi Itoh
+    - Masaru Nagisa
+    arxiv_id: 0404153v1
+    published: '2004-04-07'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/math/0404153v1
+    abstract: We introduce a numerical radius operator space $(X, \mathcal{W}_n)$.
+      The conditions to be a numerical radius operator space are weaker than the Ruan's
+      axiom for an operator space $(X, \mathcal{O}_n)$. Let $w(\cdot)$ be the numerical
+      radius norm on $\mathbb{B}(\mathcal{H})$. It is shown that if $X$ admits a norm
+      $\mathcal{W}_n(\cdot)$ on the matrix space $\mathbb{M}_n(X)$ which satisfies
+      the conditions, then there is a complete isometry, in the sense of the norms
+      $\mathcal{W}_n(\cdot)$ and $w_n(\...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/0404153v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  1007.1085v1:
+    title: Operator space structure of JC*-triples and TROs, I
+    authors:
+    - Leslie J. Bunce
+    - Brian Feely
+    - Richard M. Timoney
+    arxiv_id: 1007.1085v1
+    published: '2010-07-07'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/1007.1085v1
+    abstract: We embark upon a systematic investigation of operator space structure
+      of JC*-triples via a study of the TROs (ternary rings of operators) they generate.
+      Our approach is to introduce and develop a variety of universal objects, including
+      universal TROs, by which means we are able to describe all possible operator
+      space structures of a JC*-triple. Via the concept of reversibility we obtain
+      characterisations of universal TROs over a wide range of examples. We apply
+      our results to obtain explicit des...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1007.1085v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  1601.06218v1:
+    title: Cb-frames for operator spaces
+    authors:
+    - Rui Liu
+    - Zhong-Jin Ruan
+    arxiv_id: 1601.06218v1
+    published: '2016-01-23'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/1601.06218v1
+    abstract: In this paper, we introduce the concept of cb-frames for operator spaces.
+      We show that there is a concrete cb-frame for the reduced free group C*-algebra
+      $C_r^*(F_2)$, which is derived from the infinite convex decomposition of the
+      biorthogonal system $(λ_s, δ_s)_{s \in F_2}$. We show that, in general, a separable
+      operator space X has a cb-frame if and only if it has the completely bounded
+      approximation property if and only if it is completely isomorphic to a completely
+      complemented subspace of a...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1601.06218v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  1502.05966v2:
+    title: Operator space and operator system analogs of Kirchberg's nuclear embedding
+      theorem
+    authors:
+    - Martino Lupini
+    arxiv_id: 1502.05966v2
+    published: '2015-02-20'
+    categories:
+    - math.OA
+    - math.LO
+    pdf_url: https://arxiv.org/pdf/1502.05966v2
+    abstract: The Gurarij operator space $\mathbb{NG}$ introduced by Oikhberg is the
+      unique separable $1$-exact operator space that is approximately injective in
+      the category of $1$-exact operator spaces and completely isometric linear maps.
+      We prove that a separable operator space $X$ is nuclear if and only if there
+      exist a linear complete isometry $\varphi :X\rightarrow \mathbb{NG}$ and a completely
+      contractive projection from $\mathbb{NG}$ onto the range of $\varphi $. This
+      can be seen as the operator spac...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1502.05966v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  0504313v2:
+    title: Amenability, completely bounded projections, dynamical systems and smooth
+      orbits
+    authors:
+    - Daniel Beltiţă
+    - Bebe Prunaru
+    arxiv_id: 0504313v2
+    published: '2005-04-15'
+    categories:
+    - math.OA
+    - math.DG
+    pdf_url: https://arxiv.org/pdf/math/0504313v2
+    abstract: We describe a general method to construct completely bounded idempotent
+      mappings on operator spaces, starting from amenable semigroups of completely
+      bounded mappings. We then explore several applications of that method to injective
+      operator spaces, fixed points of completely contractive mappings, Toeplitz operators,
+      dynamical systems and similarity orbits of group representat ions.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/0504313v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  1104.2626v1:
+    title: Completely Bounded Characterization of Operator Algebras with Involution
+    authors:
+    - Nikolay P. Ivankov
+    arxiv_id: 1104.2626v1
+    published: '2011-04-13'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1104.2626v1
+    abstract: In this paper we study the completely bounded anti-isomorphisms on operator
+      algebras, that work similarly to the involutions with the exception for the
+      property of being completely isometric. We elaborate the Blecher's characterization
+      theorem for operator algebras to make it applicable to the so-called operator
+      $K$-algebras with completely bounded reflexive anti-isomorphism. We also establish
+      a connection of this result with the notion of smooth $C^*$-modules, that play
+      an important role in Mes...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1104.2626v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  1107.2094v2:
+    title: Completely bounded representations of convolution algebras of locally compact
+      quantum groups
+    authors:
+    - Michael Brannan
+    - Matthew Daws
+    - Ebrahim Samei
+    arxiv_id: 1107.2094v2
+    published: '2011-07-11'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/1107.2094v2
+    abstract: Given a locally compact quantum group $\mathbb G$, we study the structure
+      of completely bounded homomorphisms $π:L^1(\mathbb G)\rightarrow\mathcal B(H)$,
+      and the question of when they are similar to $\ast$-homomorphisms. By analogy
+      with the cocommutative case (representations of the Fourier algebra $A(G)$),
+      we are led to consider the associated map $π^*:L^1_\sharp(\mathbb G) \rightarrow
+      \mathcal B(H)$ given by $π^*(ω) = π(ω^\sharp)^*$. We show that the corepresentation
+      $V_π$ of $L^\infty(\mathbb...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1107.2094v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  1703.02924v3:
+    title: A completely bounded non-commutative Choquet boundary for operator spaces
+    authors:
+    - Raphaël Clouâtre
+    - Christopher Ramsey
+    arxiv_id: 1703.02924v3
+    published: '2017-03-08'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/1703.02924v3
+    abstract: We develop a completely bounded counterpart to the non-commutative Choquet
+      boundary of an operator space. We show how the class of completely bounded linear
+      maps is too large to accommodate our purposes. To overcome this obstacle, we
+      isolate the subset of completely bounded linear maps on an operator space admitting
+      a dilation of the same norm which is multiplicative on the generated $C^*$-algebra.
+      We view such maps as analogues of the familiar unital completely contractive
+      maps, and we exhibit ...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1703.02924v3.pdf
+    downloaded_at: 2026-04-13 14:07
+  0201078v1:
+    title: Amplification of Completely Bounded Operators and Tomiyama's Slice Maps
+    authors:
+    - Matthias Neufang
+    arxiv_id: 0201078v1
+    published: '2002-01-10'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/math/0201078v1
+    abstract: Let (M,N) be a pair of von Neumann algebras, or of dual operator spaces
+      with at least one of them having property S_σ, and let T be an arbitrary completely
+      bounded mapping on M. We present an explicit construction of an amplification
+      of T to a completely bounded mapping on the w^*-spatial tensor product of M
+      and N. Our approach makes essential use of the description of the predual of
+      the latter given by Effros and Ruan in terms of the projective operator space
+      tensor product and is further based...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/0201078v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  0611520v1:
+    title: On the nuclearity of certain Cuntz-Pimsner algebras
+    authors:
+    - Fernando Lledó
+    - Ezio Vasselli
+    arxiv_id: 0611520v1
+    published: '2006-11-17'
+    categories:
+    - math.OA
+    - math-ph
+    pdf_url: https://arxiv.org/pdf/math/0611520v1
+    abstract: We give a short proof of the nuclearity property of a class of Cuntz-Pimsner
+      algebras associated with a Hilbert A-bimodule M, where A is a separable and
+      nuclear C*-algebra. We assume that the left A-action on the bimodule M is given
+      in terms of compact module operators and that M is direct summand of the standard
+      Hilbert module over A.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/0611520v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  1008.2811v2:
+    title: Quotients, exactness, and nuclearity in the operator system category
+    authors:
+    - Ali S. Kavruk
+    - Vern I. Paulsen
+    - Ivan G. Todorov
+    - Mark Tomforde
+    arxiv_id: 1008.2811v2
+    published: '2010-08-17'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1008.2811v2
+    abstract: We continue our study of tensor products in the operator system category.
+      We define operator system quotients and exactness in this setting and refine
+      the notion of nuclearity by studying operator systems that preserve various
+      pairs of tensor products. One of our main goals is to relate these refinements
+      of nuclearity to the Kirchberg conjecture. In particular, we prove that the
+      Kirchberg conjecture is equivalent to the statement that every operator system
+      that is (min,er)-nuclear is also (el,c)...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/1008.2811v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  2405.10044v2:
+    title: Nuclearity of Hypergraph C*-Algebras
+    authors:
+    - Björn Schäfer
+    - Moritz Weber
+    arxiv_id: 2405.10044v2
+    published: '2024-05-16'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/2405.10044v2
+    abstract: We partially characterize nuclearity for the recently introduced class
+      of hypergraph C*-algebras using a tailor-made hypergraph minor relation. The
+      latter is generated by certain operations on hypergraphs which resemble the
+      moves on directed graphs used by Eilers, Restorff, Ruiz and Sørensen to classify
+      unital graph C*-algebras. In particular, we obtain a new proof of the fact that
+      every graph C*-algebra associated to a finite graph is nuclear.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/2405.10044v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  1910.04898v2:
+    title: Nuclearity of semigroup C*-algebras
+    authors:
+    - Astrid an Huef
+    - Brita Nucinkis
+    - Camila F. Sehnem
+    - Dilian Yang
+    arxiv_id: 1910.04898v2
+    published: '2019-10-10'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1910.04898v2
+    abstract: We study the semigroup C*-algebra of a positive cone P of a weakly quasi-lattice
+      ordered group. That is, P is a subsemigroup of a discrete group G with P\cap
+      P^{-1}=\{e\} and such that any two elements of P with a common upper bound in
+      P also have a least upper bound. We find sufficient conditions for the semigroup
+      C*-algebra of P to be nuclear. These conditions involve the idea of a generalised
+      length function, called a "controlled map", into an amenable group. Here we
+      give a new definition of ...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/1910.04898v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  2402.11212v1:
+    title: Equivariant (co)module nuclearity of $C^*$-crossed products
+    authors:
+    - Massoud Amini
+    - Qing Meng
+    arxiv_id: 2402.11212v1
+    published: '2024-02-17'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/2402.11212v1
+    abstract: We define an equivariant and equicovariant versions of the notion of
+      module nuclearity. More precisely, for a discrete group $Γ$ and operator $\mathcal
+      A$-$Γ$-(co)module $\mathcal B$, $\mathcal E$ over a $Γ$-C$^*$-algebra $\mathcal
+      A$, we define $\mathcal E$-$Γ$-nuclearity of $\mathcal B$, as an equivariant
+      version of the notion of $\mathcal E$-nuclearity, in which the identity map
+      on $\mathcal B$ is required to be approximately factored through matrix algebras
+      on $\mathcal E$ with module struct...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/2402.11212v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  0204029v2:
+    title: A Remark on Quantum Group Actions and Nuclearity
+    authors:
+    - S. Doplicher
+    - R. Longo
+    - J. E. Roberts
+    - L. Zsido
+    arxiv_id: 0204029v2
+    published: '2002-04-02'
+    categories:
+    - math.OA
+    - math.QA
+    pdf_url: https://arxiv.org/pdf/math/0204029v2
+    abstract: Let H be a compact quantum group with faithful Haar measure and bounded
+      counit. If H acts on a C*-algebra A, we show that A is nuclear if and only if
+      its fixed-point subalgebra is nuclear. As a consequence H is a nuclear C*-algebra.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/0204029v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  1107.2133v4:
+    title: Nuclearity Related Properties in Operator Systems
+    authors:
+    - Ali Samil Kavruk
+    arxiv_id: 1107.2133v4
+    published: '2011-07-11'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1107.2133v4
+    abstract: Some recent research on the tensor products of operator systems and
+      ensuing nuclearity properties in this setting raised many stability problems.
+      In this paper we examine the preservation of these nuclearity properties including
+      exactness, local liftability and the double commutant expectation property under
+      basic algebraic operations such as quotient, duality, coproducts and tensor
+      products. We show that, in the finite dimensional case, exactness and lifting
+      property are dual pairs, that is, an...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/1107.2133v4.pdf
+    downloaded_at: 2026-04-13 14:07
+  1503.03353v1:
+    title: Relative nuclearity for $\mathrm{C}^*$-algebras and $KK$-equivalences of
+      amalgamated free products
+    authors:
+    - Kei Hasegawa
+    arxiv_id: 1503.03353v1
+    published: '2015-03-11'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1503.03353v1
+    abstract: We prove a relative analogue of equivalence between nuclearity and CPAP.
+      In its proof, the notion of weak containment for C$^*$-correspondences plays
+      an important role. As an application we prove $KK$-equivalence between full
+      and reduced amalgamated free products of C$^*$-algebras under a strengthened
+      variant of `relative nuclearity'.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/1503.03353v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  2410.20125v4:
+    title: Split exactness, operator homotopy and stable uniqueness in KK
+    authors:
+    - Joachim Cuntz
+    arxiv_id: 2410.20125v4
+    published: '2024-10-26'
+    categories:
+    - math.OA
+    - math.KT
+    pdf_url: https://arxiv.org/pdf/2410.20125v4
+    abstract: We develop important properties of the KK-functor on the basis of split
+      exactness. In particular we discuss two slightly different short proofs for
+      the existence of the Kasparov product and its associativity. We use the approach
+      with quasihomomorphisms to obtain a short proof of the fact that operator homotopy
+      implies homotopy . Using an idea of Gabe-Szabo we also deduce from this the
+      'stable uniqueness theorem' of Dadarlat-Eilers by a very short argument.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/2410.20125v4.pdf
+    downloaded_at: 2026-04-13 14:07
+  1703.05190v3:
+    title: On some permanence properties of exact groupoids
+    authors:
+    - Scott M. LaLonde
+    arxiv_id: 1703.05190v3
+    published: '2017-03-15'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1703.05190v3
+    abstract: A locally compact groupoid is said to be exact if its associated reduced
+      crossed product functor is exact. In this paper, we establish some permanence
+      properties of exactness, including generalizations of some known results for
+      exact groups. Our primary goal is to show that exactness descends to certain
+      types of closed subgroupoids, which in turn gives conditions under which the
+      isotropy groups of an exact groupoid are guaranteed to be exact. As an initial
+      step toward these results, we establish...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/1703.05190v3.pdf
+    downloaded_at: 2026-04-13 14:07
+  1907.08856v3:
+    title: Exactness vs C*-exactness for certain non-discrete groups
+    authors:
+    - Nicholas Manor
+    arxiv_id: 1907.08856v3
+    published: '2019-07-20'
+    categories:
+    - math.OA
+    - math.GR
+    pdf_url: https://arxiv.org/pdf/1907.08856v3
+    abstract: It is known that exactness for a discrete group is equivalent to C*-exactness,
+      i.e., the exactness of its reduced C*-algebra. The problem of whether this equivalence
+      holds for general locally compact groups has recently been reduced by Cave and
+      Zacharias to the case of totally disconnected unimodular groups. We prove that
+      the equivalence does hold for a class of groups that includes all locally compact
+      groups with reduced C*-algebra admitting a tracial state. As a consequence,
+      we present origina...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/1907.08856v3.pdf
+    downloaded_at: 2026-04-13 14:07
+  2202.13872v2:
+    title: Von Neumann equivalence and group exactness
+    authors:
+    - Bat-Od Battseren
+    arxiv_id: 2202.13872v2
+    published: '2022-02-28'
+    categories:
+    - math.OA
+    - math.GR
+    pdf_url: https://arxiv.org/pdf/2202.13872v2
+    abstract: We will show that group exactness is a von Neumann equivalence invariant.
+      This result generalizes the previously known fact stating that group exactness
+      is invariant under measure equivalence and W*-equivalence.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/2202.13872v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  0411473v1:
+    title: Weakly Exact von Neumann Algebras
+    authors:
+    - Narutaka Ozawa
+    arxiv_id: 0411473v1
+    published: '2004-11-22'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/math/0411473v1
+    abstract: The theory of exact C*-algebras was introduced by Kirchberg and has
+      been influential in recent development of C*-algebras. A fundamental result
+      on exact C*-algebras is a local characterization of exactness. The notion of
+      weakly exact von Neumann algebras was also introduced by Kirchberg. In this
+      paper, we give a local characterization of weak exactness. As a corollary, we
+      prove that a discrete group is exact if and only if its group von Neumann algebra
+      is weakly exact. The proof naturally involv...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/0411473v1.pdf
+    downloaded_at: 2026-04-13 14:07
+  2306.17613v2:
+    title: Amenability, exactness and weak containment property for groupoids
+    authors:
+    - Claire Anantharaman-Delaroche
+    arxiv_id: 2306.17613v2
+    published: '2023-06-30'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/2306.17613v2
+    abstract: From the mid-1970s, Eberhard Kirchberg undertook a remarkable extensive
+      study of $C^*$-algebras exactness whose applications spread out to many branches
+      of analysis. In this review we focus on the case of groupoid $C^*$-algebras
+      for which the notion of exactness needs to be better understood. In particular
+      some versions of exactness play an important role in the study of the weak containment
+      problem, that is whether the coincidence of the full and reduced groupoid $C^*$-algebras
+      implies the amen...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/2306.17613v2.pdf
+    downloaded_at: 2026-04-13 14:07
+  1605.05117v3:
+    title: Groupoid exactness and the weak containment problem
+    authors:
+    - Claire Anantharaman-Delaroche
+    arxiv_id: 1605.05117v3
+    published: '2016-05-17'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1605.05117v3
+    abstract: Our purpose is to study in the setting of locally compact groupoids
+      the analogues of the well-known equivalent definitions of exactness for discrete
+      groups. Our best results are obtained for a class of étale groupoids that we
+      call inner amenable. For locally compact groups this notion coincides with a
+      classical notion of inner amenability. We give examples of such groupoids. Whether
+      all étale groupoids have this property is still unknown. For inner amenable
+      étale groupoids we extend what is know...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/1605.05117v3.pdf
+    downloaded_at: 2026-04-13 14:08
+  9911002v1:
+    title: Exactness of Cuntz-Pimsner C*-algebras
+    authors:
+    - Ken Dykema
+    - Dimitri Shlyakhtenko
+    arxiv_id: 9911002v1
+    published: '1999-11-02'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/math/9911002v1
+    abstract: Let H be a full Hilbert bimodule over a C*-algebra A. We show that the
+      Cuntz-Pimsner C*-algebra associated to H is exact if and only if A is exact.
+      Using this result, we give alternative proofs for exactness of reduced amalgamated
+      free products of exact C*-algebras. In the case that A is a finite dimensional
+      C*-algebra, we also show that the Brown-Voiculescu topological entropy of Bogljubov
+      automorphisms of the Cuntz-Pimsner algebra associated to an A,A Hilbert bimodule
+      is zero.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/9911002v1.pdf
+    downloaded_at: 2026-04-13 14:08
+  1206.0388v1:
+    title: Weak Exactness for C*-algebras and Application to Condition (AO)
+    authors:
+    - Yusuke Isono
+    arxiv_id: 1206.0388v1
+    published: '2012-06-02'
+    categories:
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/1206.0388v1
+    abstract: We generalize Kirchberg's weak exactness to inclusions of C*-algebras
+      in von Neumann algebras and study some characterizations and permanence properties
+      which are similar to those of exact groups. We then consider a similar condition
+      to Ozawa's condition (AO) with our weak exactness and generalize Ozawa's theorem
+      for bi-exact groups. As a corollary, we give new examples of prime factors.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - nuclearity_exactness
+    relevance: pending
+    local_path: nuclearity_exactness/1206.0388v1.pdf
+    downloaded_at: 2026-04-13 14:08
+  0008032v1:
+    title: Integral mappings and the principle of local reflexivity for noncommutative
+      L^1-spaces
+    authors:
+    - Edward G. Effros
+    - Marius Junge
+    - Zhong-Jin Ruan
+    arxiv_id: 0008032v1
+    published: '2000-08-03'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/math/0008032v1
+    abstract: The operator space analogue of the {\em strong form} of the principle
+      of local reflexivity is shown to hold for any von Neumann algebra predual, and
+      thus for any $C^{*}$-algebraic dual. This is in striking contrast to the situation
+      for $C^{*}$-algebras, since, for example, $K(H)$ does not have that property.
+      The proof uses the Kaplansky density theorem together with a careful analysis
+      of two notions of integrality for mappings of operator spaces.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - local_reflexivity
+    relevance: pending
+    local_path: local_reflexivity/0008032v1.pdf
+    downloaded_at: 2026-04-13 14:08
+  1208.5642v4:
+    title: A generalization of expander graphs and local reflexivity of uniform Roe
+      algebras
+    authors:
+    - Hiroki Sako
+    arxiv_id: 1208.5642v4
+    published: '2012-08-28'
+    categories:
+    - math.OA
+    - math.GR
+    - math.MG
+    pdf_url: https://arxiv.org/pdf/1208.5642v4
+    abstract: We introduce a generalization of expander graphs, which is called a
+      weak expander sequence. It is proved that a uniform Roe algebra of a weak expander
+      sequence is not locally reflexive. It follows that uniform Roe algebras of expander
+      graphs are not exact. We introduce the notion of a generalized box space to
+      discuss box spaces and expander sequences in a unified framework. Key tools
+      for the proof are amenable traces and measured groupoids associated to generalized
+      box spaces.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - local_reflexivity
+    relevance: pending
+    local_path: local_reflexivity/1208.5642v4.pdf
+    downloaded_at: 2026-04-13 14:08
+  2112.00099v1:
+    title: The principle of local reflexivity and an extension of the identity $\mathcal
+      B(E,X^{**})\cong\mathcal B(E,X)^{**}$
+    authors:
+    - Ramin Faal
+    - Hamid Reza Ebrahimi Vishki
+    arxiv_id: 2112.00099v1
+    published: '2021-11-30'
+    categories:
+    - math.FA
+    - math.OA
+    pdf_url: https://arxiv.org/pdf/2112.00099v1
+    abstract: By using the Principle of Local Reflexivity (PLR), we prove that for
+      every two Banach spaces $E$ and $X$ there exists a suitable ultrafilter $\mathcal{U}$
+      such that $ \mathcal{F}(E,X)^*,$ the dual space of the finite rank operators,
+      can be isomorphically identified with certain quotient of the ultrapower space
+      $(E\widehat{\otimes} X^*)_\mathcal{U}$, of the projective tensor product space
+      $E\widehat{\otimes} X^*.$ This generalizes the identity $\mathcal B(E,X^{**})\cong\mathcal
+      B(E,X)^{**}$, wher...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - local_reflexivity
+    relevance: pending
+    local_path: local_reflexivity/2112.00099v1.pdf
+    downloaded_at: 2026-04-13 14:08
+  1410.6774v2:
+    title: Duality of uniform approximation property in operator spaces
+    authors:
+    - Yanqi Qiu
+    arxiv_id: 1410.6774v2
+    published: '2014-10-24'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/1410.6774v2
+    abstract: The duality of uniform approximation property for Banach spaces is well
+      known. In this note, we establish, under the assumption of local reflexivity,
+      the duality of uniform approximation property in the category of operator spaces.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - local_reflexivity
+    relevance: pending
+    local_path: local_reflexivity/1410.6774v2.pdf
+    downloaded_at: 2026-04-13 14:08
+  1209.2059v11:
+    title: Quantum Expanders and Geometry of Operator Spaces
+    authors:
+    - Gilles Pisier
+    arxiv_id: 1209.2059v11
+    published: '2012-09-10'
+    categories:
+    - math.OA
+    - math-ph
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/1209.2059v11
+    abstract: 'We show that there are well separated families of quantum expanders
+      with asymptotically the maximal cardinality allowed by a known upper bound.
+      This has applications to the "growth" of certain operator spaces: It implies
+      asymptotically sharp estimates for the growth of the multiplicity of $M_N$-spaces
+      needed to represent (up to a constant $C>1$) the $M_N$-version of the $n$-dimensional
+      operator Hilbert space $OH_n$ as a direct sum of copies of $M_N$. We show that,
+      when $C$ is close to 1, this mu...'
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1209.2059v11.pdf
+    downloaded_at: 2026-04-13 14:08
+  1706.03844v6:
+    title: 'Interpolation and Fatou-Zygmund property for completely Sidon subsets
+      of discrete groups (New title: Completely Sidon sets in discrete groups)'
+    authors:
+    - Gilles Pisier
+    arxiv_id: 1706.03844v6
+    published: '2017-06-12'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/1706.03844v6
+    abstract: 'A subset of a discrete group $G$ is called completely Sidon if its
+      span in $C^*(G)$ is completely isomorphic to the operator space version of the
+      space $\ell_1$ (i.e. $\ell_1$ equipped with its maximal operator space structure).
+      We recently proved a generalization to this context of Drury''s classical union
+      theorem for Sidon sets: completely Sidon sets are stable under finite unions.
+      We give a different presentation of the proof emphasizing the "interpolation
+      property" analogous to the one Drury ...'
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1706.03844v6.pdf
+    downloaded_at: 2026-04-13 14:08
+  0209019v2:
+    title: The Operator Hilbert Space OH and TYPE III von Neumann Algebras
+    authors:
+    - Gilles Pisier
+    arxiv_id: 0209019v2
+    published: '2002-09-02'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/math/0209019v2
+    abstract: We prove that the operator Hilbert space OH does not embed completely
+      isomorphically into the predual of a semi-finite von Neumann algebra. This complements
+      Junge's recent result that it admits such an embedding in the non semi-finite
+      case.
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/0209019v2.pdf
+    downloaded_at: 2026-04-13 14:08
+  0012032v2:
+    title: Multipliers and dual operator algebras
+    authors:
+    - David P. Blecher
+    arxiv_id: 0012032v2
+    published: '2000-12-05'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/math/0012032v2
+    abstract: In a previous paper we showed how the main theorems characterizing operator
+      algebras and operator modules, fit neatly into the framework of the `noncommutative
+      Shilov boundary', and more particularly via the left multiplier operator algebra
+      of an operator space. As well as giving new characterization theorems, the approach
+      of that paper allowed many of the hypotheses of the earlier theorems to be eliminated.
+      Recent progress of the author with Effros and Zarikian now enables weak*-versions
+      of the...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/0012032v2.pdf
+    downloaded_at: 2026-04-13 14:08
+  9906083v6:
+    title: The Shilov boundary of an operator space - and the characterization theorems
+    authors:
+    - David P. Blecher
+    arxiv_id: 9906083v6
+    published: '1999-06-12'
+    categories:
+    - math.OA
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/math/9906083v6
+    abstract: We study operator spaces, operator algebras, and operator modules, from
+      the point of view of the `noncommutative Shilov boundary'. In this attempt to
+      utilize some `noncommutative Choquet theory', we find that Hilbert C$^*-$modules
+      and their properties, which we studied earlier in the operator space framework,
+      replace certain topological tools. We introduce certain multiplier operator
+      algebras and C$^*-$algebras of an operator space, which generalize the algebras
+      of adjointable operators on a C$^...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/9906083v6.pdf
+    downloaded_at: 2026-04-13 14:08
+  1605.08932v3:
+    title: Ueda's peak set theorem for general von Neumann algebras
+    authors:
+    - David P. Blecher
+    - Louis Labuschagne
+    arxiv_id: 1605.08932v3
+    published: '2016-05-28'
+    categories:
+    - math.OA
+    - math-ph
+    - math.FA
+    - math.LO
+    pdf_url: https://arxiv.org/pdf/1605.08932v3
+    abstract: We extend Ueda's peak set theorem for subdiagonal subalgebras of tracial
+      finite von Neumann algebras, to sigma-finite von Neumann algebras (that is,
+      von Neumann algebras with a faithful state; which includes those on a separable
+      Hilbert space, or with separable predual.) To achieve this extension completely
+      new strategies had to be invented at certain key points, ultimately resulting
+      in a more operator algebraic proof of the result. Ueda showed in the case of
+      finite von Neumann algebras that his...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1605.08932v3.pdf
+    downloaded_at: 2026-04-13 14:08
+  1202.5696v1:
+    title: Metric characterizations II
+    authors:
+    - David P. Blecher
+    - Matthew Neal
+    arxiv_id: 1202.5696v1
+    published: '2012-02-25'
+    categories:
+    - math.OA
+    - math-ph
+    - math.FA
+    pdf_url: https://arxiv.org/pdf/1202.5696v1
+    abstract: The present paper is a sequel to our paper "Metric characterization
+      of isometries and of unital operator spaces and systems". We characterize certain
+      common objects in the theory of operator spaces (unitaries, unital operator
+      spaces, operator systems, operator algebras, and so on), in terms which are
+      purely linear-metric, by which we mean that they only use the vector space structure
+      of the space and its matrix norms. In the last part we give some characterizations
+      of operator algebras (which ar...
+    status: unread
+    analyzed_date: null
+    notes: null
+    tags:
+    - core_authors
+    relevance: pending
+    local_path: core_authors/1202.5696v1.pdf
+    downloaded_at: 2026-04-13 14:08

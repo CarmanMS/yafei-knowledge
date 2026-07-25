@@ -1,0 +1,87 @@
+{
+  "search_id": "search_e7dd2015c8cb4e1dbc548d11e8195c8b",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Weak_topology",
+      "title": "Weak topology - Wikipedia",
+      "publish_date": null,
+      "excerpts": [
+        "This implies, in particular, that <strong>when X is an infinite-dimensional normed space then the closed unit ball at the origin in the dual space of X does not contain any weak* neighborhood of 0</strong> (since any such neighborhood is norm-unbounded). Thus, even though norm-closed balls are compact, X* is"
+      ]
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2009/02/21/245b-notes-11-the-strong-and-weak-topologies/",
+      "title": "245B, Notes 11: The strong and weak topologies - Terence Tao",
+      "publish_date": null,
+      "excerpts": [
+        "Since the space of continuous and compactly supported functions is dense in , this implies (from the above proposition, with some obvious modifications to deal with the continuous parameter instead of the discrete parameter ) that converges in the strong operator topology (and hence weak operator topology) to the identity. On the other hand, does not converge to the identity in the operator norm topology."
+      ]
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Weak-StarTopology.html",
+      "title": "Weak-* Topology -- from Wolfram MathWorld",
+      "publish_date": null,
+      "excerpts": [
+        "Let X=(X,tau) be a topological vector space whose continuous dual X^* may or may not separate points (i.e., may or may not be T2). <strong>The weak-* (pronounced &quot;weak star&quot;) topology on X^* is defined to be the X-topology on X^*</strong>, i.e., the coarsest"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Weak_operator_topology",
+      "title": "Weak operator topology - Wikipedia",
+      "publish_date": null,
+      "excerpts": [
+        "It follows from the polarization identity that a net ... The predual of B(H) is the trace class operators C1(H), and it generates the w*-topology on B(H), called the weak-star operator topology or \u03c3-weak topology. <strong>The weak-operator and \u03c3-weak topologies agree on norm-bounded sets in B(H).</strong>"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operator_topologies",
+      "title": "Operator topologies - Wikipedia",
+      "publish_date": null,
+      "excerpts": [
+        "In locally convex spaces, closure of convex sets can be characterized by the continuous linear functionals. Therefore, for a convex subset K of B(H), the conditions that K be closed in the ultrastrong*, ultrastrong, and ultraweak topologies are all equivalent and are also equivalent to the conditions that for all r &gt; 0, K has closed intersection with the closed ball of radius r in the strong*, strong, or weak (operator) topologies. The norm topology is metrizable and the others are not; in fact they fail to be first-countable."
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/topics/mathematics/weak-topology-sigma",
+      "title": "weak topology \u03c3 - an overview | ScienceDirect Topics",
+      "publish_date": null,
+      "excerpts": [
+        "When no topology is specified for X*, then X* is generally understood to be equipped with its norm topology, using the operator norm as in 23.7. That topology on X* is usually used to define the second dual \u2014 i.e., the vector space X**. In addition to the norm topology, two other topologies on X* that are occasionally useful are the weak topology \u03c3(X*, X**) and the weak-star topology \u03c3(X*,X)."
+      ]
+    },
+    {
+      "url": "https://math.rice.edu/~semmes/fun6.pdf",
+      "title": "Weak and weak convergence - Rice Math",
+      "publish_date": null,
+      "excerpts": [
+        "get a topology on V determined by the norm, and we let V \u2217be the space of \u00b7 continuous linear functionals on V . This is also a vector space over the real or \u00b7 complex numbers, as appropriate, with respect to pointwise addition and scalar \u00b7 multiplication. The weak topology on V is de\ufb01ned to be the topology associated"
+      ]
+    },
+    {
+      "url": "https://u.math.biu.ac.il/~megereli/updated.pdf",
+      "title": "NORM, STRONG, AND WEAK OPERATOR TOPOLOGIES ON B(H) VERED-HANA MOSCOVICH",
+      "publish_date": null,
+      "excerpts": [
+        "discontinuos with respect to the strong and weak topologies. Proof. Norm topology: The proof for the norm topology is contained in the inequalities \u00b7 \u2225AB \u2212A0B0\u2225\u2264\u2225AB \u2212AB0\u2225+ \u2225AB0 \u2212A0B0\u2225\u2264\u2225A\u2225\u2225B \u2212B0\u2225+ \u2225A \u2212A0\u2225\u2225B0\u2225\u2264 \u00b7 (\u2225A \u2212A0\u2225+ \u2225A0\u2225)\u2225B \u2212B0\u2225+ \u2225A \u2212A0\u2225\u2225B0\u2225 ... So as long as the underlying Hilbert space is in\ufb01nite dimensional, this is possible."
+      ]
+    },
+    {
+      "url": "https://math.ou.edu/~cremling/teaching/lecturenotes/fa-new/ln4.pdf",
+      "title": "4. Dual spaces and weak topologies Recall that if X is a ...",
+      "publish_date": null,
+      "excerpts": [
+        "Exercise 4.15. Suppose we introduce a norm on M(K) by just declaring \u00b7 \u2225\u00b5\u2225= \u2225F\u00b5\u2225(operator norm), that is, we just move the norm on C(K)\u2217"
+      ]
+    },
+    {
+      "url": "https://heil.math.gatech.edu/6338/summer08/section9e.pdf",
+      "title": "356 E Topological Vector Spaces E.6 The Weak and Weak* Topologies on a Normed",
+      "publish_date": null,
+      "excerpts": [
+        "Let X be a normed space. The topology induced from the norm on X is called ... Hence x = 0, so the weak topology is Hausdor\ufb00(see Exercise E.17)."
+      ]
+    }
+  ],
+  "warnings": []
+}

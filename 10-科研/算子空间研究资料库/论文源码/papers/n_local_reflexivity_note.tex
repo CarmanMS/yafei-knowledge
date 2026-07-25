@@ -1,0 +1,277 @@
+\documentclass[draft]{amsart}
+
+\setlength{\textheight}{43pc} \setlength{\textwidth}{28pc}
+
+\usepackage{url}
+\usepackage{amscd}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+
+\def\h{\mathcal{H}}
+\def\r{\mathcal{R}}
+\def\k{\mathcal{K}}
+\def\a{\mathcal{A}}
+\def\b{\mathcal{B}}
+\def\i{\mathcal{I}}
+\def\n{{\mathcal N}}
+\def\m{{\mathcal M}}
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+\def\ha{\hat{\otimes}}
+\def\ck{\check{\otimes}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Local reflexivity in the system of completely nuclear mapping spaces}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We study local reflexivity in the system of completely nuclear mapping spaces.
+We show that for finite-dimensional domains the completely nuclear and
+completely integral mapping spaces coincide isometrically. As a consequence,
+local reflexivity in the system \((\n(\cdot,\cdot),\nu(\cdot))\) is equivalent
+to local reflexivity in the system \((\i(\cdot,\cdot),\iota(\cdot))\). Using
+the known characterization of local reflexivity in the integral system, we
+obtain that an operator space \(V\) is locally reflexive in the nuclear system
+if and only if \(V^*\) is locally reflexive in the classical operator space
+sense. In particular, every \(C^*\)-algebra is locally reflexive in the system
+\((\n(\cdot,\cdot),\nu(\cdot))\).
+\end{abstract}
+
+\section{Introduction}
+
+For operator spaces \(V\) and \(W\), the completely nuclear mapping space
+\(\n(V,W)\), the completely integral mapping space \(\i(V,W)\), the
+completely \(1\)-summing mapping space \(\Pi_1(V,W)\), and the completely
+bounded mapping space \(CB(V,W)\) form the familiar chain
+\[
+\n(V,W)\subseteq \i(V,W)\subseteq \Pi_1(V,W)\subseteq CB(V,W).
+\]
+The local theory of the systems \((\i(\cdot,\cdot),\iota(\cdot))\) and
+\((\Pi_1(\cdot,\cdot),\pi_1(\cdot))\) has already been studied in recent work.
+The purpose of this note is to initiate the corresponding local theory for the
+system \((\n(\cdot,\cdot),\nu(\cdot))\).
+
+The main observation is that the nuclear and integral mapping ideals coincide
+isometrically whenever the domain is finite-dimensional. This immediately
+identifies local reflexivity in the nuclear system with local reflexivity in the
+integral system. We then invoke the characterization of the latter in terms of
+classical local reflexivity of the dual space.
+
+\section{Preliminaries}
+
+We recall the standard definitions. The completely nuclear mapping space
+\(\n(V,W)\) is the image of the canonical map
+\[
+\Phi:V^*\ha W \longrightarrow V^*\ck W \subseteq CB(V,W),
+\]
+endowed with the quotient norm \(\nu\). The completely integral mapping space
+\(\i(V,W)\) consists of those linear maps \(\varphi:V\to W\) for which
+\[
+\iota(\varphi)=\sup\{\nu(\varphi|_E):E\subseteq V,\ E\text{ finite-dimensional}\}<\infty.
+\]
+
+\begin{definition}
+An operator space \(V\) is said to be \emph{locally reflexive in the system
+\((\n(\cdot,\cdot),\nu(\cdot))\)} if for every finite-dimensional operator
+space \(L\),
+\[
+\n(L,V^{**})=\n(L,V)^{**}
+\]
+isometrically.
+\end{definition}
+
+\begin{definition}
+An operator space \(V\) is said to be \emph{locally reflexive in the system
+\((\i(\cdot,\cdot),\iota(\cdot))\)} if for every finite-dimensional operator
+space \(L\),
+\[
+\i(L,V^{**})=\i(L,V)^{**}
+\]
+isometrically.
+\end{definition}
+
+We shall use the following known theorem from the local theory of completely
+integral mapping spaces:
+
+\begin{theorem}[Dong--Tao--Zhao]\label{thm:DTZ}
+For an operator space \(W\), the following are equivalent:
+\begin{enumerate}
+\item \(W\) is locally reflexive in the system \((\i(\cdot,\cdot),\iota(\cdot))\);
+\item \(W^*\) is locally reflexive in the classical operator space sense.
+\end{enumerate}
+\end{theorem}
+
+\section{Finite-dimensional domains}
+
+\begin{theorem}\label{thm:finite-domain}
+Let \(L\) be a finite-dimensional operator space and let \(W\) be an arbitrary
+operator space. Then
+\[
+\n(L,W)=\i(L,W)
+\]
+isometrically.
+\end{theorem}
+
+\begin{proof}
+Let \(\varphi:L\to W\).
+
+Suppose first that \(\varphi\in \i(L,W)\). By definition,
+\[
+\iota(\varphi)=\sup\{\nu(\varphi|_E):E\subseteq L,\ E\text{ finite-dimensional}\}<\infty.
+\]
+Since \(L\) itself is finite-dimensional and occurs among the subspaces \(E\),
+we have
+\[
+\nu(\varphi)=\nu(\varphi|_L)\le \iota(\varphi)<\infty.
+\]
+Hence \(\varphi\in \n(L,W)\).
+
+Conversely, suppose that \(\varphi\in \n(L,W)\). Let \(E\subseteq L\) be any
+finite-dimensional subspace. By the ideal property of the nuclear norm, the
+restriction map \(r_E:L\to E\) gives
+\[
+\nu(\varphi|_E)\le \nu(\varphi).
+\]
+Therefore
+\[
+\iota(\varphi)=\sup\{\nu(\varphi|_E):E\subseteq L,\ E\text{ finite-dimensional}\}\le \nu(\varphi).
+\]
+On the other hand, taking \(E=L\), we obtain
+\[
+\iota(\varphi)\ge \nu(\varphi).
+\]
+Thus \(\iota(\varphi)=\nu(\varphi)\), and so \(\n(L,W)=\i(L,W)\)
+isometrically.
+\end{proof}
+
+\section{Local reflexivity in the nuclear system}
+
+\begin{theorem}\label{thm:main}
+For every operator space \(V\), the following are equivalent:
+\begin{enumerate}
+\item \(V\) is locally reflexive in the system \((\n(\cdot,\cdot),\nu(\cdot))\);
+\item \(V\) is locally reflexive in the system \((\i(\cdot,\cdot),\iota(\cdot))\);
+\item \(V^*\) is locally reflexive in the classical operator space sense.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Fix a finite-dimensional operator space \(L\). By Theorem~\ref{thm:finite-domain},
+\[
+\n(L,V^{**})=\i(L,V^{**})
+\quad\text{and}\quad
+\n(L,V)=\i(L,V)
+\]
+isometrically. Taking biduals, we also obtain
+\[
+\n(L,V)^{**}=\i(L,V)^{**}
+\]
+canonically and isometrically. Hence
+\[
+\n(L,V^{**})=\n(L,V)^{**}
+\quad\Longleftrightarrow\quad
+\i(L,V^{**})=\i(L,V)^{**}.
+\]
+Since this equivalence holds for every finite-dimensional \(L\), we conclude
+that (1) and (2) are equivalent.
+
+The equivalence of (2) and (3) is exactly Theorem~\ref{thm:DTZ}.
+\end{proof}
+
+\section{Consequences}
+
+\begin{corollary}\label{cor:cstar}
+Every \(C^*\)-algebra is locally reflexive in the system
+\((\n(\cdot,\cdot),\nu(\cdot))\).
+\end{corollary}
+
+\begin{proof}
+By \cite{EJR}, the dual of every \(C^*\)-algebra is locally reflexive in the
+classical operator space sense. Apply Theorem~\ref{thm:main}.
+\end{proof}
+
+\begin{corollary}\label{cor:von}
+Every von Neumann algebra is locally reflexive in the system
+\((\n(\cdot,\cdot),\nu(\cdot))\).
+\end{corollary}
+
+\begin{proof}
+Every von Neumann algebra is, in particular, a \(C^*\)-algebra. Apply
+Corollary~\ref{cor:cstar}.
+\end{proof}
+
+\begin{corollary}\label{cor:BH}
+For every Hilbert space \(H\), the algebra \(B(H)\) is locally reflexive in the
+system \((\n(\cdot,\cdot),\nu(\cdot))\).
+\end{corollary}
+
+\begin{proof}
+The space \(B(H)\) is a \(C^*\)-algebra, so this follows from
+Corollary~\ref{cor:cstar}.
+\end{proof}
+
+\begin{corollary}\label{cor:TH-not}
+Let \(H\) be an infinite-dimensional Hilbert space. Then \(T(H)\) is \emph{not}
+locally reflexive in the system \((\n(\cdot,\cdot),\nu(\cdot))\).
+\end{corollary}
+
+\begin{proof}
+We have \(T(H)^*=B(H)\) as operator spaces. By Theorem~\ref{thm:main},
+\(T(H)\) is locally reflexive in the nuclear system if and only if \(B(H)\) is
+locally reflexive in the classical operator space sense. When \(\dim H=\infty\),
+the algebra \(B(H)\) is not locally reflexive; see \cite{ER00}. Hence \(T(H)\)
+is not locally reflexive in \((\n(\cdot,\cdot),\nu(\cdot))\).
+\end{proof}
+
+\begin{remark}
+Theorem~\ref{thm:main} shows that the local theory of the system
+\((\n(\cdot,\cdot),\nu(\cdot))\) is, in this respect, no more complicated than
+the local theory of completely integral mapping spaces. In particular, unlike
+the system \((\Pi_1(\cdot,\cdot),\pi_1(\cdot))\), no weak expectation
+assumption is needed in order to pass from the nuclear system to classical local
+reflexivity of the dual space.
+\end{remark}
+
+\begin{thebibliography}{99}
+
+\bibitem{EJR}
+E.G. Effros, M. Junge and Z.-J. Ruan, \emph{Integral mappings and the
+principle of local reflexivity for non-commutative $L^1$-spaces},
+\emph{Ann. of Math.}, \textbf{151} (2000), 59--92.
+
+\bibitem{ER00}
+E.G. Effros and Z.-J. Ruan, \emph{Operator Spaces}, London Mathematical
+Society Monographs, New Series, 23, Oxford University Press, New York, 2000.
+
+\bibitem{DZ20}
+Z. Dong and Y.-F. Zhao, \emph{On the nuclearity of completely $1$-summing
+mapping spaces}, Acta Math. Sci., \textbf{40}(2020), 1981--1988.
+
+\bibitem{DTZ23}
+Z. Dong, J.-C. Tao and Y.-F. Zhao, \emph{Nuclearity and finite-representability
+in the system of completely integral mapping spaces}, manuscript.
+
+\bibitem{Pi03}
+G. Pisier, \emph{Introduction to Operator Space Theory}, London Mathematical
+Society Lecture Note Series, Cambridge University Press, 2003.
+
+\end{thebibliography}
+
+\end{document}

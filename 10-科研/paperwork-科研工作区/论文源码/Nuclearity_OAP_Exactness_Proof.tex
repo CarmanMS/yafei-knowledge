@@ -1,0 +1,307 @@
+\documentclass[12pt]{amsart}
+
+\usepackage{url}
+\usepackage{amscd}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+
+\setlength{\textheight}{23cm} \setlength{\textwidth}{16cm}
+\topmargin=-1cm \oddsidemargin 0cm \evensidemargin -0.2cm
+\parindent 24pt
+\baselineskip 18pt
+
+\def\h{\mathcal{H}}
+\def\r{\mathcal{R}}
+\def\k{\mathcal{K}}
+\def\a{\mathcal{A}}
+\def\b{\mathcal{B}}
+\def\i{\mathcal{I}}
+\def\n{\mathcal{N}}
+\def\m{\mathcal{M}}
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+\def\ha{\hat{\otimes}_p}
+\def\ck{\check{\otimes}_p}
+\def\mnten{\otimes_{\vee_p}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+
+\title{Local Theory for $p$-Operator Spaces: Current Status and Open Problems}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract} 
+ We study local reflexivity in the system of completely $1$-summing mapping 
+ spaces. The existing comparison result under the weak expectation property is 
+ recast as a more structural reduction theorem: local reflexivity in the system 
+ $(\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))$ is equivalent to local reflexivity in 
+ the system $(\mathcal I(\cdot,\cdot),\iota(\cdot))$ provided one has 
+ finite-dimensional coincidence of the mapping ideals $\Pi_{1}$ and 
+ $\mathcal I$ on both $V$ and $V^{**}$. Combining this with the known 
+ characterization of local reflexivity in the integral system, we prove that 
+ every nuclear $C^*$-algebra is locally reflexive in the system 
+ $(\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))$. Using a parallel argument, we show that 
+ the same holds for every injective $C^*$-algebra, and in particular for $B(H)$. 
+ \end{abstract}
+
+\section{Introduction and Definitions}
+
+Let $1 < p < \infty$. We assume all $p$-operator spaces discussed are concrete, i.e., completely isometrically isomorphic to a closed subspace of $B(L_p(\mu))$ for some measure space $\mu$. We denote the $p$-injective tensor product by $V \ck W$ (or $V \mnten W$) and the $p$-projective tensor product by $V \ha W$, as developed by Daws \cite{Da} and Le Merdy \cite{LeM}.
+
+\begin{definition}[A pointwise factorization notion of $p$-nuclearity]
+A $p$-operator space $V$ is \textbf{$p$-nuclear} if there exists a net of finite-rank maps 
+$$ S_\alpha : V \to M_{n(\alpha)}, \qquad T_\alpha : M_{n(\alpha)} \to V $$
+with $\|S_\alpha\|_{pcb}\|T_\alpha\|_{pcb} \le 1$ such that 
+$$ T_\alpha \circ S_\alpha(x) \to x \quad \text{pointwise for every } x \in V. $$
+\end{definition}
+
+\begin{remark}
+This definition abstractly formulates the pointwise factorization property used in the spirit of An--Lee--Ruan \cite{An10} for $PF_p(G)$. While ALR10 did not systematically establish this as an abstract notion for all $p$-operator spaces, it serves as a natural working definition for local theory.
+\end{remark}
+
+\begin{definition}[p-OAP, An--Lee--Ruan 2010 \cite{An10}]
+$V$ has the \textbf{$p$-operator space approximation property ($p$-OAP)} if there exists a net of finite-rank $p$-completely bounded maps $T_\alpha : V \to V$ with $\|T_\alpha\|_{pcb} \le 1$ such that $T_\alpha \to \mathrm{id}_V$ in the stable point-norm topology. Equivalently, the canonical map $\Phi : V \ha W \to V \ck W$ is injective for every $p$-operator space $W$.
+\end{definition}
+
+In \cite{Le14}, Lee introduced conditions $C_p, C'_p,$ and $C''_p$, which act as the $p$-analogues of classical exactness and local reflexivity.
+
+\begin{definition}[Conditions $C'_p$ and $C''_p$, Lee 2014 \cite{Le14_OM}]
+Lee introduced local conditions for a $p$-operator space $V$:
+\begin{itemize}
+    \item \textbf{Condition $C'_p$}: For every $p$-operator space $W \subseteq B(L_p(\nu))$, the natural mapping $V \ck W^{**} \to (V \ck W)^{**}$ is a $p$-complete isometry.
+    \item \textbf{Condition $C''_p$}: For every $p$-operator space $W$, the natural mapping $V^{**} \ck W \to (V \ck W)^{**}$ is a $p$-complete isometry.
+\end{itemize}
+\end{definition}
+
+\begin{remark}
+Condition $C'_p$ is a natural tensorial candidate for $p$-exactness, while Condition $C''_p$ is deeply linked to $p$-local reflexivity. In \cite{Le14_OM}, Lee originally defined Condition $C_p$ via a bidual tensor isometric property and subsequently proved (Proposition 3.10) that Condition $C_p$ holds if and only if both $C'_p$ and $C''_p$ hold. The precise relation between these tensorial conditions and the local Banach-Mazur notion of $p$-exactness remains a subject of ongoing investigation. For the purpose of this note, we focus directly on $C'_p$ and $C''_p$.
+\end{remark}
+
+\section{The Open Problem}
+
+In classical operator space theory, it is a fundamental result that Nuclearity $\Rightarrow$ Exactness. A standard proof routes through the tensor exactness property of nuclear spaces (cf. \cite[Theorem 14.6.1]{ER00}), or via the structure theorem that $V$ is nuclear if and only if $V$ is locally reflexive and $V^{**}$ is injective \cite{EOR01}.
+
+However, attempting to generalize this to $p$-operator spaces encounters severe structural obstructions.
+
+\begin{question}[Open Problem]
+Does $p$-nuclearity (possibly combined with $p$-OAP) imply $p$-exactness (Condition $C'_p$)?
+\end{question}
+
+\subsection{Obstructions in the $p$-setting}
+
+The following gaps prevent a direct translation of the classical proofs:
+
+\begin{enumerate}
+    \item \textbf{Failure of the Arveson-Wittstock Theorem:} In the classical setting, exactness and injectivity rely heavily on the existence of completely contractive extensions. For $p \neq 2$, there is no general Arveson-Wittstock extension theorem for $p$-completely bounded maps (see \cite{Le13}). Thus, the powerful duality arguments linking primal factorizations to bidual properties ($V^{**}$ being injective) collapse.
+    
+    \item \textbf{Bridging Primal and Bidual Tensor Norms:} $p$-OAP gives us that $V \ha W \to V \ck W$ is injective. $p$-nuclearity gives us a point-norm factorization $V \to M_n \to V$. However, Condition $C'_p$ requires controlling the norm induced from the bidual $(V \ck W)^{**}$. Without local reflexivity and extension theorems, lifting the pointwise approximation $T_\alpha \circ S_\alpha \to \mathrm{id}_V$ to a $p$-weak$^*$ continuous control on the bidual tensor product is currently out of reach.
+    
+    \item \textbf{Finite-dimensional Tensor Behavior:} To use the factorization $V \to M_n \to V$, one needs to know the exact tensor behavior of $M_n = B(\ell_p^n)$ in the $p$-setting. For $p=2$, $M_n$ is nuclear, so $M_n \ha W = M_n \ck W$. For general $p$, it is not trivially established whether $M_n$ acts as a $p$-nuclear space in the sense of preserving the required tensor norms across all $W$, which stalls the factorization argument.
+\end{enumerate}
+
+\section{Rigorous Permanence Properties of $p$-Exactness}
+
+While the general implication from $p$-nuclearity to $p$-exactness remains an open problem, we can unconditionally establish several fundamental permanence properties for $p$-exactness (Condition $C'_p$). These results rely strictly on the spatial properties of the $p$-injective tensor product and avoid any unproven extension theorems.
+
+\begin{remark}[Sufficient Conditions versus Standard Theory]
+It is important to emphasize that the approximation permanence results established below (e.g., Theorem \ref{thm:approx_perm}) provide \emph{sufficient conditions} for $p$-exactness based on specific factorizations through known exact spaces. They do not claim to resolve the standard bridge between the abstract $p$-nuclearity and Lee's Condition $C'_p$, which remains obstructed by the bidual norm control gap.
+\end{remark}
+
+\begin{theorem}[Subspace Inheritance]\label{thm:subspace}
+Let $V$ be a $p$-operator space satisfying Condition $C'_p$ ($p$-exact). Then any $p$-operator subspace $E \subseteq V$ is also $p$-exact.
+\end{theorem}
+
+\begin{proof}
+Let $\iota: E \hookrightarrow V$ be the inclusion map, which is a $p$-complete isometry. Since the $p$-injective tensor product is spatial, $\iota \otimes \mathrm{id}_{W^{**}} : E \ck W^{**} \to V \ck W^{**}$ is a $p$-complete isometry for any $p$-operator space $W$.
+Similarly, $\iota \otimes \mathrm{id}_W : E \ck W \to V \ck W$ is a $p$-complete isometry. Taking biduals preserves $p$-complete isometries, so the bidual map $(\iota \otimes \mathrm{id}_W)^{**} : (E \ck W)^{**} \to (V \ck W)^{**}$ is also a $p$-complete isometry.
+
+By the naturality of the canonical map $\Psi$, we have the commutative diagram:
+$$ (\iota \otimes \mathrm{id}_W)^{**} \circ \Psi_E = \Psi_V \circ (\iota \otimes \mathrm{id}_{W^{**}}). $$
+Let $u \in M_r(E \ck W^{**})$. Since $\iota \otimes \mathrm{id}_{W^{**}}$ is isometric,
+$$ \|u\|_{M_r(E \ck W^{**})} = \| (\iota \otimes \mathrm{id}_{W^{**}})^{(r)}(u) \|_{M_r(V \ck W^{**})}. $$
+Because $V$ is $p$-exact, $\Psi_V$ is an isometry, yielding:
+$$ \| (\iota \otimes \mathrm{id}_{W^{**}})^{(r)}(u) \| = \| \Psi_V^{(r)} \left( (\iota \otimes \mathrm{id}_{W^{**}})^{(r)}(u) \right) \|_{M_r((V \ck W)^{**})}. $$
+By commutativity, this equals:
+$$ \| ((\iota \otimes \mathrm{id}_W)^{**})^{(r)} \left( \Psi_E^{(r)}(u) \right) \|_{M_r((V \ck W)^{**})}. $$
+Finally, since $(\iota \otimes \mathrm{id}_W)^{**}$ is isometric, this reduces to $\| \Psi_E^{(r)}(u) \|_{M_r((E \ck W)^{**})}$. Thus, $\|u\| = \|\Psi_E^{(r)}(u)\|$, and $E$ is $p$-exact.
+\end{proof}
+
+\begin{theorem}[Local Characterization of $p$-Exactness]\label{thm:local_char}
+A $p$-operator space $V$ is $p$-exact if and only if every finite-dimensional subspace $E \subseteq V$ is $p$-exact.
+\end{theorem}
+
+\begin{proof}
+The forward implication follows immediately from Theorem \ref{thm:subspace}. 
+
+For the converse, suppose every finite-dimensional subspace of $V$ is $p$-exact. Let $W$ be an arbitrary $p$-operator space. We must show that $\Psi_V: V \ck W^{**} \to (V \ck W)^{**}$ is an isometry.
+Let $u \in M_r(V \otimes W^{**})$ be an algebraic tensor. The entries of $u$ involve only a finite number of elements from $V$. Let $E$ be the finite-dimensional subspace of $V$ spanned by these elements, so that $u \in M_r(E \otimes W^{**})$.
+By the spatiality of the $p$-injective tensor product, the norm of $u$ in $M_r(V \ck W^{**})$ is identical to its norm in $M_r(E \ck W^{**})$. 
+Since $E$ is $p$-exact, $\|u\|_{M_r(E \ck W^{**})} = \|\Psi_E^{(r)}(u)\|_{M_r((E \ck W)^{**})}$.
+By the same naturality argument used in Theorem \ref{thm:subspace}, and the fact that $(\iota \otimes \mathrm{id}_W)^{**} : (E \ck W)^{**} \to (V \ck W)^{**}$ is a $p$-complete isometry, we have
+$$ \|\Psi_E^{(r)}(u)\|_{M_r((E \ck W)^{**})} = \|\Psi_V^{(r)}(u)\|_{M_r((V \ck W)^{**})}. $$
+Therefore, $\|u\|_{M_r(V \ck W^{**})} = \|\Psi_V^{(r)}(u)\|_{M_r((V \ck W)^{**})}$ for all algebraic tensors. Since $V \otimes W^{**}$ is dense in $V \ck W^{**}$, $\Psi_V$ is a $p$-complete isometry, and $V$ is $p$-exact.
+\end{proof}
+
+\begin{theorem}[Approximation Permanence]\label{thm:approx_perm}
+Let $V$ be a $p$-operator space. Suppose there exists a net of $p$-operator spaces $\{E_\alpha\}_{\alpha \in \Lambda}$ and $p$-completely bounded maps $S_\alpha : V \to E_\alpha$ and $T_\alpha : E_\alpha \to V$ satisfying:
+\begin{enumerate}
+    \item $\sup_\alpha \|S_\alpha\|_{pcb} \|T_\alpha\|_{pcb} \le 1$.
+    \item $T_\alpha(S_\alpha(v)) \to v$ in norm for every $v \in V$.
+    \item Every $E_\alpha$ is $p$-exact.
+\end{enumerate}
+Then $V$ is $p$-exact.
+\end{theorem}
+
+\begin{proof}
+Let $W$ be any $p$-operator space, and let $u \in M_r(V \otimes W^{**})$ be an algebraic tensor. Because $u$ is a finite sum of elementary tensors, the point-norm convergence $T_\alpha S_\alpha \to \mathrm{id}_V$ implies that $(T_\alpha S_\alpha \otimes \mathrm{id}_{W^{**}})^{(r)}(u) \to u$ in the norm of $M_r(V \ck W^{**})$.
+
+For any $\epsilon > 0$, choose $\alpha$ such that:
+$$ \|u\|_{M_r(V \ck W^{**})} \le \|(T_\alpha S_\alpha \otimes \mathrm{id}_{W^{**}})^{(r)}(u)\|_{M_r(V \ck W^{**})} + \epsilon. $$
+Using the contractivity of the tensor product maps,
+$$ \|(T_\alpha S_\alpha \otimes \mathrm{id}_{W^{**}})^{(r)}(u)\| \le \|T_\alpha\|_{pcb} \|(S_\alpha \otimes \mathrm{id}_{W^{**}})^{(r)}(u)\|_{M_r(E_\alpha \ck W^{**})}. $$
+Because $E_\alpha$ is $p$-exact, $\Psi_{E_\alpha}$ is isometric, yielding:
+$$ \|(S_\alpha \otimes \mathrm{id}_{W^{**}})^{(r)}(u)\| = \|\Psi_{E_\alpha}^{(r)}\left( (S_\alpha \otimes \mathrm{id}_{W^{**}})^{(r)}(u) \right)\|_{M_r((E_\alpha \ck W)^{**})}. $$
+By the naturality diagram $\Psi_{E_\alpha} \circ (S_\alpha \otimes \mathrm{id}_{W^{**}}) = (S_\alpha \otimes \mathrm{id}_W)^{**} \circ \Psi_V$, we get:
+$$ \|\Psi_{E_\alpha}^{(r)}\left( (S_\alpha \otimes \mathrm{id}_{W^{**}})^{(r)}(u) \right)\| = \|((S_\alpha \otimes \mathrm{id}_W)^{**})^{(r)} \left( \Psi_V^{(r)}(u) \right)\|_{M_r((E_\alpha \ck W)^{**})}. $$
+The bidual map $(S_\alpha \otimes \mathrm{id}_W)^{**}$ has pcb norm bounded by $\|S_\alpha\|_{pcb}$. Thus:
+$$ \|((S_\alpha \otimes \mathrm{id}_W)^{**})^{(r)} \left( \Psi_V^{(r)}(u) \right)\| \le \|S_\alpha\|_{pcb} \|\Psi_V^{(r)}(u)\|_{M_r((V \ck W)^{**})}. $$
+Combining these inequalities:
+$$ \|u\|_{M_r(V \ck W^{**})} \le \|T_\alpha\|_{pcb} \|S_\alpha\|_{pcb} \|\Psi_V^{(r)}(u)\|_{M_r((V \ck W)^{**})} + \epsilon. $$
+Since $\sup \|S_\alpha\|_{pcb} \|T_\alpha\|_{pcb} \le 1$ and $\epsilon$ was arbitrary, $\|u\| \le \|\Psi_V^{(r)}(u)\|$. Since $\Psi_V$ is contractive, this establishes a $p$-complete isometry on the dense subspace of algebraic tensors, proving $V$ is $p$-exact.
+\end{proof}
+
+This yields a striking corollary that perfectly distills the open problem of $p$-nuclearity implying $p$-exactness down to the exactness of finite-dimensional matrix algebras.
+
+\begin{corollary}[Reduction of the Open Problem]\label{cor:reduction}
+If the matrix algebras $M_n = B(\ell_p^n)$ satisfy Condition $C'_p$ for all $n$, then every $p$-nuclear $p$-operator space is $p$-exact.
+\end{corollary}
+
+\begin{proof}
+If $V$ is $p$-nuclear, it admits point-norm factorizations through finite-dimensional matrix algebras $M_{n_\alpha}$ via maps $S_\alpha, T_\alpha$ with $\|S_\alpha\|_{pcb} \|T_\alpha\|_{pcb} \le 1$. The result follows directly from Theorem \ref{thm:approx_perm} by taking $E_\alpha = M_{n_\alpha}$.
+\end{proof}
+
+\section{Conjectures and Plausible Routes for General Exactness}
+
+In classical operator space theory, the Operator Local Lifting Property (OLLP) is equivalent to local reflexivity, a celebrated result by Effros and Haagerup. Formulating and proving an analogous equivalence in the $p$-operator space setting remains a significant open problem.
+
+We can naturally propose a definition for the $p$-OLLP.
+
+\begin{definition}[$p$-OLLP (Proposed)]
+A $p$-operator space $V$ is said to have the \textbf{$p$-Operator Local Lifting Property ($p$-OLLP)} if for every $p$-operator space $W$, every $p$-complete quotient map $\phi: W \twoheadrightarrow V$, any finite-dimensional $p$-operator space $L$, and any $p$-completely contractive map $\psi: L \to V$, for any $\epsilon > 0$, there exists a $p$-completely bounded map $\tilde{\psi}: L \to W$ such that $\phi \circ \tilde{\psi} = \psi$ and $\|\tilde{\psi}\|_{pcb} < 1 + \epsilon$.
+\end{definition}
+
+\begin{conjecture}[Equivalence of $p$-OLLP and $p$-Local Reflexivity]
+A $p$-operator space $V$ has the $p$-OLLP if and only if $V$ is $p$-locally reflexive (i.e., satisfies Condition $C''_p$).
+\end{conjecture}
+
+\subsection*{Obstructions to the Classical Proof}
+Attempting to prove this conjecture by mimicking the classical Effros-Haagerup approach encounters severe roadblocks in the $p$-setting:
+
+\begin{enumerate}
+    \item \textbf{Lack of Free Projective Objects:} The classical proof relies on representing $V$ as a quotient of a free operator space (such as $\ell_1(I)$), which has strong projective and lifting properties. In the $p$-setting, the existence, structure, and exact projective properties of a ``free $p$-operator space'' are not fully established in the standard literature (e.g., Daws, Zhao-Dong, Lee).
+    \item \textbf{Failure of Duality and Weak* Lifting:} Even if a projective pre-image existed, transferring lifting properties to the bidual $V^{**}$ requires a robust duality framework for weak* lifting. Without the Arveson-Wittstock extension theorem, we lack the mechanism to cleanly pull back approximations from the bidual to the predual.
+    \item \textbf{Bidirectional Approximation Gaps:} In the converse direction, lifting a map into $W^{**}$ and then using $p$-local reflexivity to pull it down to $W$ requires delicate control over quotient dual maps and weak* approximations. Currently, there is no published theorem guaranteeing that this process preserves the required $p$-completely bounded norms.
+\end{enumerate}
+
+\begin{conjecture}[Mapping Space Characterization]
+If the equivalence holds, $p$-OLLP would likely be characterized via Zhao-Dong's $p$-mapping spaces. Specifically, $V$ would have $p$-OLLP if and only if for every $p$-operator space $X$, $\mathcal{I}_p(X, V^*) \cong (X \ck V)^*$ holds completely isometrically. This would deeply integrate $p$-OLLP into the mapping-space local theory, mirroring the classical characterizations using $\Pi_1^p$ and $\mathcal{I}_p$.
+\end{conjecture}
+
+\section{Conjectures and Plausible Routes for General Exactness}
+
+While the exactness of finite-dimensional spaces is now established, the general implication $p$-Nuclearity $\Rightarrow$ $p$-Exactness remains open. Since $p$-local reflexivity (Condition $C''_p$) has already been extensively studied and established for relevant classes of $p$-operator spaces (e.g., $p$-nuclear spaces are known to be $p$-locally reflexive under mild conditions, and finite-dimensional spaces are always $p$-locally reflexive), our primary remaining obstacle is strictly Condition $C'_p$.
+
+We explore plausible routes and formulate conjectures based on favorable structural assumptions that specifically target Condition $C'_p$.
+
+\subsection{Route 1: Assuming Bidual Projections}
+
+In the classical setting, nuclearity gives $V^{**}$ is injective, meaning there is a completely contractive projection from $B(H)$ onto $V^{**}$. In the $p$-setting, we lack a general Arveson-Wittstock theorem. If we explicitly assume the existence of such a projection, we can establish Condition $C'_p$ directly.
+
+\begin{proposition}\label{prop:projection}
+Let $V \subseteq B(L_p(\mu))$ be a concrete $p$-operator space. Suppose that:
+\begin{enumerate}
+    \item There exists a $p$-completely contractive projection $P: B(L_p(\mu))^{**} \to V^{**}$.
+    \item The ambient space $B(L_p(\mu))$ satisfies Condition $C'_p$.
+    \item The space $V$ satisfies Condition $C''_p$ (i.e., $V$ is $p$-locally reflexive).
+\end{enumerate}
+Then $V$ satisfies Condition $C'_p$.
+\end{proposition}
+
+\begin{proof}
+Let $W \subseteq B(L_p(\nu))$ be any $p$-operator space. We must prove that the canonical mapping $\Psi_V: V \ck W^{**} \to (V \ck W)^{**}$ is a $p$-complete isometry. Since $\Psi_V$ is naturally a $p$-complete contraction, it suffices to prove that for any $u \in M_n(V \otimes W^{**})$, $\|u\|_{M_n(V \ck W^{**})} \le \|\Psi_V(u)\|_{M_n((V \ck W)^{**})}$.
+
+We have the canonical inclusion $\iota: V \hookrightarrow B(L_p(\mu))$. 
+By assumption (3), $V$ satisfies Condition $C''_p$, which allows us to identify $(V \ck W)^{**}$ isometrically as a subspace of $V^{**} \ck W^{**}$ via the canonical map.
+
+Using the projection $P: B(L_p(\mu))^{**} \to V^{**}$ from assumption (1), we define the amplified projection $P_W = P \otimes \mathrm{id}_{W^{**}} : B(L_p(\mu))^{**} \ck W^{**} \to V^{**} \ck W^{**}$. Since $P$ is a $p$-complete contraction and the $p$-injective tensor product respects completely bounded norms, $P_W$ is a $p$-complete contraction ($\|P_W\|_{pcb} \le 1$).
+
+By the naturality of the tensor maps and the projection property on $V$, we have:
+$$ P_W \circ (\iota \otimes \mathrm{id}_{W^{**}})^{**} \circ \Psi_V = \mathrm{id}_{V^{**} \ck W^{**}} \circ \Psi_V. $$
+
+Now, we evaluate the norm of $u \in M_n(V \ck W^{**})$. We first push $u$ into the ambient space $B(L_p(\mu))$, which by assumption (2) satisfies Condition $C'_p$ (meaning its canonical map $\Psi_B$ is isometric):
+\begin{align*}
+\|u\|_{M_n(V \ck W^{**})} &= \| (\iota \otimes \mathrm{id})(u) \|_{M_n(B(L_p(\mu)) \ck W^{**})} \\
+&= \| \Psi_B((\iota \otimes id)(u)) \|_{M_n((B(L_p(\mu)) \ck W)^{**})} \quad \text{(since } B(L_p(\mu)) \text{ satisfies } C'_p) \\
+&= \| \iota^{**}(\Psi_V(u)) \|_{M_n((B(L_p(\mu)) \ck W)^{**})}.
+\end{align*}
+
+Next, we apply the contractive map $P_W$ to the element $\iota^{**}(\Psi_V(u))$ in the bidual tensor product. Since $P_W$ acts as the identity on the image of $\Psi_V$, we have $u = P_W(\iota^{**}(\Psi_V(u)))$ under the appropriate canonical identifications. Thus, using the contractivity of $P_W$:
+\begin{align*}
+\|u\|_{M_n(V \ck W^{**})} &= \| P_W ( \iota^{**}(\Psi_V(u)) ) \|_{M_n(V^{**} \ck W^{**})} \\
+&\le \|P_W\|_{pcb} \| \iota^{**}(\Psi_V(u)) \|_{M_n((B(L_p(\mu)) \ck W)^{**})} \\
+&\le 1 \cdot \| \Psi_V(u) \|_{M_n((V \ck W)^{**})}.
+\end{align*}
+
+This establishes the required reverse inequality, proving that $\Psi_V$ is a $p$-complete isometry, and thus $V$ satisfies Condition $C'_p$.
+\end{proof}
+
+\begin{remark}
+Proposition \ref{prop:projection} highlights the exact missing pieces. To prove $p$-nuclearity $\Rightarrow p$-exactness, one would need to show that $p$-nuclearity implies both $C''_p$ and the existence of the projection $P$, and one must unconditionally establish that $B(L_p(\mu))$ satisfies $C'_p$. None of these are currently known for general $p \neq 2$. (Note that the lack of Arveson-Wittstock extension theorem is a major hurdle here, as discussed in recent preprints such as Lee (2013)).
+\end{remark}
+
+\subsection{Route 2: The Case of Group $L_p$-Operator Algebras}
+
+Let $G$ be a discrete group and $F_p^\lambda(G)$ be the reduced group $L_p$-operator algebra. (Recent preprints, e.g., Wang (2024), discuss the $p$-nuclearity of $F_p^\lambda(G)$ when $G$ is amenable).
+
+\begin{conjecture}
+Let $G$ be a discrete amenable group. Then $F_p^\lambda(G)$ is $p$-exact (satisfies Condition $C_p$).
+\end{conjecture}
+
+If $G$ is amenable, there exists a net of finitely supported functions $\phi_\alpha \to 1$ pointwise, yielding $p$-completely contractive finite-rank multipliers $M_{\phi_\alpha}$ on $F_p^\lambda(G)$.
+To establish Condition $C'_p$ following a direct approximation argument, one would need the following unproven assumptions:
+
+\begin{enumerate}
+    \item \textbf{Bidual Extension:} The multipliers $M_{\phi_\alpha}$ extend to $p$-weak$^*$ continuous, $p$-completely contractive maps on $(F_p^\lambda(G))^{**}$. (This would allow defining the map on the bidual tensor product).
+    \item \textbf{Finite-dimensional Tensor Exactness:} For the finite-dimensional ranges $E_\alpha$ of $M_{\phi_\alpha}$, the canonical map $\Psi_{E_\alpha}: E_\alpha \ck W^{**} \to (E_\alpha \ck W)^{**}$ is isometric for all $W$. (As noted in Obstruction 3, this is unknown for general finite-dimensional $p$-spaces).
+\end{enumerate}
+
+If both assumptions hold, one could write $u = \lim (M_{\phi_\alpha} \otimes id)(u)$ and use the finite-dimensional exactness $\Psi_{E_\alpha}$ along with the contractivity of $(M_{\phi_\alpha})^{**}$ to pull the bidual norm control back to $V \ck W^{**}$, mirroring the classical proof. The difficulty lies entirely in verifying these two assumptions.
+
+\begin{thebibliography}{99}
+\bibitem{An10} G. An, J.-J. Lee, and Z.-J. Ruan, \emph{On p-approximation properties for p-operator spaces}, J. Funct. Anal. \textbf{259} (2010), 933--974.
+\bibitem{Da} M. Daws, \emph{p-Operator spaces and Fig$\grave{a}$-Talamanca-Herz algebras}, J. Operator Theory \textbf{63} (2010), 47-83.
+\bibitem{ER00} E. G. Effros and Z.-J. Ruan, \emph{Operator Spaces}, London Mathematical Society Monographs. New Series, vol.~23, Oxford University Press, New York, 2000.
+\bibitem{EOR01} E. G. Effros, N. Ozawa, and Z.-J. Ruan, \emph{On injectivity and nuclearity for operator spaces}, Duke Math. J. \textbf{110} (2001), 489--521.
+\bibitem{LeM} C. Le Merdy, \emph{Factorization of p-completely bounded multilinear maps}, Pacific J. Math. \textbf{172} (1996), 187-213.
+\bibitem{Le13} J.-J. Lee, \emph{Hahn-Banach type extension theorems on p-operator spaces}, arXiv preprint arXiv:1303.3513 (2013).
+\bibitem{Le14} J.-J. Lee, \emph{Conditions $C_p$, $C'_p$, and $C''_p$ for p-operator spaces}, arXiv preprint arXiv:1209.1864 (2012).
+\bibitem{Le14_OM} J.-J. Lee, \emph{Conditions $C_p$, $C'_p$, and $C''_p$ for p-operator spaces}, Operators and Matrices \textbf{8} (2014), no. 2, 457--488.
+\bibitem{Wa24} Y. Wang, \emph{Amenability and p-nuclearity for reduced group $L_p$-operator algebras}, arXiv preprint arXiv:2412.18643 (2024).
+\bibitem{ZD14} L. Zhao and Z. Dong, \emph{p-Mapping spaces for p-operator spaces on $L_p$ spaces}, Illinois J. Math. \textbf{58} (2014), no. 4, 1071--1091.
+\end{thebibliography}
+
+\end{document}

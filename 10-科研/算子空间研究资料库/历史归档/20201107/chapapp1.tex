@@ -1,0 +1,1264 @@
+\appendix
+
+\chapter*{Preliminaries}
+%\addcontentsline{toc}{chapter}{Appendix: Preliminaries}
+\markboth{APPENDIX: PRELIMINARIES}{}
+\renewcommand\thesection{A.\arabic{section}}
+%%%\chapter*{Preliminaries}
+%%%%\chapter{Appendix\\[14pt] Preliminaries}
+%%%\addcontentsline{toc}{chapter}{Appendix: Preliminaries}
+%%%\markboth{Appendix: Preliminaries}{Appendix: Preliminaries}
+
+\label{appendixa}
+%\appendix
+\section{Linear spaces}
+
+\label{linear}
+
+\noindent
+We use the terms {\em linear space} to indicate a real or complex vector
+space (most of the spaces we consider are complex). By a {\em
+pairing}\index{pairing of linear spaces} of real or complex linear spaces $V$
+and $V^{\prime}$, we mean a bilinear mapping
+\[
+B:V\times V^{\prime}\rightarrow k,
+\]
+where $k={\Bbb R}$ or ${\Bbb C},$ respectively, such that $B(v,w)=0$ for
+all $w\in V^{\prime}\ $implies that $v=0,$ and similarly $B(v,w)=0$ for
+all $v\in V$ implies that $w=0$. If the pairing is fixed, then we shall
+often use the notation $\langle v,w\rangle =B(v,w)$.
+
+We say that a linear mapping of linear spaces spaces $\varphi:V\to W$ is
+{\em finite-rank} if $\varphi(V)$ is finite-dimensional. We let ${\Bbb L}(V,W)$\label{linear mappings of vector spaces}
+(respectively,
+${\Bbb FL}(V,W)$\label{finite-rank linear mappings of vector spaces}) denote the space of all (respectively, finite-rank)
+linear mappings  $\varphi: V \to W$.
+We let ${\Bbb L}(V)={\Bbb L}(V,V),$ ${\Bbb FL}(V)={\Bbb FL}(V,V)$
+and $V^{d}={\Bbb L}(V,k) $.
+Given another linear space $X,$ we write ${\Bbb L}(V\times W,X)$
+for the bilinear mappings
+\[
+\varphi :V\times W\rightarrow X.
+\]
+
+We assume that the reader is familiar with the direct sum and
+tensor product constructions,
+$V\oplus W$ and $V\otimes W,$ respectively, as well as the usual
+identifications
+
+\begin{equation}
+k\otimes V\cong V\otimes k\cong V,  \label{FA.1}
+\end{equation}
+\begin{equation}
+(V\otimes W)\otimes X\cong V\otimes (W\otimes X),  \label{FA.1a}
+\end{equation}
+\begin{equation}
+{\Bbb L}(V\otimes W,X)\cong{\Bbb L}(V\times W,X)\cong{\Bbb L}(V,L(W,X)),  \label{FA.2}
+\end{equation}
+\begin{equation}
+{\Bbb FL}(V,W)\cong V^{d}\otimes W.  \label{FA.4}
+\end{equation}
+The bilinear functional
+\[
+V^{d}\times V\rightarrow k:(f,v)\mapsto \langle f,v\rangle =f(v)
+\]
+determines the {\em trace functional}\index{trace functional}
+\begin{equation}
+\mathrm {trace}: {\Bbb FL}(V,V)\rightarrow k.  \label{FA.5}
+\end{equation}\label{trace functional3}
+
+A $*$-{\em linear space} \index{$*$-space}
+$V$ is a complex linear space together with a {\em $*\mbox{-}$operation},
+\index{$*$-operation}
+i.e. a conjugate linear mapping $^{*}:V\rightarrow V$ such that $x^{**}=x$
+for all
+$x\in V$. We say that $x\in V$ is {\em self-adjoint} \index{self-adjoint}
+if $x^{*}=x$, and we let $V_{sa}$ be the real subspace
+of self-adjoint elements in $V$. If we adopt the usual notation
+\begin{eqnarray}
+\mathrm {Re}\,x &=&(1/2)(x+x^{*}),  \nonumber \\
+\mathrm {Im}\,x &=&(1/2i)(x-x^{*}),  \label{Fapp.reim}
+\end{eqnarray}
+we have $x=\mathrm {Re}\,x+i\mathrm {Im}\,$\thinspace $x$ and thus $
+V=V_{sa}+iV_{sa}$. Given two $*$-spaces $V$ and $W$, there is also a
+natural $*$-operation on ${\Bbb L}(V,W)$ defined by
+\begin{equation}
+\varphi ^{*}(x)=\varphi (x^{*})^{*}\,.  \label{F1.3aaa}
+\end{equation}
+It is a simple exercise to verify that $\varphi =\varphi ^{*}$ if and only
+if $\varphi (V_{sa})\subseteq W_{sa}\,$.
+
+Given elements $v_{1},\dots,v_{n}$ in a vector space $V$ and scalars
+$\alpha_{j}$ for which
+$\alpha_{j}>0$ and $\sum_{j=1}^{n} \alpha_{j}=1$ (respectively,
+$\sum_{j=1}^{n} |\alpha_{j}|\le 1$), we say that the corresponding linear
+combination $\sum_{j=1}^{n}\alpha_{j}v_{j}$ is a {\em
+convex}\index{convex combination} (respectively, an {\em absolutely
+convex}\index{absolutely convex combination}) combination of the $v_j$.
+We say that a subset
+$K$ of $V$ is {\em convex}\index{convex} (respectively, {\em absolutely
+convex}\index{absolutely convex}) if it is closed under the formation of
+convex combinations (respectively, absolutely convex combinations). Given
+a set
+$D\subseteq V,$ we define the {\em the absolutely convex
+hull}\index{absolutely convex hull} $
+\left| co\right| (D)$ of $D$ to be the smallest absolutely convex set
+containing $D$, or equivalently, the set of all absolutely convex
+combinations of elements in $D$.
+
+
+A {\em cone
+}\index{cone}$C$ in a vector space
+$V$ is a subset
+$C$ such that $ C+C\subseteq C$ and $\alpha C\subseteq C$ for all $\alpha
+\geq 0$. We define an {\em ordered linear space} \index{ordered linear
+space} to be a complex $*$-linear space $V,$ together
+with a distinguished cone $V^{^{+}}\subseteq V_{sa}$ such that $
+V_{sa}=V^{+}-V^{+}$. We define by $x\le y$ if $y-x\in V^{^{+}}$. If $V$ and $
+W$ are ordered spaces, then we say that a linear mapping $\varphi :V\rightarrow W$
+is {\em positive}\index{positive mapping} if $\varphi (V^{+})\subseteq
+W^{+},$ and we write $\varphi
+\geq 0$. It follows that if $\varphi \geq 0,$ then $\varphi =\varphi ^{*}$.
+
+\section{Banach spaces}
+
+\label{Banach}
+
+The elements of Banach space theory can be found in many texts, such as Dunford and
+Schwartz (1958). For simplicity we
+consider only complex linear spaces in this section. With the obvious changes, the
+definitions are also valid for real linear spaces. A {\em normed space}
+\index{normed space}
+$V$ is a linear space with a
+function $\Vert \cdot \Vert :V\rightarrow [0,\infty )$ such that for all $x,y\in
+V$ and $\alpha \in {\Bbb C},$
+\begin{itemize}
+\item  {\bf N1} $\Vert x+y\Vert \le \Vert x\Vert +\Vert y\Vert ;$\smallskip
+
+\item  {\bf N2} $\Vert \alpha x\Vert \leq |\alpha |\Vert x\Vert ;$\smallskip
+
+\item  {\bf N3} $\Vert x\Vert =0\;\text{implies that}\;x=0$.
+\end{itemize}
+$V$ is a {\em Banach space} if it is complete in the metric $d(x,y)=\left\|
+x-y\right\| $.
+
+We use the notation
+\[
+V_{\left\| \,\cdot \,\right\| <r}=\{x\in V:\left\| x\right\| <r\},\]
+\[
+V_{\left\| \,\cdot \,\right\| \leq r}=\{x\in V:\left\| x\right\| \leq r\}.
+\]
+Given a linear mapping of normed spaces $\varphi:V \to W$ we let
+\[
+\Vert \varphi \Vert =\mathrm {\sup }\{\Vert \varphi (x)\Vert :\left\| x\right\|
+\le 1\},
+\]
+and we say that $\varphi$ is {\em bounded} if
+$\Vert \varphi \Vert < \infty$. This determines a norm on the linear space ${\mathcal
+B}(V,W)$\label{bounded linear mappings of normed spaces} of all bounded linear mappings $\varphi:V\to W$. We write ${\mathcal
+FB}(V,W)$\label{finite-rank bounded linear mappings of normed spaces} for the subspace of finite-rank linear mappings, and we let
+${\mathcal B}(V)={\mathcal B}(V,V)$ and
+${\mathcal F}{\mathcal B}(V)={\mathcal F}{\mathcal B}(V,V)$. The space
+$V^{*}={\mathcal B}(V,\Bbb C)$  is called the {\em dual} of $V$.
+A linear mapping $\varphi:V\to W$ is
+{\em contractive} (respectively, {\em isometric}) if $\Vert \varphi \Vert \leq 1$
+(respectively,
+$\Vert \varphi(x) \Vert =\Vert x\Vert$ for all $x\in V$), and
+$\varphi
+\in {\mathcal B}(V,W)$ is an {\em isomorphism }\index{isomorphism for Banach
+spaces}if it is a
+bijection and
+$\varphi ^{-1}\in {\mathcal B}(W,V)$.
+
+A linear mapping of Banach spaces
+$\varphi:V\to W$ is said to be {\em compact} if the norm-closure of $\varphi
+(V_{\left\|
+\,\cdot
+\,\right\|
+\leq 1})$ is norm compact in $W$. We let
+${\mathcal K}(V,W)$\label{compact linear mappings of Banach spaces} be the linear space of compact
+bounded linear mappings $\varphi:V\to W$ and ${\mathcal K}(V)={\mathcal K}(V,V)$.
+We have $${\mathcal B}(V,W)\supseteq {\mathcal K}(V,W) \supseteq {\mathcal FB}(V,W),$$ where
+${\mathcal K}(V,W)$ is norm closed in ${\mathcal B}(V,W)$. If $W$ is a Hilbert space, then
+${\mathcal K}(V,W)$ is the norm
+closure of ${\mathcal FB}(V,W)$ (see \S\ref{notes11}).
+
+
+
+If $W$ is a Banach
+space, then the same is true for ${\mathcal B}(V,W)$ for any normed space $V$, hence
+the dual $V^{*}={\mathcal B}(V,{\Bbb C})$ of a normed space $V$ is a Banach space.
+Each bounded linear mapping $\varphi :V\rightarrow W$ determines a corresponding {\em
+dual linear mapping} $\varphi ^{*}:W^{*}\rightarrow V^{*}$ by $\varphi
+^{*}(f)(v)=f(\varphi (v)).$ From the Hahn--Banach theorem, $\left\| \varphi
+^{*}\right\| =\left\| \varphi \right\| $.
+
+If $K$ is a closed subspace of a normed space $V,$ then the {\em quotient normed
+space} is the vector space $V/K$ together with the {\em quotient norm}
+\[
+\left\| x+K\right\| =\inf \left\{ \left\| x+k\right\| :k\in K\right\} .
+\]
+If $V$ is a Banach space, then so is $V/K$. If $\varphi :V\rightarrow W$ is a
+(non-zero) mapping of normed spaces, and $K=\ker \varphi ,$ then the induced
+linear mapping
+$
+\tilde{\varphi}:V/K\rightarrow W:x+K\mapsto \varphi (x)
+$
+satisfies $\left\| \tilde{\varphi}\right\| =\left\| \varphi \right\| $.
+
+\begin{lemma}
+\label{PApp.density}Suppose that $V$ and $W$ are Banach spaces and $\varphi
+:V\rightarrow W$ is a contraction such that
+\[
+\overline{\varphi (V_{\left\| \,\cdot \,\right\| <1})}\supseteq W_{\left\|
+\, \cdot \,\right\| <r}
+\]
+for some $r$ with $0<r<1$. Then if $K=\ker \varphi ,$ $\tilde{\varphi}$ maps
+$V/K$ isomorphically onto $W$ and $\left\| \tilde{\varphi}^{-1}\right\| \leq
+r^{-1}$.
+\end{lemma}
+
+
+\proof
+
+Let us suppose that $y\in W$ satisfies $\Vert y\Vert <(1-\varepsilon )r$. From
+the assumption, there is an $x_{1}\in V_{\left\| \,\,\cdot
+\,\right\| <(1-\varepsilon )}$ such that $y_{1}=\varphi (x_{1})\ $satisfies
+\[
+\left\| y_{1}-y\right\| <\varepsilon r/2.
+\]
+We may then find an $x_{2}\in V_{\left\| \,\,\cdot \,\right\| <\varepsilon
+/2}$ such that $y_{2}=\varphi (x_{2})$ satisfies
+\[
+\Vert y-y_{1}-y_{2}\Vert <\varepsilon r/2^{2}\,.\,
+\]
+Continuing in this manner, we may find an $x_{n}\in V_{\left\| \,\,\cdot
+\,\right\| <\varepsilon /2^{n-1}}$ such that $y_{n}=\varphi (x_{n})$
+satisfies
+\[
+\left\| y-y_{1}-\cdots -y_{n}\right\| <\varepsilon r/2^{n}\,.
+\]
+We have that $\sum_{n}x_{n}$ converges to an element $x$
+of $V_{\left\| \,\cdot
+\,\right\| <1},$ and by continuity, $\varphi (x)=y$. We have $\tilde{\varphi}
+^{-1}(y)=x+K,$ where $\left\| x+K\right\| \leq \left\| x\right\| <1,$ i.e. $
+\tilde{\varphi}^{-1}(W_{\left\| \,\cdot \,\right\| <r}) $ is contained in
+the open unit ball of $V/K,$ and we have the desired inequality.
+\endproof
+
+Given normed spaces $V$ and $W$, a (non-zero) bounded linear mapping $\varphi
+:V\rightarrow W$ is said to be a {\em quotient mapping}\index{quotient
+mapping} if the induced
+mapping $\overline{\varphi}:V/\mathrm {ker\varphi }\rightarrow W$ is isometric. It is
+equivalent to suppose that $\varphi $ maps $V_{\left\| \,\cdot \,\right\| <1}$
+onto $W_{\left\| \,\cdot \,\right\| <1}$. From the above result it follows
+that if $V$ is complete, then it suffices to show that $\varphi $ maps $
+V_{\left\| \,\cdot \,\right\| <1}$ onto a dense subset of $W_{\left\|
+\,\cdot \,\right\| <1}$.
+
+We say that a non-zero linear mapping $\varphi :V\rightarrow W$ is an {\em exact
+quotient mapping }if it
+maps $V_{\left\| \,\cdot \,\right\| \leq 1}$ onto $W_{\left\| \,\cdot
+\,\right\| \leq 1}$. In general,
+given a bounded linear mapping $\varphi :V\rightarrow W$, it is immediate
+from the
+Hahn--Banach Theorem that
+\begin{eqnarray}
+\varphi \text{ is isometric} &\Leftrightarrow &\varphi ^{*}\text{ is a
+quotient mapping}  \nonumber \\
+&\Leftrightarrow &\varphi ^{*}\text{ is an exact quotient mapping}\,.
+\label{F2.5m}
+\end{eqnarray}
+On the other hand, it is easy to see that
+\begin{equation}
+\varphi \text{ is a quotient mapping}\Rightarrow \varphi ^{*}\text{ is an
+isometry}\,.  \label{F2.5n}
+\end{equation}
+If $V$ is complete, then these conditions are equivalent:
+\begin{equation}
+\varphi \text{ is a quotient mapping}\Leftrightarrow \varphi ^{*}\text{ is
+an isometry}\,.  \label{F2.5n1}
+\end{equation}
+To prove this it suffices to show that if $\varphi ^{*}$ is an isometry,
+then $\varphi (V_{\left\| \,\cdot \,\right\| \leq 1})$ is dense in $
+W_{\left\| \,\cdot \,\right\| \leq 1}$ (see Lemma \ref{PApp.density}). But
+if this were not the case, we could choose an element $y\in W_{\left\|
+\,\cdot \,\right\| \leq 1}\backslash \overline{\varphi (V_{\left\| \,\cdot
+\,\right\| \leq 1})},$ and then use the geometric form of the Hahn--Banach
+theorem to find a function $g\in W^{*}$ with $|g(\varphi (V_{\left\| \,\cdot
+\,\right\| \leq 1}))|<1$ and $|g(y)|>1$. This would imply that $\Vert g\Vert
+>1$, which contradicts the fact that
+$\Vert \varphi ^{*}(g)\Vert \leq 1$.
+
+If $V$ and $W$ are Banach spaces, then we have a natural linear isomorphism
+\[
+V^{*}\otimes W\cong {\mathcal FB}(V,W),
+\]
+and the bilinear mapping
+\[
+V^{*}\times V\rightarrow {\Bbb C}:(f,v)\mapsto f(v)
+\]
+determines the linear {\em trace functional}\index{abstract trace functional}
+\begin{equation}
+\mathrm{ trace }:{\mathcal FB}(V,V)=V^{*}\otimes V\rightarrow {\Bbb C},
+\label{F2.5nz}
+\end{equation}\label{trace functional4}
+which extends uniquely to a contractive linear functional
+\[
+\mathrm {trace}:V^{*}\otimes ^{\gamma }V\rightarrow {\Bbb C}.
+\]
+
+Given an indexed family of real or complex normed spaces $(V_{s})_{s\in
+{\frak s}}$, we let
+\[
+{\prod_{s\in {\frak s}}}V_{s}=\ell _{\infty }({\frak
+s};V_{s})
+\]\label{product space2}
+be the Banach space of {\em bounded} ${\frak s}$-tuples $(x_{s})_{s\in
+{\frak s}}$ with the norm
+\[
+\left\| (x_{s})\right\| =\sup_{s\in {\frak s}}\left\| x_{s}\right\| .
+\]
+If $1\leq p<\infty ,$ we let $\ell _{p}({\frak s};V_{s})$\label{Banach spaces of p-summable sequences} denote the Banach
+space of ${\frak s}$-tuples $(x_{s})$ for which
+\[
+\left\| (x_{s})\right\| _{p}
+=\Biggl(\sum_{s}\| x_{s}\|
+^{p}\Biggr) ^{1/p}<\infty ,
+\]
+together with the norm $\left\| \,\cdot \,\right\| _{p}$. We use the
+abbreviation $\ell _{p}({\frak s})$ or $\ell _{p}^{\frak s}$ for $\ell
+_{p}({\frak s};{\Bbb C})$. Given an integer $n\in {\Bbb N},$ we also write
+$n$ for the index set $
+\{1,\ldots ,n\},$ and thus we let $\ell _{p}(n;V_{i})$ and $\ell _{p}^{n}(V)$\label{n-tuple spaces with p-norm}
+denote the linear spaces $V_{1}\oplus \cdots \oplus V_{n}$ and $V\oplus
+\cdots \oplus V$ with the corresponding $p$-norms. In particular, $\ell
+_{p}^{n}=\ell _{p}^{n}({\Bbb C})$ is just ${\Bbb C}^{n}$ with the usual
+$p$-norm.
+
+It will be noted that the norms $\left\| \,\cdot \,\right\| _{p}$
+on $\ell _{p}^{n}(V)\cong V^{n}$
+are all equivalent, i.e. they determine the same norm {\em topology} since
+for each of them a sequence $v(k)\in $ $\ell _{p}^{n}(V)$ converges
+to an element $v\in \ell _{p}^{n}(V)$ if and only if the entries $v(k)_{i}$
+converge to $v_{i}$ in $V$. Since this is a recurrent argument in this monograph,
+it is useful to consider it in greater detail.
+
+If $E$ is an arbitrary finite-dimensional space, then there is a unique
+vector space topology on $E$. This may be described by
+fixing a basis $e_{j}\in E$ ($1\leq j\leq n),$ and then using the
+corresponding isomorphism $E\cong $ ${\Bbb C}^{n}$ to pull back the usual
+product topology on ${\Bbb C}^{n}$. Now let us suppose that $V$ is an
+arbitrary topological vector space. We may use the corresponding
+identification
+\[
+E\otimes V\cong {\Bbb C}^{n}\otimes V\cong V^{n}
+\]
+to define the {\em product} topology on $E\otimes V$. This obviously does
+not depend on the basis $e_{j}$. If $V$ is locally convex, then that is also
+true for $E\otimes V,$ and it is immediate that the weak$^{*}$ topology on
+\begin{equation}
+(E\otimes V)^{*}\cong E^{*}\otimes V^{*}  \label{Fapp.tn1}
+\end{equation}
+coincides with the product topology determined by the weak$^{*}$ topology on
+$V^{*}$. If $V$ is a normed space, then we say that a norm on $E\otimes V$ is
+{\em natural }if it defines the product topology determined by the norm
+topology on $V$. If we fix such a norm $\left\| \,\cdot \,\right\| $ on $
+E\otimes V,$ then it is easy to see that the dual norm $\left\| \,\cdot
+\,\right\| ^{*}$ is natural on (\ref{Fapp.tn1}).
+
+If $L$ is a subspace of a normed space $E$, the {\em annihilator} of $L$ in
+$E^{*}$ is the subspace
+\[
+L^{\perp }=\{ f \in V^{*}:f_{|L} =0\}.
+\]\label{annihilator space}
+Similarly if $M$ is a subspace of $E^{*}$, its {\em preannihilator} in $V$
+is the subspace
+\[
+M_{\perp}=\{v \in V: f(v)=0 \mbox{\,\,for all\,\,} f\in M\}.
+\]\label{preannihilator space}
+From the bipolar theorem $(L^{\perp})_{\perp}$ is the norm closure of
+$L$, whereas $(M_{\perp})^{\perp}$ is the weak$^{*}$ closure of $M$.
+
+We shall also use some other well-known facts about the weak and weak$^{*}$ topologies.
+Let us suppose that
+$V$ and
+$W$ are Banach spaces.
+
+\begin{itemize}
+\item  If $V$ and $W$ are Banach spaces, then a linear mapping $\varphi
+:W^{*}\rightarrow V^{*}$ is weak$^{*}$ continuous if and only if the
+restriction $\varphi _{|W_{\left\| \,\cdot \,\right\| \leq 1}^{*}}$ is
+continuous in the relative topologies. If that is the case, then there is a
+unique bounded linear mapping $\psi :V\rightarrow W$ for which $\varphi =\psi ^{*}$.
+
+\item  If $X$ is a closed subspace of $V^{*},$ then it is weak$^{*}$ closed
+if and only if that is the case for $X_{\left\| \,\cdot \,\right\| \leq 1}$.
+If that is the case, then there is a subspace $W$ of $V$ and a natural
+identification $X=W^{\bot }$. Furthermore, we have a natural weak$^{*}$
+homeomorphism and isometry
+\[
+(V/W)^{*}\cong X.
+\]
+
+\item  If $f$ is a weakly continuous functional on $V,$ then it is
+norm continuous. From this it follows that if $K$ is a convex subset of $V,$
+then it is norm closed if and only if it is weakly closed.
+\end{itemize}
+
+Let $V$ be an $n$-dimensional Banach space. An {\em Auerbach
+basis}\index{Auerbach basis} for $V$
+is a vector basis $v_1, \ldots, v_n$ with $\|v_j\|=1$, for which there exist
+a basis $f_1, \ldots, f_n$ in $V^*$ with $\|f_j\| = 1$ and $f_i(v_j) =
+\delta_{i,j}$.
+
+\begin{lemma}
+\label{P18.2.2} Every finite-dimensional Banach space has an Auerbach basis.
+\end{lemma}
+
+
+\proof
+
+Let $V$ be an $n$-dimensional Banach space, and let $x_{1},\ldots ,x_{n}$
+and $g_{1},\ldots ,g_{n}$ be arbitrary bases for $V$ and $V^{*}$,
+respectively. The function
+\[
+F(y_{1},\ldots ,y_{n})=\mathrm {det}[g_{i}(y_{j})]
+\]
+is a continuous function on the closed unit ball $\ell _{\infty
+}^{n}(V)_{\Vert \cdot \Vert \le 1}$ of $\ell _{\infty }^{n}(V)$. Since $\ell
+_{\infty }^{n}(V)_{\Vert \cdot \Vert \le 1}$ is a compact set, $F$ reaches
+its maximum value at a point $(v_{1},\ldots ,v_{n})$ in $\ell _{\infty
+}^{n}(V)_{\Vert \cdot \Vert \le 1}$. Clearly, we must have $\Vert v_{j}\Vert
+=1$ for $j=1,\ldots ,n$. If we define
+\[
+f_{j}(x)=F(v_{1},\ldots ,v_{j-1},x,v_{j+1},\ldots ,v_{n})/F(v_{1},\ldots
+,v_{n}),
+\]
+then $f_{1},\ldots ,f_{n}$ is a basis for $V^{*}$ with $\Vert f_{j}\Vert =1$
+and $f_{i}(v_{j})=\delta _{i,j}$.
+\endproof
+
+Finally, we conclude this section with a proof of Helly's lemma.
+
+\begin{lemma}
+If $E$ is a Banach space, $L\subseteq E^{*}$ is finite-dimensional and $
+\tilde{x}_{0}\in E^{**}$ is contractive, then for any $\varepsilon >0$ there
+exists an $x_{0}\in E$ with $\Vert x_{0}\Vert <1+\varepsilon $ and
+\[
+\langle f,x_{0}\rangle =\langle \tilde{x}_{0},f\rangle
+\]
+for all $f\in L$.
+\end{lemma}
+
+
+\proof
+
+Let $L^{\perp }$ be the annihilator of $L$ in $E^{**}$ and $L_{\perp }$ the
+pre-annihilator of $L$ in $E$. Then
+\[
+\mathrm {dim\,} E/L_{\perp }=\mathrm {dim\,} L=\mathrm {dim\,} E^{**}/L^{\perp }
+\]
+implies that the canonical inclusion
+\[
+E/L_{\perp }\hookrightarrow (E/L_{\perp })^{**}\cong E^{**}/L^{\perp }
+\]
+is an isometric isomorphism. The contractive element $\tilde{x}
+_{0}+L^{\perp }$ in $E^{**}/L^{\perp }$ corresponds to a contractive element
+$x_{0}+L_{\perp }$ in $E/L_{\perp }$. Therefore, we may choose $x_{0}\in E$
+such that $\Vert x_{0}\Vert <1+\varepsilon $ and thus
+\[
+\langle f,x_{0}\rangle =\langle \tilde{x}_{0},f\rangle
+\]
+for all $f\in L$.
+\endproof
+
+\section{Hilbert spaces}
+
+\label{hilb}
+
+A {\em pre-Hilbert space} \index{pre-Hilbert space}
+is defined to be a linear space $H$ together with
+a {\em positive definite sesquilinear form} \index{positive definite
+sesquilinear form}
+\[
+\langle \cdot \mid \cdot \rangle :H\times H\rightarrow {\Bbb C},
+\]\label{sesquilinear form}
+i.e. a mapping satisfying
+
+\begin{itemize}
+\item  {\bf H1}\thinspace $\langle \eta \mid \xi \rangle $ is linear in $
+\eta $ and conjugate linear in $\xi $;
+
+\item  {\bf H2}\thinspace $\langle \xi \mid \xi \rangle \geq 0$ for all $\xi
+\in H$;
+
+\item  {\bf H3}\,\, if $\,\langle \xi \mid \xi \rangle =0$, then $\xi
+=0$.
+\end{itemize}
+
+\noindent We often call $\langle \,\cdot \mid \cdot \,\rangle$ an {\em inner
+product}\index{inner product} on $H$. We have a corresponding norm on
+$H$ determined by
+$\Vert
+\xi
+\Vert =|\langle \xi \mid \xi \rangle |^{1/2}$, and we say that $H$ is a {\em
+Hilbert space} \index{Hilbert space} if it is complete. Any Hilbert space
+is isometric to a Banach
+space of the form $\ell _{2}({\frak s}),$ where ${\frak s}$ has the
+cardinality of an orthonormal basis for $H$. The norm on $H$ determines the
+sesquilinear form since we have
+\begin{equation}
+\langle \eta \mid \xi \rangle =\frac{1}{4}\left[ \left\| \eta +\xi \right\|
+^{2}-\left\| \eta -\xi \right\| ^{2}+\mathrm {i}(\left\| \eta +\mathrm {i}\xi \right\|
+^{2}-\left\| \eta -\mathrm {i}\xi \right\| ^{2})\right] .  \label{Fapp.1}
+\end{equation}
+We call bounded linear mappings of Hilbert spaces {\em bounded operators}.
+
+An important feature of Hilbert spaces is that they are
+{\em self}-{\em dual}\index{self-duality of Hilbert spaces}. In order to
+explain
+this, it
+is necessary to introduce the notion of conjugate spaces.
+
+If $V$ is a complex linear space, then we define {\em a conjugate
+space}\index{conjugate space} for $V$
+to be a pair $(W,J)$ of a linear space $W$ and a conjugate linear
+isomorphism $J:V\rightarrow W$. It is evident that such a pair is
+essentially unique, i.e. given another conjugate space $(W^{\prime
+},J^{\prime }),$ we have a corresponding commutative diagram
+\[
+\begin{array}{rlccc}
+&  & \hspace{-5pt}V &  &  \\
+& \hspace{-10pt}{\scriptstyle J }\longswarrow &  & \hspace{-10pt}
+\longsearrow {\scriptstyle J^{\prime }}&
+\\ W &  & \hspace{-10pt}\stackrel{\varphi }{\hbox to 30pt {\rightarrowfill}} &  &
+\hspace{-10pt}W^{\prime }
+\end{array}
+\,\,,
+\]
+where $\varphi $ is a linear isomorphism. If one has chosen a fixed
+conjugate space $(W,J)$ for $V,$ it is customary to write $\overline{V}$\label{conjugate space2} for
+$W$ and $\overline{v}=J(v),$ and to refer to $\overline{V}$ as {\em the }
+conjugate of $V$. Turning to examples, if $V={\Bbb C}^{n},$ then we may let $
+\overline{V}={\Bbb C}^{n}$ and $\overline{\alpha}=J(\alpha )=(\overline{\alpha }
+_{1},\ldots \overline{\alpha}_{n}),$ where $\overline{\alpha}_{i}$ is the usual
+complex conjugate of $\alpha _{i}$. If $V$ is an arbitrary vector space, then we
+may define a conjugate space by letting $\overline{V}$ be $V$ with the usual
+addition and the scalar multiplication
+\[
+(\alpha ,v)\mapsto \overline{\alpha}v ,
+\]
+and $J: V\rightarrow \overline{V}$ be the identity mapping.
+
+If $V$ is a normed space, then there is a natural norm on the conjugate $
+\overline{V}$ defined by $\left\| \overline{v}\right\| =\left\| v\right\| $. If $
+H $ is a Hilbert space, then using (\ref{Fapp.1}), it follows that the
+sesquilinear form on $\overline{H}$ is given by
+\begin{equation}
+\langle \overline{v}\mid \overline{w}\rangle =\langle w\mid v\rangle .  \label{Fapp.2}
+\end{equation}
+
+If $H$ is a complex Hilbert space, then we define the {\em canonical duality
+mapping}\index{canonical duality mapping}
+\begin{equation}
+\theta :\overline{H}\rightarrow H^{*}:\overline{\xi}\mapsto f_{\xi },
+\label{Fapp.3}
+\end{equation}
+where
+\[
+f_{\xi }(\eta )=\langle \eta \mid \xi \rangle .
+\]
+The Riesz representation theorem of Hilbert space theory states that this is a
+linear isometry of Hilbert spaces. It follows that the corresponding mapping
+\[
+J:H\rightarrow H^{*}:\xi \mapsto f_{\xi }
+\]
+is a conjugate linear isometry of Hilbert spaces. The {\em adjoint} of a bounded
+operator
+$S:H\rightarrow K$ is the operator $S^{\star }:K\rightarrow H$ defined by
+\[
+S^{\star }=J_{H}^{-1}S^{*}J_{K}.
+\]
+Following common usage, we shall abandon the `special star' in this notation.
+The reader may distinguish between the dual mapping $S^{*}$ and the adjoint
+mapping $S^{*}$ by considering the spaces on which they are defined.
+
+One important application of the fundamental duality mapping may be found in
+the proof of the following principle, which we shall repeatedly use. If $H$
+and $K$ are Hilbert spaces, and
+\[
+B:H\times K\rightarrow {\Bbb C}
+\]
+is a sesquilinear functional which is bounded in the sense that
+\[
+\left| B(\eta ,\xi )\right| \leq C\left\| \eta \right\| \left\| \xi \right\|
+\]
+for some constant $C,$ then there exists a linear mapping $T:H\rightarrow K$
+such that
+\begin{equation}
+B(\eta ,\xi )=\langle T(\eta )\mid \xi \rangle ,  \label{Fapp.4}
+\end{equation}
+where $\left\| T\right\| \leq C$.
+
+\section{$C^{*}$-algebras and von Neumann algebras}
+
+\label{operatoralg}
+
+There are a number of excellent introductions to operator algebra theory, including
+Dixmier (1964, 1981), Kadison and Ringrose (1997{\it a}, {\it b}), Pedersen (1979),
+and Takesaki (1979). In this section we will summarize some of the results that are
+used in this text.
+
+We define an {\em algebra}\index{algebra} to be a linear space with an associative
+multiplication $(a,b)\mapsto ab$. A $*${\em -algebra }${\mathcal A}$\index{$*$-algebra} is a $*$-linear space with an associative
+multiplication for which $(ab)^{*}=b^{*}a^{*}$. We say that an element $e$
+in an algebra ${\mathcal A}$ is an {\em identity} or a {\em
+unit}\index{identity,unit} if
+$ea=ae=a$ for all $a\in{\mathcal A}$, and if ${\mathcal A}$ has a unit we say that
+${\mathcal A}$ is a {\em unital algebra}\index{unital algebra}.  A unit must be
+unique, and it follows that a unit in a $*$-algebra must be self-adjoint. We generally use
+the symbol $1$, or when we are considering operators the symbol $I$, for a unit. Any
+ $*$-algebra ${\mathcal A}$ has a {\em unital extension}
+\[
+{\mathcal A}^{\dagger}= {\mathcal A }+{\Bbb C}1,
+\]\label{unital extension}
+where the multiplication and the $*$-operation are defined in
+the usual manner.
+
+If a $*$-algebra ${\mathcal A}$ has a norm,
+then we say that it is a {\em Banach
+$*$-algebra} if we have
+$\left\| ab\right\| \le \left\| a\right\| \left\| b\right\| $ and $\left\|
+a^{*}\right\| =\left\| a\right\| $. Finally, we say that ${\mathcal A}$ is a $
+C^{*}${\em -algebra}\index{$C^{*}$-algebra} if we also have $\left\|
+a^{*}a\right\| =\left\|a\right\| ^{2}$. It is a simple exercise to show that
+if $X$ is a locally compact Hausdorff space, then the Banach algebra
+$C_{0}(X)$\label{space of continuous complex functions vanishing at infty on X} 
+of continuous complex functions vanishing at $\infty$ on $X$
+together with the usual
+$*\mbox{-}$algebraic operations and the supremum norm is a $C^{*}$-algebra.
+In fact, any commutative
+$C^{*}$-algebra essentially arises in this fashion.
+If $H$ is a Hilbert space, then
+${\mathcal B}(H)$ with the usual $*$-algebraic operations and the operator norm
+is another example of a $C^{*}$-algebra, and thus the same is true for any
+closed $*$-subalgebra of ${\mathcal B}(H)$. $C^{*}$-algebra theory
+began with the following result of Gelfand and Naimark  (1943).
+This abstract characterization also
+served as the primary antecedent for the abstract characterizations of the
+operator systems, operator spaces, and (non-self adjoint) operator algebras.
+
+\begin{theorem}[Gelfand--Naimark]
+\label{P18.4.1} \label{Papp.1}If ${\mathcal A}$ is a $C^{*}$-algebra, then there
+exists a Hilbert space $H$ and an isometric $*$-isomorphism of ${\mathcal A}$
+onto a closed $*$-subalgebra of ${\mathcal B}(H)$.
+\endproof
+\end{theorem}
+
+The natural ordering on a $C^{*}$-algebra ${\mathcal A}$ is algebraically
+determined since
+\[
+{\mathcal A}^{+}=\{a\in {\mathcal A}:a=c^{*}c\text{ for some }c\in {\mathcal A}\}\,
+\]
+(it is a non-trivial task to show that this {\em is }a cone).
+
+The unital extension ${\mathcal A}^{\dagger}$ of a $C^{*}$-algebra ${\mathcal A}$ has a
+canonical $C^{*}$-algebraic structure.  We say that a net
+$\{a_{\gamma}\}_{\gamma \in \Gamma}$ in ${\mathcal A}$ is an {\em approximate
+identity} for ${\mathcal A}$ if $a_{\gamma}\geq 0$,
+$\|a_{\gamma}\|\le 1$, and $\lim a_{\gamma}b=\lim ba_{\gamma}=b$ for all
+$b\in {\mathcal A}$. A net of self-adjoint elements $\{a_{\gamma}\}_{\gamma \in
+\Gamma}$ in a
+$C^{*}$-algebra
+${\mathcal A}$ is called {\em increasing} if $\gamma_{1}\le \gamma_{2}$ implies
+that $a_{\gamma_{1}}\le a_{\gamma_{2}}$. Any $C^{*}$-algebra has an
+increasing approximate identity.
+
+
+The norm on a $C^{*}$-algebra
+${\mathcal A}$ is also determined by the underlying algebraic structure.
+Sketching the argument for this, it suffices to consider the case that ${\mathcal A}$ is unital since we may replace ${\mathcal A}$ by its unital extension. If
+$a\in {\mathcal A},$ then the {\em spectrum }of
+$a$\index{spectrum}
+is the non-empty compact set
+\[
+\mathrm{ sp\,}(a)=\left\{ \alpha \in  {\Bbb C}:a-\alpha 1\,\mbox{is
+not invertible}\right\} ,\,
+\]
+and
+\begin{equation}
+\left\| a\right\| ^{2}=\sup \left\{\left| \zeta \right| :\zeta \in {\mathrm
+sp\, }(a^{*}a)\right\} .  \label{F1.3alg}
+\end{equation}
+It immediately follows, for example, that any unital $*$-homomorphism of
+unital $C^{*}$-algebras is norm-decreasing (this is also true without the
+units).
+
+ If ${\mathcal A}$
+is unital, then the norm and the ordering are closely linked since if $a=a^{*},$
+then
+\begin{equation}
+\left\| a\right\| =\min \left\{ \alpha :-\alpha 1\le a\le \alpha 1\right\}
+\,.  \label{F1.3ov}
+\end{equation}
+The following result is useful in this context. Owing to the Gelfand--Naimark
+theorem, it may be applied to elements of arbitrary unital
+$C^{*}\mbox{-}$alge\-bras.
+
+\begin{lemma}
+\label{P18.4.2} Suppose that $b$ is an operator on a Hilbert space $H$. Then
+$-I\leq b\leq I$ if and only if
+\[
+\left\| b-{\mathrm i}tI\right\| \leq \sqrt{1+t^{2}}
+\]
+for all $t\in {\Bbb R}$.
+\end{lemma}
+
+
+\proof
+Given a complex number $\beta ,$ we have $-1\leq \beta \leq 1$ if and only
+if
+\[
+\left| \beta -{\mathrm i}t\right| \leq \sqrt{1+t^{2}}
+\]
+for all $t\in {\Bbb R}$. This is readily verified by inspecting the
+intersection of all the disks having $-1$ and $1$ in their circumference.
+From this we see that if $f$ is a continuous function on a compact Hausdorff
+space $\Omega $, then $-1\leq f\leq 1$ if and only if
+\[
+\left\| f-{\mathrm i}t1\right\| \leq \sqrt{1+t^{2}}
+\]
+for all $t\in {\Bbb R}$. It follows that if $b\in {\mathcal B}(H)$ satisfies
+$-I \leq b\leq I,$ then from the spectral theorem,
+\[
+\left\| b-{\mathrm i}tI\right\| \leq \sqrt{1+t^{2}}
+\]
+for all $t\in {\Bbb R}$.
+
+Conversely, if we have these inequalities, then for any unit vector $\xi \in
+H,$
+\[
+\left| \langle b\xi \mid \xi \rangle -{\mathrm i}t\right| =\left| \langle (b-{\mathrm
+i}tI)\xi
+\mid \xi \rangle \right| \leq \sqrt{1+t^{2}}
+\]
+and
+\[
+-\langle I\xi \mid \xi \rangle =-1\leq \langle b\xi \mid \xi \rangle \leq
+1=\langle I\xi \mid \xi \rangle .
+\]
+We therefore have $-I\leq b\leq I$.
+\endproof
+
+The notion of a {\em state}\index{state}, or a `non-commutative probability
+measure' on a
+unital $C^{*}$-algebra ${\mathcal A}$ provides the key technical tool for
+proving the Gelfand--Naimark theorem. A state is a functional $p\in {\mathcal A}
+^{*}$ such that $p\geq 0,$ i.e. $p(a)\geq 0$ for all $a\in {\mathcal A}^{+}$
+and $p(I)=1$. It follows that $\left\| p\right\| =1$. We may associate with
+each state $p,$ a Hilbert space $H_{p}$, a unit vector $\xi _{p}\in H_{p}$,
+and an essentially unique GNS {\em representation }\index{GNS
+representation}$\pi _{p}$ of ${\mathcal A}$
+into ${\mathcal B}(H_{p})$ such that
+\[
+p(a)=\langle \pi _{p}(a)\xi _{p}\mid \xi _{p}\rangle ,
+\]
+and $\pi _{p}({\mathcal A})\xi _{p}$ is norm dense in $H_{p}$.
+The Gelfand--Naimark
+theorem for a $C^{*}$-algebra ${\mathcal A}$ is proved by showing that it has
+sufficiently many states. If $X$ is a compact space, then the states on
+$C(X)$ may be identified with the regular Borel probability measures
+on $X$.
+
+A  {\em von Neumann algebra}\index{von Neumann algebra} ${\mathcal R}$ on a Hilbert space $H$ is
+a $C^{*}$-algebra on $H$ which is closed in the weak operator topology,
+i.e. the topology determined by the functionals
+\[
+{\mathcal R}\mapsto {\Bbb C}:r\mapsto \langle r\eta \mid \xi \rangle
+\]
+for $\eta, \xi \in H$. These algebras have the following abstract
+characterization.
+
+\begin{theorem}[Sakai]
+\label{Papp.2}A $C^{*}$-algebra ${\mathcal R}$ is isometrically $*$-isomorphic
+to a von Neumann algebra if and only if its underlying Banach space is the
+Banach dual of another Banach space ${\mathcal R}_{*}$. If that is the case, then
+${\mathcal R}_{*}$ is essentially unique.
+\endproof
+\end{theorem}
+\noindent If ${\mathcal R}$ is a von Neumann algebra, then the weak$^{*}$
+topology determined by ${\mathcal R}_{*}$ coincides on bounded
+sets with the weak operator topology.
+
+If $(X,{\mathcal S},\mu )$ is a measure space, then $
+{\mathcal R}=L^{\infty }(X,{\mathcal S},\mu )$ is a von Neumann algebra with predual
+${\mathcal R}_{*}=L^{1}(X,{\mathcal S}{\frak ,}\mu )$, whereas for any Hilbert space
+$H,$ ${\mathcal R}={\mathcal B}(H)$ is a von Neumann algebra with predual ${\mathcal R}
+_{*}={\mathcal T}(H),$ the trace class operators on $H$ (see \S \ref{operators}).
+
+Any von Neumann algebra ${\mathcal R}$ is {\em conditionally order complete}. By
+this we mean that any increasing net $\{a_{\gamma}\}_{\gamma \in \Gamma}$ in
+${\mathcal R}_{sa}$ which is bounded above has a least upper bound $a_{0}$. The
+net converges to $a_{0}$ in the weak$^{*}$ topology.
+
+The first theorem of von Neumann algebra theory is von Neumann's double
+commutant theorem. If ${\mathcal S}$ is a collection of operators on a Hilbert
+space $H,$ then its {\em commutant}\index{commutant} is the collection
+\[
+{\mathcal S}^{\prime }=\left\{ b\in {\mathcal B}(H):sb=bs\text{ for all s}\in {\mathcal S }\right\} .
+\]\label{commutant}
+
+\begin{theorem}[von Neumann]
+\label{Papp.3}If ${\mathcal R}$ is a self-adjoint algebra of operators on a
+Hilbert space $H$ which contains the identity operator $I,$ then the weak operator
+and the weak$^{*}$ closures of ${\mathcal R}$ are equal to the double commutant algebra
+${\mathcal R} ^{\prime \prime }$.
+\endproof
+\end{theorem}
+
+Finally, we shall need an important result regarding commutants of tensor
+products. The proof of this result represented the simplest major
+application of the Tomita--Takesaki theory.
+
+\begin{theorem}
+\label{Papp.4}If ${\mathcal R}\subseteq {\mathcal B}(H)$ and ${\mathcal S}\subseteq
+{\mathcal B}(K)$ are von Neumann algebras, then
+\[
+({\mathcal R}\,\overline{\otimes }\,{\mathcal S})^{\prime }={\mathcal R}^{\prime }\,\overline{
+\otimes }\,{\mathcal S}^{\prime }.
+\vspace{-\baselineskip}
+\]
+\endproof
+\end{theorem}
+
+\section{A brief list of operator algebras}
+
+\label{list}
+
+The study of operator spaces began with the discovery that many of the
+criteria for distinguishing operator algebras seemed to be invariants of the
+underlying linear spaces. As an aid to the reader, we shall briefly summarize
+some of these properties. The definitions necessarily entail notions from
+operator space theory, and thus the reader may find it necessary to refer to
+the relevant sections of the monograph.
+
+As was historically case, one usually begins with von Neumann algebras. The
+finite-dimensional von Neumann algebras coincide with the
+finite-dimensional $C^{*}$-algebras, and a variation on the Wedderburn
+theorem states that they are necessarily of the form
+\[
+{\mathcal R}=M_{n_{1}}\oplus \cdots \oplus M_{n_{r}}.
+\]
+In the global version of the Murray and von Neumann theory (investigated by
+Segal, Kadison, and Dixmier), the next category of von Neumann algebras are
+the {\em type I}\index{type I} von Neumann algebras, which on separable Hilbert spaces are those of the form
+\[
+{\mathcal R}={\prod_{k\in {\Bbb N }\cup\{\infty
+\}}}L^{\infty}(X_{k},{\mathcal S}_k,
+\mu_k )\,\overline{\otimes}\,M_{k}.
+\]
+
+
+At this point, the most general class of von Neumann algebras with a
+reasonably complete structure theory are the {\em injective }von Neumann
+algebras\index{injective von Neumann algebras}. These were first
+characterized by the fact that they
+behave very much like injective Banach spaces. Owing essentially to the
+outstanding work
+of Connes (1976), it is now known that these algebras may be
+internally characterized as those algebras which are suitably generated by
+finite-dimensional subalgebras. Beginning with the work of Murray and von
+Neumann, there is a beautiful classification theory for these algebras (see Connes
+1976 and Haagerup 1987).
+
+Despite the fact that they naturally arise in both geometry and algebra,
+little of a general nature is known about the non-injective von Neumann
+algebras. Perhaps the most important progress that has been made in this
+direction are results stemming from Voiculescu's theory of free probability.
+
+If ${\mathcal A}$ is a $C^{*}$-algebra, then ${\mathcal A}^{**}$ has a natural von
+Neumann algebraic structure. We have, for example, that $c_{0}^{**}\cong
+\ell _{\infty }$ and $K_{\infty }^{**}\cong M_{\infty }$. A
+$C^{*}\mbox{-}$algebra is said to be of type I if ${\mathcal A}^{**}$ is a type
+I von Neumann algebra. Equivalently, if
+$\pi :{\mathcal A}\rightarrow {\mathcal B}(H)$ is any $*$-representation of
+${\mathcal A},$ then the weak operator closure $\overline{\pi
+({\mathcal A})}$ is a type I von Neumann algebra. One of the triumphs of the early
+theory of $C^{*}$-algebra was Glimm's proof that a $C^{*}\mbox{-}$algebra is type I
+if and only if it is a GCR algebra in the sense of Kaplansky, or
+equivalently, it has a `smooth dual' in the sense of Mackey. If $G$ is a
+connected semisimple Lie group, then it is known that its reduced group
+$C^{*}\mbox{-}$algebra
+$C_{\lambda }^{*}(G)$\label{reduced group C*-algebra} is type I. On the other hand, there are
+solvable Lie groups $G$ for which $C_{\lambda }^{*}(G)$ is not of type I.
+Furthermore, non-trivially ergodic dynamical systems also lead to non type
+I $C^{*}$-algebras. Finally, inductive limits of $C^{*}$-algebras, such
+as the UHF algebra, are generally not type I. For all of these reasons,
+the type I algebras do not play a particularly important role in operator
+algebra theory.
+
+A $C^{*}$-algebra ${\mathcal A}$ is {\em nuclear}\index{nuclear
+$C^{*}$-algebra} if there exist diagrams
+of completely contractive mappings (or equivalently, completely contractive and
+completely positive mappings)
+\[
+\begin{array}{rlccc}
+&  & \hspace{-5pt}M_{n} &  &  \\
+& \hspace{-5pt}\scriptstyle{r}\longnearrow &  & \hspace{-10pt}
+\longsearrow \scriptstyle{s}&
+\\ {\mathcal A} &  & \hspace{-5pt}\stackrel{id }{\hbox to 30pt {\rightarrowfill}}
+&  &
+\hspace{-10pt}\,\,\,{\mathcal A}\,\,,
+\end{array}
+\]
+which approximately commute in the point-norm topology. It is well known in
+operator algebra theory that a $C^{*}$-algebra ${\mathcal A}$ is nuclear if and
+only if ${\mathcal A}^{**}$ is an injective von Neumann algebra. Owing to the
+work of Pukanszky and Connes, it is known that if $G$ is any connected
+second countable locally compact group, then the reduced group
+$C^{*}$-algebra $C_{\lambda }^{*}(G)$ is nuclear. On the other hand,
+if $G$ is a
+discrete group, then we have Lance's theorem that $G$ is amenable if and
+only if the full group $C^{*}$-algebra $C^{*}(G)$\label{full group C*-algebra} (respectively, the reduced
+group $C^{*}$-algebra $C_{\lambda }^{*}(G)$) is nuclear. We can conclude
+from this that $C^{*}({\Bbb F}_{2})$ and $C_{\lambda }^{*}({\Bbb F}_{2})$
+are not nuclear since ${\Bbb F}_{2}$ is not amenable.
+
+Beyond the theory of nuclearity, we find a wide range of properties that are
+beautifully interrelated. Perhaps the most important of these is Kirchberg's
+notion of exactness. A $C^{*}$-algebra ${\mathcal B}$ is said to be {\em
+exact}\index{exact
+$C^{*}$-algebra} if for any $C^{*}$-algebra ${\mathcal A}$ and closed ideal ${\mathcal
+I}\subseteq {\mathcal A} , $ the sequence
+\[
+0\longrightarrow {\mathcal I}\mnten{\mathcal B}\longrightarrow {\mathcal A}
+\mnten {\mathcal B}\longrightarrow {\mathcal (A}/{\mathcal J})\mnten
+{\mathcal B}\longrightarrow 0
+\]
+is 1-exact (see \S \ref{exact}). One of the key motivations of operator
+space theory is the light that it sheds on this property. The deepest
+theorem about exact $C^{*}$-algebras is the fact that a $C^{*}$-algebra
+is exact if and only if it is a $C^{*}$-subalgebra of a nuclear
+$C^{*}$-algebra. It is known (see \S \ref{consnonex}) that the full group
+$C^{*}$-algebra $C^{*}({\Bbb F}_{2})$ is not exact. It has been
+conjectured by Kirchberg that the reduced group $C^{*}$-algebra of any
+discrete group is exact.
+
+There are a host of other $C^{*}$-algebraic properties that are currently
+being investigated, including various approximation properties, local
+reflexivity, the weak expectation property, the local lifting property,
+quasi-diagonality, and so on. The most convincing demonstration of the
+importance of these various notions may be found in Kirchberg's deep paper
+of (1993).
+
+\section{Asymptotic products and ultraproducts of Banach spaces}
+
+\label{ultraproducts}
+
+Let us suppose that $(V_{n})_{n\in {\Bbb N}}$ is a sequence of Banach
+spaces. The linear space
+\[
+{\sum_{n\in {\Bbb
+N}}} V_{n}=\Biggl\{ (v_{n})\in {\prod_{n\in {\Bbb
+N}}} V_{n}:\lim_{n\rightarrow \infty }\left\| v_{n}\right\| =0\Biggr\}
+\]
+is a closed subspace of the product Banach space $\prod_{n\in {\Bbb
+N}}V_{n}$, and we define the {\em asymptotic product Banach space}
+\index{asymptotic product Banach space} to be the quotient Banach space
+${\prod_{n\in {\Bbb N}}}V_{n}
+/{\sum_{n\in {\Bbb N}}}V_{n}. $\label{asymptotic product space2}
+We let $\pi _{\infty }$ denote the corresponding quotient mapping.
+
+\begin{proposition}
+\label{Pultrab.1}Given a sequence of Banach spaces $(V_{n})_{n\in {\Bbb N}}$
+and an element $v=(v_{n})\in \prod_{n\in {\Bbb N}}V_{n},$ we have
+\begin{equation}
+\left\| \pi _{\infty }((v_{n}))\right\| =\limsup_{n\to \infty }\left\|
+v_{n}\right\| .  \label{Fultra.1}
+\end{equation}
+\end{proposition}
+
+\proof
+
+Given $v=(v_{n})\in \prod_{n\in {\Bbb N}}V_{n}$ and $p\in
+{\Bbb N},$ we define $v^{[p]}\in \prod_{n\in {\Bbb N}}V_{n}$ by $
+v_{n}^{[p]}=0$ for $1\leq n\leq p-1$ and $v_{n}^{[p]}=v_{n}$ for $n\geq p$.
+Since
+\[
+\pi _{\infty }(v)=\pi _{\infty }(v^{[p]}),
+\]
+it follows that
+\[
+\left\| \pi _{\infty }(v)\right\| \leq \sup \left\{ \left\| v_{n}\right\|
+:n\geq p\right\},
+\]
+and thus
+\[
+\left\| \pi _{\infty }(v)\right\| \leq \limsup_{n\to \infty }\left\|
+v_{n}\right\| .
+\]
+On the other hand, for every $\varepsilon >0,$ we may find an $h=(h_{n})\in
+{\sum_{n\in {\Bbb N}}}V_{n}$ such that
+\[
+\left\| v+h\right\| \leq \left\| \pi _{\infty }(v)\right\| +\varepsilon .
+\]
+Since $\left\| h_{n}\right\| \rightarrow 0,$
+\begin{eqnarray*}
+\limsup_{n\to \infty }\left\| v_{n}\right\| &=&\limsup_{n\to \infty }\left\|
+v_{n}+h_{n}\right\| \\
+&\leq &\sup \left\{ \left\| v_{n}+h_{n}\right\| \right\} \leq \left\|
+v+h\right\| \leq \left\| \pi _{\infty }(v)\right\| +\varepsilon ,
+\end{eqnarray*}
+and since $\varepsilon >0$ is arbitrary, we have the desired equality.
+\endproof
+
+We shall also need the usual notion of ultraproducts, which is quite useful
+in the `local theory' of Banach spaces, and seems to be even more important
+in operator space theory. This technical material is not essential to much
+of this monograph, and the reader may wish to skip over the various places
+it occurs. Although filters and ultrafilters are often used in this context,
+we prefer to use nets. The simplest way to relate these approaches is to
+introduce the Stone--\v {C}ech compactification of the index space, as we
+indicate below. A detailed presentation of this theory can be found in Kelley (1955).
+
+Let ${\frak s}$ be an arbitrary set. A non-empty collection ${\mathcal F}$ of
+subset of ${\frak s}$ is a {\em filter}
+\index{filter} on ${\frak s}$ if
+
+\begin{itemize}
+\item[(i)]  $\emptyset \notin {\mathcal F}$;
+
+\item[(ii)]  $A,B\in {\mathcal F}$ implies that $A\cap B\in {\mathcal F}$;
+
+\item[(iii)]  $A\in {\mathcal F}$ and $A\subseteq B$ implies that $B\in
+{\mathcal F}$.
+\end{itemize}
+
+A filter ${\mathcal F}$ on ${\frak s}$ is an {\em ultrafilter}
+\index{ultrafilter} if it is maximal in the sense that whenever ${\mathcal G}$
+is a filter on ${\frak s}$ and ${\mathcal F }\subseteq {\mathcal G}$, then ${\mathcal F}=
+{\mathcal G}$. Given an element $s\in {\frak s}$, it is easy to see that
+\[
+{\mathcal U}_{s}=\{A\subseteq {\frak s}:~s\in A\}
+\]
+is an ultrafilter on ${\frak s}$. We call such an ultrafilter ${\mathcal U}_{s}$ a
+{\em fixed} ultrafilter.
+\index{fixed ultrafilter} An ultrafilter ${\mathcal U}$\label{ultrafilter} is said to be {\em free}
+\index{free ultrafilter} if it is not fixed.
+
+\begin{theorem}
+If ${\frak s}$ is an infinite set, then there is a free ultrafilter on $
+{\frak s}$.
+\end{theorem}
+
+\proof
+The collection of cofinite sets in ${\frak s}$
+\[
+{\mathcal F}=\{F\subseteq {\frak s}:~{\frak s}\setminus F~
+\text{finite}\}
+\]
+is a filter. It follows from Zorn's lemma that there is an ultrafilter $
+{\mathcal U}$ on ${\frak s}$ containing ${\mathcal F}$. Since $\bigcap _{F\in {\mathcal F}
+}F=\emptyset $, ${\mathcal U}$ is a free ultrafilter on ${\frak s}$. \endproof
+
+Given an infinite set ${\frak s},$ we define the {\em Stone--\v {C}ech
+compactification}
+\index{Stone-\v {C}ech compactification} $\beta {\frak s}$\label{Stone Cech compactification} to be the
+spectrum of the commutative $C^{*}$-algebra $\ell _{\infty }({\frak s})$,
+i.e. the set of all non-zero homomorphisms $\omega : \ell _{\infty }({\frak
+s})\to {\Bbb C}$. The set $\beta {\frak s}$ is compact Hausdorff in the
+weak$^{*}$
+topology. Since $\ell _{\infty }({\frak s})$ is order-theoretically
+conditionally complete, its spectrum $\beta {\frak s}$ is also Stonean,
+i.e. the closure of an open set is open. Each $s\in {\frak s}$ determines a
+non-zero homomorphism $\omega_{s}\in \beta {\frak s}$ given by $\omega_s(f)
+= f(s)$, and if we let ${\frak s}$ have the discrete topology, we can use
+the mapping $s\mapsto \omega_{s}$ to identify ${\frak s}$ with a dense open
+subset of $\beta {\frak s}$. Each function $f=(f(s))\in \ell _{\infty }(
+{\frak s})$ determines a continuous function $
+\tilde{f}$ on $\beta {\frak s},$ where we let $\tilde{f}(\omega)=\omega (f)$.
+Using the usual notion of a function limit, we may write $\tilde{f}
+(\omega)=\lim_{s\rightarrow \omega}f(s)$. The mapping $f\mapsto
+\tilde{f}$ determines a $C^{*}$-algebraic isomorphism of
+$\ell _{\infty }({\frak s})$ onto $C(\beta {\frak s})$.
+If we let $\mathrm {Proj }{\mathcal A}$ denote the
+projection in a commutative $C^{*}$-algebra ${\mathcal A}$, we have the Boolean
+algebraic isomorphisms
+\[
+\text{the subsets of }{\frak s}\leftrightarrow \mathrm {Proj}\, \ell _{\infty
+}({\frak s})
+\leftrightarrow \mathrm{ Proj}\, C(\beta {\frak s})\leftrightarrow \text{the
+clopen sets
+in }\beta {\frak s}\, .
+\]
+Indeed, there is a one-to-one correspondence between a set $A\subseteq
+{\frak s}$ and the clopen set $\overline{A}$ in $\beta {\frak s}$. From this, we
+can see that the clopen sets in $\beta {\frak s}$ form a topological basis
+for $\beta {\frak s}$.
+
+Given an ultrafilter ${\mathcal U}$ in ${\frak s},$ the sets $\overline{A}$ ($A\in
+{\mathcal U})$ form a maximal filter of compact open sets in $\beta {\frak s},$
+and thus there is a unique point $\omega =\omega _{{\mathcal U}}\in \beta {\frak
+s}$ with
+\[
+\bigcap \left\{ \overline{A}:A\in {\mathcal U}\right\} =\left\{ \omega \right\} ,
+\]
+and conversely, for each $\omega \in \beta {\frak s},$
+\[
+{\mathcal U}={\mathcal U}_{\omega}=\left\{ A\subseteq {\frak s}: \omega \in \overline{ A}
+\right\}
+\]
+is an ultrafilter in ${\frak s}$. These relations give us a bijection of the
+ultrafilters (respectively, free ultrafilters) in ${\frak s}$ with the
+points in $\beta {\frak s}$ (respectively, the points in $\beta {\frak s}
+\backslash {\frak s})$. Given a bounded mapping $f:{\frak s}\rightarrow
+{\Bbb C},$ we define the {\em ultralimit }
+\index{ultralimit} $\lim_{{\mathcal U}}f(s)$\label{ultralimit} by
+\[
+\lim_{{\mathcal U}}f(s)=\lim_{s\rightarrow \omega}f(s)=
+\tilde{f}(\omega).
+\]
+Equivalently, if we choose a net $(\iota _{\gamma })_{\gamma \in \Gamma }$
+in ${\frak s}$ converging to $\omega$, we have the net-theoretic limit
+\[
+\lim_{{\mathcal U}}f(s)=\lim_{\gamma }f(s_{\gamma }).
+\]
+
+Let us fix an ultrafilter ${\mathcal U}$ on ${\frak s},$ and let $\omega$ be the
+corresponding point in $\beta {\frak s}$. If $X$ is a compact Hausdorff
+space and $x:{\frak s}\rightarrow X$ is an arbitrary function, then there exists
+a unique point $x_{{\mathcal U}}=\lim_{{\mathcal U}}x(s)$ with the property
+that
+\[
+\varphi (x_{{\mathcal U}})=\lim_{{\mathcal U}}\varphi (x(s))
+\]
+for each continuous function $\varphi: X\rightarrow [0,1]$. To see this,
+we let
+${\mathcal G}$ denote the collection of all such functions $\varphi $. From
+Urysohn's lemma, the mapping
+\[
+x\mapsto (\varphi (x))_{\varphi \in {\mathcal G}}
+\]
+is a homeomorphism $\theta $ of $X$ onto a compact subset $X^{\prime
+}\subseteq $ $[0,1]^{{\mathcal G}}$. If we let $s_{\gamma }\in {\frak s}$ be a
+net converging to $\omega,$ then for each continuous function $\varphi$, $
+\varphi (x_{s_{\gamma }})$ converges to $\lim_{{\mathcal U}}\varphi
+(x_{s_\gamma}),$ and thus the net $(\varphi (x_{s_{\gamma }}))_{\varphi\in
+{\mathcal G}}$ converges in the product topology to some element $t=(t_{\varphi
+})_{\varphi \in {\mathcal G}}$ of $X^{\prime }$. The point $x_{{\mathcal U}}=\theta
+^{-1}(t)$ has the desired property.
+
+Given a family of Banach spaces $(V_{s})_{s\in {\frak s}}$, and an element
+\[
+v =(v_{s})_{s\in {\frak s}}\in {\prod_{s \in {\frak s}}}
+V_{s} = \ell_\infty({\frak s}; V_{s}),
+\]
+the set of non-negative numbers $
+(\Vert v_{s}\Vert )_{s\in {\frak s}}$ is contained in the compact set $
+[0,\,\Vert (v_{s})\Vert _{\infty }]$. It follows that the ultralimit $
+\lim_{{\mathcal U}}\Vert v_{s}\Vert $ exists and satisfies
+\[
+\lim_{{\mathcal U}}\Vert v_{s}\Vert \le \Vert (v_{s})\Vert _{\infty }\,.
+\]
+We let
+\[
+J_{{\mathcal U}}=\Biggl\{(v_{s})_{s\in {\frak s}}\in {\prod_{s \in
+{\frak s}}} V_{s}:~ \lim_{{\mathcal U}}\Vert v_{s}\Vert =0\Biggr\}\,.
+\]
+Then $J_{{\mathcal U}}$ is a closed subspace of ${\prod_{s\in
+{\frak s} }}V_{s}$. The quotient space
+\[
+{\prod_{s\in {\frak s}}} V_{s}/{\mathcal U}
+=\Biggl ( {\prod_{s \in {\frak s}}} V_{s}\Biggr)\Biggr/J_{{\mathcal U}}
+\]\label{ultraproduct space2}
+is called the {\em ultraproduct} \index{ultraproduct}
+of $(V_{s})_{s\in {\frak s}}$. If $V_{s}=V$ for some fixed Banach space $V,$ then we write
+$V^{\mathcal U}$ for ${\prod_{s\in {\frak s}}}V_{s}/{\mathcal U}$.
+We let $\pi_{ {\mathcal U}}$ denote the quotient mapping and let $\pi_{{\mathcal U}}((v_{s})) \in
+{\prod_{s\in {\frak s}}}V_{s}/{\mathcal U}$ denote the image
+of an element
+$(v_{s})\in {\prod_{{s \in {\frak s}}}}V_{s}$.
+
+\begin{lemma}
+\label{Pultra.2}Given an indexed family of Banach spaces $(V_{s})_{s\in
+{\frak s}}$ with ${\frak s}$ infinite, a free ultrafilter ${\mathcal U}\ $on $
+{\frak s}$ and an element
+\[
+v=(v_{s})\in {\prod_{s\in {\frak
+s}}}V_{s},
+\]
+we have
+\begin{equation}
+\left\| \pi _{{\mathcal U}}(v)\right\| =\lim_{{\mathcal U}}\left\|
+v_{s}\right\| .  \label{Fultra.2}
+\end{equation}
+\end{lemma}
+
+
+\proof
+
+If $L=\lim_{{\mathcal U}}\left\| v_{s}\right\| $ and $\varepsilon
+>0,$ we may choose a set $A\in {\mathcal U}$ such that for all $s\in A,$ $\left|
+\left\| v_{s}\right\| -L\right| <\varepsilon ,$ and thus $\left\|
+v_{s}\right\| <L+\varepsilon $. If we let $v_{s}^{A}=v_{s}$ for $s\in A$ and
+$v_{s}^{A}=0$ otherwise, then
+\[
+\left\| \pi _{{\mathcal U}}(v)\right\| =\left\| \pi _{{\mathcal U}}(v^{A})\right\|
+\leq \sup \left\{ \left\| v_{s}^{A}\right\| \right\} \leq L+\varepsilon .
+\]
+On the other hand, we may find an element $h=(h_{s})\in J_{{\mathcal U}}$ such
+that
+\[
+\left\| v+h\right\| \leq \left\| \pi _{{\mathcal U}}(v)\right\| +\varepsilon ,
+\]
+and thus since $\lim_{{\mathcal U}}h(s)=0,$
+\[
+L=\lim_{{\mathcal U}}\left\| v_{s}\right\| =\lim_{{\mathcal U}}\left\|
+v_{s}+h_{s}\right\| \leq \sup \left\{ \left\| v_{s}+h_{s}\right\| :s\in
+{\frak s}\right\} \leq \left\| \pi _{{\mathcal U}}(v)\right\| +\varepsilon .
+\vspace{-\baselineskip}
+\]
+\endproof
+
+
+
+
+Proofs of the following additional facts may be found in Heinrich (1980).
+
+\begin{proposition}
+Let ${\frak s}$ be an infinite index set and ${\mathcal U}$ a free ultrafilter
+on ${\frak s}$.
+
+\begin{itemize}
+\item[ (i)]  Given indexed families of Banach spaces $(V_{s})_{s\in
+{\frak s}}$ and $(W_{s})_{s\in {\frak s}}$, there is a natural isometric
+inclusion
+\[
+{\prod_{s\in {\frak s}}}{\mathcal B}(V_{s},W_{s})/{\mathcal U}\hookrightarrow
+{\mathcal B}\Big({\prod_{s\in {\frak s}}}V_{s}/{\mathcal U},
+{\prod_{s\in {\frak s}}}W_{s}/{\mathcal U}\Big):
+\pi _{{\mathcal U}}((\varphi_{s}))\mapsto (\varphi _{s})_{{\mathcal U}},
+\]
+which is given by
+\[
+(\varphi _{s})_{{\mathcal U}}(\pi _{{\mathcal U}}((v_{s})))=\pi _{{\mathcal U}}((\varphi
+_{s}(v_{s}))).
+\]
+
+\item[ (ii)]  For any indexed family of Banach spaces $(V_{s})_{s\in
+{\frak s}}$, there is a natural isometric inclusion
+\[
+{\prod_{s\in {\frak s}}}V_{s}^{*}/{\mathcal U}\hookrightarrow
+\Big({\prod_{s\in {\frak s}}}V_{s}/{\mathcal U}\Big)^{*}:
+\pi _{{\mathcal U}}((f_{s}))\mapsto (f_{s})_{ {\mathcal U}},
+\]
+which is given by
+\[
+\left\langle (f_{s})_{{\mathcal U}},\pi _{{\mathcal U}}((v_{s}))\right\rangle
+=\lim_{{\mathcal U}}f_{s}(v_{s}).
+\vspace{-\baselineskip}
+\]
+\endproof
+\end{itemize}
+\end{proposition}

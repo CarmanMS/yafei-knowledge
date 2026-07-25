@@ -1,0 +1,265 @@
+\indexentry{n-tuple}{1}
+\indexentry{${\frak s}$-tuple}{2}
+\indexentry{matrix}{2}
+\indexentry{matrix units}{3}
+\indexentry{identity matrix}{3}
+\indexentry{elementary tensor}{3}
+\indexentry{matrix coefficients}{3}
+\indexentry{direct sum}{3}
+\indexentry{matrix product}{4}
+\indexentry{${\frak s},{\frak t} $-{\em matrices}}{4}
+\indexentry{row index}{4}
+\indexentry{column index}{4}
+\indexentry{Kronecker product}{5}
+\indexentry{scalar pairing}{6}
+\indexentry{matrix pairing}{6}
+\indexentry{Hilbert--Schmidt norm}{7}
+\indexentry{trace class norm}{7}
+\indexentry{density matrix}{8}
+\indexentry{polar decomposition}{8}
+\indexentry{Schwarz inequality}{9}
+\indexentry{non-commutative H\"{o}lder inequality}{9}
+\indexentry{trace class norm}{13}
+\indexentry{Hilbert--Schmidt norm}{13}
+\indexentry{Schatten space}{13}
+\indexentry{concrete function space}{17}
+\indexentry{abstract function space}{17}
+\indexentry{realization}{17}
+\indexentry{concrete operator space}{18}
+\indexentry{matrix norm}{18}
+\indexentry{abstract operator space}{18}
+\indexentry{operator space matrix norm}{18}
+\indexentry{operator space matrix norm}{18}
+\indexentry{closed matrix unit ball}{18}
+\indexentry{open matrix unit ball}{18}
+\indexentry{canonical operator space strucutre}{19}
+\indexentry{completely bounded norm}{21}
+\indexentry{completely bounded}{21}
+\indexentry{completely contractive}{21}
+\indexentry{complete isometry}{21}
+\indexentry{complete isomorphism}{21}
+\indexentry{complete quotient mapping}{21}
+\indexentry{exact complete quotient mapping}{21}
+\indexentry{realization}{21}
+\indexentry{diagonal truncation}{24}
+\indexentry{transpose mapping}{24}
+\indexentry{cyclical permutation matrix}{25}
+\indexentry{matrix valued mappings}{26}
+\indexentry{affine}{26}
+\indexentry{GNS representation theorem}{28}
+\indexentry{representation theorem}{30}
+\indexentry{quotient operator space}{36}
+\indexentry{product operator space}{36}
+\indexentry{asymptotic product op spaces}{37}
+\indexentry{direct limit operator space}{37}
+\indexentry{conjugate operator space}{38}
+\indexentry{mapping space}{38}
+\indexentry{canonical inclusion}{40}
+\indexentry{weak$^{*}$ topology}{40}
+\indexentry{dual realization}{42}
+\indexentry{dual operator structure}{43}
+\indexentry{normed space}{44}
+\indexentry{strict quantization}{45}
+\indexentry{minimal quantization}{46}
+\indexentry{maximal quantization}{46}
+\indexentry{minimal operator space}{47}
+\indexentry{abelian operator space}{47}
+\indexentry{maximal operator space}{47}
+\indexentry{column matrix norm}{51}
+\indexentry{column Hilbert operator space}{51}
+\indexentry{column Hilbert space}{51}
+\indexentry{row Hilbert operator space}{53}
+\indexentry{row matrix norm}{53}
+\indexentry{matrix sesquilinear form}{57}
+\indexentry{Schwarz inequality}{58}
+\indexentry{OH matrix norm}{59}
+\indexentry{OH matrix norm}{59}
+\indexentry{injective Banach space}{68}
+\indexentry{injective operator space}{68}
+\indexentry{projection of linear spaces}{68}
+\indexentry{decomposition theorem}{75}
+\indexentry{concrete operator system}{75}
+\indexentry{completely positive}{76}
+\indexentry{state on an operator system}{77}
+\indexentry{matrix stateon an operator system}{77}
+\indexentry{morphism}{77}
+\indexentry{support projection}{80}
+\indexentry{Arveson--Hahn--Banach theorem for operator systems}{81}
+\indexentry{Stinespring theorem}{81}
+\indexentry{Schwarz inequality for contractive completely positive mappings}{82}
+\indexentry{unital complete order isomorphism of $C^{*}$-algebras}{83}
+\indexentry{decomposable mappings}{91}
+\indexentry{decomposable norm}{93}
+\indexentry{matrix combination}{99}
+\indexentry{matrix convex combination}{99}
+\indexentry{matrix absolutely convex combination}{99}
+\indexentry{matrix convex}{99}
+\indexentry{absolutely matrix convex}{99}
+\indexentry{injective operator system}{103}
+\indexentry{monotonically complete}{104}
+\indexentry{partial projection}{106}
+\indexentry{faithful module}{109}
+\indexentry{rigid inclusion}{111}
+\indexentry{essential inclusion}{111}
+\indexentry{injective envelope}{112}
+\indexentry{injective Banach tensor product}{119}
+\indexentry{injective Banach tensor product}{119}
+\indexentry{subcross-norm}{121}
+\indexentry{cross-norm}{121}
+\indexentry{Banach space projective tensor product}{121}
+\indexentry{subcross matrix norm}{122}
+\indexentry{cross matrix norm}{122}
+\indexentry{operator space projective tensor product}{122}
+\indexentry{completely bounded linear mapping}{124}
+\indexentry{completely contractive linear mapping}{124}
+\indexentry{right slice mapping}{132}
+\indexentry{left slice mapping}{132}
+\indexentry{normal spatial tensor product}{132}
+\indexentry{normal Fubini tensor product}{132}
+\indexentry{Banach space injective tensor product norm}{135}
+\indexentry{Banach space injective tensor product}{135}
+\indexentry{canonical mapping}{136}
+\indexentry{injective matrix norm}{136}
+\indexentry{operator space injective  tensor product}{137}
+\indexentry{lifting}{138}
+\indexentry{canonical complete contraction}{140}
+\indexentry{multiplicative bound}{147}
+\indexentry{multiplicatively bounded norm}{148}
+\indexentry{multiplicatively bounded mapping}{148}
+\indexentry{multiplicatively contractive mapping}{148}
+\indexentry{matrix inner product}{148}
+\indexentry{Haagerup tensor product}{152}
+\indexentry{Bolzano--Weierstrass theorem}{158}
+\indexentry{bilinear GNS}{162}
+\indexentry{truncations}{173}
+\indexentry{ultraproduct}{182}
+\indexentry{ultrapower operator space}{183}
+\indexentry{Banach approximation property}{194}
+\indexentry{null sequence}{194}
+\indexentry{stable point-norm topology}{195}
+\indexentry{operator space approximation property}{195}
+\indexentry{stable point-weak topology}{196}
+\indexentry{dual slice mapping property}{199}
+\indexentry{right slice mapping}{201}
+\indexentry{left slice mapping}{201}
+\indexentry{strong operator space approximation property}{202}
+\indexentry{bounded approximation property}{203}
+\indexentry{contractive approximation property}{203}
+\indexentry{completely bounded approximation property}{203}
+\indexentry{completely contractive approximation property}{203}
+\indexentry{mapping ideal}{205}
+\indexentry{local mapping ideal}{205}
+\indexentry{multiplication mapping}{205}
+\indexentry{factorization}{206}
+\indexentry{integral Banach}{207}
+\indexentry{mapping ideal operator space}{208}
+\indexentry{completely nuclear mappings}{208}
+\indexentry{multiplication mapping for c nuc}{209}
+\indexentry{completely integral mapping}{213}
+\indexentry{absolutely summable sequence}{223}
+\indexentry{unconditionally summable sequence}{223}
+\indexentry{1-absolutely summing 1-summing}{226}
+\indexentry{completely 1-summing mappings}{228}
+\indexentry{completely 1-summing norm}{228}
+\indexentry{factor through Hilbert space}{233}
+\indexentry{Banach--Mazur distance}{241}
+\indexentry{principle of local reflexivity}{243}
+\indexentry{Archbold--Batty conditions}{245}
+\indexentry{completely bounded Banach--Mazur distance}{245}
+\indexentry{augmented minimal tensor}{246}
+\indexentry{condition $C$}{247}
+\indexentry{weak integral mappings}{249}
+\indexentry{local reflexivity}{249}
+\indexentry{$\lambda $-exact finite dim}{258}
+\indexentry{exact approximation constant}{258}
+\indexentry{exact general}{258}
+\indexentry{1-exactness for diagrams}{258}
+\indexentry{Calkin algebra}{264}
+\indexentry{$C^{*}$- nuclear mappings}{272}
+\indexentry{nuclear operator space}{272}
+\indexentry{approximately square matrix space,ASM}{274}
+\indexentry{semidiscrete}{277}
+\indexentry{weak extension property,WEP}{279}
+\indexentry{QWEP}{279}
+\indexentry{weak$^{*}$ approximation property for mappings}{281}
+\indexentry{W$^{*}$AP for mappings}{281}
+\indexentry{exactly integral mappings}{282}
+\indexentry{exactly integral norm}{282}
+\indexentry{strongly locally reflexive}{285}
+\indexentry{weak expectation property}{296}
+\indexentry{WEP}{296}
+\indexentry{weakly integral mapping space}{298}
+\indexentry{Banach algebra}{305}
+\indexentry{Banach $\mathcal{ A}$-bimodule}{305}
+\indexentry{derivation}{305}
+\indexentry{inner derivation}{305}
+\indexentry{amenable}{305}
+\indexentry{completely contractive Banach algebra}{306}
+\indexentry{operator $\mathcal{ A}$-bimodule}{306}
+\indexentry{completely bounded cohomology group}{306}
+\indexentry{dual operator bimodule}{307}
+\indexentry{bounded approximate identity}{307}
+\indexentry{operator amenable}{307}
+\indexentry{diagonal}{309}
+\indexentry{approximate diagonal}{310}
+\indexentry{virtual diagonal}{310}
+\indexentry{comultiplication}{314}
+\indexentry{Fourier algebra}{314}
+\indexentry{right regulr representation}{315}
+\indexentry{central vector}{316}
+\indexentry{Fourier-Stieltjes algebra}{317}
+\indexentry{concrete function algebra}{319}
+\indexentry{function algebra}{319}
+\indexentry{concrete operator algebra}{319}
+\indexentry{operator algebra}{319}
+\indexentry{ universal $*$-representation}{320}
+\indexentry{Banach limit}{321}
+\indexentry{normal virtual diagonal}{325}
+\indexentry{normal Haagerup tensor product}{325}
+\indexentry{pairing of linear spaces}{327}
+\indexentry{trace functional}{327}
+\indexentry{$*$-space}{327}
+\indexentry{$*$-operation}{327}
+\indexentry{self-adjoint}{328}
+\indexentry{convex combination}{328}
+\indexentry{absolutely convex combination}{328}
+\indexentry{convex}{328}
+\indexentry{absolutely convex}{328}
+\indexentry{absolutely convex hull}{328}
+\indexentry{cone}{328}
+\indexentry{ordered linear space}{328}
+\indexentry{positive mapping}{328}
+\indexentry{normed space}{328}
+\indexentry{isomorphism for Banach spaces}{329}
+\indexentry{quotient mapping}{330}
+\indexentry{abstract trace functional}{330}
+\indexentry{Auerbach basis}{332}
+\indexentry{pre-Hilbert space}{333}
+\indexentry{positive definite sesquilinear form}{333}
+\indexentry{inner product}{333}
+\indexentry{Hilbert space}{333}
+\indexentry{self-duality of Hilbert spaces}{333}
+\indexentry{conjugate space}{333}
+\indexentry{canonical duality mapping}{334}
+\indexentry{algebra}{334}
+\indexentry{$*$-algebra}{334}
+\indexentry{identity,unit}{334}
+\indexentry{unital algebra}{334}
+\indexentry{$C^{*}$-algebra}{335}
+\indexentry{spectrum}{335}
+\indexentry{state}{336}
+\indexentry{GNS representation}{336}
+\indexentry{von Neumann algebra}{337}
+\indexentry{commutant}{337}
+\indexentry{type I}{338}
+\indexentry{injective von Neumann algebras}{338}
+\indexentry{nuclear $C^{*}$-algebra}{338}
+\indexentry{exact $C^{*}$-algebra}{339}
+\indexentry{asymptotic product Banach space}{339}
+\indexentry{filter}{340}
+\indexentry{ultrafilter}{340}
+\indexentry{fixed ultrafilter}{340}
+\indexentry{free ultrafilter}{340}
+\indexentry{Stone-\v {C}ech compactification}{341}
+\indexentry{ultralimit}{341}
+\indexentry{ultraproduct}{342}

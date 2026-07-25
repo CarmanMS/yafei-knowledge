@@ -1,0 +1,132 @@
+Bull. Aust. Math. Soc. (First published online 2023), page 1 of 3∗
+doi:10.1017/S0004972723001120
+∗Provisional—ﬁnal page numbers to be inserted when paper edition is published
+ANY DUAL OPERATOR SPACE IS WEAKLY LOCALLY
+REFLEXIVE
+ZHE DONG
+, JINZE JIANG
+and YAFEI ZHAO
+
+(Received 10 October 2023; accepted 16 October 2023)
+Abstract
+We introduce the notion of weakly local reﬂexivity in operator space theory and prove that any dual
+operator space is weakly locally reﬂexive.
+2020 Mathematics subject classiﬁcation: primary 46L07.
+Keywords and phrases: dual operator space, weakly local reﬂexivity.
+1. Introduction
+The theory of operator spaces is a natural noncommutative quantisation of Banach
+space theory. Many problems in operator spaces are naturally motivated from both
+Banach space theory and operator algebra theory. Some properties such as local
+reﬂexivity, exactness, nuclearity and injectivity have been intensively studied (see
+[5, 6, 10]). In particular, for any operator space V,
+V is nuclear ⇒V is exact ⇒V is locally reﬂexive.
+The ﬁrst implication was proved in [10] and the second in [6]. In [6], Effros et al.
+showed that an operator space V is nuclear if and only if V is locally reﬂexive and
+V∗∗is injective. As pointed out in [6], local reﬂexivity is an essential condition in this
+result since Kirchberg [8] had constructed a separable nonnuclear operator space V for
+which V∗∗= +∞
+n=1 Mn. Turning to C∗-algebra theory, using Conne’s deep work in [3],
+Choi and Effros proved the following result in [1, 2]:
+A C∗-algerba A is nuclear ⇔its second dual A∗∗is injective.
+In [4], Dong and Ruan showed that an operator space V is exact if and only if V is
+locally reﬂexive and V∗∗is weak∗exact.
+In [5], Effros et al. used the technique of mapping spaces to prove the most
+surprising result in the theory of operator spaces: the dual A∗of any C∗-algebra A
+Project partially supported by the National Natural Science Foundation of China (No. 11871423) and
+Zhejiang Provincial Natural Science Foundation of China (No. LQ21A010015).
+© The Author(s), 2023. Published by Cambridge University Press on behalf of Australian Mathematical
+Publishing Association Inc.
+1
+https://doi.org/10.1017/S0004972723001120 Published online by Cambridge University Press
+2
+Z. Dong, J. Jiang and Y. Zhao
+[2]
+is locally reﬂexive. In light of the fact that C∗-algebras need not be locally reﬂexive,
+it was thought that the same would be true for their dual operator spaces. It therefore
+came as quite a surprise to ﬁnd that all such dual spaces, as well as all von Neumann
+algebraic preduals, are locally reﬂexive. In this short paper, we introduce the notion
+of weakly local reﬂexivity in operator space theory. We prove that any dual operator
+space is weakly locally reﬂexive.
+2. Weakly local reﬂexivity
+We ﬁrst recall the deﬁnition of local reﬂexivity in operator space theory (see [7]).
+DEFINITION 2.1. Suppose that V is an operator space. We say that V is locally reﬂexive
+if for any ﬁnite dimensional operator space L, every complete contraction ϕ : L →V∗∗
+is the point-weak∗limit of a net of complete contractions ϕα : L →V.
+DEFINITION 2.2. We say that a dual operator space V∗is weakly locally reﬂexive if for
+any ﬁnite dimensional operator space L and every complete contraction ϕ : L →V∗∗∗,
+there exists a net of complete contractions ϕα : L →V∗such that
+⟨ϕα(x), f⟩−→⟨ϕ(x), f⟩
+for all x ∈L, f ∈V.
+It is well known that B(H) is not locally reﬂexive for any inﬁnite dimensional
+Hilbert space H. However, the following result implies that B(H) is weakly locally
+reﬂexive.
+THEOREM 2.3. Any dual operator space V∗is weakly locally reﬂexive.
+PROOF. For any ﬁnite dimensional subspaces E ⊆V∗∗∗and F ⊆V ⊆V∗∗, it follows
+from [7, Lemma 14.3.4] that for each n ∈N, we can ﬁnd a mapping ψ(n) : E →V∗
+such that ∥(ψ(n))n∥< 1 + 1/n and
+⟨ψ(n)(x), f⟩= ⟨x, f⟩
+for all x ∈E, f ∈F.
+Thus, {ψ(n)} is a sequence in the closed ball of radius 2 of B(E, V∗) = (E
+γ
+⊗V)∗. From
+Alaoglu’s theorem and [9, Lemma 7.2], we may choose a limit point ψ : E →V∗of
+the sequence {ψ(n)} in the point-weak∗topology. If r ≤n, then
+∥(ψ(n))r∥≤∥(ψ(n))n∥≤1 + 1
+n
+and thus ∥ψr∥≤1. It follows that ∥ψ∥cb ≤1. Furthermore,
+⟨ψ(x), f⟩= ⟨x, f⟩
+for all x ∈E, f ∈F.
+Now for any ﬁnite dimensional operator space L and every complete contraction
+ϕ : L →V∗∗∗, we ﬁx E = ϕ(L) ⊆V∗∗∗. For any ﬁnite dimensional subspaces F ⊆V, it
+follows from the above proof that there exist complete contractions ψF : E →V∗such
+that
+⟨ψF(y), f⟩= ⟨y, f⟩
+for all y ∈E = ϕ(L), f ∈F.
+https://doi.org/10.1017/S0004972723001120 Published online by Cambridge University Press
+[3]
+Weakly local reﬂexivity
+3
+Thus, the net ψF ◦ϕ : L →V∗satisﬁes
+⟨ψF ◦ϕ(x), f⟩−→⟨ϕ(x), f⟩
+for all x ∈L, f ∈V,
+with ∥ψF ◦ϕ∥cb ≤1. This implies that the dual operator space V∗is weakly locally
+reﬂexive.
+□
+References
+[1]
+M.-D. Choi and E. G. Effros, ‘Separable nuclear C∗-algebras and injectivity’, Duke Math. J. 43
+(1976), 309–322.
+[2]
+M.-D. Choi and E. G. Effros, ‘Nuclear C∗-algebras and injectivity: The general case’, Indiana Univ.
+Math. J. 26 (1977), 443–446.
+[3]
+A. Connes, ‘Classiﬁcation of injective factors’, Ann. of Math. (2) 104 (1976), 585–609.
+[4]
+Z. Dong and Z.-J. Ruan, ‘Weak∗exactness for dual operator spaces’, J. Funct. Anal. 253 (2007),
+373–397.
+[5]
+E. G. Effros, M. Junge and Z.-J. Ruan, ‘Integral mappings and the principle of local reﬂexivity for
+non-commutative L1-spaces’, Ann. of Math. (2) 151 (2000), 59–92.
+[6]
+E. G. Effros, N. Ozawa and Z.-J. Ruan, ‘On injectivity and nuclearity for operator spaces’, Duke
+Math. J. 110 (2001), 489–521.
+[7]
+E. G. Effros and Z.-J. Ruan, Operator Spaces, London Mathematical Society Monographs, New
+Series, 23 (The Clarendon Press, Oxford–New York, 2000).
+[8]
+E. Kirchberg, ‘On subalgebras of the CAR-algebra’, J. Funct. Anal. 129 (1995), 35–63.
+[9]
+V. Paulsen, Completely Bounded Maps and Operator Algebras (Cambridge University Press,
+Cambridge, 2002).
+[10]
+G. Pisier, ‘Exact operator spaces’, Astérisque 232 (1995), 159–186.
+ZHE DONG, School of Mathematical Sciences,
+Zhejiang University, Hangzhou 310058, PR China
+e-mail: dongzhe@zju.edu.cn
+JINZE JIANG, School of Mathematical Sciences,
+Zhejiang University, Hangzhou 310058, PR China
+e-mail: 12135001@zju.edu.cn
+YAFEI ZHAO, Department of Mathematics,
+Zhejiang International Studies University, Hangzhou 310023, PR China
+e-mail: yfzhao@zisu.edu.cn
+https://doi.org/10.1017/S0004972723001120 Published online by Cambridge University Press

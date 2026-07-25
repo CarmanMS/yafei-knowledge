@@ -1,0 +1,126 @@
+\documentclass[12pt]{amsart}
+
+\usepackage{url}
+\usepackage{amscd}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+
+\setlength{\textheight}{23cm} \setlength{\textwidth}{16cm}
+\topmargin=-1cm \oddsidemargin 0cm \evensidemargin -0.2cm
+\parindent 24pt
+\baselineskip 18pt
+
+\def\h{\mathcal{H}}
+\def\r{\mathcal{R}}
+\def\k{\mathcal{K}}
+\def\a{\mathcal{A}}
+\def\b{\mathcal{B}}
+\def\i{\mathcal{I}}
+\def\n{\mathcal{N}}
+\def\m{\mathcal{M}}
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{p-Exactness and p-Nuclearity for p-Operator Spaces}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+In this note, we introduce the notions of p-exactness and p-nuclearity for p-operator spaces, which are natural generalizations of exactness and nuclearity in operator space theory. We investigate the relationship between these properties and p-local reflexivity. We prove that every p-nuclear p-operator space is p-exact, and every p-exact p-operator space is p-locally reflexive.
+\end{abstract}
+
+\section{Introduction}
+
+Based on the theory of p-operator spaces developed by Daws \cite{Da} and Le Merdy \cite{LeM}, and the mapping spaces studied in \cite{Zhu2013}, we extend the classical notions of exactness and nuclearity to the p-operator space setting. Throughout this paper, we assume $1 < p < \infty$. $M_n$ denotes the full matrix algebra equipped with the natural p-operator space structure inherited from $B(\ell_p^n)$.
+
+\section{p-Nuclearity and p-Exactness}
+
+\begin{definition}\label{def:p-nuclear}
+A p-operator space $V$ is said to be \textbf{p-nuclear} if there exists a net of finite rank linear maps $\varphi_\lambda: V \to V$ such that:
+\begin{enumerate}
+    \item $\varphi_\lambda \to id_V$ in the point-norm topology (i.e., $\|\varphi_\lambda(v) - v\| \to 0$ for all $v \in V$).
+    \item Each $\varphi_\lambda$ factors through a full matrix algebra $M_{n_\lambda}$ in the following sense: $\varphi_\lambda = \beta_\lambda \circ \alpha_\lambda$, where $\alpha_\lambda: V \to M_{n_\lambda}$ and $\beta_\lambda: M_{n_\lambda} \to V$ are linear maps satisfying $\|\alpha_\lambda\|_{pcb} \|\beta_\lambda\|_{pcb} \le 1$ (or converge to 1).
+\end{enumerate}
+\end{definition}
+
+This definition is motivated by the classical result that an operator space is nuclear if and only if the identity map is approximately factorable through matrix algebras via completely contractive maps.
+
+\begin{definition}\label{def:p-exact}
+A p-operator space $V$ is said to be \textbf{p-exact} if for every finite-dimensional subspace $E \subseteq V$ and every $\epsilon > 0$, there exists an integer $n \in \mathbb{N}$, a subspace $S \subseteq M_n$, and a linear isomorphism $\phi: E \to S$ such that
+$$ \|\phi\|_{pcb} \|\phi^{-1}\|_{pcb} < 1 + \epsilon. $$
+\end{definition}
+
+This definition mirrors the characterization of exact operator spaces as those that can be locally embedded into matrix algebras (or the Cuntz algebra $\mathcal{O}_2$, or $B(H)$ in a way that preserves the min-tensor norm structure).
+
+\section{Main Results}
+
+\begin{theorem}\label{thm:nuclear-implies-exact}
+Every p-nuclear p-operator space is p-exact.
+\end{theorem}
+
+\begin{proof}
+Let $V$ be a p-nuclear p-operator space. Let $E$ be a finite-dimensional subspace of $V$ and let $\epsilon > 0$.
+By Definition \ref{def:p-nuclear}, there exists a finite rank map $\varphi = \beta \circ \alpha: V \to M_n \to V$ such that $\|\alpha\|_{pcb}\|\beta\|_{pcb} \le 1$ (we can assume strict contraction by scaling) and $\|\varphi(x) - x\| < \delta \|x\|$ for all $x \in E$, where $\delta$ is sufficiently small depending on $\epsilon$ and the dimension of $E$.
+
+Consider the restriction $\alpha|_E: E \to M_n$. Since $\varphi|_E = \beta \circ \alpha|_E$ is close to the inclusion map $i_E: E \hookrightarrow V$, the map $\alpha|_E$ must be an isomorphism onto its image $S = \alpha(E) \subseteq M_n$.
+Specifically, for $x \in E$,
+$$ \|x\| - \|\varphi(x)\| \le \|x - \varphi(x)\| < \delta \|x\| $$
+$$ \implies \|\varphi(x)\| > (1-\delta)\|x\|. $$
+Since $\|\varphi(x)\| \le \|\beta\|_{pcb} \|\alpha(x)\| \le \|\alpha(x)\|$, we have
+$$ (1-\delta)\|x\| < \|\alpha(x)\| \le \|x\|. $$
+This shows that $\alpha|_E$ is an isomorphism with $\|\alpha|_E\| \le 1$ and $\|\alpha|_E^{-1}\| < (1-\delta)^{-1}$.
+Since we are working with p-complete norms, a similar argument applies to matrix levels $M_k(E)$ (using the fact that $\varphi$ approximates identity in p-cb norm on finite dimensional subspaces, or simply that point-norm approximation of identity on finite dimensional spaces implies p-cb approximation if the maps are uniformly p-cb bounded).
+
+Thus, we can find $\alpha|_E$ such that $\|\alpha|_E\|_{pcb} \|\alpha|_E^{-1}\|_{pcb} < 1 + \epsilon$.
+Therefore, $V$ is p-exact.
+\end{proof}
+
+\begin{theorem}\label{thm:exact-implies-LR}
+Every p-exact p-operator space is p-locally reflexive.
+\end{theorem}
+
+\begin{proof}
+Recall that a p-operator space $W$ is p-locally reflexive if for any finite-dimensional p-operator space $L$, every p-complete contraction $\psi: L \to W^{**}$ is the point-weak$^*$ limit of a net of p-complete contractions $\psi_\nu: L \to W$.
+
+It is a known result (Corollary 6.3 in \cite{Zhu2013}) that if a p-operator space $W$ is p-locally reflexive, then any subspace $X \subseteq W$ is p-locally reflexive.
+
+First, we observe that for any $n \in \mathbb{N}$, the full matrix algebra $M_n = B(\ell_p^n)$ is finite-dimensional, hence reflexive ($M_n = M_n^{**}$). Thus, any map into $M_n^{**}$ is a map into $M_n$, so the approximation condition is trivially satisfied. Therefore, $M_n$ is p-locally reflexive.
+
+It is a standard fact in operator space theory (which generalizes to p-operator spaces) that the $\ell_\infty$-product (or ultraproduct) of p-locally reflexive spaces is p-locally reflexive. Let $\mathcal{M} = \ell_\infty(\{M_n\}_{n \in \mathbb{N}})$ (or an appropriate ultraproduct). Since each $M_n$ is p-locally reflexive, $\mathcal{M}$ is p-locally reflexive.
+
+If $V$ is p-exact, then by Definition \ref{def:p-exact}, $V$ is locally p-completely isomorphic to subspaces of $M_n$. This implies that $V$ embeds p-completely isometrically into an ultraproduct of matrix algebras (or $\ell_\infty(\{M_n\})$).
+Since $V$ can be viewed as a subspace of a p-locally reflexive space, and p-local reflexivity passes to subspaces, $V$ must be p-locally reflexive.
+
+More explicitly, let $L$ be a finite-dimensional p-operator space and $\psi: L \to V^{**}$ be a p-complete contraction.
+By local reflexivity of the ultraproduct $\mathcal{M}$ containing $V$, we can approximate $\psi$ (viewed as mapping into $\mathcal{M}^{**}$) by maps into $\mathcal{M}$.
+Since $V$ is p-exact, the local structure of $V$ is "the same" as the local structure of $\mathcal{M}$.
+Specifically, for any finite-dimensional subspace $E \subseteq V^{**}$ (containing the image of $\psi$), we can use the Principle of Local Reflexivity to relate $V^{**}$ to $V$.
+However, the most direct path is:
+1. p-Exactness implies $V \hookrightarrow^{pcb} \prod_{\mathcal{U}} M_n$.
+2. $\prod_{\mathcal{U}} M_n$ is p-locally reflexive (as an ultraproduct of finite-dimensional spaces).
+3. Subspaces of p-locally reflexive spaces are p-locally reflexive.
+4. Therefore, $V$ is p-locally reflexive.
+\end{proof}
+
+\begin{thebibliography}{99}
+\bibitem{Da} M. Daws, \emph{p-Operator spaces and Fig$\grave{a}$-Talamanca-Herz algebras}, J. Operator Theory \textbf{63} (2010), 47-83.
+\bibitem{LeM} C. Le Merdy, \emph{Factorization of p-completely bounded multilinear maps}, Pacific J. Math. \textbf{172} (1996), 187-213.
+\bibitem{Zhu2013} Y.F. Zhao and Z. Dong, \emph{p-Mapping spaces for p-operator spaces on $L_{p}$ spaces}, Illinois Journal of Mathematics.
+\end{thebibliography}
+
+\end{document}

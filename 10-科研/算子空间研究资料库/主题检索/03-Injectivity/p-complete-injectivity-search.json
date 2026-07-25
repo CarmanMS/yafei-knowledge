@@ -1,0 +1,87 @@
+{
+  "search_id": "search_08fc7bea78734c11801a2f8922f26095",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://mathoverflow.net/questions/409782/is-the-injective-envelope-functorial",
+      "title": "operator theory - Is the injective envelope functorial? - MathOverflow",
+      "publish_date": null,
+      "excerpts": [
+        "As mentioned by Chris, injective envelopes are brutal when seen as C$^*$-algebras. Let $A=\\text{UHF}(2^\\infty)$ and $B$ the hyperfinite II$_1$ factor. Take $f$ to be the inclusion map. We have $I(B)=B$, while $I(A)$ is a wild AW$^*$ factor of type III. If $g:I(A)\\to B$ is a $*$-homomorphism and $\\tau$ is the trace on $B$, then $\\gamma=\\tau\\circ g$ is a trace on $I(A)$. In a type III AW$^*$-factor any projection $p$ can be halved, so there exist $p_1,p_2$ with $p=p_1+p_2$ and $p\\sim p_1\\sim p_2$, which gives us the usual $$ \\gamma(p)=\\gamma(p_1)+\\gamma(p_2)=2\\gamma(p), $$ and so $\\gamma(p)=0$ for any projection $p$. Thus $\\gamma=0$. As $\\tau$ is faithful, $g=0$."
+      ]
+    },
+    {
+      "url": "https://msp.org/pjm/2001/200-1/pjm-v200-n1-p01-p.pdf",
+      "title": "Paci\ufb01c Journal of Mathematics MULTIPLIERS OF OPERATOR SPACES, AND THE",
+      "publish_date": null,
+      "excerpts": [
+        "D.P. BLECHER AND V.I. PAULSEN \u00b7 The following result extends Wittstock\u2019s theorem [39] that an injective \u00b7 C\u2217-algebra is an injective operator module over a unital C*-subalgebra. In \u00b7 the following we consider unital C\u2217-algebras, but it is not di\ufb03cult to remove ... Theorem 2.6. Let A and B be unital C\u2217-algebras. (i) If Y is an operator space which is also an operator A-B-bimodule, then"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.10931",
+      "title": "[2507.10931] A short proof of the existence of the injective envelope of an operator space",
+      "publish_date": null,
+      "excerpts": [
+        "Abstract:We use Ellis&#x27; lemma to give a simple proof of the existence of the injective envelope of an operator space first shown by work of Hamana and Ruan."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2507.10931",
+      "title": "A short proof of the existence of the injective envelope of an operator space",
+      "publish_date": null,
+      "excerpts": [
+        "The theory of injective envelopes for the categories of C\u2217-algebras and operator systems and their associated dynamical systems is developed in the seminal works of Hamana [ha, ha1, ha2, ha3], while Ruan first showed the existence of injective envelopes for operator spaces [ru]. We mention that the treatment of injective envelopes as in [pa1, pa, pa3] is very close in spirit with our proof."
+      ]
+    },
+    {
+      "url": "https://www.math.purdue.edu/~tsincla/injective-note-1.pdf",
+      "title": "a very short proof of the existence of the injective envelope of ...",
+      "publish_date": null,
+      "excerpts": [
+        "Theorem 1.2 (Hamana, Ruan). Any operator space has an injective envelope. Proof. Let E \u2282B(H) be an operator space. Let S be the set of all completely \u00b7 contractive maps \u03d5 : B(H) \u2192B(H) so that <strong>\u03d5|E = idE</strong>."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.17293",
+      "title": "[2305.17293] A categorical approach to injective envelopes",
+      "publish_date": null,
+      "excerpts": [
+        "We explore functors between operator space categories, some properties of these functors, and establish relations between objects in these categories and their images under these functors, in particular regarding injectivity and injective envelopes. We also compare the purely categorical definition of injectivity with the `standard&#x27; operator theoretical definition."
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/publication/2142590_Multipliers_of_operator_spaces_and_the_injective_envelope",
+      "title": "(PDF) Multipliers of operator spaces, and the injective envelope",
+      "publish_date": null,
+      "excerpts": [
+        "We describe the diagonal corners of the injective envelope of the canonical operator system associated with X. We prove that <strong>if X is an operator A-B-bimodule, then A and B can be represented completely contractively as subalgebras of these corners</strong>."
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0001870812004045",
+      "title": "On separably injective Banach spaces - ScienceDirect",
+      "publish_date": null,
+      "excerpts": [
+        "We deal with two weak forms of injectivity which turn out to have a rich structure behind: separable injectivity and universal separable injectivity."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2410.05014",
+      "title": "The \ud835\udc5d-Operator Approximation Property",
+      "publish_date": null,
+      "excerpts": [
+        "caligraphic_S start_POSTSUBSCRIPT italic_p end_POSTSUBSCRIPT [ italic_V ] \u2192 caligraphic_S start_POSTSUBSCRIPT italic_p end_POSTSUBSCRIPT over^ start_ARG \u2297 end_ARG start_POSTSUBSCRIPT roman_min end_POSTSUBSCRIPT italic_V \u21aa start_OPFUNCTION caligraphic_C caligraphic_B end_OPFUNCTION ( caligraphic_S start_POSTSUBSCRIPT italic_p end_POSTSUBSCRIPT start_POSTSUPERSCRIPT \u2032 end_POSTSUPERSCRIPT , italic_V ) is a contractive injection."
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/publication/298595613_Multipliers_of_operator_spaces_and_the_injective_envelope",
+      "title": "Multipliers of operator spaces, and the injective envelope | Request PDF",
+      "publish_date": null,
+      "excerpts": [
+        "We study the injective envelope I(X) of an operator space X, showing amongst other things that it is a self-dual module. We describe the diagonal corners of the injective envelope of the canonical operator system associated with X. We prove that if X is an operator A-B-bimodule, then A and B can be represented completely contractively as subalgebras of these corners."
+      ]
+    }
+  ],
+  "warnings": []
+}

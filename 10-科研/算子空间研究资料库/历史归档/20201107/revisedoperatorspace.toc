@@ -1,0 +1,107 @@
+\select@language {english}
+\contentsline {chapter}{\tocchapter {Chapter}{}{Preface}}{v}
+\contentsline {chapter}{\tocchapter {Chapter}{1}{Matrix and operator conventions}}{1}
+\contentsline {section}{\tocsection {}{1.1}{Matrices and matrix coefficients}}{1}
+\contentsline {section}{\tocsection {}{1.2}{Schatten matrix norms}}{7}
+\contentsline {section}{\tocsection {}{1.3}{Matrices of operators}}{10}
+\contentsline {part}{Part\ 1. \enspace \noindent Examples and Three Basic Theorems}{15}
+\contentsline {chapter}{\tocchapter {Chapter}{2}{The representation theorem}}{17}
+\contentsline {section}{\tocsection {}{2.1}{Concrete and abstract operator spaces}}{17}
+\contentsline {section}{\tocsection {}{2.2}{Completely bounded linear mappings}}{21}
+\contentsline {section}{\tocsection {}{2.3}{The representation theorem}}{26}
+\contentsline {section}{\tocsection {}{2.4}{Notes and references}}{32}
+\contentsline {chapter}{\tocchapter {Chapter}{3}{Constructions and examples}}{35}
+\contentsline {section}{\tocsection {}{3.1}{Subspaces, quotients, products, and conjugates}}{35}
+\contentsline {section}{\tocsection {}{3.2}{Dual spaces and mapping spaces}}{38}
+\contentsline {section}{\tocsection {}{3.3}{The min and max quantizations}}{45}
+\contentsline {section}{\tocsection {}{3.4}{Column and row Hilbert operator spaces}}{51}
+\contentsline {section}{\tocsection {}{3.5}{Pisier's self-dual Hilbert operator spaces}}{57}
+\contentsline {section}{\tocsection {}{3.6}{Notes and references}}{61}
+\contentsline {chapter}{\tocchapter {Chapter}{4}{The extension theorem}}{63}
+\contentsline {section}{\tocsection {}{4.1}{The Arveson--Wittstock theorem and injectivity}}{63}
+\contentsline {section}{\tocsection {}{4.2}{Duality for subspaces and quotients}}{71}
+\contentsline {section}{\tocsection {}{4.3}{Notes and references}}{74}
+\contentsline {chapter}{\tocchapter {Chapter}{5}{Operator systems and decompositions}}{75}
+\contentsline {section}{\tocsection {}{5.1}{Operator systems and complete positivity}}{75}
+\contentsline {section}{\tocsection {}{5.2}{The Stinespring theorem and its consequences}}{81}
+\contentsline {section}{\tocsection {}{5.3}{Decompositions of complete contractions}}{84}
+\contentsline {section}{\tocsection {}{5.4}{Decomposability}}{91}
+\contentsline {section}{\tocsection {}{5.5}{Matrix convexity and the trace class operators}}{98}
+\contentsline {section}{\tocsection {}{5.6}{Notes and references}}{101}
+\vspace {24pt}
+\contentsline {chapter}{\tocchapter {Chapter}{6}{Injectivity}}{103}
+\contentsline {section}{\tocsection {}{6.1}{The injective operator spaces}}{103}
+\contentsline {section}{\tocsection {}{6.2}{Injective envelopes}}{111}
+\contentsline {section}{\tocsection {}{6.3}{Notes and references}}{114}
+\contentsline {part}{Part\ 2. \enspace \noindent Tensor Products}{117}
+\contentsline {chapter}{\tocchapter {Chapter}{7}{The projective tensor product }}{121}
+\contentsline {section}{\tocsection {}{7.1}{Definition and elementary properties}}{121}
+\contentsline {section}{\tocsection {}{7.2}{Trace class operators and a Fubini theorem}}{130}
+\contentsline {section}{\tocsection {}{7.3}{Notes and references}}{133}
+\contentsline {chapter}{\tocchapter {Chapter}{8}{The injective tensor product}}{135}
+\contentsline {section}{\tocsection {}{8.1}{Definition and elementary properties}}{135}
+\contentsline {section}{\tocsection {}{8.2}{Relating Banach and operator space tensor products}}{143}
+\contentsline {section}{\tocsection {}{8.3}{Notes and references}}{145}
+\contentsline {chapter}{\tocchapter {Chapter}{9}{The Haagerup tensor product}}{147}
+\contentsline {section}{\tocsection {}{9.1}{Multiplicatively bounded mappings}}{148}
+\contentsline {section}{\tocsection {}{9.2}{The tensor product and its elementary properties}}{151}
+\contentsline {section}{\tocsection {}{9.3}{Some tensor product computations}}{158}
+\contentsline {section}{\tocsection {}{9.4}{Multilinear decompositions}}{162}
+\contentsline {section}{\tocsection {}{9.5}{Notes and references}}{171}
+\contentsline {chapter}{\tocchapter {Chapter}{10}{Infinite matrices and asymptotic constructions}}{173}
+\contentsline {section}{\tocsection {}{10.1}{Infinite matrices over an operator space}}{173}
+\contentsline {section}{\tocsection {}{10.2}{Representing elements of the projective tensor \\ product}}{181}
+\contentsline {section}{\tocsection {}{10.3}{Ultraproducts}}{182}
+\contentsline {section}{\tocsection {}{10.4}{Notes and references}}{189}
+\contentsline {part}{Part\ 3. \enspace \noindent The Grothendieck Programme}{191}
+\contentsline {chapter}{\tocchapter {Chapter}{11}{The approximation property}}{193}
+\contentsline {section}{\tocsection {}{11.1}{The Grothendieck approximation property}}{194}
+\contentsline {section}{\tocsection {}{11.2}{The operator space approximation property}}{195}
+\contentsline {section}{\tocsection {}{11.3}{Tomiyama's slice mapping property}}{201}
+\contentsline {section}{\tocsection {}{11.4}{Notes and references}}{204}
+\vspace {36pt}
+\contentsline {chapter}{\tocchapter {Chapter}{12}{Mapping spaces}}{205}
+\contentsline {section}{\tocsection {}{12.1}{Nuclear and integral mappings of Banach spaces}}{205}
+\contentsline {section}{\tocsection {}{12.2}{Completely nuclear mappings}}{208}
+\contentsline {section}{\tocsection {}{12.3}{Completely integral mappings}}{213}
+\contentsline {section}{\tocsection {}{12.4}{Notes and references}}{220}
+\contentsline {chapter}{\tocchapter {Chapter}{13}{Absolutely summing mappings}}{223}
+\contentsline {section}{\tocsection {}{13.1}{1-summing mappings of Banach spaces}}{223}
+\contentsline {section}{\tocsection {}{13.2}{Completely 1-summing mappings}}{228}
+\contentsline {section}{\tocsection {}{13.3}{Hilbert space factorable mappings}}{233}
+\contentsline {section}{\tocsection {}{13.4}{The Dvoretzky--Rogers theorem for operator spaces}}{237}
+\contentsline {section}{\tocsection {}{13.5}{Notes and references}}{238}
+\contentsline {part}{Part\ 4. \enspace \noindent Local Theory and Integrality}{239}
+\contentsline {chapter}{\tocchapter {Chapter}{14}{Local reflexivity, exactness, and nuclearity}}{241}
+\contentsline {section}{\tocsection {}{14.1}{The local structure of Banach spaces}}{241}
+\contentsline {section}{\tocsection {}{14.2}{The Archbold--Batty conditions}}{245}
+\contentsline {section}{\tocsection {}{14.3}{Local reflexivity and condition $C^{\prime \prime }$}}{249}
+\contentsline {section}{\tocsection {}{14.4}{Exactness and condition $C^{\prime }$}}{258}
+\contentsline {section}{\tocsection {}{14.5}{Examples of non-exact operator spaces}}{266}
+\contentsline {section}{\tocsection {}{14.6}{Nuclear operator spaces}}{272}
+\contentsline {section}{\tocsection {}{14.7}{Notes and references}}{278}
+\contentsline {chapter}{\tocchapter {Chapter}{15}{Local reflexivity and exact integrality}}{281}
+\contentsline {section}{\tocsection {}{15.1}{The Junge approximation theorem}}{281}
+\contentsline {section}{\tocsection {}{15.2}{Exactly integral mappings I}}{282}
+\contentsline {section}{\tocsection {}{15.3}{Strong local reflexivity for von Neumann algebra preduals}}{283}
+\contentsline {section}{\tocsection {}{15.4}{Exactly integral mappings II}}{288}
+\contentsline {section}{\tocsection {}{15.5}{Relating the mapping spaces}}{295}
+\contentsline {section}{\tocsection {}{15.6}{Notes and references}}{300}
+\contentsline {part}{Part\ 5. \enspace \noindent Some Algebraic Applications}{303}
+\contentsline {chapter}{\tocchapter {Chapter}{16}{Non-commutative harmonic analysis}}{305}
+\contentsline {section}{\tocsection {}{16.1}{Quantized Banach algebras}}{305}
+\contentsline {section}{\tocsection {}{16.2}{Operator amenability for Fourier algebras}}{314}
+\contentsline {section}{\tocsection {}{16.3}{Notes and references}}{318}
+\vspace {30pt}
+\contentsline {chapter}{\tocchapter {Chapter}{17}{An abstract characterization for non-self-adjoint operator algebras}}{319}
+\contentsline {section}{\tocsection {}{17.1}{Quantized function algebras}}{319}
+\contentsline {section}{\tocsection {}{17.2}{Notes and references}}{324}
+\contentsline {chapter}{\tocappendix {Appendix}{}{Preliminaries}}{327}
+\contentsline {section}{\tocsection {}{A.1}{Linear spaces}}{327}
+\contentsline {section}{\tocsection {}{A.2}{Banach spaces}}{328}
+\contentsline {section}{\tocsection {}{A.3}{Hilbert spaces}}{333}
+\contentsline {section}{\tocsection {}{A.4}{$C^{*}$-algebras and von Neumann algebras}}{334}
+\contentsline {section}{\tocsection {}{A.5}{A brief list of operator algebras}}{337}
+\contentsline {section}{\tocsection {}{A.6}{Asymptotic products and ultraproducts of Banach spaces}}{339}
+\contentsline {chapter}{\tocchapter {Chapter}{}{Bibliography}}{345}
+\contentsline {chapter}{\tocchapter {Chapter}{}{Index of Notation}}{351}

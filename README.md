@@ -1,3 +1,9 @@
+﻿---
+type: note
+status: active
+created: 2026-07-25
+---
+
 # 知识库（Obsidian Vault）
 
 大学教师个人知识库：科研、教学、家庭三大领域。用 Obsidian 打开本目录（`knowledge/`）即为 vault 根。

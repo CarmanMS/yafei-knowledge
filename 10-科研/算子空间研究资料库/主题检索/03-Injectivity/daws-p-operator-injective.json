@@ -1,0 +1,87 @@
+{
+  "search_id": "search_9808e642906f450984e26a5d8de42152",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://arxiv.org/abs/0711.2057v1",
+      "title": "[0711.2057v1] Column and row operator spaces over QSL_p-spaces and their use in abstract harmonic analysis",
+      "publish_date": null,
+      "excerpts": [
+        "The notions of column and row operator space were extended by A. Lambert from Hilbert spaces to general Banach spaces. In this paper, we use column and row spaces over quotients of subspaces of general $L_p$-spaces to equip several Banach algebras occurring naturally in abstract harmonic analysis with canonical, yet not obvious operator space structures that turn them into completely bounded Banach algebras."
+      ]
+    },
+    {
+      "url": "https://books.google.com/books/about/Operator_Algebras_and_Their_Modules.html?id=oBh0EE0HQLQC",
+      "title": "Operator Algebras and Their Modules: An Operator Space Approach - David P. Blecher, Christian Le Merdy - Google Books",
+      "publish_date": null,
+      "excerpts": [
+        "a w*-closed A-module map adjointable approximately unital operator assume Banach algebra Banach space bimodule C*-algebra CB(X commutative completely contractive homomorphism completely contractive representation completely isometrically isomorphic completely isomorphic completely positive contractive map Conversely Corollary deduce define denote direct sum dual operator algebra dual operator space Effros et)t example exists extends fact finite follows Haagerup tensor product Hence Hilbert modules Hilbert space idempotent identity map injective envelope inner product Lemma linear map LM(A M-id"
+      ]
+    },
+    {
+      "url": "https://global.oup.com/academic/product/operator-algebras-and-their-modules-9780198526599?cc=us&lang=en",
+      "title": "Operator Algebras and Their Modules - David P. Blecher; Christian Le Merdy - Oxford University Press",
+      "publish_date": null,
+      "excerpts": [
+        "<strong>This invaluable reference is the first to present the general theory of algebras of operators on a Hilbert space, and the modules over such algebras</strong>. The new theory of operator spaces is presented early on and the text assembles the basic concepts,"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/0022123677900520",
+      "title": "Injectivity and operator spaces - ScienceDirect",
+      "publish_date": null,
+      "excerpts": [
+        "Let B(H) be the bounded operators on a Hilbert space H. A linear subspace R \u2286 B(H) is said to be an operator system if 1 \u03f5 R and R is self-adjoint. Consider the category \u00b7 b of operator systems and completely positive linear maps. R \u2208 \u00b7 C is said to be injective if given A \u2286 B, A, B \u2208"
+      ]
+    },
+    {
+      "url": "https://experts.illinois.edu/en/publications/injectivity-of-operator-spaces/",
+      "title": "Injectivity of operator spaces - Illinois Experts",
+      "publish_date": null,
+      "excerpts": [
+        "We give an easy example of an injective operator space which is not completely isometric to any C-algebra. This answers a question of Wittstock [23]. Furthermore, we show that an operator space E is injective if and only if there exists an injective C-algebra A and two projections p and q in"
+      ]
+    },
+    {
+      "url": "https://mathoverflow.net/questions/359391/injective-continuous-operators-between-banach-spaces",
+      "title": "fa.functional analysis - Injective continuous operators between Banach spaces - MathOverflow",
+      "publish_date": null,
+      "excerpts": [
+        "the authors constructed an infinitely dimensional Banach space $X$ such that if $T:X\\to X$ is bounded and injective, then $T(X)=X$. Therefore if $Y$ is a subspace of $X$, then one cannot find an injective operator $T:X\\to Y$. ... Piotr Haj\u0142asz&#x27; answer nails the problem, however, let me point out that there are easier examples of such pairs of spaces among spaces that have the same density."
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022123610001461",
+      "title": "On p-approximation properties for p-operator spaces - ScienceDirect",
+      "publish_date": null,
+      "excerpts": [
+        "\u221e. We first introduce the p-operator space injective tensor product and study various properties related to this tensor product, including the p-operator space approximation property, for p-operator spaces on"
+      ]
+    },
+    {
+      "url": "https://math.vanderbilt.edu/rolenl/LinearAlgebraNotes18.pdf",
+      "title": "LECTURE 18: INJECTIVE AND SURJECTIVE FUNCTIONS AND TRANSFORMATIONS",
+      "publish_date": null,
+      "excerpts": [
+        "note that injectivity of functions is typically well-de\ufb01ned, whereas the same function can \u00b7 be thought of as mapping into possible many di\ufb00erent sets Y (although we will typically \u00b7 use the same letter for the function anyways), and whether the function is surjective or ... Date: November 18, 2016. ... Example. The linear transformation which rotates vectors in R2 by a \ufb01xed angle \u03d1, which we discussed last time, is a surjective operator from R2 \u2192R2."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.17050",
+      "title": "[2303.17050] Real operator spaces and operator algebras",
+      "publish_date": null,
+      "excerpts": [
+        "We verify that a large portion of the theory of complex operator spaces and operator algebras (as represented by the 2004 book by the author and Le Merdy for specificity) transfers to the real case. We point out some of the results that do not work in the real case."
+      ]
+    },
+    {
+      "url": "https://msp.org/pjm/2001/200-1/pjm-v200-n1-p01-p.pdf",
+      "title": "Paci\ufb01c Journal of Mathematics MULTIPLIERS OF OPERATOR SPACES, AND THE",
+      "publish_date": null,
+      "excerpts": [
+        "<strong>Y is injective as an operator space if and only if Y is an A-B-injective</strong> ... Proof."
+      ]
+    }
+  ],
+  "warnings": []
+}

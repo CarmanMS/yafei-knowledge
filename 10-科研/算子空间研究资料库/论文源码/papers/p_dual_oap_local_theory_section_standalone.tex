@@ -1,0 +1,42 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+% Symbols used in the section (p-projective / p-injective tensor products)
+\newcommand{\ha}{\mathbin{\widehat{\otimes}_p}}
+\newcommand{\mnten}{\mathbin{\otimes_{\mathrm{inj},p}}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{remark}[theorem]{Remark}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+
+\title{Dual-side approximation and local mapping spaces}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\input{p_dual_oap_local_theory_section.tex}
+
+\input{p_exactness_routes.tex}
+
+\begin{thebibliography}{99}
+
+\bibitem{ALR}
+G.~An, J.-J.~Lee and Z.-J.~Ruan,
+\emph{On $p$-approximation properties for $p$-operator spaces},
+J. Funct. Anal. \textbf{259} (2010), 933--974.
+
+\bibitem{ZD}
+Y.-F.~Zhao and Z.~Dong,
+\emph{$p$-Mapping spaces for $p$-operator spaces on $L_p$ spaces},
+Illinois J. Math. (as cited in the text).
+
+\end{thebibliography}
+
+\end{document}

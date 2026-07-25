@@ -1,0 +1,87 @@
+{
+  "search_id": "search_d24975410389488f9d4267c898533ed9",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://learn.microsoft.com/en-us/cpp/cpp/lambda-expression-syntax?view=msvc-170",
+      "title": "Lambda Expression Syntax | Microsoft Learn",
+      "publish_date": "2021-08-03",
+      "excerpts": [
+        "Like a function object, a lambda is flexible and can maintain state, but unlike a function object, its compact syntax doesn't require an explicit class definition. By using lambdas, you can write code that's less cumbersome and less prone to errors than the code for an equivalent function object."
+      ]
+    },
+    {
+      "url": "https://es.wikipedia.org/wiki/Expresi%C3%B3n_lambda",
+      "title": "Resultados web",
+      "publish_date": null,
+      "excerpts": [
+        "Resultados web"
+      ]
+    },
+    {
+      "url": "https://en.cppreference.com/w/cpp/language/lambda.html",
+      "title": "Lambda expressions (since C++11) - cppreference.com",
+      "publish_date": "2025-03-02",
+      "excerpts": [
+        "If a lambda expression (or a specialization of a generic lambda's function call operator)(since C++14) ODR-uses *this or any variable with automatic storage duration, it must be captured by the lambda expression."
+      ]
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/1572066/show-that-there-is-a-measure-mu-and-a-subspace-y-of-l-p-mu-such-that",
+      "title": "functional analysis - Show that there is a measure $\\mu$ and a subspace $Y$ of $L_p(\\mu)$ such that $\\bar{d}(X, Y) \\leq \\lambda$. - Mathematics Stack Exchange",
+      "publish_date": null,
+      "excerpts": [
+        "Then by a theorem of Nakano, the completion of this space is isometric to $L_p(\\mu)$ for some measure $\\mu$. As $\\overline{T}$ is an isomorphism (with constant $\\lambda$) the conclusion follows. There is a quicker version of this proof which relies on ultraproducts but it also requires Nakano&#x27;s theorem. It goes like this: Your hypothesis says that $X$ is finitely representable in $\\ell_p$. Hence it is isomorphic to a subspace of some ultrapower of $\\ell_p$. Ultrapowers of $\\ell_p$ satisfy the hypothesis of Nakano&#x27;s characterisation of abstract $L_p$-spaces, hence are of the form $L_p(\\mu)$ for some measure $\\mu$."
+      ]
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/4127535/eigendecomposition-of-the-derivative-operator",
+      "title": "functional analysis - Eigendecomposition of the derivative operator? - Mathematics Stack Exchange",
+      "publish_date": null,
+      "excerpts": [
+        "We know that, using the monomial basis, the derivative operator has countably finitely many dimensions. At the same time, it has uncountably infinitely many eigenfunctions, of the form $ce^{\\lambda x}$ where $c, \\lambda$ are arbitrary real numbers. All of these eigenfunctions are analytic, so they should be representable using the monomial basis."
+      ]
+    },
+    {
+      "url": "https://stackoverflow.com/questions/12202656/c11-lambda-implementation-and-memory-model",
+      "title": "C++11 lambda implementation and memory model - Stack Overflow",
+      "publish_date": null,
+      "excerpts": [
+        "Firstly, lambda objects are temporaries, meaning that it is unspecified where they are created. Secondly, lambda expressions are allowed in non-local scopes, which means that stack is not necessarily a viable memory source for them."
+      ]
+    },
+    {
+      "url": "https://www.isibang.ac.in/~soumyashant/misc/collected-works-of-haagerup/1980s/1985_Lifting_problems_and_local_reflexivity_for_C-star_algebras.pdf",
+      "title": "[PDF] Lifting problems and local reflexivity for C\u2217-algebras",
+      "publish_date": null,
+      "excerpts": [
+        "[PDF] Lifting problems and local reflexivity for C\u2217-algebras\nLet F be a finite dimensional operator space, B a C*-algebra, and. CB(F, B) be the Banach space of completely bounded maps with norm c. If f CB(F, B)*, Ilfll\u00a0"
+      ]
+    },
+    {
+      "url": "https://web.ma.utexas.edu/users/rosenthl/pdf-papers/93.pdf",
+      "title": "Banach and operator space structure of C\u2217 -algebras - UT Math",
+      "publish_date": null,
+      "excerpts": [
+        "Banach and operator space structure of C\u2217 -algebras - UT Math"
+      ]
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/cpp/cpp/lambda-expressions-in-cpp?view=msvc-170",
+      "title": "Lambda expressions in C++ | Microsoft Learn",
+      "publish_date": null,
+      "excerpts": [
+        "In C++11 and later, a lambda expression\u2014often called a lambda\u2014is a convenient way of defining an anonymous function object (a closure) right at the location where it's invoked or passed as an argument to a function. Typically lambdas are used to encapsulate a few lines of code that are passed to algorithms or asynchronous functions. This article de"
+      ]
+    },
+    {
+      "url": "https://www.semanticscholar.org/paper/d290e6a077b5196d322cd155d9ff1e724015e143",
+      "title": "[PDF] Representations de dimension finie de l'algebre",
+      "publish_date": null,
+      "excerpts": [
+        "[PDF] Representations de dimension finie de l'algebre"
+      ]
+    }
+  ],
+  "warnings": []
+}

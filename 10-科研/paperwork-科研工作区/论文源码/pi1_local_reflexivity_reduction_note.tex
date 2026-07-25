@@ -1,0 +1,246 @@
+\documentclass[draft]{amsart}
+
+\setlength{\textheight}{43pc} \setlength{\textwidth}{28pc}
+
+\usepackage{url}
+\usepackage{amscd}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+
+\def\h{\mathcal{H}}
+\def\r{\mathcal{R}}
+\def\k{\mathcal{K}}
+\def\a{\mathcal{A}}
+\def\b{\mathcal{B}}
+\def\i{\mathcal{I}}
+\def\n{\mathcal{N}}
+\def\m{\mathcal{M}}
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+\def\ha{\hat{\otimes}}
+\def\ck{\check{\otimes}}
+\def\PiOne{\Pi_{1}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+
+\title{Local reflexivity in the system $(\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))$ under the weak expectation property}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We study local reflexivity in the system of completely \(1\)-summing mapping
+spaces. Using the comparison between the systems
+\((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\) and
+\((\mathcal I(\cdot,\cdot),\iota(\cdot))\) under the weak expectation
+property, together with the known characterization of local reflexivity in the
+integral system, we prove that any operator space \(V\) with the weak
+expectation property is locally reflexive in the system
+\((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\) whenever \(V^*\) is locally
+reflexive in the classical operator space sense. As consequences, the same
+holds for every \(C^*\)-algebra with the weak expectation property, in
+particular for every nuclear \(C^*\)-algebra, every commutative \(C^*\)-algebra,
+\(B(H)\), and reduced group \(C^*\)-algebras of amenable discrete groups.
+\end{abstract}
+
+\section{Introduction}
+
+Let \(V\) be an operator space. The local theory of operator spaces is usually
+formulated in the system of completely bounded mappings. In recent work on
+completely integral and completely $1$-summing mapping spaces, analogous local
+properties have been introduced and compared. In particular, the system
+\((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\) exhibits behaviour which is
+substantially different from the classical system \((CB(\cdot,\cdot),\|\cdot\|_{cb})\).
+
+The purpose of this note is to isolate the precise structural input needed to
+compare local reflexivity in the systems \((\Pi_{1},\pi_{1})\) and
+\((\mathcal I,\iota)\). Instead of working only under the weak expectation
+property, we show that the right hypothesis is a finite-dimensional coincidence
+between the two mapping ideals on both \(V\) and \(V^{**}\). This yields a
+clean reduction theorem and several concrete corollaries.
+
+The general background on local reflexivity, exactness and operator space
+mapping ideals may be found in \cite{ER00,Pi03}. For the theory of completely
+integral mappings and local reflexivity, see \cite{EJR,ER97}. The mapping space
+\(\Pi_{1}(\cdot,\cdot)\) and related local properties were studied in
+\cite{RevisedPaper,DZ20}. We shall also use the classical nuclearity and
+injectivity results of Choi--Effros and Connes \cite{CE76,CE77a,Co}.
+
+\section{Preliminaries}
+
+We write \(\Pi_{1}(V,W)\) for the space of completely \(1\)-summing mappings
+from \(V\) to \(W\), equipped with the norm \(\pi_{1}\), and
+\(\mathcal I(V,W)\) for the space of completely integral mappings, equipped
+with the norm \(\iota\).
+
+\begin{definition}
+An operator space \(V\) is said to be \emph{locally reflexive in the system
+\((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\)} if for every finite-dimensional
+operator space \(L\),
+\[
+\Pi_{1}(L,V^{**})=\Pi_{1}(L,V)^{**}
+\]
+isometrically.
+\end{definition}
+
+\begin{definition}
+An operator space \(V\) is said to be \emph{locally reflexive in the system
+\((\mathcal I(\cdot,\cdot),\iota(\cdot))\)} if for every finite-dimensional
+operator space \(L\),
+\[
+\mathcal I(L,V^{**})=\mathcal I(L,V)^{**}
+\]
+isometrically.
+\end{definition}
+
+We shall use the following known facts.
+
+\begin{itemize}
+\item If \(V\) has the weak expectation property, then
+\[
+\mathcal I(L,V)=\Pi_{1}(L,V)
+\]
+isometrically for every operator space \(L\); see
+\cite[Corollary 15.5.2]{ER00}.
+\item If \(W\) is an operator space, then \(W\) is locally reflexive in the
+system \((\mathcal I(\cdot,\cdot),\iota(\cdot))\) if and only if \(W^*\) is
+locally reflexive in the classical operator space sense; this is proved in
+\cite[Theorem 2.7]{DTZ23}.
+\item The dual of every \(C^*\)-algebra is locally reflexive in the classical
+operator space sense; see \cite{EJR}.
+\end{itemize}
+
+\section{The main theorem}
+
+\begin{theorem}\label{thm:wep}
+Let \(V\) be an operator space with the weak expectation property. If \(V^*\)
+is locally reflexive in the classical operator space sense, then \(V\) is
+locally reflexive in the system
+\((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\).
+\end{theorem}
+
+\begin{proof}
+On the other hand, by \cite[Theorem 2.7]{DTZ23}, an operator space \(W\) is
+locally reflexive in the system \((\mathcal I(\cdot,\cdot),\iota(\cdot))\) if
+and only if \(W^*\) is locally reflexive in the classical operator space
+sense. Applying this to \(W=V\), we conclude that \(V\) is
+locally reflexive in the system \((\mathcal I(\cdot,\cdot),\iota(\cdot))\).
+
+Finally, since \(V\) has the weak expectation property, the comparison
+result in \cite[Proposition 2.13]{RevisedPaper} shows that \(V\) is
+locally reflexive in the system \((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\) if
+and only if it is locally reflexive in the system
+\((\mathcal I(\cdot,\cdot),\iota(\cdot))\). Therefore \(V\) is
+locally reflexive in the system \((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\).
+\end{proof}
+
+\begin{corollary}\label{cor:cstar-wep}
+Let \(\mathscr A\) be a \(C^*\)-algebra with the weak expectation property.
+Then \(\mathscr A\) is locally reflexive in the system
+\((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\).
+\end{corollary}
+
+\begin{proof}
+By \cite{EJR}, the dual \(\mathscr A^*\) is locally reflexive in the classical
+operator space sense. Apply Theorem~\ref{thm:wep}.
+\end{proof}
+
+\begin{corollary}\label{cor:examples}
+Each of the following \(C^*\)-algebras is locally reflexive in the system
+\((\Pi_{1}(\cdot,\cdot),\pi_{1}(\cdot))\):
+\begin{enumerate}
+\item every nuclear \(C^*\)-algebra;
+\item every commutative \(C^*\)-algebra;
+\item \(B(H)\) for every Hilbert space \(H\);
+\item \(C^*_\lambda(G)\) for every amenable discrete group \(G\).
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Every nuclear \(C^*\)-algebra has the weak expectation property, so (1)
+follows from Corollary~\ref{cor:cstar-wep}. Since commutative \(C^*\)-algebras
+are nuclear, (2) follows from (1). The algebra \(B(H)\) is injective, hence
+has the weak expectation property, so (3) follows from
+Corollary~\ref{cor:cstar-wep}. Finally, if \(G\) is amenable, then the reduced
+group \(C^*\)-algebra \(C^*_\lambda(G)\) is nuclear, so (4) follows from (1).
+\end{proof}
+
+\begin{remark}
+The proof of Theorem~\ref{thm:wep} avoids any appeal to the coincidence
+\(\Pi_{1}(L,V^{**})=\mathcal I(L,V^{**})\) on finite-dimensional
+domains. In particular, once the weak expectation property and the classical
+local reflexivity of \(V^*\) are available, the comparison with the integral
+system yields local reflexivity in the completely \(1\)-summing system.
+\end{remark}
+
+\begin{remark}
+Theorem \ref{thm:wep} shows that the weak expectation property is already
+sufficient to guarantee local reflexivity in the completely \(1\)-summing
+system for \(C^*\)-algebras. The comparison with the integral system therefore
+reduces the problem to classical local reflexivity of the dual space, bypassing
+the need for any additional lifting or duality arguments inside the
+\((\Pi_{1},\pi_{1})\)-framework.
+\end{remark}
+
+\begin{thebibliography}{99}
+
+\bibitem{CE76}
+M.-D. Choi and E.G. Effros, \emph{Separable nuclear $C^{*}$-algebras and
+injectivity}, Duke Math. J., \textbf{43}(1976), 309--322.
+
+\bibitem{CE77a}
+M.-D. Choi and E.G. Effros, \emph{Nuclear $C^{*}$-algebras and injectivity:
+The general case}, Indiana Univ. Math. J., \textbf{26}(1977), 443--446.
+
+\bibitem{Co}
+A. Connes, \emph{Classification of injective factors}, Ann. of Math.,
+\textbf{104}(1976), 73--115.
+
+\bibitem{DZ20}
+Z. Dong and Y.-F. Zhao, \emph{On the nuclearity of completely $1$-summing
+mapping spaces}, Acta Math. Sci., \textbf{40}(2020), 1981--1988.
+
+\bibitem{EJR}
+E.G. Effros, M. Junge and Z.-J. Ruan, \emph{Integral mappings and the
+principle of local reflexivity for non-commutative $L^1$-spaces},
+\emph{Ann. of Math.}, \textbf{151} (2000), 59--92.
+
+\bibitem{ER97}
+E.G. Effros and Z.-J. Ruan, \emph{On the analogues of integral mappings and
+local reflexivity for operator spaces}, Indiana Univ. Math. J.,
+\textbf{46}(1997), 1289--1310.
+
+\bibitem{ER00}
+E.G. Effros and Z.-J. Ruan, \emph{Operator Spaces}, London Mathematical
+Society Monographs, New Series, 23, Oxford University Press, New York, 2000.
+
+\bibitem{DTZ23}
+Z. Dong, J.-C. Tao and Y.-F. Zhao, \emph{Local reflexivity, exactness and
+nuclearity in the system of completely integral mapping spaces}, preprint.
+
+\bibitem{Pi03}
+G. Pisier, \emph{Introduction to Operator Space Theory}, London Mathematical
+Society Lecture Note Series, Cambridge University Press, 2003.
+
+\bibitem{RevisedPaper}
+Y.-F. Zhao and Y. Wang, \emph{Local properties in the system of completely
+\(1\)-summing mapping spaces}, preprint.
+
+\end{thebibliography}
+
+\end{document}

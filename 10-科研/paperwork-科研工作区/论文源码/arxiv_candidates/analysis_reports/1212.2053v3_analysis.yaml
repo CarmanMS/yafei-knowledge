@@ -1,0 +1,75 @@
+arxiv_id: 1212.2053v3
+generalization_potential: medium
+hidden_assumptions:
+- '发现隐含假设信号: ''we may assume'''
+- '发现隐含假设信号: ''obviously'''
+- '发现隐含假设信号: ''trivially'''
+- '发现隐含假设信号: ''one can show'''
+- '发现隐含假设信号: ''it follows from'''
+- '发现隐含假设信号: ''similar to'''
+main_theorems:
+- content: "Lemma 0.1. Consider the following event: let Ωε,n(k, N) ⊂Ωdenote the set\
+    \ of ω ∈Ωsuch that (0.10) ∀aj ∈Mk \f\f\f∥ Xn 1 Y (N) j (ω) ⊗aj∥−E∥ Xn 1 Y (N)\
+    \ j ⊗aj∥ \f\f\f ≤εE∥ Xn 1 Y (N) j ⊗aj∥. Then for any ε > 0 "
+  number: '0.1'
+  type: Lemma
+- content: "Lemma 0.1. Consider the following event: let Ωε,n(k, N) ⊂Ωdenote the set\
+    \ of ω ∈Ωsuch that (0.10) ∀aj ∈Mk \f\f\f∥ Xn 1 Y (N) j (ω) ⊗aj∥−E∥ Xn 1 Y (N)\
+    \ j ⊗aj∥ \f\f\f ≤εE∥ Xn 1 Y (N) j ⊗aj∥. Then for any ε > 0 "
+  number: '0.1'
+  type: Lemma
+- content: Then Lemma 0.1 implies that for almost all ω lim N→∞∥ Xn 1 Y (N) j (ω)
+    ⊗a(N) j ∥= ∥ X cj ⊗aj∥. We use this phenomenon in the construction of our non-exact
+    subexponential examples. The C∗- algebra in §
+  number: '0.1'
+  type: Lemma
+- content: Then Lemma 0.1 implies that for almost all ω lim N→∞∥ Xn 1 Y (N) j (ω)
+    ⊗a(N) j ∥= ∥ X cj ⊗aj∥. We use this phenomenon in the construction of our non-exact
+    subexponential examples. The C∗- algebra in §
+  number: '0.1'
+  type: Lemma
+- content: 'Lemma 1.1. Let E ⊂MK be any operator space. Then for any operator space
+    X and any bounded linear map u : X →E we have ∥u∥cb = ∥uK∥. We refer the reader
+    to [4, 21] for a proof of this and for more info'
+  number: '1.1'
+  type: Lemma
+proof_issues:
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 1.1
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 1.1
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 0.1
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 0.1
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 3.2
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 3.2
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Corollary 3.8
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Corollary 3.8
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 4.1
+  type: incomplete_proof
+- description: 证明可能不完整（缺少结束标记）
+  location: Lemma 4.1
+  type: incomplete_proof
+recommendation: 发现多个潜在问题，建议仔细审查证明 | 与现有论文 Nuclearity_OAP_Exactness_Proof.tex 有技术关联
+  | 存在隐含假设信号，需验证假设必要性
+relation_to_existing:
+- keywords_matched:
+  - exactness
+  paper: Nuclearity_OAP_Exactness_Proof.tex
+  relevance: medium
+summary: 共 136 个定理, 166 个潜在问题, 可推广性 medium
+title: Random Matrices and Subexponential Operator Spaces

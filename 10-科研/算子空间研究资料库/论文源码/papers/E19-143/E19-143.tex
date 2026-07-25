@@ -1,0 +1,579 @@
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%
+%%            NOTE: The content in this template, including title, authors' name and affiliation, and etc.
+%%                 is ONLY a sample for the author's guidance.
+%%            注意：在下面对应地方替换自己要编辑的内容（如：期，卷，页码，人名，单位，摘要，关键词，文题，子标题，页眉，参考文献等），文章内容则是自己要发挥的.
+%%            特别注意：如何给出标题，子标题；如何给出定义，定理（还有引理，推论，性质，等），证明，段落，请仔细阅读模版说明，直接套用（类文件己设定好，不要另行定义，否则容易出错），模板给出了很好的示例。
+%%                      比如[证明]：\begin{prof}......\end{prof}就是一个证明环境（见文中证明示例），它的格式就设定好了,就不需用其它定义与命令。
+%%                 另：章节编号，方程编号，数学式子编号，类文件己设定好，不需另行定义; 同样，参考文献格式请按模板示例（己很直观），不要用自己方式来排，否则，我们得重排。
+%%                                                         总之，要认真琢磨模板，理解此模版所起的示例作用！！！
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass{actams-author}
+\usepackage{CJK}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath}
+\def\h{\mathcal{H}}
+\def\r{\mathcal{R}}
+\def\k{\mathcal{K}}
+\def\a{\mathcal{A}}
+\def\b{\mathcal{B}}
+\def\i{\mathcal{I}}
+\def\n{\mathcal{N}}
+\def\t{\mathcal{T}}
+\def\u{\mathcal{U}}
+\def\j{\mathcal{J}}
+\def\bh{\mathcal{B(H)}}
+
+
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\pf{{\noindent\bf{Proof.}\quad}}
+\def\sub{\subseteq}
+\def\hh{\stackrel{h}{\otimes}}
+\def\ck{\check{\otimes}}
+\def\ha{\hat{\otimes}}
+\def\hha{\stackrel{h}{\otimes}}
+\def\bck{\stackrel{\lambda}{\otimes}}
+\def\bha{\stackrel{\gamma}{\otimes}}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+
+
+
+
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{con}[thm]{Conjecture}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defi}[thm]{Definition}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{exam}[thm]{Example}
+\newtheorem{prop}[thm]{Proposition}
+
+\numberwithin{equation}{section} %%% Equations numbered by section. If you don't want it, please delete it.
+
+\begin{document}
+\ID{E19-143} % The manuscript number Exx-xxx is filled in when your paper is numbered by editor
+ \DATE{Final, 201x-xx-xx} % date completed for type of submission（论文阶段完成日期）：Draft,Revision(The first revision,the second revision...),Final,Proof
+ \PageNum{1}
+ \Volume{201x}{}{3x}{x} %{Year},{},{Vol.},and{No.} are filled in when your paper are accepted for publication,such as {2012}{}{32}{4}
+ \EditorNote{ $^*$ Received x x, 201x; revised x x, 201x. The project is partially supported by the National Natural Science Foundation of China (No.11871423). } % for example,Received May 24,2012;revised October 17,2012.The first author is supported by...).
+\abovedisplayskip 6pt plus 2pt minus 2pt \belowdisplayskip 6pt
+plus 2pt minus 2pt
+%%%%%%%%%%%%%%%%
+\def\vsp{\vspace{1mm}}
+\def\th#1{\vspace{1mm}\noindent{\bf #1}\quad}
+\def\proof{\vspace{1mm}\indent{\bf Proof}\quad}
+\def\no{\nonumber}
+\newenvironment{prof}[1][Proof]{\indent\textbf{#1}\quad }
+{\hfill $\Box$\vspace{0.7mm}}
+\def\q{\quad} \def\qq{\qquad}
+\allowdisplaybreaks[4]
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%-------------------       Beginning of  Author's Definitions       -------------------%%
+%%                     Note: You may add your own definitions here(把作者您在论文写作中自定义的命令拷到下面).
+
+
+
+
+%%-------------------         the end of  Author's Definitions           -------------------%%
+
+
+
+\AuthorMark{Z. Dong\,\&  Y.F. Zhao}                             %%%  appear on the head of even pages 名缩写+姓;二位以上为 F1. Surname1 et al  %%%
+
+\TitleMark{\uppercase{On Nuclearity of Completely 1-Summing Mapping Spaces}}  %%% Running Title,the abbreviated title not exceeding 45 characters(includeing spaces), appear on the head of odd pages  %%%
+
+\title{\uppercase{ On Nuclearity of Completely 1-Summing Mapping Spaces }          %%%   Main Title of your paper  %%%
+\footnote{ }}                 %%%   $^\dag$Corresponding author  标注联系人或其它  %%%
+\begin{CJK*}{GBK}{kai}
+\author{\sl{Zhe \uppercase{Dong}} \rm(董浙)}    %%%  1st Author's information  and use initial capitals (名前姓后)%%%
+   {  School of Mathematical Sciences\\
+Zhejiang University\\
+Hangzhou 310027,China\\
+    E-mail\,$:$ dongzhe@zju.edu.cn }
+\author{\sl{Yafei \uppercase{Zhao}} \rm(赵亚菲)}   %%%  2nd Author's info, if exists, or you may delete this part directly; 如本文作者\author{\sl{ Lungang \uppercase{liu}} \rm(刘伦刚)}
+    {  Department of Mathematics\\
+Zhejiang International Studies University\\
+Hangzhou 310012,China\\
+      E-mail\,$:$ zhaoyafei\underline{ }zju@163.com}
+    %%%如本文作者地址与E-mail{Acta Mathematica Scientia, Wuhan Institute of Physics and Mathematics,CAS,Wuhan \zipcode{430071}, China\\ %%%
+    %%%E-mail\,$:$ actams@wipm.ac.cn;\,liulg@wipm.ac.cn } 注意注入邮政编码的命令(正体) 与E-mail 之间的分隔命令(空格)%%%
+\maketitle%
+\end{CJK*}
+
+\Abstract{In this paper, we mainly investigate the $\lambda$-nuclearity in the system of completely 1-summing mapping spaces $(\Pi_{1}(\cdot, \cdot), \pi_{1})$. In Section 2, we obtain that $\mathbb{C}$ is the unique operator space which is nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1})$. We generalize some results in Section 2 to $\lambda$-nuclearity in Section 3.}      % the abstract
+
+\Keywords{$\lambda$-nuclearity, completely 1-summing mapping space}        % the keywords
+
+\MRSubClass{Primary 46B07}      % 2010 MR Subject Classification
+
+%\baselineskip 15pt
+
+\section{Introduction}
+\hskip\parindent
+\par
+
+The theory of operator spaces is a natural non-commutative quantization of
+Banach space theory. For the convenience of the readers, we recall
+some of basic notations and results in operator spaces, the
+details can be found in \cite{ER00} and \cite{Pi03}. Given a Hilbert space $H$, we
+let $\b(H)$ denote the space of all bounded linear operators on
+$\h$. For each natural number $n\in\mathbb{N}$, there is a
+canonical norm $\pa\cdot\pa_{n}$ on the $n\times n$ matrix space
+$M_{n}(\b(H))$ given by identifying $M_{n}(\b(H))$ with ${\cal
+B}(H^{n})$. We call this family of norms
+$\{\pa\cdot\pa_{n}\}$ an operator space matrix norm on $\b(H)$. An
+operator space $V$ is a norm closed subspace of some $\b(H)$
+equipped with the distinguished operator space matrix norm
+inherited from $\b(H)$. For any operator spaces $V$ and $W$ and an element $u\in M_{n}(V\otimes W)$, we define
+$$\pa u\pa_{\wedge}=\inf\{\pa\alpha\pa\cdot\pa v\pa\cdot\pa w\pa\cdot\pa\beta\pa: u=\alpha(v\otimes w)\beta\},$$
+where the infimum is taken over arbitrary decompositions with $v\in M_{p}(V), w\in M_{q}(W), \alpha\in M_{n,p\times q}$ and $\beta\in M_{p\times q,n}$ , with $p, q\in\mathbb{N}$ arbitrary. This is indeed an operator space matrix norm and we call $\pa\cdot\pa_{\wedge}$ the operator space projective tensor product norm on $V\otimes W$. We let
+$$V\otimes_{\wedge}W=(V\otimes W, \pa\cdot\pa_{\wedge})$$
+and we define the operator space projective tensor product $V\ha W$ to be the completion of the algebraic tensor product $V\otimes_{\wedge} W$. The operator space injective tensor product norm of an element $u\in M_{n}(V\otimes W)$ is defined by
+$$\pa u\pa_{\vee}=\sup\{\pa(f\otimes g)_{n}(u)\pa: f\in M_{p}(V^{*}), g\in M_{q}(W^{*}), \pa f\pa,\pa g\pa\leq 1\}.$$
+We let
+$$V\otimes_{\vee}W=(V\otimes W, \pa\cdot\pa_{\vee})$$
+and its completion $V\ck W$ is called the operator space injective tensor product. For $v=\alpha\otimes v_{0}\in M_{m,r}(V)$ and $w=\beta\otimes w_{0}\in M_{r,n}(W)$, the matrix inner product $v\odot w\in M_{m,n}(V\otimes W)$ is defined by
+$$v\odot w=\alpha\beta\otimes v_{0}\otimes w_{0}$$
+and for general $v\in M_{m,r}(V)$ and $w\in M_{r,n}(W)$, we let
+$$(v\odot w)_{i,j}=\sum\limits_{k=1}^{r}v_{i,k}\otimes w_{k,j}.$$
+Given an element $u\in M_{n}(V\otimes W)$, we define
+$$\pa u\pa_{h}=\inf\{\pa v\pa\cdot\pa w\pa: u=v\odot w, v\in M_{n,r}(V), w\in M_{r,n}(W),r\in\mathbb{N}\}.$$
+We call $\pa\cdot\pa_{h}$ the Haagerup tensor product norm on $V\otimes W$. We let
+$$V\otimes_{h}W=(V\otimes W, \pa\cdot\pa_{h}),$$
+and we define the Haagerup tensor product $V\hh W$ to be the completion of $V\otimes_{h}W$. The following are some results in \cite{ER00} which are used in this paper.
+\begin{thm}(Theorem 9.2.1 in \cite{ER00})
+For any operator spaces $V$ and $W$ and $u\in M_{n}(V\otimes W)$, we have
+$$\pa u\pa_{\vee}\leq\pa u\pa_{h}\leq\pa u\pa_{\wedge}.$$
+\label{thm-p-i-h}\end{thm}
+
+\begin{prop}(Proposition 9.3.1, Proposition 9.3.2 and Proposition 9.3.4 in \cite{ER00})
+Given an operator space $V$ and a Hilbert space $H$, we have the natural complete isometries
+$$H_{c}\hh V\cong H_{c}\ck V\qq V\hh H_{r}\cong V\ck H_{r},$$
+$$V\hh H_{c}\cong V\ha H_{c}\qq H_{r}\hh V\cong H_{r}\ha V$$
+and $$H_{c}\hh(K_{c})^{*}\cong\k(K, H)\qq (K_{c})^{*}\hh H_{c}\cong\t(K, H),$$
+where $\k(K, H)$ and $\t(K, H)$ denote compact operators and trace class operators from $K$ to $H$.
+\label{hilbert-p-i-h}\end{prop}
+If $K=\ell^{2}_{n}, H=\ell^{2}_{m}$, we let $T_{m,n}$ denote $\t(\ell^{2}_{n}, \ell^{2}_{m})$ and $T_{n}$ for $\t(\ell^{2}_{n}, \ell^{2}_{n})$; If $K=H=\ell^{2}_{\infty}$, we let $T_{\infty}$ denote $\t(\ell^{2}_{\infty}, \ell^{2}_{\infty})$.
+
+
+
+
+
+
+
+
+
+Mapping spaces naturally arise in both the theory and applications of
+functional analysis. Grothendieck introduced the theory of nuclear mapping spaces $\n^{B}(\cdot, \cdot)$, integral
+mapping spaces $\i^{B}(\cdot, \cdot)$ and 1-summing mapping spaces $\Pi_{1}^{B}(\cdot, \cdot)$ in \cite{Gr55}.
+Nuclear mappings play an important part in the theory of Schwartz spaces and their applications to differential equations and quantum field theory. Grothendieck also used 1-summing mappings to investigate the Dvoretzky-Rogers theorem. It has been said that Grothendieck's theory  of 1-summing mappings is in some sense at the heart of Banach space theory.
+
+
+ With the results in \cite{ER94a,ER94b,ER97}, it is now evident that major components of Grothendieck's program make sense in the context of operator spaces.  An operator space mapping space ${\cal O}$ is an
+assignment to each pair of operator spaces $V, W$ of a linear
+space ${\cal O}(V, W)$ of completely bounded mapping $\varphi:
+V\ri W$, together with an operator space matrix norm
+$\pa\cdot\pa_{{\cal O}}$, such that for each $\varphi\in
+M_{n}({\cal O}(V, W))$,
+\\
+(a) $\pa\varphi\pa_{cb}\leq\pa\varphi\pa_{{\cal O}}$ and
+\\
+(b) for any linear mapping $r: U\ri V$ and $s: W\ri X$
+$$\pa s_{n}\circ\varphi\circ r\pa_{{\cal O}}\leq
+\pa s\pa_{cb}\cdot\pa\varphi\pa_{{\cal O}}\cdot\pa r\pa_{cb}.$$ We
+define the completely nuclear mapping space $\n(V, W)$ to be the image
+of the canonical mapping $\Phi: V^{*}\ha W\ri V^{*}\ck W\sub CB(V,
+W)$ with the quotient operator space structure determined by the
+identification
+$$\n(V, W)\cong{{V^{*}\ha W}\over{\ker\Phi}}.$$
+We let $\nu$ be the corresponding norm on $\n(V, W)$.
+\par
+Given operator spaces $V$ and $W$, we define a mapping $\varphi:
+V\ri W$ to be completely integral if
+$$\iota(\varphi)=\sup\{\nu(\varphi|_{S}): \mbox{finite dimensional}\:S\sub V\}<\infty.$$
+We let $\i(V, W)$ denote the set of all completely integral
+mappings from $V$ into $W$.
+It is known from Lemma 12.3.1 in \cite{ER00} that the following assertions are equivalent\:
+\par (1) $\iota(\varphi)\leq 1;$
+\par (2) for all finite dimensional operator spaces $L$,
+$$\pa id_{L}\otimes\varphi: L\ck V\ri L\ha W\pa\leq 1;$$
+\par (3) for all operator spaces $U$,
+$$\pa id_{U}\otimes\varphi: U\ck V\ri U\ha W\pa\leq 1;$$
+
+
+If $\varphi: V\ri W$ is a linear mapping of operator spaces, then
+we define $\pi_{1}(\varphi)$ in $[0, \infty]$ by
+$$\begin{array}{rcl}
+\pi_{1}(\varphi)&=&\pa id_{T_{\infty}}\otimes\varphi:
+T_{\infty}\ck V\ri T_{\infty}\ha W\pa\\
+&=&\sup\{\pa id_{T_{r}}\otimes\varphi: T_{r}\ck V\ri T_{r}\ha
+W\pa: r\in\mathbf{N}\}.\end{array}$$ If $\pi_{1}(\varphi)<\infty$,
+we say that $\varphi$ is a completely 1-summing mapping from $V$
+into $W$ and let $\Pi_{1}(V, W)$ denote the space of all
+completely 1-summing mappings from $V$ into $W$.
+
+For given operator spaces $V$ and $W$, analogues of four most important Banach mapping spaces(the nuclear mapping spaces, the integral mapping spaces, the absolutely summing mapping spaces and bounded mapping spaces) are the completely nuclear mapping spaces ($\mathcal{N}(V, W), \nu$), the completely integral mapping spaces ($\mathcal{I}(V, W), \iota$), the completely 1-summing mapping spaces ($\Pi_{1}(V, W), \pi_{1}$) and the completely bounded mapping spaces ($CB(V, W), \pa\cdot\pa_{cb}$). We have the following contractive inclusions
+$$\mathcal{N}(V, W)\subseteq\mathcal{I}(V, W)\subseteq\Pi_{1}(V, W)\subseteq CB(V, W).$$
+
+
+
+
+
+In the ordinary systems of mapping spaces $(CB(\cdot, \cdot), \pa\cdot\pa_{cb})$, we can give the following definition.
+
+\begin{defi}
+An operator space $V$ is nuclear (in the system $(CB(\cdot, \cdot), \pa\cdot\pa_{cb})$)(see\cite{ER00}) if there exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\longrightarrow}&&V\end{array}$$
+which approximately commute in the point-norm topology.
+\label{defi-cb-nuclearity}\end{defi}
+
+As we know, mapping spaces provide a fundamental tool for studying Banach spaces and operator spaces. In this note, we mainly are interested in the nuclearity in the system of completely 1-summing mapping spaces $(\Pi_{1}(\cdot, \cdot), \pi_{1})$. To our surprise, we obtain that $\mathbb{C}$ is the unique operator space which is nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+
+
+
+
+
+\section{Nuclearity in $(\Pi_{1}(\cdot, \cdot), \pi_{1})$}
+\hskip\parindent
+\par
+\begin{defi}
+An operator space $V$ is nuclear in the system of completely 1-summing mapping spaces $(\Pi_{1}(\cdot, \cdot), \pi_{1})$ if there exists a diagram of linear mappings with $\pi_{1}(\varphi_{\alpha})\leq 1$, $\pi_{1}(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\longrightarrow}&&V\end{array}$$
+which approximately commute in the point-norm topology.
+\label{defi-cbsum-nuclear}\end{defi}
+
+
+
+\begin{lem}
+An operator space $V$ is nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$ if and only if $V$ is nuclear and $\pi_{1}(id_{V})\leq 1$.
+\label{lem-cnuclear-nuclear}\end{lem}
+\begin{proof}
+Suppose that $V$ is nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$, it is clear that $V$ is nuclear. From Definition~\ref{defi-cbsum-nuclear}, there exists a diagram of linear mappings with $\pi_{1}(\varphi_{\alpha})\leq 1$, $\pi_{1}(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Corollary 13.4.2 in \cite{ER00} implies that $\nu(\psi_{\alpha}\circ\varphi_{\alpha})\leq\pi_{1}(\psi_{\alpha})\cdot\pi_{1}(\varphi_{\alpha})\leq 1$. Since the net $\psi_{\alpha}\circ\varphi_{\alpha}$ converges to $id_{V}$ in the point-norm topology, it follows from Lemma 12.3.1 in \cite{ER00} that $\iota(id_{V})\leq 1$. So $\pi_{1}(id_{V})\leq\iota(id_{V})\leq 1$.
+
+
+
+Conversely, suppose that $V$ is nuclear and $\pi_{1}(id_{V})\leq 1$. By nuclearity of $V$, there exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Thus we have
+$$\pi_{1}(\varphi_{\alpha})=\pi_{1}(\varphi_{\alpha}\circ id_{V})\leq \pa\varphi_{\alpha}\pa_{cb}\cdot\pi_{1}(id_{V})\leq 1$$
+and
+$$\pi_{1}(\psi_{\alpha})=\iota(id_{V}\circ\psi_{\alpha})\leq\pi_{1}(id_{V})\cdot\pa\psi_{\alpha}\pa_{cb}\leq 1.$$
+Therefore $V$ is nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+
+\end{proof}
+
+\begin{lem}
+For any $n, k$ with $n>1$ or $k>1$, $M_{n,k}$ is not nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+\label{lem-mnk}\end{lem}
+\begin{proof}
+If $k>1$, it follows from Proposition 9.3.1, Proposition 9.3.2 and Proposition 9.3.4 in \cite{ER00} that we can check
+$$\begin{array}{rcl}
+M_{2,1}\ck M_{n,k}&=&M_{2,1}\ck M_{k,1}^{*}\ck M_{n,1}\\
+&=&M_{n,1}\ck  M_{k,1}^{*}\ck M_{2,1}\\
+&=&M_{n,1}\ck M_{2,k}
+\end{array}$$
+and
+$$
+\begin{array}{rcl}
+M_{2,1}\ha M_{n,k}&=&M_{n,k}\ha M_{2,1}\\
+&=&M_{n}\hh M_{2,1}\\
+&=&(M_{k,1}^{*}\ck M_{n,1})\hh M_{2,1}\\
+&=&(M_{n,1}\ck M_{k,1}^{*})\hh M_{2,1}\\
+&=&M_{n,1}\hh M_{k,1}^{*}\hh M_{2,1}\\
+&=&M_{n,1}\hh (M_{k,1}^{*}\hh M_{2,1})\\
+&=&M_{n,1}\ck T_{2,k}.
+\end{array}
+$$
+Since $k>1$, this implies that
+$$M_{2,1}\ck M_{n,k}\not=M_{2,1}\ha M_{n,k}.$$
+Thus by Theorem 13.3.3 in \cite{ER00} $\gamma_{2}^{c}(id_{M_{n,k}})\not\leq 1$. Since $\gamma_{2}^{c}\leq\pi_{1}$, this implies that $\pi(id_{M_{n,k}})\not\leq 1$. Lemma~\ref{lem-cnuclear-nuclear} shows that $M_{n,k} (k>1)$ is not nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+
+Now suppose that $n>1$, similarly we can check
+$$\begin{array}{rcl}
+M_{2,1}^{*}\ck M_{n,k}&=&M_{2,1}\ck M_{k,1}^{*}\ck M_{n,1}\\
+&=&M_{k,1}^{*}\ck M_{2,1}^{*}\ck M_{n,1}\\
+&=&M_{k,1}^{*}\ck M_{n,2}
+\end{array}$$
+and
+$$
+\begin{array}{rcl}
+M_{2,1}^{*}\ha M_{n,k}&=&M_{2,1}^{*}\hh M_{n,k}\\
+&=&M_{2,1}^{*}\hh(M_{k,1}^{*}\ck M_{n,1})\\
+&=&M_{2,1}^{*}\hh(M_{n,1}\ck M_{k,1}^{*})\\
+&=&M_{2,1}^{*}\hh M_{n,1}\hh M_{k,1}^{*}\\
+&=&(M_{2,1}^{*}\hh M_{n,1})\hh M_{k,1}^{*}\\
+&=&T_{n,2}\ck M_{k,1}^{*}\\
+&=&M_{k,1}^{*}\ck T_{n,2}.
+\end{array}
+$$
+Since $n>1$, this implies that
+$$M_{2,1}^{*}\ck M_{n,k}\not=M_{2,1}^{*}\ha M_{n,k}.$$
+Thus by analogous results for row Hilbert space factorable mappings as Theorem 13.3.3 in \cite{ER00} we have $\gamma_{2}^{r}(id_{M_{n,k}})\not\leq 1$. Since $\gamma_{2}^{r}\leq\pi_{1}$, this implies that $\pi(id_{M_{n,k}})\not\leq 1$. Lemma~\ref{lem-cnuclear-nuclear} shows that $M_{n,k} (n>1)$ is not nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+
+
+\end{proof}
+
+
+
+\begin{thm}
+An operator space $V$ is nuclear in the system of completely 1-summing mapping spaces $(\Pi_{1}(\cdot, \cdot), \pi_{1})$ if and only if $V=\mathbb{C}$.
+\label{thm-cb-nuclear-unique}\end{thm}
+\begin{proof}
+It is clear that $\pi_{1}(id_{\mathbb{C}})=1$ by the definition of $\pi_{1}$ in Section 1. Thus it follows from Definition~\ref{defi-cbsum-nuclear} that $\mathbb{C}$ is nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+
+
+To prove the necessity, we suppose that $V$ is nuclear in the system of completely 1-summing mapping spaces $(\Pi_{1}(\cdot, \cdot), \pi_{1})$. From Definition~\ref{defi-cbsum-nuclear},
+there exists a diagram of linear mappings with $\pi_{1}(\varphi_{\alpha})\leq 1$, $\pi_{1}(\psi_{\alpha})\leq 1$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\longrightarrow}&&V\end{array}$$
+which approximately commute in the point-norm topology. It follows from Lemma~\ref{lem-cnuclear-nuclear} that $\pi_{1}(id_{V})\leq 1$.
+By Corollary 13.4.2 in \cite{ER00} we have
+$$\nu(id_{V})\leq\pi_{1}(id_{V})\cdot\pi_{1}(id_{V})\leq 1.$$
+Thus $id_{V}$ is completely nuclear. Proposition 12.2.1 in \cite{ER00} shows that $id_{V}$ is compact in the Banach space sense, and from classical theory, $V$ must be finite dimensional and so $V=V^{**}$. By Lemma~\ref{lem-cnuclear-nuclear} and Theorem 14.6.7 in \cite{ER00}, $V=V^{**}$ is injective. Thus by Corollary 6.1.8 in \cite{ER00} we have
+$$V=M_{n_{1},k_{1}}\oplus\cdots\oplus M_{n_{p},k_{p}}.$$
+The nuclearity of $V$ in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1})$ implies that each $M_{n_{i},k_{i}}$ is nuclear in this system. It follows from Lemma~\ref{lem-mnk} that $n_{1}=\cdots=n_{p}=k_{1}=\cdots=k_{p}=1$ and $p=\dim V=n$, that is $V=\stackrel{n}{\overbrace{\mathbb{C}\oplus_{\infty}\cdots\oplus_{\infty}\mathbb{C}}}=\ell_{\infty}^{n}$.
+In the following, we want to prove that $n=1$. If $n\geq 2$, it implies that $\mathbb{C}\oplus_{\infty}\mathbb{C}=\ell_{\infty}^{2}$ is nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+By Lemma~\ref{lem-cnuclear-nuclear} we have $\pi_{1}(id_{\ell_{\infty}^{2}})\leq 1$. Thus the definition of $\pi_{1}$ implies
+$$T_{2}\ha\ell_{\infty}^{2}=T_{2}\ck\ell_{\infty}^{2}.$$
+
+Since $$\ell_{\infty}^{2}\stackrel{i}{\hookrightarrow}M_{2}\stackrel{P}{\rightarrow}\ell_{\infty}^{2},$$
+we have
+$$\ell_{1}^{2}\stackrel{P^{*}}{\hookrightarrow}T_{2}\stackrel{i^{*}}{\rightarrow}\ell_{1}^{2}.$$
+Since $i$ is completely isometric and $P$ is completely quotient, $i^{*}$ is completely quotient and $P^{*}$ is completely isometric. Thus it follows from (7.1.27) and Proposition 8.1.5 in \cite{ER00} that the following embedding are complete isometries
+$$\begin{array}{ccc}
+\ell_{1}^{2}\ck\ell_{\infty}^{2}&\hookrightarrow& T_{2}\ck\ell_{\infty}^{2}\\
+&&\pa\\
+\ell_{1}^{2}\ha\ell_{\infty}^{2}&\hookrightarrow& T_{2}\ha\ell_{\infty}^{2}.\end{array}$$
+Therefore $\ell_{1}^{2}\ha\ell_{\infty}^{2}=\ell_{1}^{2}\ck\ell_{\infty}^{2}.$
+From (2.6.2) in \cite{Pi03} we have
+$$\begin{array}{rcl}
+\ell_{1}^{2}\ck\ell_{\infty}^{2}&=&\ell_{1}^{2}\ck(\mathbb{C}\oplus_{\infty}\mathbb{C})\\
+&=&(\ell_{1}^{2}\ck\mathbb{C})\oplus_{\infty}(\ell_{1}^{2}\ck\mathbb{C})\\
+&=&\ell_{1}^{2}\oplus_{\infty}\ell_{1}^{2}.
+\end{array}$$
+On the other hand, it follows from the local reflexivity of $\ell_{\infty}^{2}$ and Theorem 14.3.1 in \cite{ER00} that
+$$\begin{array}{rcl}
+\ell_{1}^{2}\ha\ell_{\infty}^{2}&=&(\ell_{\infty}^{2}\ck\ell_{1}^{2})^{*}\\
+&=&(\ell_{1}^{2}\ck\ell_{\infty}^{2})^{*}\\
+&=&(\ell_{1}^{2}\oplus_{\infty}\ell_{1}^{2})^{*}\\
+&=&\ell_{\infty}^{2}\oplus_{1}\ell_{\infty}^{2}.
+
+\end{array}$$
+It is easy to show that the identity map between $\ell_{\infty}^{2}\oplus_{1}\ell_{\infty}^{2}$ and $\ell_{1}^{2}\oplus_{\infty}\ell_{1}^{2}$ is not isometric. Thus
+$$\ell_{1}^{2}\ha\ell_{\infty}^{2}\not=\ell_{1}^{2}\ck\ell_{\infty}^{2}.$$
+This contradiction implies that $\mathbb{C}\oplus_{\infty}\mathbb{C}=\ell_{\infty}^{2}$ is not nuclear in the system of completely 1-summing mapping spaces $(\Pi_{1}(\cdot, \cdot), \pi_{1})$. Therefore $V=\mathbb{C}$.
+
+
+
+
+\end{proof}
+
+
+\section{$\lambda$-Nuclearity in $(\Pi_{1}(\cdot, \cdot), \pi_{1})$}
+\hskip\parindent
+\par
+\begin{defi}
+An operator space $V$ is $\lambda$-nuclear in the system of completely 1-summing mapping spaces $(\Pi_{1}(\cdot, \cdot), \pi_{1})$ if there exists a diagram of complete contractions with $\pi_{1}(\varphi_{\alpha})\leq\lambda$, $\pi_{1}(\psi_{\alpha})\leq\lambda$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\longrightarrow}&&V\end{array}$$
+which approximately commute in the point-norm topology.
+\label{defi-lambda-nuclear}\end{defi}
+It is clear from Definition~\ref{defi-cbsum-nuclear} and Definition~\ref{defi-lambda-nuclear} that nuclearity in $(\Pi_{1}(\cdot, \cdot), \pi_{1})$ is equivalent to 1-nuclearity in $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+
+
+\begin{lem}
+An operator space $V$ is $\lambda$-nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$ if and only if $V$ is nuclear and $\pi_{1}(id_{V})\leq\lambda$.
+\label{lem-lambda-nuclear}\end{lem}
+\begin{proof}
+The proof is similar to that of Lemma~\ref{lem-cnuclear-nuclear}. Suppose that $V$ is $\lambda$-nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$, it follows from Definition~\ref{defi-lambda-nuclear} and Definition~\ref{defi-cb-nuclearity} that $V$ is nuclear and there exists a diagram of complete contractions with $\pi_{1}(\varphi_{\alpha})\leq\lambda$, $\pi_{1}(\psi_{\alpha})\leq\lambda$
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Thus we have $\nu(\psi_{\alpha}\circ\varphi_{\alpha})\leq\pi_{1}(\psi_{\alpha}\circ\varphi_{\alpha})\leq\pa\psi_{\alpha}\pa_{cb}\cdot\pi_{1}(\varphi_{\alpha})\leq\lambda$. Since the net $\psi_{\alpha}\circ\varphi_{\alpha}$ converges to $id_{V}$ in the point-norm topology, it follows from Lemma 12.3.1 in \cite{ER00} that $\iota(id_{V})\leq\lambda$. So $\pi_{1}(id_{V})\leq\iota(id_{V})\leq\lambda$.
+
+
+
+Conversely, suppose that $V$ is nuclear and $\pi_{1}(id_{V})\leq\lambda$. By nuclearity of $V$, there exists a diagram of complete contractions
+$$\begin{array}{ccccc}
+&&M_{n(\alpha)}&&\\
+&\stackrel{\varphi_{\alpha}}{\nearrow}&&\stackrel{\psi_{\alpha}}{\searrow}&\\
+V&&\stackrel{id_{V}}{\lri}&&V
+\end{array}$$
+which approximately commute in the point-norm topology. Thus we have
+$$\pi_{1}(\varphi_{\alpha})=\pi_{1}(\varphi_{\alpha}\circ id_{V})\leq \pa\varphi_{\alpha}\pa_{cb}\cdot\pi_{1}(id_{V})\leq\lambda$$
+and
+$$\pi_{1}(\psi_{\alpha})=\iota(id_{V}\circ\psi_{\alpha})\leq\pi_{1}(id_{V})\cdot\pa\psi_{\alpha}\pa_{cb}\leq\lambda.$$
+Therefore $V$ is $\lambda$-nuclear in the system of $(\Pi_{1}(\cdot, \cdot), \pi_{1})$.
+
+\end{proof}
+
+From the proof of Lemma~\ref{lem-lambda-nuclear}, we can obtain that in the Definition~\ref{defi-lambda-nuclear} the condition $\pi_{1}(\psi_{\alpha})\leq\lambda, \pi_{1}(\varphi_{\alpha})\leq\lambda$ is equivalent to the condition $\pi_{1}(\psi_{\alpha})\leq\lambda$ or $\pi_{1}(\varphi_{\alpha})\leq\lambda$.
+
+\begin{lem}
+$\pi_{1}(id_{M_{n,k}})=\sqrt{nk}.$
+\label{lem-Mnk}\end{lem}
+\begin{proof}
+Since $M_{n,k}$ is nuclear and finite-dimensional, it follows from Corollary 15.5.3 that
+$$\Pi_{1}(M_{n,k}, M_{n,k})=\i(M_{n,k}, M_{n,k})=\n(M_{n,k}, M_{n,k})=T_{n,k}\ha M_{n,k}=T_{n,k}(M_{n,k}).$$
+Thus
+$$\pi_{1}(id_{M_{n,k}})=\nu(id_{M_{n,k}})=\pa\sum\limits_{i,j}E_{i,j}\otimes E_{i,j}\pa_{1}=\sqrt{nk},$$
+where $E_{i,j}$ are the $n\times k$ matrix units and $\pa\cdot\pa_{1}$ is the norm on $T_{n,k}(M_{n,k})$.
+\end{proof}
+For example,for $n=k=2$, we have
+$$\begin{array}{ll}
+&\pa\sum\limits_{i=1}^{2}\sum\limits_{j=1}^{2}E_{i,j}\otimes E_{i,j}\pa_{1}\\
+=&\pa \left(\begin{array}{cccc}
+1&0&0&1\\
+0&0&0&0\\
+0&0&0&0\\
+1&0&0&1
+\end{array}\right)
+\pa_{1}\\
+=&2=\sqrt{2\cdot 2}
+
+\end{array}$$
+
+
+Lemma~\ref{lem-mnk} is a corollary of the following Theorem~\ref{thm-lambda-nuclear}.
+\begin{thm}
+For any given $\lambda>0$, $M_{n,k}$ is $\lambda$-nuclear in the system $(\Pi_{1}(\cdot, \cdot), \pi_{1})$ if and only if $\sqrt{nk}\leq\lambda$
+\label{thm-lambda-nuclear}\end{thm}
+\begin{proof}
+It follows from Lemma~\ref{lem-lambda-nuclear} and Lemma~\ref{lem-Mnk} directly.
+\end{proof}
+
+
+
+\par {\bf Acknowledgements:}
+Both authors wish to thank the referees for their valuable comments.
+
+\begin{thebibliography}{99}
+
+\bibitem{DF93} Defant A, Floret K.  Tensor norms and operator ideals. Amsterdam: North-Holland,  1993.
+\bibitem{ER94a} Effros E G, Ruan Z.-J. Mapping spaces and lifting for
+operator spaces. Proc. London Math. Soc,  1994, 69: 171-197.
+\bibitem{ER94b} Effros E G, Ruan Z.-J. The Grothendieck-Pietsch and
+Dvoretzky-Rogers theorem for operator spaces. J. Funct. Anal, 1994, 122:
+ 428-450.
+\bibitem{ER97} Effros E G, Ruan Z.-J. On the analogues of integral mappings and local reflexivity
+for operator spaces. Indiana Univ. Math. J, 1997, 46: 1289-1310.
+\bibitem{ER00} Effros E G, Ruan Z.-J.  Operator Spaces, London
+Mathematical Society Monographs, New Series, 23. New York: The Clarendon
+Press, Oxford University Press,  2000.
+
+\bibitem{Go50} Goodner D B. Projections in normed linear spaces. Trans. Amer. Math. Soc, 1950, 69: 89-108.
+
+\bibitem{Gr55J} Grothendieck A. Une caract$\acute{e}$risation vectorielle-m$\acute{e}$trique des espaces $L^{1}$. Canad. J. Math,
+1955, 7: 552-561.
+
+\bibitem{Gr55} Grothendieck A.  Products tensoriels topologiques et espaces nuclearies, Memoirs of the American Mathematical Society 16. Rhode Island: Providence, 1955.
+
+\bibitem{Ha58} Hasumi M. The extension property of complex Banach spaces. T$\hat{o}$hoku Math. J, 1958, 10: 135-142.
+
+\bibitem{Ke52} Kelley J L. Banach spaces with the extension property. Trans. Amer. Math. Soc, 1952, 72: 323-326.
+
+\bibitem{La74} Lacey H E.  The Isometric Theory of Classical Banach Spaces, Grundlehren Math. Wiss. 208. New York: Springer,
+ 1974.
+
+\bibitem{Na50} Nachbin L. A theorem of the Hahn-Banach type for linear trsformation. Trans. Amer. Math. Soc, 1950, 68: 28-46.
+
+\bibitem{Pa02} Paulsen V.  Completely bounded maps and operator algebras. Cambridge: Cambridge University Press, 2002.
+
+
+\bibitem{Pi03} Pisier G.  Introduction to operator space theory,
+London Math. Soc. Lecture Notes Series, 294. Cambridge: Cambridge University
+Press,  2003.
+
+\end{thebibliography}
+
+\end{document}
+
+%%参考文献格式说明（详见中华人民共和国国家标准[GB/T 7714-2005]
+
+一） 术语和定义的说明
+主要责任者包著者、编者、学位论文撰写者、报告撰写者、标准提出者、析出文献的作者等
+专著包括以各种载体形式出版的普通图书、学位论文、技术报告、会议文集、汇编、多卷书、丛书等。
+连续出版物包括以各种载体形式出版的的期刊等。
+析出文献是指从整本文献中析出的具有独立篇名的文献。
+
+
+二）参考文献使用下列规定的标志符号（著录符号为前置词）:
+. 用于题名项、析出文献题名项、题名、其他责任者、析出文献其他责任者、连  续出版物的“卷、期、年、月或其他标志”项、版本项、出版项、出处项、获取和访问路径前。
+：用于其他题名信息、出版者、引文页码、析出文献的页码前。
+， 用于同一著作方式的责任者、“等”或“译”字样、出版年、期刊年卷期标志中的年或卷号前。
+；用于期刊后续的年卷期志与页码以及同一责任者的合订题名前。
+// 用于专著中的析出文献的出处项前。
+（）用于期刊年卷期标志中的期号、电子文献更新或修改日期以及非公元纪年。
+[]用于文献序号、文献类型标志、电子文献的引用日期以及自拟的信息。
+/ 用于合期的期号间以及文献载体标志前。
+
+
+三）著录细则
+1.个人著者采用姓在前名在后的著录形式。欧美著者的名可以用缩写字母，缩写名后省略缩写点。作者间不要用“and”, 3个作者以上时用et al.
+2.西文文章题目中, 首词和专有名词的首字母大写, 其余一律小写。副标题首字母大写; 西文刊名、书名和论文集名中首字母一律大写,其中介词和连词为小写,但四个字母以上的介词首字母就大写。
+3.从专著中析出有独立著者、独立篇名的文献，其析出文献与源文献的关系用“//”表示
+4. 每条文献中各项必须齐全, 并要特别注意以下容易忽略的项目: 论文集编者姓名, 论文集书名, 书和论文集的出版城市及出版社, 起止页码等.属于中文版出版物的请在刊名、书名、论文集后加上(in Chinese)
+
+
+四）著录项目与著录格式及其示例
+
+1)引用专著(论文集)的格式:
+主要责任者.题名:其他题名信息[文献类型标志](电子文献必备,其他文献任选).其他责任者[任选].版本项(第一版不用列出).出版地:出版者,出版年:引文页码[引用日期]( 联机文献必备,其他电子文献任选).获取和访问路径(联机文献必备)
+[1] Gaydon A G, Wolfhard H G. Flames . 2nd ed. London: Chapman and Hall Ltd, 1960:30—35
+[2] Ganzha V G, Mayr E W, Vorozhtsov E V. Computer algebra in scientific computing: CASC2000: proceed-ings of the Third Workshop on Computer Algebrain Scientific Computing, Samarkand, October5 -9, 2000[C]. Berlin: Springer, c2000
+[3] Peebles P Z, Jr. Probability,random variable, and random signal principles[M]. 4th ed. New York:M cGra w Hill, 2001
+
+2)专著中析出文献的格式（这里的专著包括多著者或个人著者的论文汇编、会议文集等）:
+析出文献主要责任者.析出文献题名[文献类型标志].析出文献其他责任者//专著主要责任者.专著题名:其他题名信息.版本项.出版地:出版者,出版年:析出文献的页码[引用日期].获取和访问路径(联机文献必备)
+[4] Polito V S. Calmodulin and calmodulin inhibitors:effect on pollen germination and tube growth // Mulvshy D L, Ottaviaro E. Pollen: Biology and Implication for Plant Breeding. New York: Elsevier, 1983：53-60
+[5 ]Martin G.Control of electronic resources in Australia[M]//Patte L W,Cox B J.Electronic resources:selection and bibliographic control. New York:The Haworth Press,1996 :85-96.
+[6] Rosenthall E M. Proceedings of the Fifth Canadian Mathematical Congress, University of Montreal,1961[C].Toronto:University of Toronto Press,1963.
+[7]Ganzha V G, Mayr E W, Vorozhhtsov E V. Computer algebra in scientific computing: CASC 2000:proceedings of the Third Workshop on Computer Algebra in Scientific Computing, Smarkand,October 5 -9,2000[C].Berlin:Springer,c2000.
+
+3)连续出版物的格式:
+主要责任者.题名:其他题名信息[文献类型标志][电子文献必备,其他文献任选].年,卷(期)- 年,卷(期).出版地:出版者,出版年 [引用日期].获取和访问路径[联机文献必备]
+[8]中国图书馆学会.图书馆学通讯[J].1957(l)-1990(4).北京:北京图书馆，1957-1990.
+[9] American Association for the Advancement of Science. Science[ J].1 883,1(1)-. Washington, D.C. : American Association for the Advancement of Science, 1883-.
+
+4)连续出版物中的析出文献的格式:
+ 析出文献主要责任者.析出文献题名[文献类型标志].连续出版物题名:其他题名信息,年,卷(期):页码[引用日期].获取和访问路径[联机文献必备]
+[10] 胡国恩,李登峰,陆善镇. 极大多线性奇异积分算子的一些点态估计.中国科学,A辑, 2005,35(11):1265-1275
+[11] Altman M. Contractor directions and monotone operators. J Integ Eq, 1979, 20(2): 17-33
+[12] Des Marais D J,Strauss H, Summons R E, et al. Carbon isotope evidence for the stepwise oxidation of the Proterozoic environment[J].Nature,1992,359:605-609.
+
+5)电子文献格式
+主要责任者. 题名: 其他题名信息[文献类型标志][含文献载体标志]. 出版地: 出版者, 出版年(更新或修改日期)[引用日期].获取和访问路径
+[13] Turcotted L. Fractals and chaos in geology and geophysics[M/OL]. New York: Cambridge University Press,1992[1998-09-23]. http://www.seg.org/reviews/mccorm30.html
+[14] Christine M .Plantp hysiology:plant biology in the Genome Era[J/OL].Science,1998,281: 331-332[1998-09-23].http://www.sciencemag.org/cgi/collection/anatmorp.
+[15] Metcalf S W. The Tort Hall air emission study[C/OL] //The International Congress on Hazardous Waste,Atlanta Marriott Marquis Hotel,Atlanta,Georgia,June5 -8,1 995:impact on human and ecological health[1998-09-22]. http://atsdrl.at sdr.cdc.gov:8080/cong95.html.
+[16] Turcotte E L. Fractals and chaos in geology and geophysics[M/OL].New York:Cambridge University Press,1992[1998-09-23].http://www.se g.o rg/reviews/mccorm30.html.
+[17] Scitor Corporation.Project scheduler[CP/DK].Sunnyvale,Calif.: Scitor Corporation,c1 983.
+

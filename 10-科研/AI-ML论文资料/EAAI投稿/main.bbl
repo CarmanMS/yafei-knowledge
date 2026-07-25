@@ -1,0 +1,411 @@
+\begin{thebibliography}{49}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\href}[2]{#2}
+\providecommand{\path}[1]{#1}
+\providecommand{\DOIprefix}{doi:}
+\providecommand{\ArXivprefix}{arXiv:}
+\providecommand{\URLprefix}{URL: }
+\providecommand{\Pubmedprefix}{pmid:}
+\providecommand{\doi}[1]{\href{http://dx.doi.org/#1}{\path{#1}}}
+\providecommand{\Pubmed}[1]{\href{pmid:#1}{\path{#1}}}
+\providecommand{\bibinfo}[2]{#2}
+\ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Article
+\bibitem[{Abensur et~al.(2019)Abensur, Balashov, Bar, Lempel, Moscovici, Orlov,
+  Rosenstein and Tamir}]{abensur2019productization}
+\bibinfo{author}{Abensur, D.}, \bibinfo{author}{Balashov, I.},
+  \bibinfo{author}{Bar, S.}, \bibinfo{author}{Lempel, R.},
+  \bibinfo{author}{Moscovici, N.}, \bibinfo{author}{Orlov, I.},
+  \bibinfo{author}{Rosenstein, D.}, \bibinfo{author}{Tamir, I.},
+  \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Productization challenges of contextual multi-armed
+  bandits}.
+\newblock \bibinfo{journal}{arXiv preprint arXiv:1907.04884} .
+%Type = Inproceedings
+\bibitem[{Agarwal et~al.(2014)Agarwal, Hsu, Kale, Langford, Li and
+  Schapire}]{agarwal2014taming}
+\bibinfo{author}{Agarwal, A.}, \bibinfo{author}{Hsu, D.},
+  \bibinfo{author}{Kale, S.}, \bibinfo{author}{Langford, J.},
+  \bibinfo{author}{Li, L.}, \bibinfo{author}{Schapire, R.},
+  \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Taming the monster: A fast and simple algorithm for
+  contextual bandits}, in: \bibinfo{booktitle}{International Conference on
+  Machine Learning (ICML)}, pp. \bibinfo{pages}{1638--1646}.
+%Type = Inproceedings
+\bibitem[{Agrawal and Devanur(2016)}]{agrawal2016linear}
+\bibinfo{author}{Agrawal, S.}, \bibinfo{author}{Devanur, N.},
+  \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{Linear contextual bandits with knapsacks}, in:
+  \bibinfo{booktitle}{Advances in Neural Information Processing Systems
+  (NeurIPS)}, pp. \bibinfo{pages}{3450--3458}.
+%Type = Inproceedings
+\bibitem[{Agrawal and Devanur(2014)}]{agrawal2014bandits}
+\bibinfo{author}{Agrawal, S.}, \bibinfo{author}{Devanur, N.R.},
+  \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Bandits with concave rewards and convex knapsacks},
+  in: \bibinfo{booktitle}{Proceedings of the fifteenth ACM conference on
+  Economics and computation(EC)}, pp. \bibinfo{pages}{989--1006}.
+%Type = Inproceedings
+\bibitem[{Agrawal et~al.(2016)Agrawal, Devanur and Li}]{agrawal2016efficient}
+\bibinfo{author}{Agrawal, S.}, \bibinfo{author}{Devanur, N.R.},
+  \bibinfo{author}{Li, L.}, \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{An efficient algorithm for contextual bandits with
+  knapsacks, and an extension to concave objectives}, in:
+  \bibinfo{booktitle}{Conference on Learning Theory (COLT)}, pp.
+  \bibinfo{pages}{4--18}.
+%Type = Article
+\bibitem[{Auer et~al.(2002)Auer, Cesa-Bianchi, Nicolo and
+  Fischer}]{auer2002finite}
+\bibinfo{author}{Auer, P.}, \bibinfo{author}{Cesa-Bianchi},
+  \bibinfo{author}{Nicolo}, \bibinfo{author}{Fischer, P.},
+  \bibinfo{year}{2002}.
+\newblock \bibinfo{title}{Finite-time analysis of the multiarmed bandit
+  problem}.
+\newblock \bibinfo{journal}{Machine learning} \bibinfo{volume}{47},
+  \bibinfo{pages}{235--256}.
+%Type = Article
+\bibitem[{Babaioff et~al.(2015)Babaioff, Dughmi, Kleinberg and
+  Slivkins}]{babaioff2015dynamic}
+\bibinfo{author}{Babaioff, M.}, \bibinfo{author}{Dughmi, S.},
+  \bibinfo{author}{Kleinberg, R.}, \bibinfo{author}{Slivkins, A.},
+  \bibinfo{year}{2015}.
+\newblock \bibinfo{title}{Dynamic pricing with limited supply}.
+\newblock \bibinfo{journal}{ACM Transactions on Economics and Computation
+  (TEAC)} \bibinfo{volume}{3}, \bibinfo{pages}{1--26}.
+%Type = Inproceedings
+\bibitem[{Badanidiyuru et~al.(2013)Badanidiyuru, Kleinberg and
+  Slivkins}]{badanidiyuru2013bandits}
+\bibinfo{author}{Badanidiyuru, A.}, \bibinfo{author}{Kleinberg, R.},
+  \bibinfo{author}{Slivkins, A.}, \bibinfo{year}{2013}.
+\newblock \bibinfo{title}{Bandits with knapsacks}, in: \bibinfo{booktitle}{IEEE
+  54th Annual Symposium on Foundations of Computer Science (FOCS)}, pp.
+  \bibinfo{pages}{207--216}.
+%Type = Inproceedings
+\bibitem[{Badanidiyuru et~al.(2014)Badanidiyuru, Langford and
+  Slivkins}]{badanidiyuru2014resourceful}
+\bibinfo{author}{Badanidiyuru, A.}, \bibinfo{author}{Langford, J.},
+  \bibinfo{author}{Slivkins, A.}, \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Resourceful contextual bandits}, in:
+  \bibinfo{booktitle}{Conference on Learning Theory (COLT)}, pp.
+  \bibinfo{pages}{1109--1134}.
+%Type = Inproceedings
+\bibitem[{Balakrishnan et~al.(2018)Balakrishnan, Bouneffouf, Mattei and
+  Rossi}]{balakrishnan2018using}
+\bibinfo{author}{Balakrishnan, A.}, \bibinfo{author}{Bouneffouf, D.},
+  \bibinfo{author}{Mattei, N.}, \bibinfo{author}{Rossi, F.},
+  \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Using contextual bandits with behavioral constraints
+  for constrained online movie recommendation.}, in:
+  \bibinfo{booktitle}{Proceedings of the International Joint Conference on
+  Artificial Intelligence (IJCAI)}, pp. \bibinfo{pages}{5802--5804}.
+%Type = Inproceedings
+\bibitem[{Ban and He(2021)}]{ban2021local}
+\bibinfo{author}{Ban, Y.}, \bibinfo{author}{He, J.}, \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Local clustering in contextual multi-armed bandits},
+  in: \bibinfo{booktitle}{Proceedings of theinternational conference on World
+  Wide Web (WWW)}.
+%Type = Inproceedings
+\bibitem[{Basu and Cohen(1998)}]{Basu1998Recommendation}
+\bibinfo{author}{Basu, Chumki, H.H.}, \bibinfo{author}{Cohen, W.},
+  \bibinfo{year}{1998}.
+\newblock \bibinfo{title}{Recommendation as classification: Using social and
+  content-based information in recommendation}, in: \bibinfo{booktitle}{AAAI
+  Conference on Artificial Intelligence}.
+%Type = Article
+\bibitem[{Besbes and Zeevi(2009)}]{besbes2009dynamic}
+\bibinfo{author}{Besbes, O.}, \bibinfo{author}{Zeevi, A.},
+  \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Dynamic pricing without knowing the demand function:
+  Risk bounds and near-optimal algorithms}.
+\newblock \bibinfo{journal}{Operations Research} \bibinfo{volume}{57},
+  \bibinfo{pages}{1407--1420}.
+%Type = Inproceedings
+\bibitem[{Chapelle and Li(2011)}]{chapelle2011empirical}
+\bibinfo{author}{Chapelle, O.}, \bibinfo{author}{Li, L.}, \bibinfo{year}{2011}.
+\newblock \bibinfo{title}{An empirical evaluation of thompson sampling}, in:
+  \bibinfo{booktitle}{Advances in neural information processing systems
+  (NeurIPS)}, pp. \bibinfo{pages}{2249--2257}.
+%Type = Inproceedings
+\bibitem[{Chu et~al.(2009)Chu, Park, Beaupre, Motgi and
+  Zachariah}]{chu2009acase}
+\bibinfo{author}{Chu, W.}, \bibinfo{author}{Park, S.T.},
+  \bibinfo{author}{Beaupre, T.}, \bibinfo{author}{Motgi, N.},
+  \bibinfo{author}{Zachariah, J.}, \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{A case study of behavior-driven conjoint analysis on
+  yahoo! front page today module}, in: \bibinfo{booktitle}{Acm Sigkdd
+  International Conference on Knowledge Discovery and Data Mining (SIGKDD)}.
+%Type = Inproceedings
+\bibitem[{Combes et~al.(2014)Combes, Proutiere, Yun, Ok and
+  Yi}]{combes2014optimal}
+\bibinfo{author}{Combes, R.}, \bibinfo{author}{Proutiere, A.},
+  \bibinfo{author}{Yun, D.}, \bibinfo{author}{Ok, J.}, \bibinfo{author}{Yi,
+  Y.}, \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Optimal rate sampling in 802.11 systems}, in:
+  \bibinfo{booktitle}{IEEE INFOCOM Conference on Computer Communications}, pp.
+  \bibinfo{pages}{2760--2767}.
+%Type = Article
+\bibitem[{Elwood et~al.(2023)Elwood, Leonardi, Mohamed and
+  Rozza}]{elwood2023maximum}
+\bibinfo{author}{Elwood, A.}, \bibinfo{author}{Leonardi, M.},
+  \bibinfo{author}{Mohamed, A.}, \bibinfo{author}{Rozza, A.},
+  \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Maximum entropy exploration in contextual bandits
+  with neural networks and energy based models}.
+\newblock \bibinfo{journal}{Entropy} \bibinfo{volume}{25},
+  \bibinfo{pages}{188}.
+%Type = Inproceedings
+\bibitem[{Gentile et~al.(2017)Gentile, Li, Kar, Karatzoglou, Zappella and
+  Etrue}]{gentile2017context}
+\bibinfo{author}{Gentile, C.}, \bibinfo{author}{Li, S.}, \bibinfo{author}{Kar,
+  P.}, \bibinfo{author}{Karatzoglou, A.}, \bibinfo{author}{Zappella, G.},
+  \bibinfo{author}{Etrue, E.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{On context-dependent clustering of bandits}, in:
+  \bibinfo{booktitle}{International Conference on Machine Learning (ICML)}, pp.
+  \bibinfo{pages}{1253--1262}.
+%Type = Inproceedings
+\bibitem[{Gentile et~al.(2014)Gentile, Li and Zappella}]{gentile2014online}
+\bibinfo{author}{Gentile, C.}, \bibinfo{author}{Li, S.},
+  \bibinfo{author}{Zappella, G.}, \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Online clustering of bandits}, in:
+  \bibinfo{booktitle}{International Conference on Machine Learning (ICML)}, pp.
+  \bibinfo{pages}{757--765}.
+%Type = Article
+\bibitem[{Han and Gabor(2020)}]{han2020contextual}
+\bibinfo{author}{Han, B.}, \bibinfo{author}{Gabor, J.}, \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Contextual bandits for advertising budget
+  allocation}.
+\newblock \bibinfo{journal}{Proceedings of the ADKDD} \bibinfo{volume}{17}.
+%Type = Inproceedings
+\bibitem[{Hariri et~al.(2012)Hariri, Mobasher and Burke}]{hariri2012context}
+\bibinfo{author}{Hariri, N.}, \bibinfo{author}{Mobasher, B.},
+  \bibinfo{author}{Burke, R.}, \bibinfo{year}{2012}.
+\newblock \bibinfo{title}{Context-aware music recommendation based on
+  latenttopic sequential patterns}, in: \bibinfo{booktitle}{Proceedings of the
+  sixth ACM conference on Recommender systems (RecSys)}, pp.
+  \bibinfo{pages}{131--138}.
+%Type = Article
+\bibitem[{Harper and Konstan(2004)}]{Harper2004EV}
+\bibinfo{author}{Harper, F.M.}, \bibinfo{author}{Konstan, J.A.},
+  \bibinfo{year}{2004}.
+\newblock \bibinfo{title}{Evaluating collaborative filtering recommender
+  systems}.
+\newblock \bibinfo{journal}{ACM Transactions on Information Systems}
+  \bibinfo{volume}{22}, \bibinfo{pages}{5--53}.
+%Type = Article
+\bibitem[{Harper and Konstan(2016)}]{Harper2016the}
+\bibinfo{author}{Harper, F.M.}, \bibinfo{author}{Konstan, J.A.},
+  \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{The movielens datasets}.
+\newblock \bibinfo{journal}{Acm Transactions on Interactive Intelligent
+  Systems} \bibinfo{volume}{5}, \bibinfo{pages}{1--19}.
+%Type = Article
+\bibitem[{Hejazinia et~al.(2019)Hejazinia, Eastman, Ye, Amirabadi and
+  Divvela}]{hejazinia2019accelerated}
+\bibinfo{author}{Hejazinia, M.}, \bibinfo{author}{Eastman, K.},
+  \bibinfo{author}{Ye, S.}, \bibinfo{author}{Amirabadi, A.},
+  \bibinfo{author}{Divvela, R.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Accelerated learning from recommender systems using
+  multi-armed bandit}.
+\newblock \bibinfo{journal}{arXiv preprint arXiv:1908.06158} .
+%Type = Inproceedings
+\bibitem[{Hidayatullah and Anugerah(2018)}]{hidayatullah2018recommender}
+\bibinfo{author}{Hidayatullah, A.}, \bibinfo{author}{Anugerah, M.A.},
+  \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{A recommender system for e-commerce using
+  multi-objective ranked bandits algorithm}, in:
+  \bibinfo{booktitle}{International Conference on Computing, Engineering, and
+  Design (ICCED)}, \bibinfo{organization}{IEEE}. pp. \bibinfo{pages}{170--174}.
+%Type = Inproceedings
+\bibitem[{Huang and Lin(2016)}]{Huang2016linucbpr}
+\bibinfo{author}{Huang, K.H.}, \bibinfo{author}{Lin, H.T.},
+  \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{Linear upper confidence bound algorithm for
+  contextual bandit problem with piled rewards}, in:
+  \bibinfo{booktitle}{Proceedings of the Pacific-Asia Conference on Knowledge
+  Discovery and Data Mining (PAKDD)}, pp. \bibinfo{pages}{143--155}.
+%Type = Inproceedings
+\bibitem[{Ie et~al.(2019)Ie, Jain, Wang, Narvekar, Agarwal, Wu, Cheng, Chandra
+  and Boutilier}]{ie2019slateq}
+\bibinfo{author}{Ie, E.}, \bibinfo{author}{Jain, V.}, \bibinfo{author}{Wang,
+  J.}, \bibinfo{author}{Narvekar, S.}, \bibinfo{author}{Agarwal, R.},
+  \bibinfo{author}{Wu, R.}, \bibinfo{author}{Cheng, H.T.},
+  \bibinfo{author}{Chandra, T.}, \bibinfo{author}{Boutilier, C.},
+  \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Slateq: A tractable decomposition for reinforcement
+  learning with recommendation sets}, in: \bibinfo{booktitle}{Proceedings of
+  the Twenty-eighth International Joint Conference on Artificial Intelligence},
+  pp. \bibinfo{pages}{2592--2599}.
+%Type = Inproceedings
+\bibitem[{Immorlica et~al.(2019)Immorlica, Sankararaman, Schapire and
+  Slivkins}]{immorlica2019adversarial}
+\bibinfo{author}{Immorlica, N.}, \bibinfo{author}{Sankararaman, K.A.},
+  \bibinfo{author}{Schapire, R.}, \bibinfo{author}{Slivkins, A.},
+  \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Adversarial bandits with knapsacks}, in:
+  \bibinfo{booktitle}{IEEE 60th Annual Symposium on Foundations of Computer
+  Science (FOCS)}, pp. \bibinfo{pages}{202--219}.
+%Type = Article
+\bibitem[{Koren et~al.(2009)Koren, Bell and Volinsky}]{koren2009matrix}
+\bibinfo{author}{Koren, Y.}, \bibinfo{author}{Bell, R.},
+  \bibinfo{author}{Volinsky, C.}, \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Matrix factorization techniques for recommender
+  systems}.
+\newblock \bibinfo{journal}{Computer} \bibinfo{volume}{42},
+  \bibinfo{pages}{30--37}.
+%Type = Book
+\bibitem[{Korte and Vygen(2012)}]{korte2012combinatorial}
+\bibinfo{author}{Korte, B.}, \bibinfo{author}{Vygen, J.}, \bibinfo{year}{2012}.
+\newblock \bibinfo{title}{Combinatorial optimization}.
+  volume~\bibinfo{volume}{2}.
+\newblock \bibinfo{publisher}{Springer}.
+%Type = Book
+\bibitem[{Lattimore and Szepesv{\'a}ri(2020)}]{lattimore2018bandit}
+\bibinfo{author}{Lattimore, T.}, \bibinfo{author}{Szepesv{\'a}ri, C.},
+  \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Bandit algorithms}.
+\newblock \bibinfo{publisher}{Cambridge University Press}.
+%Type = Inproceedings
+\bibitem[{Lee et~al.(2020)Lee, Shen, Jordon and van~der
+  Schaar}]{lee2020contextual}
+\bibinfo{author}{Lee, H.S.}, \bibinfo{author}{Shen, C.},
+  \bibinfo{author}{Jordon, J.}, \bibinfo{author}{van~der Schaar, M.},
+  \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Contextual constrained learning for dose-finding
+  clinical trials}, in: \bibinfo{booktitle}{International Conference on
+  Artificial Intelligence and Statistics (AISTATS)}.
+%Type = Inproceedings
+\bibitem[{Li et~al.(2010a)Li, Chu, Langford and Schapire}]{li2010contextual}
+\bibinfo{author}{Li, L.}, \bibinfo{author}{Chu, W.}, \bibinfo{author}{Langford,
+  J.}, \bibinfo{author}{Schapire, R.E.}, \bibinfo{year}{2010}a.
+\newblock \bibinfo{title}{A contextual-bandit approach to personalized news
+  article recommendation}, in: \bibinfo{booktitle}{Proceedings of the 19th
+  international conference on World wide web (WWW)}, pp.
+  \bibinfo{pages}{661--670}.
+%Type = Inproceedings
+\bibitem[{Li et~al.(2010b)Li, Chu, Langford and Wang}]{2010Unbiased}
+\bibinfo{author}{Li, L.}, \bibinfo{author}{Chu, W.}, \bibinfo{author}{Langford,
+  J.}, \bibinfo{author}{Wang, X.}, \bibinfo{year}{2010}b.
+\newblock \bibinfo{title}{Unbiased offline evaluation of
+  contextual-bandit-based news article recommendation algorithms}, in:
+  \bibinfo{booktitle}{Fourth ACM International Conference on Web Search and
+  Data Mining (WSDM)}.
+%Type = Article
+\bibitem[{Li et~al.(2019)Li, Chen and Leung}]{li2019improved}
+\bibinfo{author}{Li, S.}, \bibinfo{author}{Chen, W.}, \bibinfo{author}{Leung,
+  K.S.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Improved algorithm on online clustering of bandits}.
+\newblock \bibinfo{journal}{arXiv preprint arXiv:1902.09162} .
+%Type = Inproceedings
+\bibitem[{Mao et~al.(2018)Mao, Chen, Wagle, Pan, Natkovich and
+  Matheson}]{mao2018batched}
+\bibinfo{author}{Mao, Y.}, \bibinfo{author}{Chen, M.}, \bibinfo{author}{Wagle,
+  A.}, \bibinfo{author}{Pan, J.}, \bibinfo{author}{Natkovich, M.},
+  \bibinfo{author}{Matheson, D.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{A batched multi-armed bandit approach to news
+  headline testing}, in: \bibinfo{booktitle}{2018 IEEE International Conference
+  on Big Data (Big Data)}, \bibinfo{organization}{IEEE}. pp.
+  \bibinfo{pages}{1966--1973}.
+%Type = Inproceedings
+\bibitem[{McInerney et~al.(2018)McInerney, Lacker, Hansen, Higley, Bouchard,
+  Gruson and Mehrotra}]{mcinerney2018explore}
+\bibinfo{author}{McInerney, J.}, \bibinfo{author}{Lacker, B.},
+  \bibinfo{author}{Hansen, S.}, \bibinfo{author}{Higley, K.},
+  \bibinfo{author}{Bouchard, H.}, \bibinfo{author}{Gruson, A.},
+  \bibinfo{author}{Mehrotra, R.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Explore, exploit, and explain: personalizing
+  explainable recommendations with bandits}, in:
+  \bibinfo{booktitle}{Proceedings of the 12th ACM conference on recommender
+  systems}, pp. \bibinfo{pages}{31--39}.
+%Type = Inproceedings
+\bibitem[{Rangi et~al.(2019)Rangi, Franceschetti and
+  Tran-Thanh}]{rangi2019unifying}
+\bibinfo{author}{Rangi, A.}, \bibinfo{author}{Franceschetti, M.},
+  \bibinfo{author}{Tran-Thanh, L.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Unifying the stochastic and the adversarial bandits
+  with knapsack}, in: \bibinfo{booktitle}{Proceedings of International Joint
+  Conference on Artificial Intelligence (IJCAI)}, pp.
+  \bibinfo{pages}{3311--3317}.
+%Type = Inproceedings
+\bibitem[{Recent Advances~in Recommender Systems:~Matrices and
+  Blenders(2018)}]{Koutrika2018re}
+\bibinfo{author}{Recent Advances~in Recommender Systems:~Matrices, B.},
+  \bibinfo{author}{Blenders}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Adversarial bandits with knapsacks}, in:
+  \bibinfo{booktitle}{Proceedings of the 21st International Conference on
+  Extending Database Technology (EDBT)}, pp. \bibinfo{pages}{26--29}.
+%Type = Article
+\bibitem[{Sankararaman and Slivkins(2020)}]{sankararaman2020advances}
+\bibinfo{author}{Sankararaman, K.A.}, \bibinfo{author}{Slivkins, A.},
+  \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Advances in bandits with knapsacks}.
+\newblock \bibinfo{journal}{arXiv preprint arXiv:2002.00253} .
+%Type = Inproceedings
+\bibitem[{Singla and Krause(2013)}]{singla2013truthful}
+\bibinfo{author}{Singla, A.}, \bibinfo{author}{Krause, A.},
+  \bibinfo{year}{2013}.
+\newblock \bibinfo{title}{Truthful incentives in crowdsourcing tasks using
+  regret minimization mechanisms}, in: \bibinfo{booktitle}{Proceedings of the
+  22nd international conference on World Wide Web (WWW)}, pp.
+  \bibinfo{pages}{1167--1178}.
+%Type = Article
+\bibitem[{Slivkins(2019)}]{slivkins2019introduction}
+\bibinfo{author}{Slivkins, A.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Introduction to multi-armed bandits}.
+\newblock \bibinfo{journal}{Foundations and Trends{\textregistered} in Machine
+  Learning} .
+%Type = Inproceedings
+\bibitem[{Sun et~al.(2017)Sun, Dey and Kapoor}]{sun2017safety}
+\bibinfo{author}{Sun, W.}, \bibinfo{author}{Dey, D.}, \bibinfo{author}{Kapoor,
+  A.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{Safety-aware algorithms for adversarial contextual
+  bandit}, in: \bibinfo{booktitle}{International Conference on Machine
+  Learning(ICML)}, pp. \bibinfo{pages}{3280--3288}.
+%Type = Incollection
+\bibitem[{Tewari and Murphy(2017)}]{tewari2017ads}
+\bibinfo{author}{Tewari, A.}, \bibinfo{author}{Murphy, S.A.},
+  \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{From ads to interventions: Contextual bandits in
+  mobile health}, in: \bibinfo{booktitle}{Mobile Health}.
+  \bibinfo{publisher}{Springer}, pp. \bibinfo{pages}{495--517}.
+%Type = Inproceedings
+\bibitem[{Walsh et~al.(2009)Walsh, Szita, Diuk and
+  Littman}]{walsh2009exploring}
+\bibinfo{author}{Walsh, T.J.}, \bibinfo{author}{Szita, I.},
+  \bibinfo{author}{Diuk, C.}, \bibinfo{author}{Littman, M.L.},
+  \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Exploring compact reinforcement-learning
+  representations with linear regression}.
+%Type = Inproceedings
+\bibitem[{Wu et~al.(2015)Wu, Srikant, Liu and Jiang}]{wu2015algorithms}
+\bibinfo{author}{Wu, H.}, \bibinfo{author}{Srikant, R.}, \bibinfo{author}{Liu,
+  X.}, \bibinfo{author}{Jiang, C.}, \bibinfo{year}{2015}.
+\newblock \bibinfo{title}{Algorithms with logarithmic or sublinear regret for
+  constrained contextual bandits}, in: \bibinfo{booktitle}{Advances in Neural
+  Information Processing Systems (NeurIPS)}, pp. \bibinfo{pages}{433--441}.
+%Type = Inproceedings
+\bibitem[{Xia et~al.(2015)Xia, Li, Qin, Yu and Liu}]{xia2015thompson}
+\bibinfo{author}{Xia, Y.}, \bibinfo{author}{Li, H.}, \bibinfo{author}{Qin, T.},
+  \bibinfo{author}{Yu, N.}, \bibinfo{author}{Liu, T.Y.}, \bibinfo{year}{2015}.
+\newblock \bibinfo{title}{Thompson sampling for budgeted multi-armed bandits},
+  in: \bibinfo{booktitle}{Proceedings of the Twenty-Fourth International Joint
+  Conference on Artificial Intelligence (IJCAI)}, pp.
+  \bibinfo{pages}{3960--3966}.
+%Type = Inproceedings
+\bibitem[{Yang et~al.(2020)Yang, Li, Qin and Ye}]{yang2020hierarchical}
+\bibinfo{author}{Yang, M.}, \bibinfo{author}{Li, Q.}, \bibinfo{author}{Qin,
+  Z.}, \bibinfo{author}{Ye, J.}, \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Hierarchical adaptive contextual bandits for resource
+  constraint based recommendation}, in: \bibinfo{booktitle}{Proceedings of The
+  Web Conference (WWW)}, pp. \bibinfo{pages}{292--302}.
+%Type = Inproceedings
+\bibitem[{Zeng et~al.(2016)Zeng, Wang, Mokhtari and Li}]{zeng2016online}
+\bibinfo{author}{Zeng, C.}, \bibinfo{author}{Wang, Q.},
+  \bibinfo{author}{Mokhtari, S.}, \bibinfo{author}{Li, T.},
+  \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{Online context-aware recommendation with time varying
+  multi-armed bandit}, in: \bibinfo{booktitle}{ACM SIGKDD international
+  conference on Knowledge discovery and data mining (KDD)}, pp.
+  \bibinfo{pages}{2025--2034}.
+
+\end{thebibliography}

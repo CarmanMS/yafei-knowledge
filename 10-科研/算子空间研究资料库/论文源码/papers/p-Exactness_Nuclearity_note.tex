@@ -1,0 +1,430 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  tex file
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[draft]{amsart}
+
+\setlength{\textheight}{43pc} \setlength{\textwidth}{28pc}
+
+%% packages
+\usepackage{url}
+\usepackage{amscd}
+\usepackage{mathrsfs}
+\usepackage{amsthm,amssymb,amscd,amsmath,mathtools}
+
+\def\h{{\cal H}}
+\def\r{{\cal R}}
+\def\k{{\cal K}}
+\def\a{{\cal A}}
+\def\b{{\cal B}}
+\def\i{{\cal I}}
+\def\n{{\cal N}}
+\def\m{{\cal M}}
+\def\bh{{\cal B(H)}}
+\def\t{{\cal T}}
+
+\def\q{\quad}
+\def\qq{\qquad}
+\def\pa{\parallel}
+\def\sub{\subseteq}
+\def\ck{\check{\otimes}}
+\def\ha{\hat{\otimes}}
+\def\hh{\stackrel{h}{\otimes}}
+\def\ri{\rightarrow}
+\def\lri{\longrightarrow}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newtheorem{example}{Example}
+
+\newcommand{\pcb}{\mathrm{pcb}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\eps}{\varepsilon}
+
+\title{On $p$-nuclearity, local matrix factorizations and $p$-exactness}
+\author{}
+\date{}
+\subjclass[2020]{46L07, 46L06}
+\keywords{$p$-operator spaces, $p$-nuclearity, exactness, local reflexivity, matrix factorization}
+
+\begin{document}
+\begin{abstract}
+We record a standard pointwise factorization notion of $p$-nuclearity for
+$p$-operator spaces on $L_p$ spaces, in the spirit of the formulation used by
+An, Lee and Ruan for $PF_p(G)$. We then introduce a stronger local matrix
+factorization property and show that it implies $p$-exactness. Finally, we
+observe that $p$-exactness yields finite-dimensional models inside matrix
+spaces, and hence inside finite-dimensional $p$-locally reflexive spaces.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Let $1<p<\infty$. Throughout, all $p$-operator spaces are assumed to be
+$p$-operator spaces on $L_p$ spaces in the sense of Daws \cite{Da}. We write
+$CB_p(X,Y)$ for the space of $p$-completely bounded maps from $X$ to $Y$, and
+$\|\cdot\|_{\pcb}$ for the $p$-completely bounded norm.
+
+In the classical theory of operator spaces, one is naturally led to the chain
+\[
+\text{nuclearity} \Longrightarrow \text{exactness}
+\Longrightarrow \text{local reflexivity}
+\]
+and it is natural to ask for analogous statements in the setting of
+$p$-operator spaces. The point of the present note is to separate two issues.
+First, there is a natural pointwise factorization notion of $p$-nuclearity,
+suggested by \cite{ALR}. Second, there is a stronger local factorization
+property through matrix algebras which is sufficient to yield $p$-exactness by
+a direct perturbation argument. We then show that $p$-exactness provides
+finite-dimensional almost isometric models inside matrix spaces. Since
+finite-dimensional $p$-operator spaces are $p$-locally reflexive, this yields a
+local reflexivity statement at the level of finite-dimensional pieces.
+
+The general background on operator spaces may be found in
+\cite{ER,Pi}. The principle of local reflexivity and its relation with
+integral mappings were studied by Effros, Junge and Ruan in \cite{EJR},
+while injectivity and nuclearity for operator spaces were investigated in
+\cite{EOR}. For $p$-operator spaces, Le Merdy \cite{LM} studied
+factorization of $p$-completely bounded multilinear maps, Daws \cite{Da}
+developed the basic framework, An, Lee and Ruan \cite{ALR} considered
+$p$-approximation properties, Lee \cite{Le} studied conditions
+$C_p$, $C'_p$ and $C''_p$, and Zhao and Dong \cite{ZD} introduced
+$p$-mapping spaces and applied them to $p$-local reflexivity.
+
+\section{Definitions and preliminaries}
+
+\begin{definition}
+Let $W$ be a $p$-operator space on an $L_p$ space. We say that $W$ is
+\emph{$p$-locally reflexive} if for every finite-dimensional $p$-operator space
+$L$ and every $p$-complete contraction $\varphi:L\to W^{**}$, there exists a
+net of linear maps $\varphi_\alpha:L\to W$ such that
+\[
+\|\varphi_\alpha\|_{\pcb}\le 1
+\]
+for all $\alpha$, and $\varphi_\alpha$ converges to $\varphi$ in the
+point-weak$^\ast$ topology.
+\end{definition}
+
+\begin{definition}
+Let $V$ be a $p$-operator space on an $L_p$ space. We say that $V$ is
+\emph{$p$-exact} if for every finite-dimensional subspace $E\subseteq V$ and
+every $\eps>0$, there exist $n\in\mathbb N$, a subspace $S\subseteq M_n$, and a
+linear isomorphism $\phi:E\to S$ such that
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}<1+\eps.
+\]
+\end{definition}
+
+\begin{definition}
+Let $V$ be a $p$-operator space on an $L_p$ space. We say that $V$ is
+\emph{$p$-nuclear} if there exist integers $n(\alpha)$ and $p$-complete
+contractions
+\[
+S_\alpha:V\to M_{n(\alpha)}, \qquad T_\alpha:M_{n(\alpha)}\to V
+\]
+such that
+\[
+\|T_\alpha S_\alpha(v)-v\|\to 0
+\qquad (v\in V).
+\]
+\end{definition}
+
+\begin{definition}
+Let $V$ be a $p$-operator space on an $L_p$ space. We say that $V$ has the
+\emph{local matrix factorization property} if for every finite-dimensional
+subspace $E\subseteq V$ and every $\eta>0$, there exist $n\in\mathbb N$ and
+linear maps
+\[
+\alpha:V\to M_n,
+\qquad
+\beta:M_n\to V
+\]
+such that
+\begin{enumerate}[label=(\roman*)]
+\item $\|\alpha\|_{\pcb}\,\|\beta\|_{\pcb}\le 1+\eta$;
+\item
+\[
+\|(\beta\circ\alpha)|_E-\id_E\|_{\pcb}<\eta.
+\]
+\end{enumerate}
+\end{definition}
+
+\begin{remark}
+The point of the second definition is that the approximation to the identity is
+required in the $p$-completely bounded norm on the finite-dimensional subspace
+$E$, not merely in the point-norm topology. This is the natural level of
+control needed in the proof of exactness below.
+\end{remark}
+
+\begin{remark}
+The first definition is the natural abstract formulation of the notion used in
+\cite{ALR} for the algebra $PF_p(G)$. The second definition is stronger. It
+should be viewed as a uniform local factorization property on finite-dimensional
+subspaces, tailored to yield a direct proof of exactness.
+\end{remark}
+
+\section{Finite-dimensional $p$-local reflexivity}
+
+\begin{lemma}\label{lem:finite-dimensional-lr}
+Every finite-dimensional $p$-operator space on an $L_p$ space is
+$p$-locally reflexive.
+\end{lemma}
+
+\begin{proof}
+Let $F$ be a finite-dimensional $p$-operator space on an $L_p$ space. Since $F$
+is finite-dimensional as a Banach space, the canonical map $\kappa_F:F\to F^{**}$
+is onto. By Daws' result, $\kappa_F$ is also a $p$-complete isometry for
+$p$-operator spaces on $L_p$ spaces. Hence $\kappa_F$ identifies $F$
+$p$-completely isometrically with $F^{**}$.
+
+Now let $L$ be a finite-dimensional $p$-operator space and let
+\[
+\varphi:L\to F^{**}
+\]
+be a $p$-complete contraction. Under the identification $F^{**}=F$, the map
+$\varphi$ may be viewed as a $p$-complete contraction from $L$ into $F$.
+Therefore the constant net $\varphi_\alpha=\varphi$ witnesses the
+$p$-local reflexivity of $F$.
+\end{proof}
+
+\begin{corollary}\label{cor:Mn-lr}
+For every $n\in\mathbb N$, the matrix algebra $M_n=B(\ell_p^n)$ is
+$p$-locally reflexive. In particular, every finite-dimensional subspace of
+$M_n$ is $p$-locally reflexive.
+\end{corollary}
+
+\begin{proof}
+The space $M_n$ is finite-dimensional, so the first assertion follows from
+Lemma \ref{lem:finite-dimensional-lr}. Any subspace of $M_n$ is again
+finite-dimensional, and the second assertion follows from the same lemma.
+\end{proof}
+
+\section{A local factorization property and $p$-exactness}
+
+\begin{theorem}\label{thm:local-factorization-implies-exact}
+Every $p$-operator space with the local matrix factorization property is
+$p$-exact.
+\end{theorem}
+
+\begin{proof}
+Let $V$ have the local matrix factorization property. Fix a finite-dimensional
+subspace
+$E\subseteq V$ and let $\eps>0$. Choose $0<\eta<1$ so small that
+\[
+\frac{1+\eta}{1-\eta}<1+\eps.
+\]
+By the local matrix factorization property, there exist $n\in\mathbb N$ and maps
+\[
+\alpha:V\to M_n,
+\qquad
+\beta:M_n\to V
+\]
+such that
+\begin{equation}\label{eq:factorization-bound}
+\|\alpha\|_{\pcb}\,\|\beta\|_{\pcb}\le 1+\eta
+\end{equation}
+and
+\begin{equation}\label{eq:approximation-bound}
+\|(\beta\circ\alpha)|_E-\id_E\|_{\pcb}<\eta.
+\end{equation}
+
+Set $S=\alpha(E)\subseteq M_n$ and let $\phi=\alpha|_E:E\to S$. We claim that
+$\phi$ is an isomorphism and that
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}<1+\eps.
+\]
+
+First, $\phi$ is injective. Indeed, if $x\in E$ and $\phi(x)=0$, then
+\[
+\|x\|
+=\|x-\beta\alpha(x)\|
+\le \|(\id_E-\beta\alpha)|_E\|_{\pcb}\,\|x\|
+<\eta\|x\|.
+\]
+Since $\eta<1$, it follows that $x=0$.
+
+Next we estimate $\|\phi^{-1}\|_{\pcb}$. Let $m\in\mathbb N$ and
+$x\in M_m(E)$. From \eqref{eq:approximation-bound} we obtain
+\[
+\|x-(\beta\alpha)_m(x)\|
+\le \|(\id_E-\beta\alpha)|_E\|_{\pcb}\,\|x\|
+<\eta\|x\|.
+\]
+On the other hand,
+\[
+\|(\beta\alpha)_m(x)\|
+\le \|\beta\|_{\pcb}\,\|\alpha_m(x)\|.
+\]
+Therefore
+\[
+\|x\|
+\le \|x-(\beta\alpha)_m(x)\|+\|(\beta\alpha)_m(x)\|
+< \eta\|x\|+\|\beta\|_{\pcb}\,\|\alpha_m(x)\|.
+\]
+Hence
+\[
+(1-\eta)\|x\|<\|\beta\|_{\pcb}\,\|\alpha_m(x)\|.
+\]
+Since $\phi_m=\alpha_m|_{M_m(E)}$, we deduce that
+\[
+\|\phi_m^{-1}\|\le \frac{\|\beta\|_{\pcb}}{1-\eta}
+\qquad (m\in\mathbb N),
+\]
+and so
+\begin{equation}\label{eq:inverse-bound}
+\|\phi^{-1}\|_{\pcb}\le \frac{\|\beta\|_{\pcb}}{1-\eta}.
+\end{equation}
+
+Also, since $\phi$ is the restriction of $\alpha$, we have
+\begin{equation}\label{eq:forward-bound}
+\|\phi\|_{\pcb}\le \|\alpha\|_{\pcb}.
+\end{equation}
+Combining \eqref{eq:factorization-bound},
+\eqref{eq:inverse-bound}, and \eqref{eq:forward-bound}, we obtain
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}
+\le
+\frac{\|\alpha\|_{\pcb}\,\|\beta\|_{\pcb}}{1-\eta}
+\le
+\frac{1+\eta}{1-\eta}
+<1+\eps.
+\]
+Thus $V$ is $p$-exact.
+\end{proof}
+
+\begin{remark}
+The proof shows that the local matrix factorization property is already very
+close in spirit to exactness: once one has a $p$-completely bounded
+approximation to the identity on each finite-dimensional subspace, a standard
+perturbation argument produces the required local isomorphism into a matrix
+space.
+\end{remark}
+
+\begin{remark}\label{rem:pnuc-vs-lmf}
+The previous theorem does not assert that $p$-nuclearity in the above pointwise
+sense implies the local matrix factorization property. Such an implication would
+require an additional argument upgrading pointwise norm convergence of
+factorizations to $p$-completely bounded control on finite-dimensional
+subspaces.
+\end{remark}
+
+\section{What $p$-exactness yields}
+
+\begin{proposition}\label{prop:local-models}
+Let $V$ be a $p$-exact $p$-operator space. Then for every finite-dimensional
+subspace $E\subseteq V$ and every $\eps>0$, there exist a finite-dimensional
+$p$-locally reflexive space $F$ and an isomorphism $\phi:E\to F$ such that
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}<1+\eps.
+\]
+\end{proposition}
+
+\begin{proof}
+By $p$-exactness, there exist $n\in\mathbb N$, a subspace $S\subseteq M_n$, and
+an isomorphism $\phi:E\to S$ with
+\[
+\|\phi\|_{\pcb}\,\|\phi^{-1}\|_{\pcb}<1+\eps.
+\]
+Take $F=S$. By Corollary \ref{cor:Mn-lr}, the space $S$ is
+$p$-locally reflexive.
+\end{proof}
+
+\begin{remark}\label{rem:exact-does-not-directly-give-lr}
+Proposition \ref{prop:local-models} is a genuinely local statement. It shows
+that finite-dimensional pieces of a $p$-exact space admit almost isometric
+models inside finite-dimensional $p$-locally reflexive spaces. By itself, this
+does not imply that the whole space is $p$-locally reflexive.
+
+To pass from local models to global $p$-local reflexivity, one would need an
+additional theorem producing a global $p$-complete isometric embedding of $V$
+into a $p$-locally reflexive ambient space, together with a verified stability
+argument. The local Banach--Mazur definition of $p$-exactness alone does not
+provide such an embedding.
+\end{remark}
+
+\begin{proposition}\label{prop:subspace-stability}
+Let $V$ and $W$ be $p$-operator spaces on $L_p$ spaces. If $W$ is
+$p$-locally reflexive and $V$ embeds $p$-completely isometrically into $W$,
+then $V$ is $p$-locally reflexive.
+\end{proposition}
+
+\begin{proof}
+This is exactly the subspace stability result proved by Zhao and Dong
+\cite[Corollary 6.3]{ZD}.
+\end{proof}
+
+\begin{remark}
+If a $p$-exact space happens to embed $p$-completely isometrically into a
+$p$-locally reflexive space, then Proposition \ref{prop:subspace-stability}
+shows that it is itself $p$-locally reflexive. The point is that this
+conclusion depends on the ambient embedding, not on exactness alone.
+\end{remark}
+
+\section{Conclusion}
+
+The definitions and results discussed above may be summarized as follows.
+\begin{enumerate}[label=(\roman*)]
+\item The pointwise factorization notion of $p$-nuclearity agrees with the
+usage in \cite{ALR}.
+\item The local matrix factorization property implies $p$-exactness.
+\item $p$-exactness yields finite-dimensional almost isometric models inside
+finite-dimensional $p$-locally reflexive spaces.
+\end{enumerate}
+
+The main proved implication is
+\[
+\text{local matrix factorization}
+\Longrightarrow
+\text{$p$-exactness}.
+\]
+The passage from pointwise $p$-nuclearity to the local matrix factorization
+property, and the passage from $p$-exactness to global $p$-local reflexivity,
+require additional input beyond what is established here.
+
+\begin{thebibliography}{99}
+
+\bibitem{ALR}
+G. An, J.-J. Lee and Z.-J. Ruan, \emph{On p-approximation properties for p-operator spaces}, J.
+Funct. Anal. \textbf{259} (2010), 933--974.
+
+\bibitem{Da}
+M. Daws,
+\emph{$p$-operator spaces and Fig$\grave{a}$-Talamanca-Herz algebras},
+J. Operator Theory \textbf{63} (2010), 47--83.
+
+\bibitem{EJR}
+E.G.Effros, M. Junge, and Z.-J.Ruan,
+\emph{Integral mappings and the principle of local reflexivity
+for non-commutative $L^1$-spaces}, Ann. of Math., \textbf{151}(2000), 59--92.
+
+\bibitem{EOR}
+E. G. Effros, N. Ozawa and Z.-J. Ruan, \emph{On injectivity and nuclearity for operator spaces}, Duke Mathematical Journal, \textbf{110}(2001), 489--521.
+
+\bibitem{ER}
+E. G. Effros and Z.-J. Ruan, \emph{Operator Spaces},
+London Mathematical Society Monographs. New Series, Oxford University Press, 2000.
+
+\bibitem{Le}
+J.-J. Lee,
+\emph{Conditions $C_{p}$, $C^{'}_{p}$, and $C^{''}_{p}$ for p-operator spaces}, Operators and matrices, \textbf{8}(2014), 1079--1093.
+
+\bibitem{LM}
+C. Le Merdy, \emph{Factorization of p-completely bounded multilinear maps}, Pacific J. Math., \textbf{172} (1996), 187--213.
+
+\bibitem{Pi}
+G. Pisier, \emph{Introduction to Operator Space Theory}, London
+Mathematical Society Lecture Note Series, Cambridge University Press, 2003.
+
+\bibitem{ZD}
+Y.-F. Zhao, and Z. Dong, \emph{p-mapping spaces for p-operator spaces on $L_p$ spaces}, Illinois Journal of Mathematics, \textbf{58}(2014):1071--1091.
+
+\end{thebibliography}
+
+\end{document}

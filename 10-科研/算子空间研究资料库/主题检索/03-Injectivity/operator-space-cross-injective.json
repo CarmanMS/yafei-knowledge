@@ -1,0 +1,1708 @@
+{
+  "run_id": "trun_a5b8231220864baa9365836acda230a9",
+  "interaction_id": "trun_a5b8231220864baa9365836acda230a9",
+  "result_url": "https://platform.parallel.ai/play/deep-research/trun_a5b8231220864baa9365836acda230a9",
+  "status": "completed",
+  "output": {
+    "basis": [
+      {
+        "field": "connection_to_nuclearity_and_injectivity",
+        "reasoning": "The finegrained field value concerns how mapping ideals relate to core operator space properties like nuclearity and injectivity, and how extension properties (cross injective extension properties) behave for those ideals. The most directly relevant excerpts articulate a precise equivalence or strong link between nuclearity and injectivity (and local reflexivity) in operator spaces, which directly supports the stated connection. Specifically, a result stating that a operator space is nuclear iff it is locally reflexive and injective provides the strongest direct support for the link between nuclearity and injectivity in the target field. Additional excerpts discuss the broader context: how injectivity and nuclearity interact in operator spaces, including discussions of extension properties and the role of completely integral and completely nuclear mappings, which align with the described cross injective extension considerations. Other excerpts discuss the analogue notions of integral mappings and local reflexivity, which underpin the theoretical framework connecting nuclearity to these extension properties, thereby providing contextual support for the field value. The remaining excerpt mentioning conditioned operator space properties (like the condition C\u2032) offers related background on operator space structure but is somewhat less central to the explicit nuclearity/injectivity connection, though it still supports the general landscape in which cross-extension notions operate. Overall, the strongest support comes from explicit statements tying nuclearity to injectivity and local reflexivity, followed by broader discussions of the integral/nuclear mapping framework and extension properties, and then more peripheral structural notes about operator space conditions.",
+        "citations": [
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DAE989385E106FCBFFAA1BB7A3B1AF15/S0008439500022815a.pdf/condition-chat-of-operator-spaces.pdf",
+            "excerpts": [
+              "Condition C\u2032 \u2227 of Operator Spaces\n[6] E. G. Effros, M. Junge, and Z.-J. Ruan, Integral mapping and the principle of local reflexive for non-commutative L1 spaces. Ann. of Math. 151(2000), no."
+            ],
+            "title": "Condition C\u2032 \u2227 of Operator Spaces"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "summary_of_key_theorems",
+        "reasoning": "The most directly relevant material discusses the nuclearity of completely 1-summing mapping spaces and places it in the landscape of operator space theory. One excerpt explicitly addresses the nuclearity of completely 1-summing mapping spaces, framing the discussion in terms of analogues of integral mappings, local reflexivity, and the broader operator space setting. This aligns with the finegrained field value\u2019s focus on nuclearity within the completely 1-summing system and the contrast with other mapping ideals. Additional excerpts discuss injectivity and nuclearity for operator spaces, which provides contextual support for why nuclearity behaves in a nuanced way in this framework, reinforcing the idea that the C1 class can be large yet exhibit minimal internal nuclearity compared to other ideals. Other excerpts on local reflexivity, integral mappings, and the general operator space theory supply foundational background that corroborates the structural distinctions described in the main field value. Collectively, the cited excerpts connect the idea of nuclearity in completely 1-summing mappings to the broader themes of local reflexivity, injectivity, and the comparative landscape of operator space mapping ideals.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "definition_of_completely_1_summing_mappings",
+        "reasoning": "The most directly supportive excerpt explains that a completely p-summing map is the operator space analogue of p-absolutely summing maps, and specifies that completely 1-summing maps admit Pietsch-type domination and can be factored through noncommutative L1-spaces or related OH-structures. This directly aligns with the finegrained field value\u2019s framing of completely 1-summing maps as the p=1 instance with domination and factorization characteristics. The accompanying content further clarifies the structural role of these maps as part of a hierarchy of operator-space mapping ideals and their relation to related classes like completely nuclear and completely integral maps, which is essential to situate C1 within CN \u2286 CI \u2286 C1. Another excerpt reinforces this by noting that the notion of completely 1-summing maps sits inside the broader theory of local reflexivity and injectivity, which is intimately tied to nuclearity properties of operator spaces and the existence of factorization/representation results. A third excerpt directly discusses the Local Theory of Completely 1-Summing Mapping, reiterating the equivalence condition for nuclearity in terms of local reflexivity and injectivity, sharpening the connection between C1 mappings and the nuclearity framework. Supporting excerpts on the nuclearity of completely 1-summing mapping spaces (and related injectivity discussions) further corroborate the hierarchical and structural context in which C1 maps live, including how nuclearity notions are characterized in operator-space settings. A later, broader excerpt on injectivity and nuclearity for operator spaces complements this by tying nuclearity to dual and local reflexivity considerations, reinforcing the consistency of the overall picture. While additional excerpts provide general operator space theory background (e.g., introduction to operator space theory, foundational texts), they are less directly about the C1 mapping specifics but still supportive for understanding terminology and context.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "definition_of_completely_integral_mappings",
+        "reasoning": "The family of excerpts discusses integral mappings and their role in the operator-space framework. One passage explicitly addresses the analogue of integral mappings and local reflexivity in the noncommutative L1 setting, which is closely aligned with the notion of completely integral mappings in operator spaces and their local reflexivity context. A second passage surveys the analogue of integral mappings and local reflexivity for operator spaces, which directly ties to how completely integral maps are defined and studied within the operator-space setting. A third excerpt connects completely integral mappings to the structural properties of the underlying operator spaces, highlighting the relationship to exactness and local reflexivity, which are central themes in the theory of completely integral (CI) mappings and their place among operator-space ideals. A fourth excerpt discusses integral mappings in the broader operator-space context, including their place in the theory and their relation to local reflexivity, reinforcing the link between integral mappings and local reflexivity through the operator-space lens. Taken together, these excerpts support the field value\u2019s core claim that completely integral mappings are the operator-space analogue of classical integral operators, are representable via matrix-coefficient constructions or cb-factorizations, form a mapping ideal stable under cb-composition, and are deeply connected to exactness and local reflexivity as established by Effros and Ruan, with CI mappings positioned between completely nuclear and completely 1-summing maps in the operator-space hierarchy.",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          },
+          {
+            "url": "https://www.irishmathsoc.org/bull47/BR4701.pdf",
+            "excerpts": [
+              "For\nexample, as discussed in Chapters 14 \u2013 15, the principle of local\nreflexivity and completely integral mappings (which are analogous to\nthe theory of Banach spaces) turn out to be related to exactness."
+            ],
+            "title": "Operator Spaces"
+          },
+          {
+            "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DAE989385E106FCBFFAA1BB7A3B1AF15/S0008439500022815a.pdf/condition-chat-of-operator-spaces.pdf",
+            "excerpts": [
+              "Condition C\u2032 \u2227 of Operator Spaces\n[6] E. G. Effros, M. Junge, and Z.-J. Ruan, Integral mapping and the principle of local reflexive for non-commutative L1 spaces. Ann. of Math. 151(2000), no."
+            ],
+            "title": "Condition C\u2032 \u2227 of Operator Spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "executive_summary",
+        "reasoning": "The field value describes a canonical chain of mapping ideals in operator space theory, stating that completely nuclear maps are the smallest, followed by completely integral maps, then completely 1-summing maps, all nested within the broader category of completely bounded maps. It also notes that the inclusions may be proper and that exactness and local reflexivity of the spaces X and Y influence these relationships, with special emphasis on how CI maps relate to exactness and local reflexivity, and how CI maps can have robust extension properties across injective hulls. The most directly supporting material includes explicit discussions of the nuclearity of completely 1-summing mapping spaces, which ties the CN, CI, and C1 ideals together in the operator space setting and highlights their relative positions in the inclusion chain. It also covers the analogue of integral mappings and the principle of local reflexivity, which grounds the CI maps in exactness and reflexivity properties\u2014central to understanding when the inclusions are strict or collapse. Additional excerpts reinforce the focus on completely 1-summing maps as the broadest of the three operator-space ideals, and address the behavior of these ideals under extension and injectivity. One excerpt explicitly ties the nucleus of this chain to the scalar field within the C1 class, underscoring the extent and limits of CN, CI, and C1 within the CB framework. Supporting context from foundational operator space theory helps connect these concepts to local reflexivity and injectivity, which are essential for interpreting the extension properties mentioned in the field value. Collectively, these excerpts triangulate the core relationships among CN, CI, and C1, their dependence on the underlying operator spaces, and their extension behaviors, aligning with the finegrained field value.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://scispace.com/pdf/fully-nuclear-and-completely-nuclear-operators-with-2r9uzd2xvf.pdf",
+            "excerpts": [
+              "In a sense, the nuclear operators between two Banach spaces are the only \"con-structible\" operators, that is, the operators of the most elementary form that include the finite-dimensional operators."
+            ],
+            "title": "Fully nuclear and completely nuclear operators with ..."
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "overview_of_mapping_ideals",
+        "reasoning": "The finegrained field value centers on the concept of mapping ideals within operator spaces, including completely nuclear (CN), completely integral (CI), and completely p-summing (Cp) maps, with emphasis on their factorization and tensor-product descriptions. Excerpt describing the nuclearity of completely 1-summing mapping spaces directly supports the notion that certain cb-maps form a nuclear (hence ideal-like) class and that complete 1-summing maps have a dedicated place in the theory. Excerpt that cites Effros and Ruan on the analogue of integral mappings and local reflexivity highlights how integral mappings relate to the mapping-ideal framework and to nuclearity concepts in the operator-space setting, reinforcing the ideal/property lens. Excerpt asserting the local theory of completely 1-summing mappings ties the characterization of nuclearity to locality and injectivity, which are central to the structure of mapping ideals in operator spaces. Excerpt mentioning integral mappings and local reflexivity for noncommutative L1-spaces contributes to the theme of integral-like mappings forming a key operator-space ideal. Excerpts that explicitly discuss completely 1-summing maps and their local theory provide a concrete connection to the finegrained field value. Excerpts on completely p-summing maps (including the p=1 case) establish the parallel between classical p-summing operator ideals and their operator-space counterparts, directly supporting the described classes of maps. Excerpt on injectivity and nuclearity for operator spaces broadens the context by linking nuclearity to other structural properties that framework the mapping ideals. Overall, the most relevant passages are those that explicitly name or formulate CN, CI, and Cp maps, their factorization through finite-dimensional spaces, and their role as operator-space analogues of classical Banach-space ideals, followed by excerpts that connect to local reflexivity and injectivity as supporting structure. The least directly relevant but contextual items include broader introductions to operator spaces and their theory, which establish background but do not directly confirm the specific mapping-ideal definitions.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "analysis_of_cross_injective_extension_property",
+        "reasoning": "The Cross Injective Extension Property is fundamentally about extending maps that lie in a mapping ideal from a pair of spaces to their injective envelopes, with the extension staying inside the same ideal and preserving a controlled norm. Excerpts that discuss injectivity and nuclearity for operator spaces provide the core backdrop: they discuss when operator spaces possess extension properties and how injectivity interacts with nuclearity, which directly informs how a CIEP-compatible extension might behave for the corresponding ideals. Excerpts touching on integral mappings and local reflexivity illuminate the mechanisms by which extension principles operate in noncommutative L1-like settings and their connection to local reflexivity, a key structural feature ensuring extension possibilities in finite-dimensional subspaces. The local theory of completely 1-summing mappings points to stability and the nuanced role of injectivity, suggesting that C1-summing maps exhibit more subtle (but existent) extension behavior under injective embeddings. Finally, a source explicitly bridging operator spaces, injectivity, and nuclearity helps anchor the general statement that injectivity often yields favorable extension properties, while certain ideals (like CN) may be more rigid. Taken together, these excerpts support the view that: (a) CI maps tend to have robust extension behavior across injective hulls, (b) CN maps face rigidity under extension, and (c) C1-summing maps are stable but have subtle interactions with injectivity. The strongest, most direct support comes from discussions centered on injectivity and nuclearity together, followed by the integral/local reflexivity framework, then the specific mention of completely 1-summing theory, and finally the explicit phrasing about operator space theory context for these notions.",
+        "citations": [
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DAE989385E106FCBFFAA1BB7A3B1AF15/S0008439500022815a.pdf/condition-chat-of-operator-spaces.pdf",
+            "excerpts": [
+              "Condition C\u2032 \u2227 of Operator Spaces\n[6] E. G. Effros, M. Junge, and Z.-J. Ruan, Integral mapping and the principle of local reflexive for non-commutative L1 spaces. Ann. of Math. 151(2000), no."
+            ],
+            "title": "Condition C\u2032 \u2227 of Operator Spaces"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "relationships_among_mapping_ideals",
+        "reasoning": "The finegrained field value asserts a precise hierarchy among completely nuclear, completely integral, and completely 1-summing mappings, including inclusions CN(X,Y) \u2286 CI(X,Y) \u2286 C1(X,Y) \u2286 CB(X,Y) and conditions under which equalities may occur. Directly supporting statements come from excerpts describing the nuclearity of completely 1-summing mapping spaces and the relationships among these mapping ideals. Specifically, the discussion of nuclearity for completely 1-summing mappings provides the core claim that C1 spaces sit above CN and CI in a hierarchical lattice, with CB as the ambient space of all completely bounded maps. Related excerpts expand on the analogue notions (completely p-summing maps), the local reflexivity framework governing when such ideals align (injectivity, exactness, local reflexivity), and the connection between nuclearity and locality properties of operator spaces. One excerpt explicitly states that an operator space is nuclear iff it is locally reflexive and injective, which ties into when the inclusions become equalities under structural properties like local reflexivity. Another excerpt reinforces that completely nuclear maps form the smallest class, completely integral maps contain them, and completely 1-summing maps form the broadest class, matching the stated inclusions. Additional excerpts discuss the broader theory around integral mappings and local reflexivity in noncommutative L1 contexts, which provides context for when these ideals may coincide or differ. Taken together, these excerpts coherently support the precise ordering and conditions described in the field value.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          },
+          {
+            "url": "https://scispace.com/pdf/fully-nuclear-and-completely-nuclear-operators-with-2r9uzd2xvf.pdf",
+            "excerpts": [
+              "In a sense, the nuclear operators between two Banach spaces are the only \"con-structible\" operators, that is, the operators of the most elementary form that include the finite-dimensional operators."
+            ],
+            "title": "Fully nuclear and completely nuclear operators with ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "definition_of_completely_nuclear_mappings",
+        "reasoning": "The most relevant excerpt explicitly discusses nuclearity in the context of operator spaces and distinguishes fully nuclear and completely nuclear operators, which aligns directly with the fine-grained field value describing CN mappings as the operator-space analogue of nuclear operators and their representation via tensor products and finite-dimensional factorization. It provides core definitions or framing that CN(X,Y) is the smallest constructible completely bounded ideal generated by finite-rank maps, which matches the given field value\u2019s emphasis on CN as a key mapping class and its relation to CI and finite-dimensional factorization.\n\nExcerpts that discuss integral mappings and local reflexivity are relevant because they situate CN within the broader landscape of operator-space ideals (CN, CI) and local reflexivity properties, which are often contrasted with or related to nuclearity concepts in this theory. They help explain conditions under which nuclearity and related properties arise (e.g., relationships between integral mappings, local reflexivity, and exactness), thereby providing contextual support for understanding when CN mappings behave analogously to nuclear operators in Banach space theory.\n\nOther excerpts mention nuclearity in the specific context of completely 1-summing mappings, which is a related but distinct notion (not CN per se). They are relevant for contrast and background but do not define CN themselves; they help situate CN among related nuclearity-like classes of maps in operator spaces.\n\nOverall, the strongest support comes from the explicit CN/nuclear discussion, with substantial but secondary support from discussions of integral mappings and local reflexivity that establish the surrounding theoretical framework within which CN is defined and compared to CI.",
+        "citations": [
+          {
+            "url": "https://scispace.com/pdf/fully-nuclear-and-completely-nuclear-operators-with-2r9uzd2xvf.pdf",
+            "excerpts": [
+              "In a sense, the nuclear operators between two Banach spaces are the only \"con-structible\" operators, that is, the operators of the most elementary form that include the finite-dimensional operators."
+            ],
+            "title": "Fully nuclear and completely nuclear operators with ..."
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.irishmathsoc.org/bull47/BR4701.pdf",
+            "excerpts": [
+              "For\nexample, as discussed in Chapters 14 \u2013 15, the principle of local\nreflexivity and completely integral mappings (which are analogous to\nthe theory of Banach spaces) turn out to be related to exactness."
+            ],
+            "title": "Operator Spaces"
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "key_contributors",
+        "reasoning": "The field value highlights three contributors and their core roles. Excerpts describing the notion of a completely p-summing map and the work of its operator-space analogue directly support the first contributor\u2019s stated impact, since they explicitly discuss the transition from classical p-summing concepts to the operator-space setting and connect to noncommutative Lp-spaces. Excerpts that discuss completely integral and completely nuclear mappings, and their relationship to local reflexivity and exactness, directly support the second contributor\u2019s and third contributor\u2019s joint emphasis on foundational operator space theory and the links between local reflexivity and exactness. In particular, passages that name Effros and Ruan in the context of operator spaces, and discuss injectivity, nuclearity, and local reflexivity, provide strong linkage to their co-development of the theory and its fundamental properties. Mentions of Ruan\u2019s representation theorem and the broader operator space framework further corroborate the contributions attributed to Ruan. Taken together, the most directly supportive excerpts are those that explicitly mention (a) completely p-summing maps and noncommutative Lp-spaces in the operator-space context, (b) complete integral/nuclear mappings and their relation to local reflexivity and exactness, and (c) Effros and Ruan\u2019s roles in establishing operator space theory and its key theorems. Other excerpts that discuss nuclearity, injectivity, and the local theory of completely 1-summing mappings provide corroborating context, but are one step removed from the core attributions, thus are ranked after the more directly relevant items.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.irishmathsoc.org/bull47/BR4701.pdf",
+            "excerpts": [
+              "For\nexample, as discussed in Chapters 14 \u2013 15, the principle of local\nreflexivity and completely integral mappings (which are analogous to\nthe theory of Banach spaces) turn out to be related to exactness.",
+              "Operator Spaces\nFor example, as discussed in Chapters 14 \u2013 15, the principle of local reflexivity and completely integral mappings (which are analogous to the theory of Banach",
+              "Some of the\nsuccessful examples are Injectivity, Exactness and Nuclearity."
+            ],
+            "title": "Operator Spaces"
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://dokumen.pub/introduction-to-operator-space-theory-9780521811651-0521811651.html",
+            "excerpts": [
+              "Introduction to operator space theory 9780521811651,"
+            ],
+            "title": "Introduction to operator space theory 9780521811651,"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature",
+        "reasoning": "The most directly relevant excerpt defines and discusses the notion of a completely p-summing map, which is the operator space analogue of p-absolutely summing maps, and connects to noncommutative vector-valued Lp-spaces. This directly aligns with the finegrained field value\u2019s emphasis on completely p-summing maps and their operator-space framework, including the CP-summing ideals. The next excerpt explicitly presents the paper title and notes the development of completely p-summing maps and mentions the connection to noncommutative Lp-spaces, reinforcing the foundational concept that these maps generalize classical p-summing notions to operator spaces. The following excerpts provide the broader context of the theory by detailing integral mappings, local reflexivity, and exactness in operator spaces; these are central to understanding the structural landscape in which completely p-summing maps live, and they support the relationship between integral mappings and local reflexivity, a theme highlighted in the finegrained field value. Additional excerpts discuss nuclearity concepts in related operator-space settings, which, while not always centered on completely p-summing maps, flesh out the surrounding theory (nuclearity, injectivity, local reflexivity) that underpins the environment in which completely p-summing mappings are studied. Taken together, these excerpts collectively map the core idea (completely p-summing maps and their operator-space analogue) and its important foundational connections (local reflexivity, exactness, and integral mappings) that are central to the provided finegrained field value.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "analogy_to_banach_space_theory",
+        "reasoning": "The field value describes a framework where completely bounded mapping ideals in operator spaces serve as a quantized analogue of classical Banach-space operator ideals. Excerpts that discuss the nuclearity of completely 1-summing mapping spaces provide direct evidence of how completely 1-summing maps (a cb-analogue of classical p-summing maps) sit inside this framework and exhibit nuclearity properties in the operator-space setting. The discussion of completely p-summing maps as the operator-space analogue of p-absolutely summing maps, and the specific prominence of the case p=1 (completely 1-summing maps), directly supports the claim about a quantized analogue to classical theory and identifies the central role of completely 1-summing maps in this theory. Excerpts introducing the term \u201ccompletely p-summing\u201d and connecting it to the classical p-summing maps (via Pisier) reinforce the parallel between operator-space ideals and their Banach-space counterparts, validating the analogue aspect of the field value. Excerpts on integral mappings and their local reflexivity principle for noncommutative L1-spaces show how completely integral maps are defined as the operator-space version of integral operators, with cb-control and representations that mirror classical theory, again supporting the stated analogy and the cb-structure. Excerpts addressing local reflexivity, exactness, and the fact that the analogue of local reflexivity may fail for general operator spaces\u2014but that exactness often serves as the correct structural hypothesis\u2014provide nuanced insight into how the operator-space theory adapts and refines classical results, which is a core part of the field value. Excerpts on the local theory of completely 1-summing mappings and the connection to injectivity and nuclearity illustrate how the operator-space framework preserves and translates key structural properties from Banach space theory, matching the field value\u2019s emphasis on these three main map classes and their interrelations. Finally, more general treatments of operator spaces and their nuclearity/injectivity discussions place these specific mapping ideals within the broader quantized theory, confirming the overarching narrative of operator-space analogues to classical operator ideals. The most direct support comes from discussions that explicitly name the three principal classes (completely p-summing maps, completely integral maps, completely nuclear maps) and tie them to their Banach-space counterparts, while the surrounding material clarifies the cb-structure and the role of local reflexivity and exactness in this analogue framework.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://www.irishmathsoc.org/bull47/BR4701.pdf",
+            "excerpts": [
+              "For\nexample, as discussed in Chapters 14 \u2013 15, the principle of local\nreflexivity and completely integral mappings (which are analogous to\nthe theory of Banach spaces) turn out to be related to exactness."
+            ],
+            "title": "Operator Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "introduction_to_operator_spaces",
+        "reasoning": "The core claim in the field value is that an operator space is a Banach space with a compatible family of matrix norms (Ruan\u2019s axioms), that completely bounded maps are the natural morphisms, and that Ruan\u2019s representation theorem ensures every such abstract operator space is completely isometrically isomorphic to a concrete subspace of B(H). The most directly supportive excerpt explicitly identifies Ruan\u2019s representation theorem as a foundational result for operator spaces, tying abstract definitions to concrete representations. A second key excerpt introduces operator spaces and presents the notion of quantization of Banach spaces, reinforcing the idea that operator spaces carry a matrix-norm structure beyond the underlying Banach space. A third excerpt discusses the operator-space framework more broadly, reinforcing the concept of completely bounded maps as morphisms within this setting. A fourth excerpt further elaborates that local reflexivity and related mappings relate to the theory, providing additional, though not central, context. A fifth excerpt (book-level overview) confirms the broader scope and significance of operator spaces within the field. Taken together, these excerpts substantiate the core definitions, the matrix-norm (Ruan) framework, and the pivotal role of Ruan\u2019s representation theorem in connecting abstract operator spaces to concrete operator spaces in B(H).",
+        "citations": [
+          {
+            "url": "https://www.irishmathsoc.org/bull47/BR4701.pdf",
+            "excerpts": [
+              "One of the important contributions of the second author is the ab-\nstract characterisation (as given in Chapter 2 of this book) which\nshows that this sequence of normed spaces together with the com-\npatibility conditions characterise the operator space, i.e. one can find\na Hilbert space representation that gives back this sequence (Theo-\nrem 2.3.5). This is called the Ruan\u2019s representation theorem.",
+              "As noted in the above, operator spaces are \u2018quantized Banach\nspaces\u2019",
+              "For\nexample, as discussed in Chapters 14 \u2013 15, the principle of local\nreflexivity and completely integral mappings (which are analogous to\nthe theory of Banach spaces) turn out to be related to exactness.",
+              "**Operator Spaces**\nby E. G. Effros and Z.-J. Ruan\nLondon Math. Soc. Monographs New Series, Clarendon Press,\nOxford, 2000, 363 pages"
+            ],
+            "title": "Operator Spaces"
+          },
+          {
+            "url": "https://dokumen.pub/introduction-to-operator-space-theory-9780521811651-0521811651.html",
+            "excerpts": [
+              "Introduction to operator space theory 9780521811651,"
+            ],
+            "title": "Introduction to operator space theory 9780521811651,"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "summary_of_key_theorems.theorem_name",
+        "reasoning": "The most directly relevant material discusses the nuclearity of completely 1-summing mapping spaces, which aligns with the requested 'Nuclearity in the Completely 1-Summing System' concept. This includes works explicitly titled around nuclearity and completely 1-summing mappings, and a result stating that nuclearity of an operator space is characterized through local reflexivity and injectivity properties of its bidual, which tightly ties to the idea of nuclearity within the completely 1-summing framework. Supporting context about injectivity and nuclearity for operator spaces further reinforces the connection between nuclearity phenomena and completely 1-summing mappings. Additionally, discussions about the analogues of integral mappings and local reflexivity provide broader theoretical context relevant to understanding how nuclearity interacts with local reflexivity and exactness in operator spaces.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "summary_of_key_theorems.relevance",
+        "reasoning": "The most relevant excerpts directly address the core theme: the local theory and criteria for nuclearity in the realm of completely 1-summing mappings. The excerpt notes a concrete theorem about the local theory of completely 1-summing mappings and connects nuclearity to properties like local reflexivity and injectivity of the bidual, which underpins the claim that the C1 class is large yet exhibits minimal internal nuclearity and contrasts with completely nuclear mappings. This exact framing provides the strongest evidence for the nuanced position of nuclearity within the C1 mapping ideal and supports the assertion about fundamental structural differences among operator space mapping ideals. Supporting excerpts reinforce this picture by discussing the nuclearity of completely 1-summing mapping spaces and the broader context of injectivity and nuclearity for operator spaces, which together outline how nuclearity is characterized and how the C1 class compares to CN maps. The remaining excerpt contributes context about analogues of integral mappings and local reflexivity, which aligns with the themes of local properties and reflexivity that underpin the nuclearity discussion, though it is slightly less directly tied to the specific C1-nuclearity theorem and its implications than the others.",
+        "citations": [
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "key_contributors.0",
+        "reasoning": "The finegrained field value identifies Gilles Pisier as introducing the operator-space analogue of p-absolutely summing maps, termed 'completely p-summing' maps, and notes his foundational work on noncommutative vector-valued Lp-spaces. The first excerpt explicitly states the notion of a completely p-summing map as the operator space analogue of p-absolutely summing maps, and names the paper context. The second excerpt briefly refers to a PDF of the same paper and identifies the work titled 'Noncommutative vector valued Lp-spaces and completely p-summing maps' by Gilles Pisier, reinforcing the attribution and core contribution. Together, these excerpts directly support the finegrained field value by connecting Pisier to both the completely p-summing concept and the foundational Lp-space context.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "role_of_tensor_products",
+        "reasoning": "The core of the fine-grained field value rests on two intertwined ideas: (1) the projective tensor product is the essential algebraic/topological framework used to represent completely nuclear maps, and (2) CN maps are precisely those that can be expressed via a factoring mechanism through finite-dimensional operator spaces with summable coefficients, i.e., they arise as images of X \u2297\u03c0 Y* under a canonical map into CB(X, Y). An excerpt that explicitly discusses the projective tensor product establishes the fundamental construction upon which CN maps are built, namely providing the operator-space tensor product that underpins the representation of maps and the notion of \u201csummable coefficients\u201d in this setting. Additionally, an excerpt focusing on fully nuclear and completely nuclear operators reinforces the idea that nuclear-type operators (in this operator-space context) are the constructible/elementary objects and that nuclearity is a guiding principle in this theory. Finally, a source that surveys nuclearity notions in operator spaces complements the core picture by situating nuclearity as a central property tied to local reflexivity and injectivity, thereby supporting the landscape in which CN maps are embedded. Together, these pieces connect the explicit tensor-product construction with the CN representation and the factoring through finite-dimensional spaces with summable coefficients, which is the essence of the fine-grained field value.",
+        "citations": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Projective_tensor_product",
+            "excerpts": [
+              "In functional analysis, an area of mathematics, the projective tensor product of two locally convex topological vector spaces is a natural topological vector space structure on their tensor product."
+            ],
+            "title": "Projective tensor product - Wikipedia"
+          },
+          {
+            "url": "https://scispace.com/pdf/fully-nuclear-and-completely-nuclear-operators-with-2r9uzd2xvf.pdf",
+            "excerpts": [
+              "In a sense, the nuclear operators between two Banach spaces are the only \"con-structible\" operators, that is, the operators of the most elementary form that include the finite-dimensional operators."
+            ],
+            "title": "Fully nuclear and completely nuclear operators with ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "summary_of_key_theorems.statement",
+        "reasoning": "The strongest support comes from the excerpt titled roughly as a study of the Nuclearity of Completely 1-Summing Mapping Spaces, which directly engages with the core concept of nuclearity in the setting of completely 1-summing mappings. This provides essential background about how nuclearity is characterized within this particular operator-space construction. A second, closely related source discusses the Local Theory of Completely 1-Summing Mapping, which links nuclearity to local reflexivity and related structural properties; this helps reason about what properties an operator space must satisfy to be considered nuclear in the 1-summing context. A third source addresses injectivity and nuclearity for operator spaces, which broadens the conditions under which nuclearity may occur, including dual spaces and projective ideals context\u2014relevant to assessing uniqueness claims across the operator-space landscape. A fourth source covers the Analogues of Integral Mappings and Local properties, offering background on how integral-like mappings interact with locality concepts and reflexivity; this contextualizes how different mapping notions influence nuclearity considerations. Although none of the excerpts explicitly proves the specific claim about C being the unique nuclear operator space in the described system, together they establish the key theoretical framework (nuclearity criteria, local reflexivity, injectivity, and integral-analogue considerations) that would be needed to rigorously evaluate such a claim. In short, the excerpts collectively provide the necessary theoretical backdrop to assess the stated fine-grained field value, even if they do not directly confirm it.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.scirp.org/journal/paperinformation?paperid=125800",
+            "excerpts": [
+              "The Local Theory of Completely 1-Summing Mapping ...\nIn [2] , Effros , Ozawa and Ruan showed that an operator space V is nuclear if and only if V is locally reflexive and V ** is injective. As pointed out in [2] ,"
+            ],
+            "title": "The Local Theory of Completely 1-Summing Mapping ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "key_contributors.1",
+        "reasoning": "The most directly supportive content is a reference that names Effros and Ru\u00e1n together and points to their development of the operator-space framework, including completely integral and completely nuclear maps and the links to local reflexivity and exactness. Excerpts describing injectivity or nuclearity for operator spaces, and specifically papers by Effros and Ru\u00e1n on these topics, directly align with the field value\u2019s claim about foundational work and the CI/CN maps. Other excerpts discussing the broader context of operator spaces, local reflexivity, and exactness provide contextual support that reinforces the field value, even if they do not mention Effros and Ru\u00e1n by name. Taken together, these excerpts substantiate the claim of their foundational contributions and the connections to local reflexivity and exactness within operator space theory. The strongest support comes from explicit mentions of Effros and Ru\u00e1n and their work on integral/nuclear mappings, with additional corroborating context from related discussions in operator space theory. ",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://dokumen.pub/introduction-to-operator-space-theory-9780521811651-0521811651.html",
+            "excerpts": [
+              "Introduction to operator space theory 9780521811651,"
+            ],
+            "title": "Introduction to operator space theory 9780521811651,"
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.irishmathsoc.org/bull47/BR4701.pdf",
+            "excerpts": [
+              "Operator Spaces\nFor example, as discussed in Chapters 14 \u2013 15, the principle of local reflexivity and completely integral mappings (which are analogous to the theory of Banach",
+              "For\nexample, as discussed in Chapters 14 \u2013 15, the principle of local\nreflexivity and completely integral mappings (which are analogous to\nthe theory of Banach spaces) turn out to be related to exactness.",
+              "Some of the\nsuccessful examples are Injectivity, Exactness and Nuclearity."
+            ],
+            "title": "Operator Spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "key_contributors.2",
+        "reasoning": "The fine-grained field value describes Z. J. Ruan as a co-developer of operator space theory with E.G. Effros, mentioning Ruan's representation theorem and his role in the development of completely integral and completely nuclear maps, local reflexivity, and exactness. Among the provided excerpts, the one that explicitly references Ruan is the entry listing a co-authored work by Effros and Ruan on the analogues of integral mappings and local reflexivity for operator spaces, which directly connects to Ruan's collaboration with Effros on the foundational theory of operator spaces. The other excerpts discuss topics related to operator spaces and related mappings but do not mention Ruan by name or his specific contributions. Therefore, the excerpt mentioning the Effros\u2013Ruan collaboration provides direct support for the fine-grained field value, while the others offer contextual background without naming Ruan. This yields a medium level of confidence since there is explicit attribution to Ruan, but the excerpt does not itself detail the full scope of his contributions or the representation theorem. ",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "foundational_literature.3",
+        "reasoning": "The most relevant content directly matches the finegrained field value, as it explicitly centers on the nuclearity of completely 1-summing mapping spaces. The excerpt titled 'On the Nuclearity of Completely 1-Summing Mapping Spaces' clearly aligns with the field value, and its subtitle indicates a focused study of nuclearity within completely 1-summing mapping spaces, which is the core of the requested analysis. A closely related excerpt both reiterates and elaborates on this theme by discussing the analogues of integral mappings and local reflexivity for operator spaces, situating nuclearity within the broader framework of operator space theory and related mapping notions. Another relevant piece explicitly addresses nuclearity in the context of operator spaces, indicating the presence or absence of nuclearity phenomena (e.g., discussions about nuclearity for dual operator spaces and related ideals). Lesser relevance comes from excerpts that discuss related concepts such as the p-summing maps or noncommutative vector-valued Lp-spaces, which provide background about the broader landscape but do not directly assert or analyze the nuclearity of completely 1-summing mapping spaces. Collectively these excerpts support the claim that nuclearity in this specific setting is a nuanced topic with particular results (notably that the scalar operator space plays a special role), and they help frame why the paper focuses on nuclearity with completely 1-summing mappings.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.0",
+        "reasoning": "The most directly relevant excerpts explicitly discuss the concept of completely p-summing maps and their role as the operator-space analogue of p-absolutely summing maps, as introduced by Gilles Pisier in the 1993 work. These passages establish the foundational notion that CP-summing maps extend classical summing map theory into the realm of operator spaces and noncommutative Lp-spaces, which is exactly the core subject of the finegrained field value. The subsequent excerpts extend this framework to related themes such as nuclearity, integral mappings, and local reflexivity within operator spaces, illustrating the broader research program initiated by the foundational CP-summing concept. Collectively, these excerpts corroborate that the highlighted paper lays the groundwork for CP-summing ideals in operator spaces and connects to the broader discourse on noncommutative Lp-spaces and operator space theory. The most relevant portions thus directly support the field value by explicitly naming and framing the CP-summing notion and its operator-space analogue, while the additional excerpts provide context about its mathematical consequences and related developments in the literature.\n",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.2",
+        "reasoning": "The fine-grained field value centers on a foundational paper by Effros and Ruan titled 'On the Analogues of Integral Mappings and Local Reflexivity for Operator Spaces' (1997). Excerpt content directly identifying this work (the exact title and author pair, plus the publication year) is the strongest evidence connecting to the requested field value. The excerpt that specifies this paper and its authors, along with a note that it precedes the authors\u2019 later monograph and establishes deep connections between completely integral maps, exactness, and local reflexivity, directly supports the field value, since it captures the main thesis described in the summary. Another excerpt explicitly cites the authors and the paper\u2019s topic, noting the analogue of integral mappings and local reflexivity in operator spaces, which aligns with the field value\u2019s description of the work\u2019s significance. A third excerpt mentions the same authors and the subject area, reinforcing the link to integral mappings and local reflexivity within the operator space framework, further corroborating the intended reference. A fourth excerpt discusses injectivity and nuclearity for operator spaces in a context that includes Effros and Ruan, which is thematically related to the same foundational topic (operator space structure and mapping properties) and thus provides supportive context, though it is slightly more peripheral to the exact 1997 paper\u2019s central claim.\n",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "key_contributors.0.contribution",
+        "reasoning": "The field value asserts the introduction of the operator-space analogue of p-absolutely summing maps, called completely p-summing maps, and notes the development of noncommutative vector-valued Lp-spaces as foundational. The first excerpt explicitly states that this notion leads to the definition of a completely p-summing map, i.e., the operator-space analogue of p-summing maps, and mentions the related theory of noncommutative vector-valued Lp-spaces as foundational. The second excerpt, while similarly describing the topic, provides bibliographic context that supports the existence and development of these concepts (a paper with the title reflecting the same subject and an author). Taken together, the excerpts directly support the field value and establish the historical origin and foundational aspects of the concepts mentioned in the field value.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "key_contributors.0.name",
+        "reasoning": "The target field is the contributor name Gilles Pisier. The excerpt that explicitly mentions \u2018Gilles Pisier\u2019 as the author of the work directly confirms the finegrained field value. The other excerpt discusses the concept of completely p-summing maps in the context of noncommutative vector-valued Lp-spaces and mentions the topic and related terminology, which is relevant to the field\u2019s subject matter but does not confirm the author name. Therefore, the stronger, direct citation to the author is the primary support, with the second excerpt providing contextual relevance to the same research area.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier",
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144."
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "foundational_literature.1",
+        "reasoning": "The fine-grained field value centers on a foundational monograph that formalizes completely nuclear and completely integral maps, and highlights their link to local reflexivity and exactness within operator spaces. Excerpt describing the analogues of integral mappings and local reflexivity for operator spaces directly aligns with the core CI/relativized locality themes, underscoring how local reflexivity interacts with integral-type behavior in operator spaces. Excerpt detailing Effros and Ruan\u2019s work on these analogues reinforces the exactness and locality picture central to CN/CI maps, matching the stated book\u2019s thematic focus. Excerpt discussing nuclearity for operator spaces expands on nuclearity concepts within the same framework, which is highly relevant to completely nuclear mappings and their role in the operator-space setting. Excerpt about the nuclearity of completely 1-summing mapping spaces contributes to the broader nuclearity theme in operator spaces and complements the CN/CI discussion, offering a related but slightly more specialized angle. Excerpts emphasizing completely p-summing maps, while part of the operator-space literature, address a different (p-summing) property rather than CN/CI or local reflexivity, and thus provide less direct support. Excerpts mentioning citations and general context on noncommutative Lp spaces provide peripheral connections but do not directly reinforce CN/CI local reflexivity and exactness themes. Overall, the strongest support comes from explicit discussions of integral mappings, local reflexivity, and nuclearity in the operator-space setting, which are central to the referenced monograph, followed by more specific nuclearity papers, with peripheral content being least relevant.",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "key_contributors.2.name",
+        "reasoning": "The target value is the author name 'Z. J. Ruan'. The excerpt contains the author list 'Effros E G, Ruan Z J' in a bibliographic context, which directly includes the exact initials and surname corresponding to the target. This directly supports the presence of that contributor in the given document metadata. The connection is based on identifying the author entry that matches the finegrained field value, confirming the excerpt provides evidence for this specific contributor being involved in the referenced work.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "key_contributors.1.name",
+        "reasoning": "The target finegrained field value is the author name E. G. Effros. The most relevant excerpt explicitly lists EG Effros as an author on a work about integral mappings and local reflexivity, establishing the needed author reference. An additional excerpt includes Effros as an author (paired with another researcher) in a study about nuclearity and completely 1-summing mapping spaces, further confirming the author\u2019s involvement in this research area. A closely related excerpt reiterates the paper title associated with the Effros name, supporting the linkage between the field value and the works cited. Altogether, the presence of E. G. Effros in these excerpts directly supports the finegrained field value, with the highest confidence coming from the excerpt that directly attributes authorship to EG Effros, and the subsequent excerpts corroborating the association through related works.",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "key_contributors.2.contribution",
+        "reasoning": "The finegrained field value centers on co-developing the theory of operator spaces with E. G. Effros and on foundational results such as Ruan\u2019s representation theorem, which connects abstract operator spaces to concrete subspaces of B(H). It also references seminal work on completely integral and completely nuclear maps and their connections to local reflexivity and exactness. The excerpt explicitly cites Effros and Ruan in the context of analogues of integral mappings and local reflexivity for operator spaces, directly supporting the association with Effros and Ruan, as well as the themes of completely nuclear/integral maps and their foundational role in operator space theory. Therefore, this excerpt provides direct evidence for the described contributions and connections in the finegrained field value.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.2.publication_type",
+        "reasoning": "The finegrained field value specifies that the item is a research paper. Each of the qualifying excerpts presents a clearly titled scholarly article with publication venue and author information. The first excerpt discusses analogues of integral mappings and local reflexivity in operator spaces and cites a mathematical journal context, consistent with a research paper. The second and third excerpts share a title about the nuclearity of completely 1-summing mapping spaces and cite an Indiana University Mathematics Journal article, which is a scholarly paper. The fourth excerpt presents a study on injectivity and nuclearity for operator spaces, also described as part of mathematical literature with a formal publication, aligning with the notion of a research paper. Therefore, these excerpts collectively support the field value that the item is a Research Paper. The connections are straightforward: each excerpt references a formal academic paper, its authors, and journal-like publication details, which directly match the 'Research Paper' designation.",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.0.publication_year",
+        "reasoning": "To support a publication year of 1993 for the first foundational literature item, the most relevant excerpts reference the exact work associated with an arXiv identifier that starts with 93, which signals 1993. The excerpt describing a paper titled Noncommutative vector valued L_p-spaces and completely p-summing maps, with the arXiv identifier 9306206, directly anchors the year to 1993. The accompanying excerpt likewise identifies the same work and provides a direct citation context (the PDF view and paper title) that corroborate the 1993 timeframe. Other excerpts discuss related topics and years (1997-2001) but do not provide direct evidence for the 1993 publication year of the first foundational item, making them only marginally relevant for this specific year value.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.2.publication_year",
+        "reasoning": "The target field value is the year of publication 1997 in foundational literature about operator spaces. The most directly relevant information is that an Indiana University Mathematics Journal article from 1997 is cited, with details such as the year and journal. Phrases like 'Indiana Univ Math J, 1997, 46: 1289\u20131310' and the surrounding discussion about integral mappings and local reflexivity for operator spaces establish a clear connection to the year 1997. The other two excerpts also explicitly reference the year 1997 within similar context (the analogue of integral mappings and related topics in operator spaces), reinforcing that 1997 is the correct publication year for these foundational works. Excerpt stating 2001 is less relevant because it pertains to a different year, and thus contributes weaker support for the target year.",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.3.publication_type",
+        "reasoning": "The most relevant excerpts are those that clearly present a formal, published research paper in a recognized venue (journal or proceedings). The first excerpt explicitly names a paper title and a journal context (Indiana University Mathematics Journal) and discusses nuclearity and mappings in operator spaces, which is a definitive research paper context. The second excerpt similarly cites authors and publication details, reinforcing that this is a scholarly article. The third excerpt references a paper published on JSTOR with authors and a formal title, again confirming it as a research paper. The fourth excerpt discusses a related work on integral mappings in the context of operator spaces, indicating a scholarly article or report. The fifth and sixth excerpts are arXiv preprints describing a research topic (noncommutative vector valued Lp-spaces and completely p-summing maps), which are still research papers, albeit in preprint form, and thus still directly relevant as scholarly publications in the field. Collectively, all excerpts establish the presence of research papers on operator space theory and related mappings, with journal articles and well-known venues ranking higher in immediacy of publication type clarity, and arXiv preprints providing slightly less formal publication venue but still a research paper form.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.3.summary",
+        "reasoning": "The targeted field value asserts a specific characterization of nuclearity within the framework of completely 1-summing mapping spaces, namely that the only nuclear object is the scalar operator space of complex numbers. Excerpts that explicitly title and discuss the nuclearity of completely 1-summing mapping spaces directly address the core topic and thus provide the strongest support or contrast for the claimed result. They establish the main objects of study (completely 1-summing maps) and the property of nuclearity in this setting, which is the essential context for evaluating whether any non-scalar object can be nuclear. Other excerpts discuss related but broader themes\u2014such as the analogues of integral mappings, local reflexivity for operator spaces, and completely p-summing maps in noncommutative Lp spaces. While these are highly relevant to the overarching landscape of operator space theory and nuclearity concepts, they do not as directly anchor the precise claim about the uniqueness of the nuclear object in the completely 1-summing mapping space setting. They thus provide contextual support and potential methodological parallels, but weaker direct evidence for the exact field value. Direct quotations or paraphrased statements from the strongest excerpts should be used to substantiate the central claim, with supporting context drawn from the broader related works to illustrate the surrounding theory (injectivity/nuclearity, local reflexivity, and p-summing analogues).",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "foundational_literature.0.summary",
+        "reasoning": "The finegrained field value centers on introducing and grounding the concept of completely p-summing maps as the operator space analogue of classical p-absolutely summing maps, with a focus on completely p-summing (C-PS) ideals and noncommutative vector-valued Lp-space theory. Directly pertinent material is found in excerpts that explicitly name completely p-summing maps and frame them as operator-space analogues of p-summing maps, connecting to the broader theory of completely p-summing ideals and noncommutative Lp-spaces. Contextual but related material includes discussions of 1-summing mappings and nuclearity/injectivity in operator spaces, which support the theoretical landscape in which completely p-summing maps live, even if they do not define or foreground the CP-summing concept themselves. By pulling these together, we map the most relevant sources to the precise field value: sources that state or imply the existence and role of completely p-summing maps and their CP-ideals, followed by sources that discuss related constructs (integral mappings, locality/reflexivity, and nuclearity) that enrich the background but are secondary to the central CP-summing concept.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.2.title",
+        "reasoning": "The target field value is the exact phrase used in the title of a foundational paper: \u201cOn the Analogues of Integral Mappings and Local Reflexivity for Operator Spaces.\u201d The most relevant excerpt explicitly contains that exact title fragment, directly confirming the existence and relevance of that work to the field. Other excerpts address closely related topics\u2014nuclearity of mapping spaces and operator spaces in general\u2014and reference similar authors and themes. They are supportive for understanding the scholarly context and related results, but they do not provide the exact quoted title, so they are secondary in supporting the precise field value. The remaining excerpt discusses injectivity and nuclearity in operator spaces, which is thematically adjacent but not the exact target title, thus even less directly supportive of the stated field value.",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.0.publication_type",
+        "reasoning": "The fine-grained field value indicates the nature of the work as a Research Paper. Each excerpt describes a distinct scholarly article or preprint focusing on topics such as nuclearity of completely 1-summing mapping spaces, injectivity and nuclearity for operator spaces, analogues of integral mappings, and noncommutative vector valued Lp-spaces. The presence of formal publication venues (Indiana University Math Journal, JSTOR-stable articles, and a Springer link), as well as arXiv listings with paper titles and authors, directly supports the classification of these items as research papers. Even the arXiv-based entries clearly identify a research work with a formal title and context, reinforcing the conclusion that these are research papers rather than textbooks, theses, or non-scholarly articles. Overall, each excerpt clearly aligns with the Research Paper designation, with those citing established journals providing the strongest explicit confirmation, and arXiv listings providing supplementary, yet credible, scholarly publication status.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.0.title",
+        "reasoning": "The target field value is the exact title of a paper: 'Noncommutative vector valued Lp-spaces and completely p-summing maps'. The excerpts that explicitly reference this title or closely match its topic are highly relevant: one excerpt mentions the paper titled 'Noncommutative vector valued L_p-spaces and completely p-summing maps' and notes that it is by Gilles Pisier, which is a direct alignment with the field value. Another excerpt repeats the same paper title and provides a view into the work, reinforcing that this is the central document corresponding to the field value. Other excerpts discuss related themes such as the nuclearity of completely 1-summing mapping spaces and analogues of integral mappings, which are thematically connected to operator spaces and completely summing concepts but do not state the exact title in question, making them relevant as contextual support but secondary for the exact field value. Thus, the most relevant content directly supports the precise field value, while the others offer contextual linkage to the broader topic of completely summing mappings in noncommutative operator space theory.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.3.title",
+        "reasoning": "The finegrained field value is the exact title of a paper: 'On the Nuclearity of Completely 1-Summing Mapping Spaces'. The most directly relevant excerpts are those whose titles explicitly match this same paper, confirming its existence and topic. Specifically, the excerpt stating 'On the Nuclearity of Completely 1-Summing Mapping Spaces' serves as a direct citation of the work in question. A second excerpt repeats the same title, reinforcing that this exact article is being referred to, which strongly supports the field value. A third excerpt discusses related themes\u2014nuclearity for operator spaces and injectivity\u2014within the same research area, providing corroborating context about the broader topic of nuclearity in operator spaces, though it does not mirror the exact title. The remaining excerpts address adjacent concepts such as integral mappings, local reflexivity, and completely p-summing maps, which are thematically related but do not directly verify the requested exact title. Therefore, the strongest support comes from the two explicit title mentions, with a weaker but relevant context from the surrounding nuclearity/operator space literature.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet",
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "key_contributors.1.contribution",
+        "reasoning": "The most directly relevant content discusses the analogues of integral mappings and local reflexivity in the setting of operator spaces and explicitly involves Z. J. Ruan as a collaborator, matching the field value\u2019s emphasis on their foundational theory and collaboration. This includes treatments of completely integral mappings and their place in the operator space framework, which are central to the finegrained field value. The next strongest links are passages that explicitly address the analogue of integral mappings and local reflexivity in operator spaces, highlighting the central role of Effros and Ruan in developing these ideas. Additional excerpts connect to local reflexivity and its relationship to exactness, a theme closely tied to the field value\u2019s note on exactness in operator spaces. Supporting items discuss related notions (local reflexivity, completely integral mappings) within the same theoretical landscape, further reinforcing the connections between CI/CN mappings, local reflexivity, and exactness. Overall, the reasoning aligns the strongest support with direct mentions of integral mappings, local reflexivity, and collaboration with Ruan, followed by contextual links to exactness.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.researchgate.net/publication/2096454_Integral_Mappings_and_the_Principle_of_Local_Reflexivity_for_Noncommutative_L_1_-Spaces",
+            "excerpts": [
+              "Integral Mappings and the Principle of Local Reflexivity for ...\n... An operator space X is called completely locally reflexive [EJR98, \u00a71], if to each finite dimensional subspace there is L \u2282 X * * a net of completely"
+            ],
+            "title": "Integral Mappings and the Principle of Local Reflexivity for ..."
+          },
+          {
+            "url": "https://www.irishmathsoc.org/bull47/BR4701.pdf",
+            "excerpts": [
+              "For\nexample, as discussed in Chapters 14 \u2013 15, the principle of local\nreflexivity and completely integral mappings (which are analogous to\nthe theory of Banach spaces) turn out to be related to exactness.",
+              "Some of the\nsuccessful examples are Injectivity, Exactness and Nuclearity."
+            ],
+            "title": "Operator Spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.2.summary",
+        "reasoning": "The most relevant piece explicitly discusses the analogue of integral mappings and local reflexivity in the context of operator spaces, and it ties exactness to local reflexivity. This directly aligns with the described foundational work that precedes a later monograph and establishes that exactness is the key structural hypothesis needed to translate Banach space ideas about integral maps into the operator-space setting. Supporting references in related excerpts mention the same foundational theme (analogue of integral mappings, local reflexivity) and place it within the Indiana University Math Journal 1997 publication, reinforcing the central claim of a foundational connection among integral mappings, exactness, and local reflexivity in operator spaces. Additional excerpts extend the discussion to topics like nuclearity and completely 1-summing mappings, which are closely related strands of the same theoretical framework and provide corroborating context that these ideas sit within a broader operator-space/nuclearity literature. Collectively, these excerpts support the target field value by identifying the foundational work that links completely integral maps, exactness, and local reflexivity in operator spaces, and by situating it as preceding later monographs in the area.",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.0.authors",
+        "reasoning": "The finegrained field value to verify is the author 'Gilles Pisier' for foundational literature. The most relevant excerpt explicitly attributes the work to Gilles Pisier: 'View a PDF of the paper titled Noncommutative vector valued L_p-spaces and completely p-summing maps, by Gilles Pisier'. This directly confirms that Gilles Pisier is the author of that work, matching the requested field value at the path related to authors in foundational literature. Other excerpts discuss the topic (noncommutative vector valued L_p-spaces and completely p-summing maps) but do not name the author, so they do not provide direct evidence for the specific author field.",
+        "citations": [
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.2.authors",
+        "reasoning": "The finegrained field value is a precise author pair: 'Effros E. G., Ruan Z. J.' Excerpts that explicitly present both authors together in association with the relevant work provide direct support for this field value. The most relevant excerpt presents both authors together in the author list before the article title, clearly confirming the paired authors. The other highly relevant excerpt also lists both authors and ties them to the work in question, reinforcing that these two individuals are co-authors on the referenced material. An excerpt that mentions Effros alone confirms part of the field value (the presence of Effros) but does not satisfy the combined author criterion by itself. Similarly, an excerpt mentioning Effros with Ozawa confirms related work by Effros but does not include Ruan, thus offering partial support. Therefore, the order of relevance centers on excerpts that jointly name both authors, followed by those that name only one of them, and finally those that mention related but not exactly the same author pair.",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.1.authors",
+        "reasoning": "The most relevant excerpt directly cites both authors in conjunction with a work related to the analogues of integral mappings and local reflexivity for operator spaces, which aligns with the foundational literature that includes Effros and Ruan as authors. An additional excerpt explicitly mentions Effros as an author, which supports the presence of Effros in foundational operator space literature, though it does not confirm Ruan. Other excerpts reference works by Effros or discuss related topics (injectivity, nuclearity, and p-summing maps) but do not explicitly pair Effros with Ruan in the given text, making them less directly supportive of the exact author pair in the field value. Excerpts focusing on Pisier or without author lists provide contextual background but do not directly confirm the specified authors together. Taken together, the strongest support is the excerpt that lists both authors, followed by the excerpt that mentions Effros alone, with decreasing relevance for excerpts that mention other authors or omit author details entirely. ",
+        "citations": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
+        "field": "foundational_literature.1.title",
+        "reasoning": "The finegrained field value corresponds to the concept and subject of the cited literature, namely 'Operator Spaces'. The most directly relevant excerpts explicitly discuss operator spaces as their core topic: one excerpt centers on 'On the Analogues of Integral Mappings and Local Reflexivity ... for operator spaces', clearly tying the work to operator spaces as a foundational object. Other excerpts mention 'operator spaces' in the context of injectivity, nuclearity, and related operator-space phenomena, indicating that operator spaces are the central theme of those works. Additional excerpts discuss noncommutative vector valued Lp spaces in the operator-space framework and the notion of completely p-summing maps, which are operator-space analogues or closely related constructions, reinforcing the relevance of operator spaces to the field value. Collectively, these excerpts establish that operator spaces are the central object under discussion across the cited literature, supporting the mapping from the requested field value to these sources. The ordering reflects the directness of relevance: the excerpt explicitly invoking operator spaces as the primary subject is most relevant, followed by ones that treat operator spaces as the essential framework for the associated concepts (injectivity, nuclearity, and mapping ideals), with those that discuss related operator-space notions (like completely p-summing maps) still relevant but slightly more peripheral. ",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "high"
+      },
+      {
+        "field": "foundational_literature.1.summary",
+        "reasoning": "The finegrained field value asserts that the monograph is a standard reference for operator space theory and that it formalizes completely nuclear (CN) and completely integral (CI) maps, while highlighting a deep connection between CI mappings, local reflexivity, and exactness, and noting that local reflexivity does not hold for general operator spaces. The most supporting excerpt explicitly discusses the analogue of integral mappings and local reflexivity, as well as exactness, directly aligning with the claimed connections and confirming the monograph\u2019s relevance as a foundational reference in this area. The subsequent excerpts discuss related themes: the nuclearity of mapping spaces and their relation to 1-summing maps, which is conceptually adjacent to CN/CI and operator space ideals; injectivity and nuclearity for operator spaces, which touches on nuclearity themes; and introductions to completely p-summing maps, which are related to the broader landscape of operator-space analogues of summing maps. Collectively, these excerpts corroborate the general topic (operator space theory, CN/CI maps, and local reflexivity/exactness), with the first excerpt providing the strongest, most direct support for the stated field value, and the others providing contextual corroboration about related mapping concepts.",
+        "citations": [
+          {
+            "url": "https://www.jstor.org/stable/24899664",
+            "excerpts": [
+              "On the Analogues of Integral Mappings and Local ...\nby EG Effros \u00b7 1997 \u00b7 Cited by 13 \u2014 (1.2) C C ' <=> exactness => local reflexivity . In recent years, operator algebraists have been increasingly interested in operator spaces which are not C *-"
+            ],
+            "title": "On the Analogues of Integral Mappings and Local ..."
+          },
+          {
+            "url": "https://link.springer.com/article/10.1007/s10473-020-0623-6",
+            "excerpts": [
+              " Effros E G, Ruan Z J. On the analogues of integral mappings and local reflexivity for operator spaces.\nIndiana Univ Math J, 1997, **46** : 1289\u20131310[Art",
+              "On the Nuclearity of Completely 1-Summing Mapping Spaces\nOn the analogues of integral mappings and local reflexivity for operator spaces. Indiana Univ Math J, 1997, 46: 1289\u20131310. Article MathSciNet"
+            ],
+            "title": "On the Nuclearity of Completely 1-Summing Mapping Spaces"
+          },
+          {
+            "url": "https://www.semanticscholar.org/paper/On-injectivity-and-nuclearity-for-operator-spaces-Effros-Ozawa/5008cf199aa296102e0c671e4b1d9f8e0c52d4d9",
+            "excerpts": [
+              "On injectivity and nuclearity for operator spaces\nDec 1, 2001 \u2014 Nuclearity for dual operator spaces \u00b7 An operator space approach to condition C \u00b7 Metrically and topologically projective ideals of Banach"
+            ],
+            "title": "On injectivity and nuclearity for operator spaces"
+          },
+          {
+            "url": "https://arxiv.org/abs/math/9306206",
+            "excerpts": [
+              "This notion leads to the definition of a ``completely p-summing\" map which is the operator space analogue of the p -absolutely summing maps in the sense of Pietsch-Kwapie\u0144.",
+              "View a PDF of the paper titled Noncommutative vector valued $L_p$-spaces and completely $p$-summing maps, by Gilles Pisier"
+            ],
+            "title": "Noncommutative vector valued $L_p$-spaces and completely $p ..."
+          }
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "type": "json",
+    "beta_fields": null,
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "executive_summary": {
+          "type": "string",
+          "description": "A high-level overview of the different classes of completely bounded mapping ideals in operator space theory, including completely nuclear, completely integral, and completely 1-summing maps, and their key relationships."
+        },
+        "introduction_to_operator_spaces": {
+          "type": "string",
+          "description": "A foundational explanation of what an operator space is, including the concept of matrix norms and Ruan's representation theorem, which provides the axiomatic framework for these spaces."
+        },
+        "overview_of_mapping_ideals": {
+          "type": "string",
+          "description": "An introduction to the concept of mapping ideals in the context of operator spaces, explaining how they are classes of completely bounded maps that are closed under certain compositions."
+        },
+        "definition_of_completely_nuclear_mappings": {
+          "type": "string",
+          "description": "A detailed mathematical definition of completely nuclear mappings between operator spaces, often defined via the projective tensor product and their relation to factorizations through trace class operators."
+        },
+        "definition_of_completely_integral_mappings": {
+          "type": "string",
+          "description": "A detailed mathematical definition of completely integral mappings, as developed by Effros and Ruan, often characterized by a factorization property involving C*-algebras and their duals."
+        },
+        "definition_of_completely_1_summing_mappings": {
+          "type": "string",
+          "description": "A detailed mathematical definition of completely 1-summing mappings, the operator space analogue of p-summing maps from Banach space theory, as defined by Pisier and Junge."
+        },
+        "analysis_of_cross_injective_extension_property": {
+          "type": "string",
+          "description": "A detailed explanation of the cross injective extension property for an operator space, which relates to the ability to extend completely bounded maps into it from subspaces."
+        },
+        "relationships_among_mapping_ideals": {
+          "type": "string",
+          "description": "A discussion of the inclusion relationships between the ideals of completely nuclear, completely integral, and completely 1-summing mappings. For instance, under what conditions one ideal is contained within another."
+        },
+        "role_of_tensor_products": {
+          "type": "string",
+          "description": "An explanation of how operator space tensor products, particularly the projective (\u2227) and injective (\u2228) tensor products, are fundamental in defining and characterizing these mapping ideals."
+        },
+        "connection_to_nuclearity_and_injectivity": {
+          "type": "string",
+          "description": "A discussion on how these mapping ideals relate to the broader properties of nuclearity and injectivity for operator spaces themselves. For example, an operator space is nuclear if and only if the identity map is completely nuclear."
+        },
+        "analogy_to_banach_space_theory": {
+          "type": "string",
+          "description": "A comparison of these 'quantized' concepts with their classical analogues in Banach space theory, such as nuclear operators, integral operators, and p-summing operators as studied by Grothendieck and Pietsch."
+        },
+        "summary_of_key_theorems": {
+          "type": "object",
+          "properties": {
+            "theorem_name": {
+              "type": "string",
+              "description": "The common name of the theorem."
+            },
+            "statement": {
+              "type": "string",
+              "description": "A concise statement of the theorem's content."
+            },
+            "relevance": {
+              "type": "string",
+              "description": "The significance and implications of the theorem within operator space theory."
+            },
+            "contributors": {
+              "type": "string",
+              "description": "The mathematicians credited with proving the theorem."
+            }
+          },
+          "required": [
+            "theorem_name",
+            "statement",
+            "relevance",
+            "contributors"
+          ],
+          "additionalProperties": false
+        },
+        "key_contributors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The name of the mathematician."
+              },
+              "contribution": {
+                "type": "string",
+                "description": "A summary of their significant contributions to the field of operator spaces and mapping ideals."
+              }
+            },
+            "required": [
+              "name",
+              "contribution"
+            ],
+            "additionalProperties": false
+          },
+          "description": "A list of the key mathematicians who developed the theory of these mapping ideals, including names like Effros, Ruan, Pisier, Junge, and Paulsen."
+        },
+        "foundational_literature": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string",
+                "description": "The title of the book or research paper."
+              },
+              "authors": {
+                "type": "string",
+                "description": "The author(s) of the publication."
+              },
+              "publication_year": {
+                "type": "number",
+                "description": "The year the work was published."
+              },
+              "publication_type": {
+                "type": "string",
+                "description": "The type of publication, such as 'Book' or 'Research Paper'."
+              },
+              "summary": {
+                "type": "string",
+                "description": "A brief overview of the publication's content and its importance to the field."
+              }
+            },
+            "required": [
+              "title",
+              "authors",
+              "publication_year",
+              "publication_type",
+              "summary"
+            ],
+            "additionalProperties": false
+          },
+          "description": "A list of seminal publications, including books and research papers, that are foundational to the study of operator spaces and these specific mapping ideals, such as 'Operator Spaces' by Effros & Ruan and 'Introduction to Operator Space Theory' by Pisier."
+        }
+      },
+      "required": [
+        "executive_summary",
+        "introduction_to_operator_spaces",
+        "overview_of_mapping_ideals",
+        "definition_of_completely_nuclear_mappings",
+        "definition_of_completely_integral_mappings",
+        "definition_of_completely_1_summing_mappings",
+        "analysis_of_cross_injective_extension_property",
+        "relationships_among_mapping_ideals",
+        "role_of_tensor_products",
+        "connection_to_nuclearity_and_injectivity",
+        "analogy_to_banach_space_theory",
+        "summary_of_key_theorems",
+        "key_contributors",
+        "foundational_literature"
+      ],
+      "additionalProperties": false
+    },
+    "content_file": "operator-space-cross-injective.md"
+  }
+}

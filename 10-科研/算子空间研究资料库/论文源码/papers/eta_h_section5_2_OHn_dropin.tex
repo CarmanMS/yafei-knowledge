@@ -1,0 +1,144 @@
+% ============================================================
+%  Drop-in for Section 5.2 ("Examples and applications") of
+%  "Haagerup-Nuclear Mappings, Column Geometry, and Complete Integrality"
+%
+%  Insert AFTER Proposition \ref{prop:orientation}
+%  (eta_h(R_n)=1, eta_h(C_n)=n) and BEFORE Proposition \ref{prop:matrix-eta}.
+%
+%  Plan 1: only the self-dual intermediate OH_n is added, giving the
+%  strict triangular order
+%       eta_h(R_n)=1  <  eta_h(OH_n)=sqrt(n)  <  eta_h(C_n)=n .
+%  The min/max quantizations and the C*(F_n) lower bound are recorded
+%  as OPEN directions (Remark \ref{rem:open-quant}), NOT as results.
+%
+%  Notation follows the main paper:
+%    \iota   = completely integral norm   (eq:integral)
+%    \nu     = completely nuclear norm
+%    \iota_h = local Haagerup-nuclear gauge
+%    \eta_h(V)=\iota_h(id_V)
+%    Corollary \ref{cor:trace-etah}:  eta_h(V)=||tr_V||_{(V \otimes_h V*)*}
+% ============================================================
+
+\begin{proposition}\label{prop:OHn}
+For every $n\ge 1$, Pisier's self-dual Hilbert operator space $OH_n$
+\cite{Pisier} satisfies
+\[
+\eta_h(OH_n)=\sqrt{n}\,.
+\]
+\end{proposition}
+
+\begin{proof}
+Since $OH_n$ is finite-dimensional, Corollary~\ref{cor:trace-etah} gives
+\[
+\eta_h(OH_n)=\bigl\|\operatorname{tr}_{OH_n}\bigr\|_{(OH_n\stackrel{h}{\otimes}OH_n^{*})^{*}}.
+\]
+The self-duality $OH_n^{*}\cong\overline{OH_n}$ \cite{Pisier}, together
+with the finite-dimensional self-duality of the Haagerup tensor product
+\[
+(V\stackrel{h}{\otimes}W)^{*}\cong V^{*}\stackrel{h}{\otimes}W^{*}
+\qquad(\text{$V$ or $W$ finite-dimensional})\text{ \cite{EffrosRuan}},
+\]
+identifies the dual of $OH_n\stackrel{h}{\otimes}OH_n^{*}$ with
+$\overline{OH_n}\stackrel{h}{\otimes}OH_n$.  Under this identification the
+canonical trace functional is represented by the identity element
+\[
+I=\sum_{i=1}^{n}\bar e_i\otimes e_i\in\overline{OH_n}\stackrel{h}{\otimes}OH_n,
+\]
+where $(e_i)$ is an orthonormal basis of $OH_n$ and $\bar e_i$ the
+corresponding basis of the conjugate $\overline{OH_n}$.  Hence
+\[
+\eta_h(OH_n)=\|I\|_{\overline{OH_n}\stackrel{h}{\otimes}OH_n}.
+\tag{$\ast$}
+\]
+
+Now invoke Pisier's complete isometry \cite{Pisier}
+\[
+\overline{OH_n}\stackrel{h}{\otimes}OH_n\;\cong\;S_2^{n},\qquad
+\bar x\otimes y\longmapsto\bar x\,y^{t},
+\]
+where $S_2^{n}$ denotes the $n\times n$ Hilbert--Schmidt class.  Under this
+map the element $I=\sum_i\bar e_i\otimes e_i$ is sent to
+$\sum_i\bar e_i\,e_i^{t}=\sum_i E_{ii}=I_n$, the identity matrix, whose
+Hilbert--Schmidt norm is $\|I_n\|_{2}=\sqrt n$.  Combining with $(\ast)$,
+\[
+\eta_h(OH_n)=\|I_n\|_{S_2^{n}}=\sqrt n. \qedhere
+\]
+\end{proof}
+
+\begin{remark}\label{rem:OHn-direct}
+The same value is recovered without citing the $S_2^{n}$ identification by
+expanding $I$ as a column--row product $I=c\cdot r$, with
+\[
+c=\begin{bmatrix}\bar e_1\\ \vdots\\ \bar e_n\end{bmatrix}\in M_{n,1}(\overline{OH_n}),\qquad
+r=\begin{bmatrix}e_1&\cdots&e_n\end{bmatrix}\in M_{1,n}(OH_n).
+\]
+The Haagerup bound $\|c\cdot r\|_h\le\|c\|\,\|r\|$ and the $OH$ matrix norm
+give $\|c\|=\|r\|=n^{1/4}$, hence $\eta_h(OH_n)\le\sqrt n$; the matching
+lower bound follows by testing the trace on
+$z=\sum_i e_i\otimes\bar e_i$, for which the identical estimate gives
+$\|z\|_h\le\sqrt n$ while $\operatorname{tr}(z)=\sum_i\langle e_i,e_i\rangle=n$,
+so $\eta_h(OH_n)\ge n/\sqrt n=\sqrt n$.
+\end{remark}
+
+\begin{corollary}\label{cor:triangular}
+For every $n\ge 2$ the three fundamental finite-dimensional Hilbertian
+operator spaces are strictly ordered by $\eta_h$:
+\[
+\eta_h(R_n)=1\;<\;\eta_h(OH_n)=\sqrt n\;<\;\eta_h(C_n)=n .
+\]
+\end{corollary}
+
+\begin{proof}
+The values $\eta_h(R_n)=1$ and $\eta_h(C_n)=n$ are
+Proposition~\ref{prop:orientation}; $\eta_h(OH_n)=\sqrt n$ is
+Proposition~\ref{prop:OHn}.  For $n\ge 2$ one has $1<\sqrt n<n$.
+\end{proof}
+
+\begin{remark}[The invariant detects operator-space orientation]
+\label{rem:orientation}
+The underlying Banach spaces of $R_n$, $OH_n$ and $C_n$ are all $\ell_2^n$,
+hence pairwise isometric; yet $\eta_h$ attains three distinct values on them.
+By contrast the classical completely integral invariant is blind to this
+distinction, since
+$\iota(id_{R_n})=\iota(id_{C_n})=n$
+(Proposition~\ref{prop:orientation}).  Thus $\eta_h$ detects the
+\emph{operator-space orientation} of a Hilbert space---row, self-dual,
+column---rather than its Banach geometry, and $OH_n$ occupies the
+self-dual midpoint of the row--column spectrum.
+\end{remark}
+
+\begin{remark}[Open directions: $\min/\max$ and $C^*$-algebras]
+\label{rem:open-quant}
+The trichotomy of Corollary~\ref{cor:triangular} concerns the three
+\emph{Hilbertian} operator-space structures on $\ell_2^n$.  Two further
+families are natural open targets.
+
+\smallskip
+\noindent\textit{(a) The minimal and maximal quantizations.}
+A Hilbert space $H$ also carries the minimal $\min H$ and maximal $\max H$
+operator-space structures \cite{EffrosRuan}.  We caution that the
+identifications $\min H\cong C(H)$ and $\max H\cong R(H)$ are \emph{not}
+valid in general: the universal property $\CB(V,\min E)=B(V,E)$ would
+otherwise force $\|id:R_n\to C_n\|_{cb}=\|id\|=1$, contradicting the
+classical value $\|id:R_n\to C_n\|_{cb}=\sqrt n$.  Thus $\min\ell_2^n$ and
+$\max\ell_2^n$ are genuinely distinct from both $C_n$ and $R_n$, and the
+exact values $\eta_h(\min\ell_2^n)$ and $\eta_h(\max\ell_2^n)$ remain
+open.  A plausible route is through the relation between $\eta_h(\min E)$
+and the Banach nuclear norm $\|id_E\|_{\mathcal N}$; this is not pursued
+here.
+
+\smallskip
+\noindent\textit{(b) Noncommutative $C^*$-algebras.}
+Corollary~\ref{cor:eta-values}(iii) gives $\eta_h(C(\ell_2))=\infty$ for
+the infinite-dimensional \emph{column} Hilbert space $C(\ell_2)=\ell_2^{c}$.
+It is natural to ask whether $\eta_h(C^*(\mathbb F_n))=\infty$ for the full
+(or reduced) free-group $C^*$-algebra.  The abelian subalgebra
+$C(\mathbb T)\subset C^*(\mathbb F_n)$ generated by a single unitary does
+\emph{not} reduce this to the column-Hilbert case: $C(\mathbb T)$ is a
+commutative $C^*$-algebra (carrying the $\min$ structure), whereas the
+$C(\ell_2)=\infty$ argument exploits the column structure of
+finite-dimensional subspaces.  Quantitative estimates of the local gauge
+$\omega_h$ on the free-word subspaces
+$\operatorname{span}\{\lambda_g:|g|\le N\}\subset C^*_r(\mathbb F_n)$ are
+left as an open problem.
+\end{remark}

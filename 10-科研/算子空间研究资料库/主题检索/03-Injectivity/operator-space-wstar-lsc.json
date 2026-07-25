@@ -1,0 +1,87 @@
+{
+  "search_id": "search_f4ef3965eaeb4a6186445136308cb765",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://mathoverflow.net/questions/123714/existence-of-a-minimum-for-a-convex-functional-on-a-non-reflexive-space",
+      "title": "fa.functional analysis - existence of a minimum for a convex functional on a non-reflexive space - MathOverflow",
+      "publish_date": null,
+      "excerpts": [
+        "$\\begingroup$ The (typical) definition ... 1} |\\langle x^\\prime,x\\rangle|$, from which <strong>weak star lower semicontinuity is a consequence in general for norms in a dual space</strong>."
+      ]
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/470217/norm-is-weakly-lower-semicontinuous",
+      "title": "general topology - Norm is weakly lower semicontinuous - Mathematics Stack Exchange",
+      "publish_date": null,
+      "excerpts": [
+        "Moreover, for any topology $\\mathcal{S}$ finer as the weak topology $\\mathcal{T}$, $\\mathcal{T}$-lower semicontinuity implies $\\mathcal{S}$-lower semicontinuity right from the definition: Let $(x_n)_n$ a sequence such that $x_n \\to x$ in $(X,\\mathcal{S})$, then $x_n \\to x$ in $(X,\\mathcal{T})$ since $\\mathcal{T} \\subseteq \\mathcal{S}$. Consequently, by the $\\mathcal{T}$-lower semicontinuity $$f(x) \\leq \\liminf_{n \\to \\infty} f(x_n).$$"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/topics/mathematics/lower-semicontinuity",
+      "title": "Lower Semicontinuity - an overview | ScienceDirect Topics",
+      "publish_date": null,
+      "excerpts": [
+        "A well-known consequence of Hahn\u2013Banach theorem is that, for convex functions, <strong>the lower-semicontinuity property with respect to the normed topology of X is equivalent to the weak (or weak sequential) lower-semicontinuity</strong>. ... In practice, the choice of the topology \u03c4 is ruled by the condition"
+      ]
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/1147785/lower-semicontinuity-of-doth1-norm",
+      "title": "partial differential equations - Lower semicontinuity of ${\\dot{H}}^1$ norm - Mathematics Stack Exchange",
+      "publish_date": null,
+      "excerpts": [
+        "In particular, I have $\\langle u_n,v\\rangle \\to \\langle u_w,v\\rangle$ for every $v\\in H^1$. By uniqueness of the limit, I have $u_w = u$. Hence $u_n \\to u$ weakly and then the rest follows from the weak lower semicontinuity of the $H^1$ norm. ... $H^1$ is reflexive, no need to go the weak-star convergence way."
+      ]
+    },
+    {
+      "url": "https://projecteuclid.org/ebooks/advanced-studies-in-pure-mathematics/Variational-Methods-for-Evolving-Objects/chapter/Sobolev-spaces-in-metric-measure-spaces--reflexivity-and-lower/10.2969/aspm/06710001.pdf",
+      "title": "reflexivity and lower semicontinuity of slope",
+      "publish_date": null,
+      "excerpts": [
+        "We can help you reset your password using the email address linked to your Project Euclid account \u00b7 Read new and archival journals, books, and proceedings on a platform designed for mathematicians and statisticians"
+      ]
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00526-020-01782-w",
+      "title": "Lower semicontinuity and relaxation of nonlocal $$L^\\infty $$ -functionals | Calculus of Variations and Partial Differential Equations | Springer Nature Link",
+      "publish_date": null,
+      "excerpts": [
+        "Motivated by existence theory via ... semicontinuity of these functionals, namely, <strong>separate level convexity of a symmetrized and suitably diagonalized version of the supremands</strong>."
+      ]
+    },
+    {
+      "url": "https://www.math.umd.edu/~yanir/742/742-5-6.pdf",
+      "title": "Math 742: Geometric Analysis Lecture 5 and 6 Notes Jacky Chong",
+      "publish_date": null,
+      "excerpts": [
+        "DEFINITION 1. Let (V, \u2225\u00b7 \u2225V ) be a re\ufb02exive Banach space and X \u2282V a subspace. Then E : X \u2192 \u00b7 R \u222a{\u00b1\u221e} is coercive provided E(u) \u2192\u221eif \u2225u \u2225V \u2192\u221e. DEFINITION 2. <strong>E : X \u2192R \u222a+\u221e</strong>is said to be sequentially weakly lower semicontinuous over"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/1601.00390",
+      "title": "Weak lower semicontinuity of integral functionals and applications",
+      "publish_date": null,
+      "excerpts": [
+        "to the standard weak convergence in this space, it is more suitable to investigate lower semicontinuity with \u00b7 respect to the strong convergence in W k\u22121,1(\u2126; Rm). This is due to the fact that W k,1(\u2126; Rm) is not re\ufb02exive"
+      ]
+    },
+    {
+      "url": "https://www.esaim-cocv.org/articles/cocv/pdf/2010/02/cocv0864.pdf",
+      "title": "Necessary conditions for weak lower semicontinuity on ...",
+      "publish_date": null,
+      "excerpts": [
+        "ESAIM: Control, Optimisation and Calculus of Variations (ESAIM: COCV) publishes rapidly and efficiently papers and surveys in the areas of control, optimisation and calculus of variations"
+      ]
+    },
+    {
+      "url": "https://www.math.uni-hamburg.de/home/schmidt/lectures/CalcVar.pdf",
+      "title": "Lectures Notes Calculus of Variations Winter Term 2019/20 Thomas Schmidt",
+      "publish_date": null,
+      "excerpts": [
+        "From this general fact, one can directly read <strong>o\ufb00weak lower semicontinuity</strong> in simple cases."
+      ]
+    }
+  ],
+  "warnings": []
+}
