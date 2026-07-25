@@ -1,50 +1,30 @@
-# Knowledge
+# 知识库（Obsidian Vault）
 
-This directory is the canonical, tool-neutral knowledge layer for `one-context`.
+大学教师个人知识库：科研、教学、家庭三大领域。用 Obsidian 打开本目录（`knowledge/`）即为 vault 根。
 
-Its purpose is to store guidance once, then let different AI tools consume or adapt that guidance without rewriting the same intent in multiple vendor-specific formats.
+## 目录结构
 
-## Principles
+```
+knowledge/
+├── 00-inbox/        # 收件箱：随手记，每周清空归位
+├── 10-科研/          # 课题、论文、学术阅读
+├── 20-教学/          # courses/（按课程）+ students/（按学生）
+├── 30-家庭/          # 孩子的上学、学习、运动、健康
+└── _meta/           # 库自身的规则、模板、总索引（HOME.md）
+```
 
-- Keep core guidance human-readable.
-- Keep canonical meaning independent from any single editor or AI tool.
-- Treat provider-specific config as an adapter output, not the source of truth.
-- Prefer reusable standards, playbooks, and prompt fragments over duplicated rules.
+## 核心约定（详见 `_meta/命名与归档规则.md`）
 
-## Layout
+1. **顶层只放领域**，编号以 10 为步长，新领域只增不改（如 `40-xxx/`）。
+2. **领域内新单元 = 新文件夹**（一门课、一个课题、一个孩子），从 `_meta/templates/` 复制模板创建。
+3. **归档不出领域**：完结内容进本领域 `_archive/`，或仅改 frontmatter `status: archived`。
+4. **附件不出领域**：Obsidian 已配置为自动存入当前笔记同级 `_attachments/`。
 
-| Directory | Purpose |
-|-----------|---------|
-| `standards/` | Normative conventions — engineering policies, schema definitions, interface contracts |
-| `playbooks/` | Step-by-step operating procedures for common tasks |
-| `prompts/` | Reusable text prompt and context fragments for AI tooling |
-| `references/` | Analytical documents and curated external indexes (architecture analysis, design references, example collections) |
-| `tools/` | Tool-related reference docs (CLI usage, configuration, integration notes) |
+## 入口
 
-Umbrella-level feature specs (not sub-repo issues) live at repo root **`features/`** — see `features/README.md` and playbook `playbooks/add-umbrella-feature.md`.
+- 总索引：[[_meta/HOME|HOME]]
+- 每个领域根下有 `_MOC.md` 作为该领域地图页。
 
-Executable, tool-agnostic pipelines (Node scripts, single CLI entry) live at repo root **`skills/`** — see `skills/README.md`.
+## 历史
 
-## Classification guide
-
-| Question | Goes in |
-|----------|---------|
-| "What is the rule / policy / schema?" | `standards/` |
-| "How do I do X step by step?" | `playbooks/` |
-| "What reusable prompt can I inject?" | `prompts/` |
-| "How does system Y work? What articles exist?" | `references/` |
-| "How do I use tool Z's CLI?" | `tools/` |
-
-## Language policy
-
-- **README files**: English (stable index, tool-consumable).
-- **Content files**: author's choice (Chinese or English). Title format: `English Name — 中文副标题` for Chinese documents, to keep directory indexes scannable.
-- **No vendor / platform lock-in**: avoid hard-coding specific platforms (e.g. "语雀") in titles or descriptions; use generic terms (e.g. "PlantUML-compatible platforms").
-
-## Adapter Model
-
-1. Canonical guidance is written here.
-2. Workspace and profile metadata decide what guidance applies.
-3. Tool adapters convert the relevant guidance into formats understood by Cursor, Claude Code, Codex, OpenClaw, or future tools.
-
-This keeps `knowledge/` stable even when tools change.
+2026-07-25 重构。旧内容（AI 工具链规范等）见 git 历史 `267c959`。
